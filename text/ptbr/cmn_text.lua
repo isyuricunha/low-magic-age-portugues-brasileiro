@@ -22,35 +22,35 @@ _pm_cma_len_u8	= 2	-- utf8 len of _pm_cma
 
 
 -- Common Text
-s_none				="Nenhum" s_none_d="Esta entrada não está disponível."
+s_none				="Nenhum" s_none_d="Esta opção não está disponível."
 s_any				="Qualquer"
-all					="Todos"
+all					="Tudo"
 default_s			="Padrão"-- del
 s_rd				="Aleatório"
 s_found				="Encontrado"
 found				="Encontrado"-- del
-gained				="Ganho"
+gained				="Obtido"
 s_others			="Outros"
 s_continue			="Continuar"
-s_prev_pg			="Página Anterior"
-s_next_pg			="Próxima Página"
-more_acts			="Mais Ações..."
+s_prev_pg			="Página anterior"
+s_next_pg			="Próxima página"
+more_acts			="Mais ações..."
 s_qty				="Quantidade"
-total_qty			="Quantidade Total"
-s_qty_init			="Quantidade Inicial"
-s_qty_buy			="Quantidade de Compra"
-s_sel_qty			="Selecionar Quantidade"
-s_qty_lmted			="Limite de Quantidade Atingido"
-s_openable			="Abrível"
+total_qty			="Quantidade total"
+s_qty_init			="Quantidade inicial"
+s_qty_buy			="Quantidade de compra"
+s_sel_qty			="Selecionar quantidade"
+s_qty_lmted			="Limite de quantidade atingido"
+s_openable			="Pode abrir"
 s_opening			="Abrindo"
 s_open				="Abrir"
 s_close				="Fechar"
 s_opened			="Aberto"
 s_closed			="Fechado"
-s_on				="On"
-s_off				="Desligado"
+s_on				="Lig."
+s_off				="Desl."
 s_on_off			="Ligado/Desligado"
-s_on_a				="On"
+s_on_a				="Ligado"
 s_off_a				="Desligado"
 s_small				="Pequeno"
 s_large				="Grande"
@@ -67,102 +67,103 @@ s_x_per_day			="%d/dia"
 s_x_per_week		="%d/semana"
 s_mon_x				="Mês %d"
 s_no_do_now			="Não é possível fazer isso agora."
-s_succ_rate			="Taxa de Sucesso"
+s_succ_rate			="Taxa de sucesso"
 s_cur				="Atual"
 s_ft_a				="pés."
 s_wt_lb				="Peso (lb.)"
 s_overload			="Sobrecarga"
-s_time_consume		="Consumo de Tempo"
-s_time_consume_h	="Consumo de Tempo (Horas)"
-s_est_tm_csm		="Consumo de Tempo Estimado"
-s_atl_tm_csm		="Consumo de Tempo Real"
+s_time_consume		="Tempo gasto"
+s_time_consume_h	="Tempo gasto (horas)"
+s_est_tm_csm		="Tempo estimado"
+s_atl_tm_csm		="Tempo real gasto"
 s_hours				="Hora(s)"
 s_spent_x_hours		="Gastou %d hora(s)."
-s_end_res			="Resultados Finais"
+s_end_res			="Resultados finais"
 s_def				="Padrão"
-s_face_signs		="Mostrar Retrato/Avatar/Sinais"
-s_match_face		="Versão Correspondente com Avatares"
-s_old				="Versão Antiga"
-s_mod				="MOD/Oficina Local"
+s_face_signs		="Exibir retratos/avatares/ícones"
+s_match_face		="Versão compatível com avatares"
+s_old				="Versão antiga"
+s_mod				="MOD local/Oficina"
 s_scene_cfg			="Configurações"
-s_scene_cfg_d		="Várias configurações para a cena atual."
+s_scene_cfg_d		="Opções diversas para o cenário atual."
 s_see_text			="Ver texto"
-s_see_in_hlp		="Ver na Ajuda..."
+s_see_in_hlp		="Ver na ajuda..."
 s_secret_rolls_2	="(rolagens secretas)"-- rolls in secret	hidden rolls
-s_show_menus		="Mostrar Menus"
-s_expand_menus		="Expandir Menus"
+s_show_menus		="Exibir menus"
+s_expand_menus		="Expandir menus"
 s_act				="Ação"
 s_cust				="Personalizado"
 s_adv				="Avançado"
 s_misc				="Diversos"
 s_more				="Mais"
-s_get_more			="Obter Mais"
-s_take_all			="Pegar Tudo"
-s_more_opts			="Mais Opções"
-s_cbt_opts			="Opções de Combate"
-s_act_opts			="Opções de Ação"
-s_def_act			="Ação Padrão"
-s_def_acts			="Ações Padrão"
-s_start_over		="Recomeçar"	s_start_over_d	="Voltar ao primeiro passo para reiniciar."
-s_prev_step			="Anterior"			s_prev_step_d	="Voltar ao passo anterior."
-s_next_step			="Próximo"			s_next_step_d	="Avançar para o próximo passo."
-s_done				="Concluir"		s_done_d		="Todas as etapas concluídas e visualizar resultados finais."
-s_lvup_misc			="Diversos"			s_lvup_misc_d	="Defina o nome, aparência e alinhamento do personagem, etc."
+s_get_more			="Obter mais"
+s_take_all			="Pegar tudo"
+s_more_opts			="Mais opções"
+s_cbt_opts			="Opções de combate"
+s_act_opts			="Opções de ação"
+s_def_act			="Ação padrão"
+s_def_acts			="Ações padrão"
+s_start_over		="Recomeçar"	s_start_over_d	="Volta ao primeiro passo para recomeçar."
+s_prev_step			="Anterior"		s_prev_step_d	="Volta ao passo anterior."
+s_next_step			="Avançar"		s_next_step_d	="Avança para o próximo passo."
+s_done				="Concluir"		s_done_d		="Finaliza todas as etapas e exibe o resultado."
+s_lvup_misc			="Diversos"		s_lvup_misc_d	="Define nome, visual, tendência e outros detalhes do personagem."
 s_pending			="Pendente"
 s_rst				="Redefinir"
-s_rst_arn_stats		="Redefinir Estatísticas da Arena"
+s_rst_arn_stats		="Redefinir estatísticas da arena"
 s_powerful			="Poderoso"
 s_balanced			="Equilibrado"
-s_or_				=" or "
+s_or_				=" ou "
 s_text_too			="Este texto também se aplica a: "
 s_inc				="Incluir"
 s_epic				="Épico"
 s_out_rng			="Fora de alcance"
-s_pre_alpha			="Pré-Alfa"
+s_pre_alpha			="Pré-alfa"
 s_unlimited			="Ilimitado"
 s_max				="Maximizar"
-s_elg				="Aumentar"
+s_elg				="Ampliar"
 s_rdc				="Reduzir"
-s_show_hide			="Mostrar/Ocultar"
-s_show_icos			="Mostrar Ícones & Infos"
-s_ico_sz			="Tamanho do Ícone"
-s_icos_b			="Ícones Grandes"
-s_icos_m			="Ícones Médios"
-s_icos_s			="Ícones Pequenos"
+s_show_hide			="Exibir/Ocultar"
+s_show_icos			="Exibir ícones e informações"
+s_ico_sz			="Tamanho dos ícones"
+s_icos_b			="Ícones grandes"
+s_icos_m			="Ícones médios"
+s_icos_s			="Ícones pequenos"
 s_rmds				="Lembretes"
 s_logs				="Registros"
 s_mrk				="Marcar"
 s_mrkd				="Marcado"
-s_clr_mrks			="Limpar Marcas"
-s_used_x			="usado %s"
-s_used_f			="%s usado %s."
+s_clr_mrks			="Limpar marcações"
+s_used_x			="usou %s"
+s_used_f			="%s usou %s."
 s_ivt				="Inverter"
 s_price				="Preço"
 s_lost				="Perdido"
-s_in_prg			="Em Progresso"
-s_soft_mov			="Movimento Suave"
-s_soft_fov			="Campo de Visão Suave"
-s_itm_rare_bg		="Fundo de Raridade do Item"
+s_in_prg			="Em andamento"
+s_soft_mov			="Movimento suave"
+s_soft_fov			="Campo de visão suave"
+s_itm_rare_bg		="Fundo de raridade do item"
 
 s_lack_gp_			="Moedas de ouro insuficientes!"
-s_got_itms_c		="Itens Obtidos"
-s_got_itm_f_		="Obtido %s"
+s_got_itms_c		="Itens obtidos"
+s_got_itm_f_		="Obteve %s"
+s_gained_f			="Ganhou %s"-- z_new
 
-s_act_bar_compact	="Preencher Espaços Vazios"
-s_act_bar_compact_d	="Mover ações para os primeiros espaços vazios (se houver)."
-s_act_bar_preps		="Atualizar automaticamente a barra de ações com magias preparadas"
-s_show_unpreps		="Mostrar Magias Não Preparadas"
-s_auto_btl			="Auto-Combate"
-s_auto_btl_d		="Nenhum controle manual é necessário, o personagem luta automaticamente usando seu ataque comum (sem usar recursos limitados como magias, poções, etc.)."
-s_auto_btls			="Auto-Combate"
-s_auto_btls_d		="Todos os personagens lutam automaticamente usando seu ataque comum (sem usar recursos limitados como magias, poções, etc.).\n\nPressione qualquer botão ou espaço para abortar."
-s_auto_btl_cfg		="Configurações de Auto-Combate do Grupo"
-s_auto_btl_cfg_d	="Definir configurações de auto-combate dos membros do grupo."
+s_act_bar_compact	="Preencher espaços vazios"
+s_act_bar_compact_d	="Move as ações para os primeiros espaços vazios da barra (se houver)."
+s_act_bar_preps		="Atualizar barra de ação com magias preparadas automaticamente"
+s_show_unpreps		="Mostrar magias não preparadas"
+s_auto_btl			="Combate automático"
+s_auto_btl_d		="Sem necessidade de controle manual: o personagem luta sozinho usando ataques comuns (sem gastar recursos limitados como magias, poções, etc.)."
+s_auto_btls			="Combate automático"
+s_auto_btls_d		="Todos os personagens lutam automaticamente usando ataques comuns (sem gastar recursos limitados como magias, poções, etc.).\n\nPressione qualquer botão ou espaço para interromper."
+s_auto_btl_cfg		="Configurações de combate automático do grupo"
+s_auto_btl_cfg_d	="Define as opções de combate automático dos membros do grupo."
 s_bounce			="Ricochete"
-s_cd				="Tempo de Recarga"
+s_cd				="Tempo de recarga"
 s_cfm_post			="Tem certeza?"
 s_chars				="Personagens"
-s_x_chars			="%d Personagem(ns)"
+s_x_chars			="%d personagem(ns)"
 s_novice			="Novato"
 s_veteran			="Veterano"
 s_create			="Criar"
@@ -170,33 +171,33 @@ s_details			="Detalhes"
 s_enchantment		="Encantamento"
 s_enemies			="Inimigos"
 s_note				="Nota"
-s_note2				="Nota"
-s_owner				="Proprietário"
+s_note2				="Observação"
+s_owner				="Dono"
 s_related			="Relacionado"
-s_related_refs		="Referências Relacionadas"
-s_resisted			="Resistido"
+s_related_refs		="Referências relacionadas"
+s_resisted			="Resistiu"
 s_special			="Especial"
 s_summoner			="Invocador"
 s_summoned			="Invocado"
-s_no_ch				="Sem Acertos Críticos"
-s_amm_out			="Sem Munição"
-s_amm_few			="Pouca Munição"
-s_amm_few_pty		="Seu grupo está com pouca munição!"
-s_auto_amm			="Reabastecer Munição Automaticamente"
-auto_load_ammos		="Reabastecer munição automaticamente após a batalha<c=twa> (se as mochilas contiverem munição)</c>"
-s_bag_full			="Mochila está cheia!"
-s_cant_fly_to		="Não é possível voar para o local alvo!"
+s_no_ch				="Sem acertos críticos"
+s_amm_out			="Sem munição"
+s_amm_few			="Pouca munição"
+s_amm_few_pty		="O seu grupo está ficando sem munição!"
+s_auto_amm			="Repor munição automaticamente"
+auto_load_ammos		="Repor munição automaticamente após o combate<c=twa> (se houver na mochila)</c>"
+s_bag_full			="A mochila está cheia!"
+s_cant_fly_to		="Não é possível voar até o local de destino!"
 s_show_xp_bar		="Mostrar barra de XP"
 s_show_itm_desc		="Mostrar descrição detalhada do item"
 show_itm_desc		="Mostrar descrição detalhada do item <c=twa>(ou segure ALT)</c>"
-s_show_cft_done		="Mostrar prompt de resultado da criação"
-s_arn_buy_mat_ex	="Comprar equipamento mágico de material especial"
-s_arn_cft_max		="Criar até o bônus mágico máximo"
-s_arn_cft_amm		="Criar munição especial"
-s_arn_cft_ovr		="Encantar em equipamento mais raro"
+s_show_cft_done		="Mostrar aviso ao concluir fabricação"
+s_arn_buy_mat_ex	="Comprar equipamento mágico de materiais especiais"
+s_arn_cft_max		="Fabricar com bônus mágico máximo"
+s_arn_cft_amm		="Fabricar munição especial"
+s_arn_cft_ovr		="Encantar equipamentos de maior raridade"
 s_arn_cft_pc		="Lista de criação: itens equipados"
 s_arn_cft_bag		="Lista de criação: itens da mochila"
-s_arn_ex			="Loja Expandida"	s_arn_ex_d	="Pode comprar e criar itens mágicos mais poderosos."
+s_arn_ex			="Loja expandida"	s_arn_ex_d	="Permite comprar e forjar itens mágicos ainda mais poderosos."
 
 
 -- z_lma_col
@@ -215,339 +216,339 @@ s_col_p				="Roxo"
 
 
 -- z_abi
-s_abis_n="Habilidades"	s_abis_a="ABIS"	s_abis_d=[[Seu personagem tem seis habilidades: Força (abreviado Str), Destreza (abreviado Dex), Constituição (abreviado Con), Inteligência (abreviado Int), Sabedoria (abreviado Wis) e Carisma (abreviado Cha).
+s_abis_n="Atributos"	s_abis_a="ATRIB"	s_abis_d=[[Seu personagem possui seis atributos básicos: Força (For), Destreza (Des), Constituição (Con), Inteligência (Int), Sabedoria (Sab) e Carisma (Car).
 
-Cada habilidade descreve parcialmente seu personagem e afeta algumas de suas ações.
+Cada atributo descreve uma faceta do seu herói e influencia diretamente suas ações no jogo.
 
-Quase todo lançamento de dado que você fizer será modificado com base nas habilidades do seu personagem.
+Quase todas as jogadas de dados feitas no sistema são modificadas pelos atributos do seu personagem.
 
-Cada uma das habilidades acima da média do seu personagem lhe dá um benefício em certos lançamentos de dado, e cada habilidade abaixo da média lhe dá uma desvantagem em outros lançamentos de dado.]]
+Valores acima da média concedem bônus valiosos nas jogadas relacionadas, enquanto atributos abaixo da média impõem penalidades nas rolagens correspondentes.]]
 
-s_abis_h=s_abis_d.."\n\n\n"..[[<h3 c=ty>Modificadores de Habilidade</h3>
-Cada habilidade, após alterações feitas por causa da raça, tem um modificador que varia de -5 a +5.
+s_abis_h=s_abis_d.."\n\n\n"..[[<h3 c=ty>Modificadores de atributo</h3>
+Após os ajustes de raça, cada valor de atributo gera um modificador que costuma variar de -5 a +5 (ou mais em níveis altos).
 
-O modificador é o número que você aplica ao lançamento de dado quando seu personagem tenta fazer algo relacionado àquela habilidade.
+O modificador é o valor que você soma ou subtrai na rolagem de dados sempre que seu personagem tenta fazer uma ação ligada àquele atributo.
 
-Você também usa o modificador com alguns números que não são lançamentos de dado.
+Ele também é aplicado em valores fixos que não envolvem rolagem de dados (como na CA).
 
-Um modificador positivo é chamado de bônus, e um modificador negativo é chamado de penalidade.
+Um modificador positivo é chamado de bônus, enquanto um modificador negativo é uma penalidade.
 
 
-<h3 c=ty>Habilidades e Conjuradores</h3>
-A habilidade que governa magias bônus depende do tipo de conjurador que seu personagem é:
+<h3 c=ty>Atributos e conjuradores</h3>
+O atributo que define as magias adicionais depende da classe conjuradora do seu personagem:
 
 Inteligência para magos;
 
-Sabedoria para clérigos, druidas, paladinos e rangers;
+Sabedoria para clérigos, druidas, paladinos e patrulheiros;
 
 ou Carisma para feiticeiros e bardos.
 
-Além de ter uma pontuação alta de habilidade, um conjurador deve ter nível de classe suficientemente alto para poder conjurar magias de um determinado nível de magia. (Veja as descrições de classe para detalhes.)
+Além de ter um valor de atributo elevado, o conjurador precisa ter nível de classe suficiente para conseguir lançar magias de determinado círculo (veja a descrição das classes para mais detalhes).
 
 
-<h3 c=ty>Alteração de Pontuação de Habilidade</h3>
-Quando uma pontuação de habilidade muda, todos os atributos associados a essa pontuação mudam de acordo.
+<h3 c=ty>Alteração de atributos</h3>
+Quando o valor de um atributo muda, todas as estatísticas e modificadores associados a ele mudam no mesmo instante.
 
-Um personagem não recebe retroativamente pontos de pericia adicionais para níveis anteriores se ele aumenta sua inteligência.]]
+O personagem não ganha pontos de perícia retroativos para níveis anteriores caso aumente sua Inteligência no decorrer do jogo.]]
 
 s_abis={n=s_abis_n, a=s_abis_a, d=s_abis_d}
 abi=s_abis
 
-str={n="Força", a="Str", d=[[<c=desc>Força mede a musculatura e o poder físico do seu personagem. Esta habilidade é especialmente importante para combatentes, bárbaros, paladinos, rangers e monges porque os ajuda a prevalecer em combate. Força também limita a quantidade de equipamento que seu personagem pode carregar.</c>
+str={n="Força", a="For", d=[[<c=desc>A Força mede a potência muscular e o poder físico do seu herói. É o atributo mais importante para guerreiros, bárbaros, paladinos, patrulheiros e monges, pois decide quem leva a melhor no combate corpo a corpo. A Força também define a quantidade de peso e equipamento que o personagem consegue carregar.</c>
 
-<hb c=ty>Você aplica o modificador de Força do seu personagem a:</hb>
-• Rolagens de ataque corpo a corpo.
+<hb c=ty>Você aplica o modificador de Força em:</hb>
+• Jogadas de ataque corpo a corpo.
 
-• Rolagens de dano ao usar uma arma corpo a corpo ou uma arma arremessada (incluindo uma funda). (Exceções: ataques com a mão livre recebem apenas metade do bônus de Força do personagem, enquanto ataques com duas mãos recebem uma vez e meia o bônus de Força. Uma penalidade de Força, mas não um bônus, se aplica a ataques feitos com um arco que não seja um arco composto.)
+• Jogadas de dano com armas corpo a corpo e armas de arremesso (incluindo fundas). (Exceções: ataques com a mão inábil somam apenas metade do bônus de Força, enquanto ataques com armas de duas mãos somam uma vez e meia o bônus de Força. Uma penalidade de Força, mas não um bônus, aplica-se a ataques com arcos comuns que não sejam arcos compostos).
 
-• Testes de Escalar, Saltar e Nadar. Estas são as pericias que têm Força como habilidade chave.
+• Testes das perícias Escalar, Saltar e Natação.
 
-• Testes de Força<z> (para arrombar portas e similares)</z>]]}
+• Testes puros de Força<z> (para arrombar portas na marra e coisas do tipo)</z>.]]}
 
-dex={n="Destreza", a="Dex", d=[[<c=desc>Destreza mede a coordenação mão-olho, agilidade, reflexos e equilíbrio. Esta habilidade é a mais importante para ladinos, mas também está alta na lista para personagens que tipicamente usam armadura leve ou média (rangers e bárbaros) ou nenhuma armadura (monges, magos e feiticeiros), e para quem deseja ser um arqueiro habilidoso.</c>
+dex={n="Destreza", a="Des", d=[[<c=desc>A Destreza mede a coordenação motora, agilidade, reflexos e equilíbrio do personagem. É o atributo mais importante para ladinos, mas também é essencial para quem usa armaduras leves ou médias (patrulheiros e bárbaros), para quem não usa nenhuma armadura (monges, magos e feiticeiros) e para qualquer um que queira ser um arqueiro de elite.</c>
 
-<hb c=ty>Você aplica o modificador de Destreza do seu personagem a:</hb>
-• Rolagens de ataque à distância, incluindo aquelas feitas com arcos, bestas, machados arremessáveis e outras armas à distância.
+<hb c=ty>Você aplica o modificador de Destreza em:</hb>
+• Jogadas de ataque à distância, incluindo disparos com arcos, bestas, machados de arremesso e outras armas de projétil.
 
-• Classe de Armadura (CA), desde que o personagem possa reagir ao ataque.
+• Classe de armadura (CA), desde que o personagem consiga reagir ao ataque.
 
-• Testes de resistência de Reflexo, para evitar bolas de fogo e outros ataques que você pode escapar movendo-se rapidamente.
+• Testes de Reflexos, para desviar no reflexo de bolas de fogo, explosões e outras armadilhas perigosas.
 
-• Testes de Equilíbrio, Artista de Escape, Esconder, Mover Silenciosamente, Abrir Fechadura, Montar, Prestidigitação, Cambalear e Usar Corda. Estas são as pericias que têm Destreza como habilidade chave.]]}
+• Testes das perícias Acrobacia, Abrir Fechaduras, Arte da Fuga, Cavalgar, Equilíbrio, Esconder-se, Furtividade (Mover-se em Silêncio), Prestidigitação e Usar Cordas.]]}
 
-con={n="Constituição", a="Con", d=[[<c=desc>Constituição representa a saúde e a resistência do seu personagem. Um bônus de Constituição aumenta os pontos de vida de um personagem, portanto a habilidade é importante para todas as classes.</c>
+con={n="Constituição", a="Con", d=[[<c=desc>A Constituição representa a saúde, o vigor e a resistência física do herói. Um bônus de Constituição concede pontos de vida adicionais a cada nível, sendo vital para todas as classes sem exceção.</c>
 
-<hb c=ty>Você aplica o modificador de Constituição do seu personagem a:</hb>
-• Cada rolagem de um dado de vida (embora uma penalidade nunca possa reduzir um resultado abaixo de 1 - ou seja, um personagem sempre ganha ao menos 1 ponto de vida cada vez que avança de nível).
+<hb c=ty>Você aplica o modificador de Constituição em:</hb>
+• Cada rolagem de Dado de Vida (mesmo com penalidade, o resultado nunca fica abaixo de 1, ou seja, você sempre ganha pelo menos 1 ponto de vida a cada avanço de nível).
 
-• Testes de resistência de Fortitude, para resistir a veneno e ameaças semelhantes.
+• Testes de Fortitude, para resistir a venenos, doenças e efeitos similares.
 
-• Testes de Concentração. Concentração é uma pericia, importante para conjuradores, que tem Constituição como habilidade chave.
-
-
-Se a pontuação de Constituição de um personagem mudar o suficiente para alterar seu modificador de Constituição, os pontos de vida do personagem também aumentam ou diminuem de acordo.]]}
-
-int={n="Inteligência", a="Int", d=[[<c=desc>Inteligência determina o quão bem seu personagem aprende e raciocina. Esta habilidade é importante para magos porque afeta quantas magias eles podem conjurar, quão difíceis suas magias são de resistir e quão poderosas podem ser. Também é importante para qualquer personagem que queira ter uma ampla variedade de pericias.</c>
-
-<hb c=ty>Você aplica o modificador de Inteligência do seu personagem a:</hb>
-• O número de idiomas que seu personagem conhece no início do jogo.
-
-• O número de pontos de pericia ganhos a cada nível. (Mas seu personagem sempre recebe ao menos 1 ponto de pericia por nível.)
-
-• Testes de Avaliar, Artesanato, Decifrar Escrita, Desativar Dispositivo, Falsificação, Conhecimento, Busca e Arte da Magia. Estas são as pericias que têm Inteligência como habilidade chave.
+• Testes de Concentração, uma perícia fundamental para conjuradores manterem suas magias ativas mesmo sob ataque.
 
 
-Um mago ganha magias bônus baseadas em sua pontuação de Inteligência. A pontuação mínima de Inteligência necessária para conjurar uma magia de mago é 10 + o nível da magia.
+Se o valor de Constituição mudar a ponto de alterar seu modificador, os pontos de vida máximos do personagem aumentam ou diminuem retroativamente na mesma proporção.]]}
 
-Um animal tem pontuação de Inteligência 1 ou 2. Uma criatura com inteligência semelhante à humana tem pontuação de ao menos 3. Os padrões de comportamento e estratégias das criaturas em combate dependem muito de seu nível natural de inteligência. Criaturas com baixa inteligência atacam apenas por instinto. Criaturas com alta inteligência são mais táticas.]]}
+int={n="Inteligência", a="Int", d=[[<c=desc>A Inteligência determina a capacidade de raciocínio, aprendizado e memória do personagem. É o atributo supremo dos magos, pois define a quantidade de magias que conseguem lançar, o quão difíceis seus feitiços são de resistir e o quão poderosos eles podem se tornar. Também é crucial para quem quer ter um repertório vasto de perícias.</c>
 
-wis={n="Sabedoria", a="Wis", d=[[<c=desc>Sabedoria descreve a força de vontade, senso comum, percepção e intuição de um personagem. Enquanto Inteligência representa a capacidade de analisar informações, Sabedoria representa estar em sintonia e ciente do ambiente ao redor. Sabedoria é a habilidade mais importante para clérigos e druidas, e também é importante para paladinos e rangers. Se você quer que seu personagem tenha sentidos aguçados, coloque uma pontuação alta em Sabedoria. Toda criatura tem uma pontuação de Sabedoria.</c>
+<hb c=ty>Você aplica o modificador de Inteligência em:</hb>
+• Quantidade de idiomas adicionais conhecidos no início do jogo.
 
-<hb c=ty>Você aplica o modificador de Sabedoria do seu personagem a:</hb>
-• Testes de resistência de Vontade (para negar o efeito de encanto de pessoa e outras magias).
+• Quantidade de pontos de perícia recebidos a cada novo nível (garantindo sempre no mínimo 1 ponto por nível).
 
-• Testes de Curar, Ouvir, Profissão, Percepção de Motivações, Percepção e Sobrevivência. Estas são as pericias que têm Sabedoria como habilidade chave.
-
-
-Clérigos, druidas, paladinos e rangers recebem magias bônus baseadas em suas pontuações de Sabedoria. A pontuação mínima de Sabedoria necessária para conjurar uma magia de clérigo, druida, paladino ou ranger é 10 + o nível da magia.]]}
-
-cha={n="Carisma", a="Cha", d=[[<c=desc>Carisma mede a força de personalidade, persuasão, magnetismo pessoal, capacidade de liderar e atratividade física de um personagem. Esta habilidade representa a força real da personalidade, não apenas como alguém é percebido pelos outros em um contexto social. Carisma é mais importante para paladinos, feiticeiros e bardos. Também é importante para clérigos, já que afeta sua capacidade de repelir mortos-vivos. Toda criatura tem uma pontuação de Carisma.</c>
-
-<hb c=ty>Você aplica o modificador de Carisma do seu personagem a:</hb>
-• Testes de Enganação, Diplomacia, Disfarce, Obter Informação, Domar Animal, Intimidação, Atuação e Usar Dispositivo Mágico. Estas são as pericias que têm Carisma como habilidade chave.
-
-• Testes que representam tentativas de influenciar outros.
-
-• Testes de Repulsão para clérigos e paladinos que tentam repelir zumbis, vampiros e outros mortos-vivos.
+• Testes das perícias Avaliação, Conhecimento, Decifrar Escrita, Falsificação, Identificar Magia, Ofícios, Operar Mecanismo e Procurar.
 
 
-Feiticeiros e bardos recebem magias bônus baseadas em suas pontuações de Carisma. A pontuação mínima de Carisma necessária para conjurar uma magia de feiticeiro ou bardo é 10 + o nível da magia.]]}
+Magos recebem magias adicionais com base em seu valor de Inteligência. O valor mínimo de Inteligência necessário para lançar uma magia de mago é 10 + o nível da magia.
+
+Animais comuns têm Inteligência 1 ou 2. Criaturas com raciocínio humanoide têm no mínimo valor 3. Em combate, a inteligência dita o comportamento dos inimigos: criaturas de inteligência baixa atacam por puro instinto, enquanto monstros inteligentes usam táticas refinadas.]]}
+
+wis={n="Sabedoria", a="Sab", d=[[<c=desc>A Sabedoria representa a força de vontade, bom senso, percepção e intuição do herói. Enquanto a Inteligência mede o raciocínio lógico, a Sabedoria mede a sintonia com o ambiente e a clareza de espírito. É o atributo mais importante para clérigos e druidas, e tem grande peso para paladinos e patrulheiros. Se você quer um personagem com sentidos aguçados e difícil de enganar, invista em Sabedoria.</c>
+
+<hb c=ty>Você aplica o modificador de Sabedoria em:</hb>
+• Testes de Vontade (para resistir a feitiços como enfeitiçar pessoa e outros ataques mentais).
+
+• Testes das perícias Cura, Observar, Ouvir, Profissão, Sentir Motivação e Sobrevivência.
+
+
+Clérigos, druidas, paladinos e patrulheiros ganham magias adicionais com base em seu valor de Sabedoria. O valor mínimo de Sabedoria necessário para lançar uma magia dessas classes é 10 + o nível da magia.]]}
+
+cha={n="Carisma", a="Car", d=[[<c=desc>O Carisma mede a força de personalidade, capacidade de persuasão, magnetismo pessoal, liderança e presença do herói. Representa o vigor da sua alma e presença de espírito, não apenas beleza física. É o atributo mais importante para paladinos, feiticeiros e bardos, além de fundamental para clérigos, pois afeta diretamente a habilidade de expulsar mortos-vivos.</c>
+
+<hb c=ty>Você aplica o modificador de Carisma em:</hb>
+• Testes das perícias Adestrar Animais, Atuação, Blefar, Diplomacia, Disfarces, Intimidação, Obter Informação e Usar Instrumento Mágico.
+
+• Testes sociais para influenciar e convencer outras pessoas.
+
+• Testes de expulsão de mortos-vivos para clérigos e paladinos lidando com zumbis, vampiros e esqueletos.
+
+
+Feiticeiros e bardos ganham magias adicionais com base em seu valor de Carisma. O valor mínimo de Carisma necessário para lançar uma magia de feiticeiro ou bardo é 10 + o nível da magia.]]}
 
 s_ag_phy		="Físico"
 s_ag_psy		="Mental"
-s_ag_all		="Todo-Poderoso"
-phy_abis		={n="Habilidades físicas"}
-psy_abis		={n="Habilidades mentais"}
-all_abis		={n="Todas as habilidades"}
-s_abis_base		="Habilidades Base"
-s_abis_preset	="Habilidades Predefinidas"
+s_ag_all		="Supremo"
+phy_abis		={n="Atributos físicos"}
+psy_abis		={n="Atributos mentais"}
+all_abis		={n="Todas os atributos"}
+s_abis_base		="Atributos base"
+s_abis_preset	="Atributos pré-definidos"
 
-s_abi_dmg		={n="Dano de Habilidade", d="Alguns ataques reduzem temporariamente a pontuação do oponente em uma ou mais habilidades. Pontos perdidos por dano de habilidade serão restaurados automaticamente após a batalha, e as magias de cura também compensam o dano de habilidade."}
-s_drain			="Drenar"
+s_abi_dmg		={n="Dano de atributo", d="Certos golpes e venenos reduzem temporariamente um ou mais atributos do alvo. Os pontos perdidos por dano de atributo são recuperados automaticamente após o combate ou restaurados por magias de cura."}
+s_drain			="Drenagem de atributo"
 
-s_most_drop_to	= "cair para %d no máximo"
+s_most_drop_to	= "reduz a no máximo %d"
 
 
-xp					={n="Pontos de Experiência"	,d="Pontos de experiência (XP) medem o quanto você aprendeu e o quanto cresceu em poder pessoal.\n\nGeralmente, você ganha XP derrotando monstros e outros oponentes. Você acumula XP de uma aventura para outra. Quando você ganha XP suficiente, atinge um novo nível de personagem."}
-s_get_xp_ppc_d		="Ganhou <c=y>%d</c> XP por personagem."
-s_pc_lv				="Nível de Personagem"
-s_pc_lv_d2			="Nível de Personagem / 2"
-s_pc_lv_d			=[[Nível de personagem é o valor mais intuitivo para medir a força abrangente de um personagem.
+xp					={n="Pontos de experiência"	,d="Os pontos de experiência (XP) medem o quanto você aprendeu e evoluiu em poder pessoal.\n\nNormalmente, você ganha XP derrotando monstros e superando desafios. O XP vai se acumulando de uma aventura para a outra, e ao juntar a quantia necessária, seu herói alcança um novo nível de personagem."}
+s_get_xp_ppc_d		="Cada personagem ganhou <c=y>%d</c> XP."
+s_pc_lv				="Nível de personagem"
+s_pc_lv_d2			="Nível de personagem / 2"
+s_pc_lv_d			=[[O nível de personagem é a medida mais direta do poder total e da experiência do seu herói.
 
-Ganhar um nível é uma das maiores recompensas que você receberá. Quando você ganha um nível, seu personagem melhora de várias maneiras: seus atributos podem ser aumentados e você frequentemente ganha novos talentos, ou novas magias, etc.
+Subir de nível é a maior recompensa da jornada. A cada novo nível conquistado, seu personagem melhora em vários aspectos: pode ganhar bônus de atributos, novos talentos, magias adicionais e muito mais.
 
-<b c=ty>por Nível: </b>Ganhe mais pontos de vida (baseado na classe, pontuação de Constituição, etc.).
+<b c=ty>A cada nível: </b>Ganha mais pontos de vida (com base na classe, valor de Constituição, etc.).
 
-<b c=ty>por 3 Níveis: </b>Ganhe 1 talento (além dos talentos bônus de classe).
+<b c=ty>A cada 3 níveis: </b>Ganha 1 talento geral (além dos talentos adicionais de classe).
 
-<b c=ty>por 4 Níveis: </b>+1 a um dos atributos.
+<b c=ty>A cada 4 níveis: </b>Ganha +1 ponto em um atributo à sua escolha.
 
-<b c=ty>por 10 Níveis (um tier): </b>Vários valores constantes de dano, redução de dano ou resistência (incluindo dano base de arma, e bônus de dano da Especialização em Arma, etc.) aumentam uma vez.]]
+<b c=ty>A cada 10 níveis (um patamar): </b>Vários valores fixos de dano, redução de dano ou resistências (como dano base de armas e bônus de Especialização em Arma) são aprimorados em uma escala.]]
 s_lv				="Nível"
-s_tier				="Tier"
-	lv={n=s_lv, a="Lv", d="<h1 c=ty>Nível de Personagem</h1>"..s_pc_lv_d}
-s_cls_lv			="Nível de Classe"
-avg_lv				="Nível Médio"
-chlg_lv				="Nível de Desafio"-- This shows the average level of the player party for which the creatures would make an encounter of moderate difficulty.
-s_need_pc_lv		="Nível Desejado dos Aventureiros"
-pc_lv_max			="Limite de Nível de Personagem"
-lv_maxed			="Nível Máximo"
+s_tier				="Patamar"
+	lv={n=s_lv, a="Nv", d="<h1 c=ty>Nível de personagem</h1>"..s_pc_lv_d}
+s_cls_lv			="Nível de classe"
+avg_lv				="Nível médio"
+chlg_lv				="Nível de desafio"-- ND médio do grupo para um encontro equilibrado
+s_need_pc_lv		="Nível recomendado de aventureiros"
+pc_lv_max			="Nível máximo de personagem"
+lv_maxed			="Nível máximo"
 lv_fmt				="Nível %d"
 s_per_lv_a			="/nv"
 s_tgt_lv_le			="Nível do alvo ≤ nível do conjurador %+d"
-s_lv_chk			="Teste de Nível"	s_lv_chk_d	=""
-s_lv_up_x			="Aumento de Nível em Lote" s_lv_up_x_d="Selecione personagens com uma pré-construção e aumente de nível automaticamente até um nível especificado."
+s_lv_chk			="Teste de nível"	s_lv_chk_d	=""
+s_lv_up_x			="Avanço de nível em lote" s_lv_up_x_d="Seleciona personagens com modelo pronto e sobe seus níveis automaticamente até o nível desejado."
 pc_lv_post_std		=" (Padrão)"
 pc_lv_post_epic		=" (Épico)"
 
 
-s_bank_balance		="Saldo Bancário"
-s_itms_sum_g		="Valor Total dos Itens"
-s_total_assets		="Ativos Totais"
+s_bank_balance		="Saldo bancário"
+s_itms_sum_g		="Valor total dos itens"
+s_total_assets		="Patrimônio total"
 
-s_bar				="Barra de Ferramentas"
+s_bar				="Barra de ferramentas"
 s_top				="Topo"
-s_show_all_btns		="Mostrar Todos os Botões"
+s_show_all_btns		="Mostrar todos os botões"
 s_expand_all		="Expandir tudo"
 s_collapse_all		="Recolher tudo"
-s_exp_clp_all		="Expandir/Recolher tudo\n\nSegure Alt para expandir e visualizar outras informações temporariamente."
+s_exp_clp_all		="Expandir/Recolher tudo\n\nSegure Alt para expandir e ver outros detalhes temporariamente."
 s_show_all			="Mostrar tudo"
 s_hide_all			="Ocultar tudo"
-s_hide_0s			="Ocultar itens vazios"
+s_hide_0s			="Ocultar itens zerados"
 s_u_xs_wip_pwrs		="Mostrar talentos/traços em desenvolvimento"
-s_sacts				="Ações especiais"	s_sacts_d	="Além de ataques básicos e outras ações comuns, alguns personagens têm habilidades incomuns, como ataques especiais e magias."
-s_traits			="Traços"		s_traits_d	="Traços são capacidades ou bônus especiais que outras criaturas não possuem."
-s_conds				="Condições"	s_conds_d	="Condições impõem bônus temporários, penalidades, dano contínuo ou uma combinação de efeitos."
+s_sacts				="Ações especiais"	s_sacts_d	="Além de ataques básicos e ações comuns, alguns personagens contam com habilidades únicas, como manobras especiais e magias."
+s_traits			="Traços"		s_traits_d	="Traços são qualidades, particularidades ou bônus especiais que outras criaturas não possuem."
+s_conds				="Condições"	s_conds_d	="Condições impõem bônus, penalidades, dano contínuo ou uma combinação temporária de efeitos sobre o personagem."
 s_dtls				="Detalhes"		s_dtls_d	="Informações mais detalhadas."
-s_feats				="Talentos"		s_feats_d	="Talentos são recursos especiais que concedem novas capacidades ou aprimoram as que você já possui."
-s_spls				="Magias"		s_spls_d	="Magias são efeitos mágicos de uso único que vêm em dois tipos: arcana (conjurada por magos) e divina (conjurada por clérigos)."
+s_feats				="Talentos"		s_feats_d	="Talentos concedem novos recursos especiais ou aprimoram habilidades que você já possui."
+s_spls				="Magias"		s_spls_d	="Magias são efeitos sobrenaturais divididos em dois tipos principais: arcanas (estudadas por magos) e divinas (canalizadas por clérigos)."
 s_spl_list			="Lista de magias"
 s_spellcasting		="Conjuração de magias"
 s_bg_img			="Imagem de fundo"
-s_atks_info			="Informações de ataques"
+s_atks_info			="Informações de ataque"
 
-s_combine_atks		="Combinar ataques do mesmo tipo"
+s_combine_atks		="Agrupar ataques do mesmo tipo"
 s_show_wpn_bns		="Mostrar bônus mágico da arma"
 s_show_wpn_ico		="Mostrar ícone da arma"
 s_show_wpn_name		="Mostrar nome da arma"
 
-s_max_atk_m			="Ataque corpo a corpo máximo"		s_max_atk_m_d	="Bônus máximo teórico de ataque corpo a corpo quando você usa a arma mais adequada."
-s_max_atk_r			="Ataque à distância máximo"	s_max_atk_r_d	="Bônus máximo teórico de ataque à distância quando você usa a arma mais adequada."
-s_tatk				="Ataque de toque"	s_tatk_d	=[[Alguns ataques ignoram a armadura, incluindo escudos e armadura natural. Nesses casos, o atacante faz um teste de toque (à distância ou corpo a corpo).
+s_max_atk_m			="Ataque corpo a corpo máximo"		s_max_atk_m_d	="Bônus máximo teórico de ataque corpo a corpo ao empunhar a arma mais adequada."
+s_max_atk_r			="Ataque à distância máximo"	s_max_atk_r_d	="Bônus máximo teórico de ataque à distância ao empunhar a arma mais adequada."
+s_tatk				="Ataque de toque"	s_tatk_d	=[[Certos golpes e magias ignoram armaduras normais, escudos e armadura natural. Nesses casos, o atacante realiza uma jogada de ataque de toque (corpo a corpo ou à distância).
 
-A classe de armadura do oponente contra um ataque de toque não inclui nenhum bônus de armadura, bônus de escudo ou bônus de armadura natural. Todos os outros modificadores, como seu modificador de tamanho, modificador de Destreza e bônus de deflexão (se houver), se aplicam normalmente.]]
+A classe de armadura (CA) do alvo contra um ataque de toque não inclui bônus de armadura, bônus de escudo nem bônus de armadura natural. Todos os outros modificadores, como modificador de tamanho, modificador de Destreza e bônus de deflexão (se houver), continuam sendo aplicados normalmente.]]
 s_tatk_m			="Ataque de toque corpo a corpo"
 s_tatk_r			="Ataque de toque à distância"
-s_ac				="Classe de armadura"	s_ac_a	="AC"	s_ac_d	=[[Sua Classe de Armadura (CA) representa o quão difícil é para os oponentes acertarem um golpe sólido e danoso em você. É o resultado da rolagem de ataque que um oponente precisa alcançar para acertar você.
+s_ac				="Classe de armadura"	s_ac_a	="CA"	s_ac_d	=[[A classe de armadura (CA) indica o quão difícil é para um inimigo acertar um golpe direto e perigoso em você. É o valor que o oponente precisa igualar ou superar na jogada de ataque para conseguir atingi-lo.
 
-Sua CA é igual ao seguinte: 10 + bônus de armadura + bônus de escudo + modificador de Destreza + modificador de tamanho + outros modificadores.
+Sua CA é calculada da seguinte forma: 10 + bônus de armadura + bônus de escudo + modificador de Destreza + modificador de tamanho + outros modificadores.
 
-Observe que a armadura limita seu bônus de Destreza, portanto, se você estiver usando armadura, pode não ser possível aplicar todo o seu bônus de Destreza à sua CA.
+Lembre-se de que armaduras limitam o bônus máximo de Destreza que você pode somar na CA.
 
-Às vezes você não pode usar seu bônus de Destreza (se houver). Se você não puder reagir a um golpe, não pode usar seu bônus de Destreza na CA. (Se você não tem bônus de Destreza, nada acontece.)
+Se você for pego sem condições de reagir a um golpe (desprevenido ou imobilizado), perde o bônus de Destreza na CA.
 
 
-<c=ty b>Outros Modificadores: </c>Muitos outros fatores modificam sua CA.
+<c=ty b>Outros modificadores: </c>Diversos outros fatores podem alterar a sua CA.
 
-<c=ty>Bônus de Aprimoramento: </c>Efeitos de aprimoramento tornam sua armadura melhor.
+<c=ty>Bônus de melhoria: </c>Efeitos mágicos de melhoria deixam sua armadura ou escudo ainda mais resistentes.
 
-<c=ty>Bônus de Deflexão: </c>Efeitos mágicos de deflexão afastam ataques e melhoram sua CA.
+<c=ty>Bônus de deflexão: </c>Campos de força mágicos desviam golpes e melhoram sua CA.
 
-<c=ty>Armadura Natural: </c>Armadura natural melhora sua CA.
+<c=ty>Armadura natural: </c>Peles grossas, escamas ou couros rígidos melhoram sua CA.
 
-<c=ty>Bônus de Esquiva: </c>Alguns outros bônus de CA representam a evasão ativa de golpes. Esses bônus são chamados de bônus de esquiva. Qualquer situação que nega seu bônus de Destreza também nega seus bônus de esquiva. (Usar armadura, porém, não limita esses bônus da mesma forma que limita o bônus de Destreza à CA.) Ao contrário da maioria dos tipos de bônus, os bônus de esquiva se acumulam entre si.]]
-s_tc				="Classe de Armadura (Toque)"			s_tc_d	=s_tatk_d
-s_fc				="Classe de Armadura (Desprevenido)"	s_fc_d	="Enquanto desprevenido, você não pode usar seu bônus de Destreza na CA (se houver) e não pode fazer ataques de oportunidade.\n\nEspecial: Bárbaros e ladinos têm a habilidade extraordinária esquiva incomum, que permite que evitem perder seu bônus de Destreza na CA por estarem desprevenidos."
-s_atks				="Ataque"	s_atks_d	=[[Bônus de ataque é usado nas rolagens de ataque.
+<c=ty>Bônus de esquiva: </c>Bônus concedidos por esquivar-se ativamente de golpes. Qualquer situação que retire o seu bônus de Destreza também anula os seus bônus de esquiva (porém, armaduras pesadas não limitam os bônus de esquiva). Diferente da maioria dos outros bônus, bônus de esquiva são cumulativos entre si.]]
+s_tc				="Classe de armadura (toque)"			s_tc_d	=s_tatk_d
+s_fc				="Classe de armadura (desprevenido)"	s_fc_d	="Enquanto estiver desprevenido, você não pode somar seu bônus de Destreza na CA (se houver) nem fazer ataques de oportunidade.\n\nEspecial: Bárbaros e ladinos contam com a habilidade extraordinária esquiva sobrenatural, que impede a perda do bônus de Destreza na CA ao ficarem desprevenidos."
+s_atks				="Ataque"	s_atks_d	=[[O bônus de ataque é somado às suas jogadas de ataque.
 
-Uma rolagem de ataque representa sua tentativa de atingir seu oponente:
-Role um d20 + bônus de ataque + outros modificadores.
-Se o resultado >= a Classe de Armadura do alvo, você acerta e causa dano.
+A jogada de ataque representa a sua tentativa de acertar o oponente:
+Role 1d20 + bônus de ataque + modificadores aplicáveis.
+Se o resultado for maior ou igual à classe de armadura (CA) do alvo, você acerta o golpe e causa dano.
 
-Acertos e Erros Automáticos:
-Um 1 natural (o d20 mostra 1) é sempre um erro.
-Um 20 natural (o d20 mostra 20) é sempre um acerto.]]
-s_defs				=s_ac	s_defs_a	=s_ac_a	s_defs_d	=[[Sua Classe de Armadura (CA) representa o quão difícil é para os oponentes acertarem você com armas.
+Erros e acertos automáticos:
+Um 1 natural no dado (o d20 cai em 1) é sempre um erro automático.
+Um 20 natural no dado (o d20 cai em 20) é sempre um acerto automático.]]
+s_defs				=s_ac	s_defs_a	=s_ac_a	s_defs_d	=[[A classe de armadura (CA) representa o quão difícil é para os inimigos atingirem você com armas e ataques físicos.
 
-É um valor abrangente que consiste em múltiplos modificadores:
+Ela é composta por vários modificadores combinados:
 
-- Bônus de Armadura e Escudo: Sua armadura e escudo fornecem cada um um bônus à sua CA. Esse bônus representa a capacidade deles de protegê-lo de golpes.
+- Bônus de armadura e escudo: Sua armadura e seu escudo concedem proteções sólidas à sua CA, absorvendo o impacto dos golpes.
 
-- Modificador de Destreza: Se sua Destreza é alta, você é hábil em desviar de golpes. Se sua Destreza é baixa, você é inepto nisso. Por isso você aplica seu modificador de Destreza à sua CA.
+- Modificador de Destreza: Se sua Destreza for alta, você se esquiva com agilidade. Se for baixa, você fica mais vulnerável. Por isso seu modificador de Destreza é somado à CA.
 
-- Outros Modificadores: Muitos outros fatores de talentos ou itens maravilhosos modificam sua CA, como Bônus de Esquiva, Bônus de Deflexão e Armadura Natural.]]
+- Outros modificadores: Talentos, itens mágicos e traços raciais podem somar bônus adicionais, como bônus de esquiva, deflexão e armadura natural.]]
 
-s_hp				="Pontos de Vida"				s_hp_d		="Seus pontos de vida medem o quão difícil é matá-lo. Quando seus pontos de vida chegam a 0, você está morto."
-s_init				="Iniciativa"				s_init_d	="No início de uma batalha, cada combatente faz uma rolagem de iniciativa: iniciativa base + d20. Iniciativa base = modificador de Destreza + outros modificadores.\n\nApós as rolagens de iniciativa, os personagens agem em ordem, contando de cima para baixo, do maior resultado ao menor. Em cada rodada subsequente, os personagens agem na mesma ordem (a menos que um personagem tome uma ação que faça sua iniciativa mudar)."
-s_save_ft			="Fortitude"				s_save_ft_d	="Fortitude mede sua capacidade de suportar punições físicas ou efeitos contra sua vitalidade e saúde, como veneno, doença e petrificação.\n\nEstá relacionada à sua habilidade de Constituição."
-s_save_rf			="Reflexo"					s_save_rf_d	="Reflexo testa sua capacidade de desviar de ataques ou efeitos de área, como bola de fogo, teia e ataques de sopro.\n\nEstá relacionado à sua habilidade de Destreza."
-s_save_wl			="Vontade"						s_save_wl_d	="Vontade reflete sua resistência à influência mental, bem como a muitos efeitos mágicos, como Sono e Encanto.\n\nEstá relacionada à sua habilidade de Sabedoria."
-s_bab				="Bônus Base de Ataque"		s_bab_d		="Um bônus de rolagem de ataque derivado da classe e nível do personagem. Bônus base de ataque (BAB) aumentam em ritmos diferentes para diferentes classes de personagem.\n\nBônus base de ataque obtidos de diferentes classes, como quando um personagem é multiclasse, se acumulam.\n\nUm personagem ganha ataques extras quando seu bônus base de ataque atinge +6, +11 e +16."
-s_bsb				="Bônus Base de Teste de Resistência"			s_bsb_d		="Um modificador de teste de resistência derivado da classe e nível do personagem. Bônus base de teste de resistência aumentam em ritmos diferentes para diferentes classes de personagem.\n\nBônus base de teste de resistência obtidos de diferentes classes, como quando um personagem é multiclasse, se acumulam."
-s_bab_ex			="Bônus Base de Ataque (Épico)"	s_bab_ex_d	="Antes do 20º nível (incluindo o 20º), este valor é igual ao seu bônus base de ataque.\n\nApós o 20º nível, este valor é igual à soma do seu bônus base de ataque e do bônus de ataque épico.\n\nSempre que um talento, classe de prestígio ou outra regra se referir ao seu bônus base de ataque (exceto para ganhar ataques adicionais), use este valor."
-s_epic_bns			="Bônus Épico"
-s_bab_atk			="Ataque Extra"
+s_hp				="Pontos de vida"				s_hp_d		="Os pontos de vida (PVs) medem a sua vitalidade em combate. Quando seus PVs chegam a 0, você cai derrotado."
+s_init				="Iniciativa"				s_init_d	="No início da luta, todos rolam iniciativa: iniciativa base + 1d20. A iniciativa base = modificador de Destreza + outros modificadores.\n\nOs personagens agem em ordem decrescente, do maior valor para o menor, mantendo essa mesma ordem em todas as rodadas seguintes (salvo ações que alterem a iniciativa)."
+s_save_ft			="Fortitude"				s_save_ft_d	="A Fortitude mede sua capacidade de resistir a castigos físicos e ameaças à sua saúde, como venenos, doenças e petrificação.\n\nEstá associada ao seu atributo Constituição."
+s_save_rf			="Reflexos"					s_save_rf_d	="Os Reflexos medem sua agilidade para desviar de ataques em área e explosões, como bolas de fogo, teias e sopros de dragão.\n\nEstá associado ao seu atributo Destreza."
+s_save_wl			="Vontade"					s_save_wl_d	="A Vontade reflete sua força mental e determinação contra magias e efeitos de controle, como sono e encantamentos.\n\nEstá associada ao seu atributo Sabedoria."
+s_bab				="Bônus base de ataque"		s_bab_d		="Bônus somado às jogadas de ataque obtido pela classe e nível do personagem. O bônus base de ataque (BAB) avança em ritmos diferentes para cada classe.\n\nAo fazer multiclasse, os bônus base de ataque de cada classe se acumulam.\n\nO personagem ganha ataques adicionais na mesma rodada quando seu BAB atinge +6, +11 e +16."
+s_bsb				="Bônus base de resistência"	s_bsb_d		="Modificador de testes de resistência obtido pela classe e nível. Os bônus base de resistência avançam em ritmos diferentes para cada classe e se acumulam ao fazer multiclasse."
+s_bab_ex			="Bônus base de ataque (épico)"	s_bab_ex_d	="Até o 20º nível (inclusive), equivale ao seu bônus base de ataque normal.\n\nApós o 20º nível, equivale à soma do seu bônus base de ataque com o bônus de ataque épico.\n\nSempre que um talento, classe de prestígio ou regra fizer referência ao seu bônus base de ataque (exceto para concessão de ataques extras), use este valor."
+s_epic_bns			="Bônus épico"
+s_bab_atk			="Ataque adicional"
 s_bab_good			="Bom"
 s_bab_avrg			="Médio"
-s_bab_poor			="Ruim"
+s_bab_poor			="Fraco"
 s_save_good			="Bom"
-s_save_poor			="Ruim"
-s_good_bab			="Bônus Base de Ataque Bom"
-s_avrg_bab			="Bônus Base de Ataque Médio"
-s_poor_bab			="Bônus Base de Ataque Ruim"
-s_good_saves		="Testes de Resistência Bons"
-s_poor_saves		="Testes de Resistência Ruins"
-s_save_throw_f		="%s teste de resistência: "
-s_sm_chk			="Teste de Intuição"	s_sm_chk_d	=""
-s_bab_bsb_tbl		="Tabela: Aumentos de Bônus de Ataque e Bônus de Teste de Resistência"
-s_atk_bns_inc		="Aumentos de Bônus de Ataque"
-s_atk_bns_inc_d		=[[O bônus de ataque de um personagem aumenta de maneiras diferentes antes e depois do 20º nível de personagem.
+s_save_poor			="Fraco"
+s_good_bab			="BAB bom"
+s_avrg_bab			="BAB médio"
+s_poor_bab			="BAB fraco"
+s_good_saves		="Resistências boas"
+s_poor_saves		="Resistências fracas"
+s_save_throw_f		="Teste de %s: "
+s_sm_chk			="Teste de Sentir Motivação"	s_sm_chk_d	=""
+s_bab_bsb_tbl		="Tabela: progressão de ataque e resistências"
+s_atk_bns_inc		="Progressão de bônus de ataque"
+s_atk_bns_inc_d		=[[O bônus de ataque do personagem progride de formas distintas antes e depois do 20º nível de personagem.
 
-<b c=ty>Bônus de Ataque Base (BAB):</b>
-Antes do 20º nível (incluindo o 20º), com base na classe ou tipo de criatura, o BAB de um personagem é igual ao seu nível (bom como guerreiro), ou 3/4 (médio como clérigo), ou 1/2 (fraco como mago).
+<b c=ty>Bônus Base de Ataque (BAB):</b>
+Até o 20º nível (inclusive), conforme a classe ou tipo de criatura, o BAB equivale ao nível total (bom, como o guerreiro), 3/4 do nível (médio, como o clérigo) ou 1/2 do nível (fraco, como o mago).
 
-No 20º nível, o BAB bom é igual a +20, o BAB médio é igual a +15 e o BAB fraco é igual a +10.
-Para um personagem multiclass, o BAB de cada classe é cumulativo.
+No 20º nível, o BAB bom atinge +20, o BAB médio atinge +15 e o BAB fraco atinge +10.
+Para personagens multiclasse, o BAB de cada classe é cumulativo.
 
-Nos BAB +6, +11 e +16, o personagem ganha um ataque extra a cada um, mas cada ataque extra tem um BAB 5 pontos menor que o anterior, e ataques extras são apenas para ações de ataque completo.
+Ao atingir BAB +6, +11 e +16, o personagem ganha um ataque adicional a cada marco (cada ataque extra com penalidade cumulativa de -5 em relação ao anterior, válidos apenas em ações de ataque total).
 
 No 20º nível:
-BAB bom: 4 ataques com BAB +20/+15/+10/+5;
-BAB médio: 3 ataques com BAB +15/+10/+5;
-BAB fraco: 2 ataques com BAB +10/+5;
+BAB bom: 4 ataques (+20/+15/+10/+5);
+BAB médio: 3 ataques (+15/+10/+5);
+BAB fraco: 2 ataques (+10/+5);
 
 <b c=ty>Bônus de Ataque Épico:</b>
-Depois do 20º nível, o BAB e os ataques de um personagem não aumentam. Contudo, ele recebe um bônus épico cumulativo de +1 em todas as rolagens de ataque a cada nível ímpar após o 20º (+1 no 21º, +2 no 23º, ...).]]
-s_save_bns_inc		="Aumentos de Bônus de Teste de Resistência"
-s_save_bns_inc_d	=[[O bônus de teste de resistência de um personagem aumenta de maneiras diferentes antes e depois do 20º nível de personagem.
+Após o 20º nível, o BAB básico e o número de ataques adicionais não aumentam mais. No entanto, o personagem recebe um bônus épico cumulativo de +1 em todas as jogadas de ataque a cada nível ímpar após o 20º (+1 no 21º, +2 no 23º...).]]
+s_save_bns_inc		="Progressão de resistências"
+s_save_bns_inc_d	=[[Os bônus de resistência progridem de formas distintas antes e depois do 20º nível de personagem.
 
-<b c=ty>Bônus de Teste de Resistência Base:</b>
-Antes do 20º nível (incluindo o 20º), diferentes classes ou tipos de criatura têm diferentes testes de resistência bons: um ou mais testes são superiores aos outros. Algumas classes ou tipos de criatura são bons em todos os testes.
+<b c=ty>Bônus Base de Resistência:</b>
+Até o 20º nível (inclusive), diferentes classes e tipos de criatura possuem resistências boas (com progressão superior). Algumas poucas classes são boas em todas as três salvaguardas.
 
-Bônus de teste bom = nível da classe / 2 + 2;
-Bônus de teste fraco = nível da classe / 3;
-No 20º nível, o bônus de teste bom é igual a +12 e o bônus de teste fraco é igual a +6.
-Para um personagem multiclass, os bônus de teste base de cada classe são cumulativos.
+Bônus de resistência boa = nível de classe / 2 + 2;
+Bônus de resistência fraca = nível de classe / 3;
+No 20º nível, a resistência boa atinge +12 e a fraca atinge +6.
+Para personagens multiclasse, os bônus base de resistência de cada classe são cumulativos.
 
-<b c=ty>Bônus de Teste de Resistência Épico:</b>
-Depois do 20º nível, o bônus de teste base de um personagem não aumenta. Contudo, ele recebe um bônus épico cumulativo de +1 em todos os testes de resistência a cada nível par após o 20º (+1 no 22º, +2 no 24º, ...).]]
-s_lv_bns			="Bônus de Nível"
-s_ac_inc			="Aumentos de Classe de Armadura"
-s_ac_inc_d			=[[À medida que o nível de um personagem aumenta, sua Classe de Armadura ganha um bônus de nível correspondente.
+<b c=ty>Bônus de Resistência Épico:</b>
+Após o 20º nível, as resistências base não aumentam mais. Em vez disso, o personagem recebe um bônus épico cumulativo de +1 em todos os testes de resistência a cada nível par após o 20º (+1 no 22º, +2 no 24º...).]]
+s_lv_bns			="Bônus de nível"
+s_ac_inc			="Aumento de classe de armadura"
+s_ac_inc_d			=[[Conforme o personagem sobe de nível, a sua classe de armadura ganha um bônus de nível correspondente.
 
-Semelhante ao BAB médio, antes do 20º nível, este bônus de nível é igual a 3/4 do nível do personagem; após o 20º nível, +1 bônus de nível a cada nível ímpar.
+Assim como o BAB médio, até o 20º nível esse bônus equivale a 3/4 do nível de personagem; após o 20º nível, recebe +1 de bônus a cada nível ímpar.
 
-Quando Aumentos de Bônus de Ataque é alterado para nível do personagem / 2, este bônus de nível também muda para nível do personagem / 2.]]
+Se a opção de aumento de bônus de ataque for alterada para nível de personagem / 2, este bônus de CA também passa a ser calculado como nível de personagem / 2.]]
 
 
 -- z_btl_stats
-s_btl_stats			="Estatísticas de Batalha"
-s_btl_stats_b		="Ver estatísticas de batalha."
-s_btl_stats_d		=[[Nesta janela, você pode ver várias estatísticas de batalha dos seus personagens, grupo e inimigos.
+s_btl_stats			="Estatísticas de combate"
+s_btl_stats_b		="Ver estatísticas de combate."
+s_btl_stats_d		=[[Nesta janela, você pode conferir estatísticas detalhadas de combate dos seus personagens, do grupo e dos inimigos.
 
-As estatísticas gerais de todas as batalhas são exibidas por padrão. Você pode escolher ver a última batalha, estatísticas médias por batalha ou por rodada.
+Por padrão, são exibidos os dados consolidados de todas as lutas. Você pode alternar para ver a última batalha, médias por luta ou por rodada.
 
-Se você não quiser ver muitos dados detalhados, pode também escolher o modo simples, ou personalizar via o menu de opções.
+Se preferir uma visão mais limpa, ative o modo simples ou personalize as opções no menu.
 
-Observação: Entradas de magia incluem habilidades semelhantes a magias.]]
-s_bs_mnn_dmg		="Contar Dano de Invocações do Jogador"
-s_bs_mnn_dmg_d		=[[Quando esta opção está habilitada, o dano e as mortes causados por criaturas não-jogadoras do grupo do jogador (criaturas invocadas e companheiros animais, etc.) também são contabilizados nas estatísticas gerais e do grupo.
+Nota: As entradas de magias incluem habilidades similares a magia.]]
+s_bs_mnn_dmg		="Contabilizar dano de invocações do jogador"
+s_bs_mnn_dmg_d		=[[Quando ativada, o dano e as baixas causadas por criaturas do grupo do jogador (como invocações e companheiros animais) são somados às estatísticas do mestre e do grupo.
 
-Criaturas invocadas inimigas são sempre contabilizadas e não são afetadas por esta opção.
+Invocações inimigas são sempre contabilizadas e não são afetadas por esta opção.
 
-Observação: Alterar esta opção só tem efeito nas novas estatísticas, e não afeta as estatísticas existentes.]]
-s_bs_mnn_othr		="Contar Outras Estatísticas de Invocações do Jogador"
-s_bs_mnn_othr_d		=[[Quando esta opção está habilitada, outras estatísticas de criaturas não-jogadoras do grupo do jogador (criaturas invocadas e companheiros animais, etc.) também são contabilizadas nas estatísticas do grupo, incluindo dano recebido, mortes e ataques, etc.
+Nota: Alterar esta opção afeta apenas novas estatísticas registradas.]]
+s_bs_mnn_othr		="Contabilizar outros dados de invocações"
+s_bs_mnn_othr_d		=[[Quando ativada, outros dados de criaturas não-jogáveis do grupo (invocações, companheiros animais, etc.) entram nas estatísticas do grupo, incluindo dano sofrido, mortes, ataques, etc.
 
-Criaturas invocadas inimigas são sempre contabilizadas e não são afetadas por esta opção.
+Invocações inimigas são sempre contabilizadas e não são afetadas por esta opção.
 
-Observação: Alterar esta opção só tem efeito nas novas estatísticas, e não afeta as estatísticas existentes.]]
-s_bs_grs_dmg		="Contar Dano Bruto"
-s_bs_grs_dmg_d		=[[Ao contar o dano causado por um personagem, use o resultado dos dados de dano diretamente, sem levar em conta fatores como redução de dano e transbordamento de dano.
+Nota: Alterar esta opção afeta apenas novas estatísticas registradas.]]
+s_bs_grs_dmg		="Contabilizar dano bruto"
+s_bs_grs_dmg_d		=[[Ao registrar o dano causado por um personagem, utiliza diretamente o resultado dos dados de dano, sem descontar fatores como redução de dano ou dano excedente.
 
-Esta opção está desmarcada por padrão, ou seja, conta apenas o dano realmente causado.
+Esta opção vem desmarcada por padrão (contabilizando apenas o dano real sofrido pelo alvo).
 
-Observação: Alterar esta opção só tem efeito nas novas estatísticas, e não afeta as estatísticas existentes.]]
-s_bs_all_btls		="Todas as Batalhas"
-s_bs_last_btl		="Última Batalha"
-s_bs_overall		="Estatísticas Gerais"
-s_bs_avg_btl		="Estatísticas Médias por Batalha"
-s_bs_avg_turn		="Estatísticas Médias por Rodada"
-s_bs_simple			="Modo Simples"
-s_bs_details		="Mostrar Estatísticas Detalhadas"
-s_bs_clr			="Limpar Estatísticas"
-s_bs_upd_pty		="Atualizar Estatísticas do Grupo"
-s_bs_upd_pty_d		="Atualizar as estatísticas do grupo pelos membros atuais do grupo."
+Nota: Alterar esta opção afeta apenas novas estatísticas registradas.]]
+s_bs_all_btls		="Todas as batalhas"
+s_bs_last_btl		="Última batalha"
+s_bs_overall		="Estatísticas gerais"
+s_bs_avg_btl		="Média por batalha"
+s_bs_avg_turn		="Média por rodada"
+s_bs_simple			="Modo simples"
+s_bs_details		="Mostrar estatísticas detalhadas"
+s_bs_clr			="Limpar estatísticas"
+s_bs_upd_pty		="Atualizar estatísticas do grupo"
+s_bs_upd_pty_d		="Atualiza as estatísticas do grupo com base nos membros atuais."
 
 s_bs_smry			="Resumo"
 s_bs_btls			="Batalhas"
@@ -555,350 +556,350 @@ s_bs_turns			="Rodadas"
 s_bs_wins			="Vitórias"
 s_bs_loses			="Derrotas"
 s_bs_flees			="Fugas"
-s_bs_win_rate		="Taxa de Vitória"
-s_bs_kills			="Mortes"
-s_bs_kills_n		="Abates (Padrão)"
-s_bs_kills_e		="Abates (Elite)"
-s_bs_kills_s		="Abates (Solo)"
-s_bs_kills_m		="Abates (Minion)"
+s_bs_win_rate		="Taxa de vitória"
+s_bs_kills			="Inimigos derrotados"
+s_bs_kills_n		="Derrotados (padrão)"
+s_bs_kills_e		="Derrotados (elite)"
+s_bs_kills_s		="Derrotados (chefe)"
+s_bs_kills_m		="Derrotados (lacaio)"
 s_bs_deaths			="Mortes"
 
-s_bs_dmgs			="Dano Total"
-s_bs_maxs			="Maior Dano"
-s_bs_dot			="Dano ao Longo do Tempo"
+s_bs_dmgs			="Dano total"
+s_bs_maxs			="Maior dano"
+s_bs_dot			="Dano contínuo"
 s_bs_acts			="Ações"
 s_bs_atks			="Ataques"
 s_bs_hits			="Acertos"
-s_bs_pcts			="Taxa de Acerto"
-s_bs_tgrs			="Outros Números"
+s_bs_pcts			="Taxa de acerto"
+s_bs_tgrs			="Outras contagens"
 
-s_bs_wpn			="Ataque com Arma"
-s_bs_ratk			="Ataque Regular"
+s_bs_wpn			="Ataque armado"
+s_bs_ratk			="Ataque comum"
 s_bs_spl			="Magia"
-s_bs_spl_bad		="Magia Ofensiva"
-s_bs_spl_good		="Magia Benéfica"
-s_bs_ea				="Área de Efeito"
-s_bs_drug			="Usar Poção"
-s_bs_sum			="Criaturas Invocadas"
+s_bs_spl_bad		="Magia ofensiva"
+s_bs_spl_good		="Magia benéfica"
+s_bs_ea				="Área de efeito"
+s_bs_drug			="Uso de poções"
+s_bs_sum			="Criaturas invocadas"
 s_bs_cmp			="Companheiros"
-s_bs_heal			="Cura"
-s_bs_healed			="Curado"
-s_bs_dmged			="Dano Recebido"
-s_bs_atked			="Atacado"
-s_bs_all_srcs		="Todas as Fontes"
-s_bs_othr_srcs		="Outras Fontes"
-s_bs_othr_wpn		="Outros Ataques com Arma"
-s_bs_othr_atk		="Outras Ações de Ataque"
-s_bs_othr_act		="Outras Ações"
+s_bs_heal			="Cura realizada"
+s_bs_healed			="Cura recebida"
+s_bs_dmged			="Dano sofrido"
+s_bs_atked			="Vezes atacado"
+s_bs_all_srcs		="Todas as fontes"
+s_bs_othr_srcs		="Outras fontes"
+s_bs_othr_wpn		="Outros ataques armados"
+s_bs_othr_atk		="Outras ações de ataque"
+s_bs_othr_act		="Outras ações"
 s_bs_fail			="Interrompido/Falhou"
 
-s_bs_roll_20		="Rolagem 20"
-s_bs_roll_1			="Rolagem 1"
-s_bs_step			="Etapa"
-s_bs_be_ao			="Ataques de Oportunidade Realizados"
-s_bs_be_crit		="Acertos Críticos Recebidos"
-s_bs_be_snk			="Ataques Furtivos Recebidos"
-s_bs_be_ko			="Quedas Recebidas"
+s_bs_roll_20		="Rolagens 20"
+s_bs_roll_1			="Rolagens 1"
+s_bs_step			="Passo"
+s_bs_be_ao			="Ataques de oportunidade sofridos"
+s_bs_be_crit		="Acertos críticos sofridos"
+s_bs_be_snk			="Ataques furtivos sofridos"
+s_bs_be_ko			="Derrubadas sofridas"
 
-s_mov_pos_dist		="Movimento, Posição e Distância"	s_mov_pos_dist_d	=[[Um quadrado na grade de batalha representa uma área de 5 pés por 5 pés. Quando você se move ou usa uma ação, sua velocidade ou o alcance da ação determina o quadrado mais distante que pode ser alcançado.
+s_mov_pos_dist		="Movimento, posicionamento e distância"	s_mov_pos_dist_d	=[[Cada quadrado no mapa de batalha representa uma área de 1,5 m por 1,5 m. Quando você se move ou realiza uma ação, o seu deslocamento ou o alcance da ação define o quadrado mais distante que você consegue alcançar.
 
-<h2 c=ty>Medindo Distância</h2>
-<b c=ty>Horizontais e Verticais: </b>Ao medir a distância, cada movimento horizontal ou vertical conta como 1 quadrado.
+<h2 c=ty>Medição de distância</h2>
+<b c=ty>Horizontais e verticais: </b>Ao medir distâncias, cada quadrado horizontal ou vertical conta como 1 quadrado (1,5 m).
 
-<b c=ty>Diagonais: </b>Ao medir a distância, a primeira diagonal conta como 1 quadrado, a segunda conta como 2 quadrados, a terceira conta como 1, a quarta como 2, e assim por diante.
+<b c=ty>Diagonais: </b>Ao medir diagonais, o primeiro quadrado diagonal conta como 1 quadrado (1,5 m), o segundo conta como 2 quadrados (3 m), o terceiro como 1, o quarto como 2, e assim por diante.
 
-<b>Exceção: </b>Ao medir quadrados ameaçados por armas de alcance, 2 quadrados de distância diagonal são medidos como 2 quadrados.
+<b>Exceção: </b>Ao medir quadrados ameaçados por armas de haste com alcance, 2 quadrados de distância diagonal são contados como 2 quadrados normais.
 
-<b c=ty>Terreno Difícil: </b>Terreno difícil dificulta o movimento. Cada quadrado de terreno difícil conta como 2 quadrados de movimento. Cada movimento diagonal para um quadrado de terreno difícil conta como 3 quadrados.]]
+<b c=ty>Terreno difícil: </b>Terrenos acidentados atrapalham o avanço. Cada quadrado de terreno difícil consome 2 quadrados de movimento (ou 3 quadrados se entrar na diagonal).]]
 
 
 -- z_ao
-s_ao			= "Ataque de Oportunidade"
-s_aos			= "Ataques de Oportunidade"
-s_ao_cfm		= "Esta ação provocará <t=$s_ao_nd c=fc_b>Ataques de Oportunidade</t> dos inimigos!\n\nTem certeza de que deseja executá-la?"
-ao_prompt		= "Confirmar ao realizar ações que provocam Ataques de Oportunidade"
+s_ao			= "Ataque de oportunidade"
+s_aos			= "Ataques de oportunidade"
+s_ao_cfm		= "Esta ação vai provocar <t=$s_ao_nd c=fc_b>ataques de oportunidade</t> dos inimigos!\n\nTem certeza de que deseja executá-la?"
+ao_prompt		= "Confirmar ações que provocam ataques de oportunidade"
 
-s_ao_d			= [[Às vezes, um combatente em combate corpo a corpo abaixa a guarda. Nesse caso, combatentes próximos a ela podem aproveitar a falha na defesa para atacá-la gratuitamente. Esses ataques gratuitos são chamados de ataques de oportunidade.
+s_ao_d			= [[Às vezes, um combatente baixa a guarda no meio da luta corporal. Quando isso acontece, os oponentes por perto podem se aproveitar dessa brecha na defesa para lançar um golpe livre contra ele: o chamado ataque de oportunidade.
 
-<b c=ty>Quadrados Ameaçados:</b>
-Você ameaça todos os quadrados nos quais pode fazer um ataque corpo a corpo, mesmo quando não é sua ação. Geralmente, isso significa todos os quadrados adjacentes ao seu espaço (incluindo diagonalmente). Um inimigo que realiza certas ações enquanto está em um quadrado ameaçado provoca um ataque de oportunidade contra você. Se você está desarmado, normalmente não ameaça nenhum quadrado e, portanto, não pode fazer ataques de oportunidade.
+<b c=ty>Quadrados ameaçados:</b>
+Você ameaça todos os quadrados em que consegue lançar um ataque corpo a corpo, mesmo fora da sua vez de agir (geralmente todos os quadrados adjacentes ao seu espaço, incluindo diagonais). Inimigos que realizam certas ações em um quadrado que você ameaça provocam um ataque de oportunidade seu. Se estiver desarmado, normalmente você não ameaça nenhum quadrado e não pode fazer ataques de oportunidade.
 
-<b c=ty>Provocando um Ataque de Oportunidade:</b>
-Dois tipos de ações podem provocar ataques de oportunidade: mover-se para fora de um quadrado ameaçado e realizar uma ação dentro de um quadrado ameaçado.
+<b c=ty>Ações que provocam ataque de oportunidade:</b>
+Dois tipos de ações provocam ataques de oportunidade: sair de um quadrado ameaçado e realizar ações que distraiam o personagem dentro de um quadrado ameaçado.
 
-<b>Movimento:</b>Sair de um quadrado ameaçado geralmente provoca um ataque de oportunidade do oponente que ameaça.
+<b>Mover-se:</b> Sair de um quadrado ameaçado costuma provocar um ataque de oportunidade do inimigo que está ameaçando a área.
 
-<b>Realizando um Ato Distrativo:</b>Algumas ações, como ataque à distância e conjuração de magia, quando realizadas em um quadrado ameaçado, provocam ataques de oportunidade ao desviar sua atenção da batalha.
+<b>Ações distrativas:</b> Certas ações que exigem desviar a atenção da luta, como disparar armas de ataque à distância ou conjurar magias em um quadrado ameaçado que provocam ataques de oportunidade.
 
-<b c=ty>Evitando Ataques de Oportunidade:</b>
-Existem dois métodos comuns de evitar ataques de oportunidade:
+<b c=ty>Como evitar ataques de oportunidade:</b>
+Existem duas formas clássicas de evitar ataques de oportunidade:
 
-<b>Deslocamento:</b>Um passo rápido de apenas um quadrado.
+<b>Passo de ajuste:</b> Um deslocamento rápido e cuidadoso de apenas um quadrado (1,5 m).
 
-<b>Cobertura:</b>Um oponente não pode executar um ataque de oportunidade contra você se estiver com cobertura em relação a ele.]]
+<b>Cobertura:</b> O inimigo não consegue fazer um ataque de oportunidade contra você se houver cobertura sólida entre vocês.]]
 
 s_ao_b			= s_ao_d
 
 
 -- z_spl z_sr
-s_cl			="Nível do Conjurador"	s_cl_d	="O poder de uma magia frequentemente depende do seu nível de conjurador, que para a maioria dos personagens que conjuram é igual ao seu nível de classe na classe que você está usando para conjurar a magia."
-s_spl_dc		="CD da Magia"	s_spl_dc_d	=[[Normalmente, uma magia nociva permite que o alvo faça um teste de resistência para evitar parte ou todo o efeito.
+s_cl			="Nível de conjurador"	s_cl_d	="O poder de uma magia depende quase sempre do seu nível de conjurador, que na maioria dos casos equivale ao nível de classe na profissão mágica usada para lançar o feitiço."
+s_spl_dc		="CD da magia"	s_spl_dc_d	=[[Magias ofensivas quase sempre permitem que a vítima faça um teste de resistência para anular ou reduzir parte do efeito.
 
-Um teste de resistência contra sua magia tem um CD de 10 + bônus da sua habilidade de conjuração + o nível da magia (1~9).
+A Classe de Dificuldade (CD) para resistir às suas magias é: 10 + modificador do seu atributo de conjuração + o nível da magia (1º ao 9º).
 
 
-<c=ty>Habilidade de Conjuração: </c>Inteligência para um mago, Carisma para um feiticeiro ou bardo, ou Sabedoria para um clérigo, druida, paladino ou patrulheiro.
+<c=ty>Atributo de conjuração: </c>Inteligência para magos; Carisma para feiticeiros e bardos; Sabedoria para clérigos, druidas, paladinos e patrulheiros.
 
-<c=ty>Nível da Magia: </c>O nível de uma magia é um número entre 1 e 9 que define o poder relativo da magia e afeta o CD de qualquer teste de resistência permitido contra o efeito. O nível da magia pode variar dependendo da sua classe. Sempre use o nível de magia aplicável à sua classe.]]
-s_sr			="Resistência à Magia"	s_sr_d	=[[Resistência à magia é uma habilidade defensiva especial para evitar ser afetado por magias. Se sua magia está sendo resistida por uma criatura com resistência à magia, você deve fazer um teste de nível de conjurador (1d20 + nível de conjurador + Penetração de Magia e outros modificadores) pelo menos igual à resistência à magia da criatura para que a magia a afete. A resistência à magia do defensor é como uma classe de armadura contra ataques mágicos.
+<c=ty>Nível da magia: </c>O nível do feitiço é um número de 1 a 9 que define o poder relativo da magia e dita a CD de resistência contra ela. O nível de uma mesma magia pode variar dependendo da sua classe (use sempre o nível da classe pela qual você está conjurando).]]
+s_sr			="Resistência a magia"	s_sr_d	=[[A resistência a magia (RM) é uma defesa especial extraordinária contra efeitos mágicos. Para que sua magia afete um monstro com resistência a magia, você precisa superar a RM dele em um teste de nível de conjurador (1d20 + nível de conjurador + Penetração Mágica e outros bônus). A RM funciona como uma classe de armadura contra feitiços.
 
-A maioria das magias e habilidades semelhantes a magias estão sujeitas à resistência à magia (habilidades extraordinárias e sobrenaturais não estão). A entrada de Resistência à Magia na descrição de uma magia indica se a resistência à magia protege as criaturas da magia.
+A maioria das magias e habilidades similares a magia é sujeita à resistência a magia (habilidades sobrenaturais e extraordinárias não são). A descrição de cada magia informa se a RM se aplica.
 
-Magias que têm como alvo apenas você normalmente são benéficas, não nocivas, e a resistência à magia não se aplica. O mesmo vale para magias que são anotadas como "inofensiva" na entrada de Resistência à Magia.
+Magias que afetam apenas você mesmo ou magias marcadas como "inofensivas" (benéficas) ignoram a resistência a magia.
 
-Além disso, em muitos casos, a resistência à magia se aplica apenas quando uma criatura resistente é alvo da magia, não quando uma criatura resistente encontra uma magia que já está em vigor.
+Além disso, em muitos casos, a resistência a magia se aplica apenas quando uma criatura resistente é alvo direto da magia, e não quando ela entra em contato com uma magia que já estava em vigor na área.
 
-Algumas magias também concedem resistência à magia. A resistência à magia não se acumula. Ela se sobrepõe.]]
-s_unsr			="Penetração de Magia"			s_unsr_d		="Você recebe este bônus de Penetração de Magia em testes de nível de conjurador (1d20 + nível de conjurador) para superar a resistência à magia de uma criatura."
+Fontes diferentes de resistência a magia não se somam, vale apenas o valor mais alto.]]
+s_unsr			="Penetração mágica"			s_unsr_d		="Bônus somado aos seus testes de nível de conjurador (1d20 + nível de conjurador) para superar a resistência a magia (RM) dos inimigos."
 s_sr_yes		="Sim"
-s_sr_no			="No"
+s_sr_no			="Não"
 s_sr_harmless	=" (inofensiva)"
 
-s_cst_def		="Conjuração em Defesa"	s_cst_def_d	="Conjurar uma magia enquanto está em defesa não provoca um ataque de oportunidade. No entanto, requer um teste de Concentração (CD 15 + nível da magia) para conseguir. Falhar significa que você perde a magia.\n\nIsso também se aplica ao usar uma habilidade semelhante a magia ou ao usar uma perícia."
-s_cbt_cst		="Conjuração em Combate"			s_cbt_cst_d	="Você recebe um bônus de +4 em testes de Concentração feitos para conjurar uma magia ou usar uma habilidade semelhante a magia enquanto está em defesa."
-s_lost_spl		="Magia perdida"
-s_hr_conc_t		=[[Você deve fazer um teste de Concentração sempre que provocar um ataque de oportunidade ao conjurar uma magia, usar uma habilidade semelhante a magia ou usar uma perícia.
+s_cst_def		="Conjurar na defensiva"	s_cst_def_d	="Conjurar uma magia na defensiva impede que você provoque ataques de oportunidade, mas exige passar em um teste de Concentração (CD 15 + nível da magia). Se falhar, você perde a magia.\n\nEssa regra também se aplica ao usar habilidades similares a magia ou certas perícias."
+s_cbt_cst		="Magia em combate"			s_cbt_cst_d	="Você recebe +4 de bônus em testes de Concentração feitos para conjurar magias ou usar habilidades similares a magia na defensiva."
+s_lost_spl		="Perdeu a magia"
+s_hr_conc_t		=[[Você deve fazer um teste de Concentração sempre que provocar um ataque de oportunidade ao conjurar uma magia, usar uma habilidade similar a magia ou usar uma perícia.
 
-Nas regras originais:
-CD = 10 + dano + nível da magia.
+Pela regra original:
+CD = 10 + dano sofrido + nível da magia.
 
-Com a regra caseira ativada:
-CD = 10 + nível do atacante + maior modificador de habilidade do atacante + nível da magia.
+Com a regra da casa ativada:
+CD = 10 + nível do atacante + maior modificador de atributo do atacante + nível da magia.
 
 
-<b c=ty>Conjuração em Defesa:</b>
-Conjurar uma magia enquanto está em defesa não provoca um ataque de oportunidade. No entanto, requer um teste de Concentração para conseguir.
+<b c=ty>Conjurar na defensiva:</b>
+Conjurar na defensiva não provoca ataques de oportunidade, mas exige um teste de Concentração.
 
-Nas regras originais:
+Pela regra original:
 CD = 15 + nível da magia.
 
-Com a regra caseira ativada:
-CD = 10 + nível potencial do atacante + maior modificador de habilidade potencial do atacante + nível da magia.]]
+Com a regra da casa ativada:
+CD = 10 + nível do atacante potencial + maior modificador de atributo do atacante + nível da magia.]]
 
-s_fgt_def		="Combatendo Defensivamente"		s_fgt_def_d	="Você pode escolher lutar defensivamente ao atacar. Se o fizer, recebe uma penalidade de -4 em todos os ataques em um turno para ganhar um bônus de esquiva de +2 na classe de armadura no mesmo turno."
-s_cbt_exp		="Especialização em Combate"			s_cbt_exp_d	=[[Quando você usa a ação de ataque ou a ação de ataque completo em combate corpo a corpo, pode aplicar uma penalidade na sua jogada de ataque e adicionar o mesmo número como bônus de esquiva à sua classe de armadura.
+s_fgt_def		="Lutar na defensiva"		s_fgt_def_d	="Ao atacar, você pode optar por lutar na defensiva: sofre -4 de penalidade em todos os ataques da rodada para ganhar +2 de bônus de esquiva na CA na mesma rodada."
+s_cbt_exp		="Especialização em combate"			s_cbt_exp_d	=[[Ao realizar a ação de ataque ou ataque total no combate corpo a corpo, você pode aplicar uma penalidade na sua jogada de ataque e somar esse mesmo valor como bônus de esquiva na sua classe de armadura (CA).
 
-Esse número pode ser até 5 e não pode exceder seu bônus base de ataque.
+O valor da penalidade/bônus pode ser de até 5 pontos, não podendo superar o seu bônus base de ataque (BAB).
 
-As alterações nas jogadas de ataque e na classe de armadura duram até sua próxima ação.
+O ajuste dura até a sua próxima ação.
 
-<b>Normal: </b>Um personagem sem a façanha Especialização em Combate pode lutar defensivamente ao usar a ação de ataque ou ataque completo para receber uma penalidade de -4 nas jogadas de ataque e ganhar um bônus de esquiva de +2 na classe de armadura.]]
+<b>Normal: </b>Quem não possui o talento Especialização em Combate pode apenas lutar na defensiva (-4 no ataque para ganhar +2 de esquiva na CA).]]
 
 
 -- z_cir_bns	circumstance bonuses
-s_atk_roll_mods	="Modificadores de Jogada de Ataque"
-s_dmg_roll_mods	="Modificadores de Jogada de Dano"
-cir				={n="Modificadores de Combate",d="Às vezes, você simplesmente tem que enfrentar o combate cara a cara, mas geralmente pode obter alguma vantagem buscando uma posição melhor, seja ofensiva ou defensiva. Dependendo da situação, você pode ganhar bônus ou sofrer penalidades na sua jogada de ataque."}
-cir_full_atk	="Ataque Completo"		cir_full_atk_d		="<c=g>+2</c> bônus nas jogadas de ataque e dano se realizar um ataque ou magia diretamente, sem nenhuma outra ação (exclui Deslocamento), no início do turno."
-cir_charge		="Investida"			cir_charge_d		="<c=g>+1</c> bônus em rolagens de ataque e dano corpo a corpo se você se mover em linha reta por pelo menos 2 quadrados e sem terreno difícil no caminho."
-cir_flanking	="Flanqueamento"			cir_flanking_d		="Ao fazer um ataque corpo a corpo, você recebe um bônus de <c=g>+2</c> por flanqueamento se o seu oponente estiver ameaçado por um personagem ou criatura amiga sua na borda oposta ou canto oposto do oponente."
-cir_cvr_2		="Cobertura Leve"		cir_cvr_2_d			="Árvores pequenas ou obstáculos semelhantes fornecem alguma cobertura. Personagens dentro recebem +2 classe de armadura e +1 Reflexo (esses bônus não podem se acumular com outros bônus de cobertura)."
-cir_cover		="Cobertura"			cir_cover_d			="<c=r>-4</c> penalidade nas rolagens de ataque contra um alvo parcialmente coberto por obstáculos."
-cir_cover2		="Cobertura Superior"	cir_cover2_d		="<c=r>-8</c> penalidade nas rolagens de ataque contra um alvo muito coberto por obstáculos. Apenas para ataques à distância."
-cir_melee		="Corpo a Corpo"			cir_melee_d			="<c=r>-4</c> penalidade nas rolagens de ataque à distância contra um inimigo não adjacente que esteja adjacente a um aliado seu."
-cir_distracted	="Distraído"		cir_distracted_d	="<c=r>-4</c> penalidade nas rolagens de ataque à distância quando você está adjacente a um inimigo."
-cir_helpless	="Indefeso"			cir_helpless_d		="<c=g>+4</c> bônus nas rolagens de ataque corpo a corpo contra alvos indefesos que estejam inconscientes, dormindo ou de outra forma à sua mercê."
-cir_matk_prone	="Deitado"			cir_matk_prone_d	="<c=g>+4</c> bônus nas rolagens de ataque corpo a corpo contra alvos deitados."
-cir_ratk_prone	="Deitado"			cir_ratk_prone_d	="<c=r>-4</c> penalidade nas rolagens de ataque à distância contra alvos deitados não adjacentes."
-cir_prone_atk	="Ataque Deitado"		cir_prone_atk_d		="<c=r>-4</c> penalidade nas rolagens de ataque corpo a corpo enquanto estiver deitado."
+s_atk_roll_mods	="Modificadores de jogada de ataque"
+s_dmg_roll_mods	="Modificadores de jogada de dano"
+cir				={n="Modificadores de combate",d="Às vezes a trocação é franca no mano a mano, mas buscar uma posição tática melhor, no ataque ou na defesa, garante vantagens cruciais. Dependendo da situação, você recebe bônus ou sofre penalidades nas suas jogadas de ataque."}
+cir_full_atk	="Ataque total"		cir_full_atk_d		="<c=g>+2</c> de bônus nas jogadas de ataque e dano ao lançar um ataque ou magia direto no início do seu turno, sem realizar nenhuma outra ação prévia (exceto passo de ajuste)."
+cir_charge		="Investida"		cir_charge_d		="<c=g>+1</c> de bônus nas jogadas de ataque e dano corpo a corpo ao avançar em linha reta por pelo menos 2 quadrados sem terreno difícil no caminho."
+cir_flanking	="Flanqueamento"	cir_flanking_d		="Ao fazer um ataque corpo a corpo, você ganha <c=g>+2</c> de bônus de flanqueamento se o oponente estiver sendo ameaçado por um aliado seu no lado ou vértice oposto."
+cir_cvr_2		="Cobertura leve"	cir_cvr_2_d			="Árvores baixas e arbustos oferecem proteção parcial: personagens no local ganham +2 na CA e +1 em Reflexos (não cumulativo com outros bônus de cobertura)."
+cir_cover		="Cobertura"		cir_cover_d			="<c=r>-4</c> de penalidade nas jogadas de ataque contra alvos parcialmente protegidos por obstáculos."
+cir_cover2		="Cobertura superior"	cir_cover2_d	="<c=r>-8</c> de penalidade nas jogadas de ataque contra alvos fortemente protegidos por obstáculos (apenas para ataques à distância)."
+cir_melee		="Corpo a corpo"	cir_melee_d			="<c=r>-4</c> de penalidade em ataques à distância contra um inimigo que esteja em combate corpo a corpo colado em um aliado seu."
+cir_distracted	="Distraído"		cir_distracted_d	="<c=r>-4</c> de penalidade em ataques à distância enquanto você estiver colado em um inimigo adjacente."
+cir_helpless	="Indefeso"			cir_helpless_d		="<c=g>+4</c> de bônus em ataques corpo a corpo contra alvos indefesos (desacordados, dormindo, paralisados ou à sua mercê)."
+cir_matk_prone	="Alvo caído (corpo a corpo)"	cir_matk_prone_d	="<c=g>+4</c> de bônus nas jogadas de ataque corpo a corpo contra inimigos caídos no chão."
+cir_ratk_prone	="Alvo caído (à distância)"		cir_ratk_prone_d	="<c=r>-4</c> de penalidade nas jogadas de ataque à distância contra alvos não-adjacentes caídos no chão."
+cir_prone_atk	="Ataque caído"		cir_prone_atk_d		="<c=r>-4</c> de penalidade nas jogadas de ataque corpo a corpo enquanto estiver caído."
 
 
 -- race
-s_race			="Raça"	s_race_d=[[Raça é uma parte importante do que faz os personagens quem são. A maioria das pessoas conhece o básico: anões são baixos, elfos vivem muito tempo, e gnomos são perigosamente curiosos. Meio-orcs são feios. Humanos são - bem, humanos.
+s_race			="Raça"	s_race_d=[[A raça é um dos pilares que definem a identidade e as raízes de um aventureiro. O básico todo mundo já manja: anões são atarracados e durões, elfos vivem séculos a fio e gnomos são perigosamente curiosos. Meio-orcs têm cara de poucos amigos, e humanos... bem, são humanos.
 
-Para alguns aventureiros, raça é simplesmente uma questão de encontrar quais modificadores raciais melhor se adequam à sua classe. Ainda assim, há muito mais na raça do que isso.
+Para alguns heróis, escolher a raça é só uma questão de combinar os melhores bônus de atributo com a sua classe favorita. Mas a herança do seu personagem vai muito além disso.
 
-Ao explorar as culturas e tradições de uma raça, podemos entender melhor de onde viemos e o que nos motiva, mergulhando assim ainda mais fundo no mundo da aventura.]]
+Mergulhar na cultura, nos costumes e nas lendas de cada povo é o melhor jeito de entender as origens e motivações do seu herói, deixando a aventura muito mais viva e divertida.]]
 s_races			="Raças"	s_races_d	=s_race_d
-s_subrace		="Subraça"
-s_subraces		="Subraças"
-s_subrace_diff	="Esta subraça tem todas as características raciais da raça principal, com as seguintes exceções:"
+s_subrace		="Sub-raça"
+s_subraces		="Sub-raças"
+s_subrace_diff	="Esta sub-raça herda todos os traços raciais da raça principal, com as seguintes exceções:"
 
 -- z_lan
-s_langs				="Línguas"	s_langs_d	=[[Em uma grande cidade, os visitantes podem ouvir todo tipo de línguas sendo faladas. Anões negociam gemas em anão, sábios elfos participam de debates eruditos em élfico, e pregadores recitam orações em celestial. A língua mais ouvida, porém, é o Comum, um idioma compartilhado por todos que participam da cultura em geral. Com todas essas línguas em uso, é fácil para as pessoas aprenderem outras línguas, e aventureiros frequentemente falam várias línguas.
+s_langs				="Idiomas"	s_langs_d	=[[Nas grandes cidades e feiras portuárias, você ouve todo tipo de língua pelos quatro cantos. Anões pechincham gemas em anão, sábios élficos debatem filosofia em élfico e sacerdotes entoam orações em celestial. Mas a língua mais falada de todas é o Comum, o idioma franco compartilhado por quase todo mundo. Com tanta mistura, aprender outras línguas é moleza, e aventureiros tarimbados costumam falar vários idiomas.
 
-A maioria dos personagens sabe falar Comum e uma língua racial, conforme apropriado. Um personagem que tem um bônus de Inteligência no 1º nível também fala outras línguas, uma língua extra por ponto de bônus de Inteligência como personagem inicial.
+A maioria dos personagens começa falando o comum e o idioma nativo de sua raça. Quem começa com bônus de Inteligência no 1º nível aprende línguas adicionais (um idioma extra para cada ponto positivo de mod. de Inteligência).
 
-<b>Línguas Relacionadas à Classe: </b>Clérigos, druidas e magos podem escolher certas línguas como línguas bônus mesmo que não estejam nas listas encontradas nas descrições de raça.
+<b>Idiomas de classe: </b>Clérigos, druidas e magos podem escolher certas línguas adicionais especiais além da lista padrão de sua raça.
 
-<b>Perícia Falar Língua: </b>Personagens também podem comprar Falar Língua para adquirir mais línguas.
+<b>Perícia falar idioma: </b>Você também pode investir pontos na perícia Falar Idioma para aprender novas línguas durante a jornada.
 
-<b>Letramento: </b>Um personagem letrado (qualquer pessoa exceto um bárbaro que não gastou pontos de perícia para se tornar letrado) pode ler e escrever qualquer língua que fala. Cada língua tem um alfabeto, embora às vezes várias línguas faladas compartilhem um único alfabeto.]]
-s_x_langs			="%d línguas"
-s_lang_f			="Uma língua cujo texto é baseado no alfabeto %s.\n\nFalantes típicos: %s."
-s_lang_abyssal		="Abissal					"	s_lang_abyssal_t		="Infernal	"	s_lang_abyssal_d		="Demônios, forasteiros caóticos malignos			"
-s_lang_aquan		="Aquático						"	s_lang_aquan_t			="Élfico		"	s_lang_aquan_d			="Criaturas aquáticas						"
-s_lang_auran		="Auran						"	s_lang_auran_t			="Dracônico	"	s_lang_auran_d			="Criaturas aéreas						"
-s_lang_celestial	="Celestial					"	s_lang_celestial_t		="Celestial	"	s_lang_celestial_d		="Exteriores bons							"
-s_lang_common		="Comum					"	s_lang_common_t			="Comum	"	s_lang_common_d			="Humanos, halflings, meio-elfos, meio-orcs	"
-s_lang_draconic		="Dracônico					"	s_lang_draconic_t		="Dracônico	"	s_lang_draconic_d		="Kobolds, trogloditas, lagartos, dragões	"
-s_lang_druidic		="Druídico					"	s_lang_druidic_t		="Druídico	"	s_lang_druidic_d		="Druidas (apenas)								"
-s_lang_dwarven		="Anão					"	s_lang_dwarven_t		="Anão	"	s_lang_dwarven_d		="Anões									"
-s_lang_elven		="Élfico						"	s_lang_elven_t			="Élfico		"	s_lang_elven_d			="Elfos										"
-s_lang_giant		="Gigante						"	s_lang_giant_t			="Anão	"	s_lang_giant_d			="Ogres, gigantes								"
-s_lang_gnome		="Gnomo						"	s_lang_gnome_t			="Anão	"	s_lang_gnome_d			="Gnomos									"
-s_lang_goblin		="Goblin					"	s_lang_goblin_t			="Anão	"	s_lang_goblin_d			="Goblins, hobgoblins, bugbears				"
-s_lang_gnoll		="Gnoll						"	s_lang_gnoll_t			="Comum	"	s_lang_gnoll_d			="Gnolls									"
-s_lang_halfling		="Halfling					"	s_lang_halfling_t		="Comum\\t"	s_lang_halfling_d		="Halflings\\t\\t\\t\\t\\t\\t\\t\\t\\t"
-s_lang_ignan		="Ignan\\t\\t\\t\\t\\t\\t"	s_lang_ignan_t			="Dracônico\\t"	s_lang_ignan_d			="Criaturas baseadas em fogo\\t\\t\\t\\t\\t\\t"
-s_lang_infernal		="Infernal\\t\\t\\t\\t\\t"	s_lang_infernal_t		="Infernal\\t"	s_lang_infernal_d		="Diabos, foras da lei malignos\\t\\t\\t\\t"
-s_lang_orc			="Orc\\t\\t\\t\\t\\t\\t"	s_lang_orc_t			="Anão\\t"	s_lang_orc_d			="Orcs\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t"
-s_lang_sylvan		="Silvano\\t\\t\\t\\t\\t"	s_lang_sylvan_t			="Élfico\\t\\t"	s_lang_sylvan_d			="Dríades, brownies, leprechauns\\t\\t\\t\\t"
-s_lang_terran		="Terrano\\t\\t\\t\\t\\t"	s_lang_terran_t			="Anão\\t"	s_lang_terran_d			="Xorns e outras criaturas baseadas na terra\\t\\t"
-s_lang_undercommon	="Subcomum\\t\\t\\t\\t"	s_lang_undercommon_t	="Élfico\\t\\t"	s_lang_undercommon_d	="Drow\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t"
+<b>Alfabetização: </b>Qualquer personagem alfabetizado (ou seja, todo mundo exceto bárbaros que ainda não gastaram pontos para aprender a ler) sabe ler e escrever em todas as línguas que fala. Cada idioma tem seu próprio alfabeto, embora línguas aparentadas costumem compartilhar a mesma escrita.]]
+s_x_langs			="%d idiomas"
+s_lang_f			="Idioma com escrita baseada no alfabeto %s.\n\nFalantes típicos: %s."
+s_lang_abyssal		="Abissal"					s_lang_abyssal_t		="Infernal"		s_lang_abyssal_d		="Demônios e extraplanares caóticos e maus"
+s_lang_aquan		="Aquan"					s_lang_aquan_t			="Élfico"		s_lang_aquan_d			="Criaturas aquáticas e elementais da água"
+s_lang_auran		="Auran"					s_lang_auran_t			="Dracônico"	s_lang_auran_d			="Criaturas aéreas e elementais do ar"
+s_lang_celestial	="Celestial"				s_lang_celestial_t		="Celestial"	s_lang_celestial_d		="Extraplanares bondosos e anjos"
+s_lang_common		="Comum"					s_lang_common_t			="Comum"		s_lang_common_d			="Humanos, halflings, meio-elfos e meio-orcs"
+s_lang_draconic		="Dracônico"				s_lang_draconic_t		="Dracônico"	s_lang_draconic_d		="Kobolds, trogloditas, homens-lagarto e dragões"
+s_lang_druidic		="Druídico"					s_lang_druidic_t		="Druídico"		s_lang_druidic_d		="Apenas druidas"
+s_lang_dwarven		="Anão"						s_lang_dwarven_t		="Anão"			s_lang_dwarven_d		="Anões"
+s_lang_elven		="Élfico"					s_lang_elven_t			="Élfico"		s_lang_elven_d			="Elfos"
+s_lang_giant		="Gigante"					s_lang_giant_t			="Anão"			s_lang_giant_d			="Ogros e gigantes"
+s_lang_gnome		="Gnomo"					s_lang_gnome_t			="Anão"			s_lang_gnome_d			="Gnomos"
+s_lang_goblin		="Goblin"					s_lang_goblin_t			="Anão"			s_lang_goblin_d			="Goblins, hobgoblins e bugbears"
+s_lang_gnoll		="Gnoll"					s_lang_gnoll_t			="Comum"		s_lang_gnoll_d			="Gnolls"
+s_lang_halfling		="Halfling"					s_lang_halfling_t		="Comum"		s_lang_halfling_d		="Halflings"
+s_lang_ignan		="Ignan"					s_lang_ignan_t			="Dracônico"	s_lang_ignan_d			="Criaturas ígneas e elementais do fogo"
+s_lang_infernal		="Infernal"					s_lang_infernal_t		="Infernal"		s_lang_infernal_d		="Diabos e extraplanares ordeiros e maus"
+s_lang_orc			="Orc"						s_lang_orc_t			="Anão"			s_lang_orc_d			="Orcs"
+s_lang_sylvan		="Silvestre"				s_lang_sylvan_t			="Élfico"		s_lang_sylvan_d			="Dríades, fadas, duendes e leprechauns"
+s_lang_terran		="Terran"					s_lang_terran_t			="Anão"			s_lang_terran_d			="Xorns e outras criaturas da terra"
+s_lang_undercommon	="Subcomum"					s_lang_undercommon_t	="Élfico"		s_lang_undercommon_d	="Drows e povos do subterrâneo"
 
-s_lang_drow_sign	="Língua de Sinais Drow\\t\\t"	s_lang_drow_sign_t		="Comum\\t"	s_lang_drow_sign_d		="Drow\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t"
-s_lang_feline		="Felino\\t\\t\\t\\t\\t"	s_lang_feline_t			="Comum\\t"	s_lang_feline_d			="Catfolk (cada tribo falando um dialeto)\\t"
-s_lang_frst_anm		="Língua dos Animais da Floresta\\t"	s_lang_frst_anm_t		="Comum\\t"	s_lang_frst_anm_d		="Gnomo da Floresta\\t\\t\\t\\t\\t\\t\\t\\t"
-s_lang_local		="Língua Local\\t\\t\\t"	s_lang_local_t			="Comum\\t"	s_lang_local_d			="Halfling de Mente Forte, Halfling Syl\\t\\t\\t"
+s_lang_drow_sign	="Linguagem de sinais drow"	s_lang_drow_sign_t		="Comum"		s_lang_drow_sign_d		="Drows"
+s_lang_feline		="Felino"					s_lang_feline_t			="Comum"		s_lang_feline_d			="Povo-gato (com dialetos por tribo)"
+s_lang_frst_anm		="Língua dos animais da floresta"	s_lang_frst_anm_t="Comum"		s_lang_frst_anm_d		="Gnomos da floresta"
+s_lang_local		="Dialeto local"			s_lang_local_t			="Comum"		s_lang_local_d			="Halflings coração-forte e halflings syl"
 
-s_race_ed_dd1	= "Descrição Detalhada"-- z_race_ed
-s_race_ed_dd2	= "Descrição da Extensão"
-s_race_ed_dd3	= "Descrição da Extensão 2"
-s_race_ed_dd4	= "Descrição da Extensão 3"
-s_race_ed_dd5	= "Descrição da Extensão 4"
-s_race_ed_dd6	= "Descrição da Extensão 5"
-s_race_ed_dd7	= "Descrição da Extensão 6"
-s_race_ed_dd8	= "Descrição da Extensão 7"
-s_race_ed_phy	= "Descrição Física"
+s_race_ed_dd1	= "Descrição detalhada"-- z_race_ed
+s_race_ed_dd2	= "Descrição estendida"
+s_race_ed_dd3	= "Descrição estendida 2"
+s_race_ed_dd4	= "Descrição estendida 3"
+s_race_ed_dd5	= "Descrição estendida 4"
+s_race_ed_dd6	= "Descrição estendida 5"
+s_race_ed_dd7	= "Descrição estendida 6"
+s_race_ed_dd8	= "Descrição estendida 7"
+s_race_ed_phy	= "Aparência física"
 s_race_ed_btl	= "Combate"
 s_race_ed_soc	= "Sociedade"
 s_race_ed_rel	= "Relações"
-s_race_ed_aln	= "Alinhamento e Religião"
+s_race_ed_aln	= "Tendência e religião"
 s_race_ed_adv	= "Aventureiros"
 s_race_ed_nam	= "Nomes"
 
-s_lv_adj		= "Ajuste de Nível"
-s_lv_adj_c		= "Personagens de raças poderosas sobem de nível lentamente e só podem se juntar a grupos de alto nível."
-s_lv_adj_d		= [[Algumas raças são mais poderosas que as raças normais. Essas raças têm um traço racial chamado ajuste de nível.
+s_lv_adj		= "Ajuste de nível"
+s_lv_adj_c		= "Heróis de raças poderosas sobem de nível mais devagar e só entram em grupos mais experientes."
+s_lv_adj_d		= [[Certas raças nascem com dons e poderes bem superiores aos das raças comuns. Essas raças possuem um traço chamado ajuste de nível.
 
-Ao criar um personagem de raça poderosa, adicione o ajuste de nível ao nível do personagem para obter o nível de personagem efetivo, ou seja, nível do personagem + ajuste de nível = nível de personagem efetivo.
+Ao criar um herói de uma raça poderosa, você soma o ajuste de nível aos níveis de classe para obter o Nível Efetivo de Personagem (NEP): nível de personagem + ajuste de nível = nível efetivo de personagem (NEP).
 
-Ao subir de nível o personagem, use o nível de personagem efetivo para determinar os pontos de experiência necessários. Portanto, o personagem precisa de mais pontos de experiência para subir de nível do que um personagem normal. Em outras palavras, personagens de raças poderosas sobem de nível mais lentamente que personagens normais.
+Ao subir de nível, é o NEP que define a quantidade de pontos de experiência necessária. Por isso, esses personagens precisam de mais XP e sobem de nível a passos mais lentos do que os heróis normais.
 
-Personagens de raças poderosas ainda usam o nível real do personagem para determinar outras estatísticas, como pontos de vida, pontos de perícia, obtenção de talentos, etc.
+Para todos os outros cálculos, como pontos de vida, pontos de perícia e obtenção de novos talentos, continua valendo apenas o nível real de personagem.
 
-De modo geral, um personagem de raça poderosa não pode ser adicionado a um grupo de aventura como personagem inicial. Apenas um grupo de aventura de nível suficientemente alto pode recrutar personagens de raças poderosas.]]
+Normalmente, você não pode recrutar personagens de raças poderosas logo no início da jornada. Apenas grupos com nível suficiente conseguem contratar esses aliados de elite.]]
 
-s_race_hd		= "Dados de Vida Raciais"
-s_race_hd_c		= "Raças poderosas com Dados de Vida raciais são mais especiais."
-s_race_hd_d		= [[Algumas raças poderosas são ainda mais especiais. Essas raças têm 2 ou mais Dados de Vida raciais.
+s_race_hd		= "Dados de Vida raciais"
+s_race_hd_c		= "Raças poderosas com Dados de Vida raciais possuem regras especiais de evolução."
+s_race_hd_d		= [[Algumas raças imponentes são ainda mais singulares: elas já começam com 2 ou mais Dados de Vida (DV) raciais.
 
-O nível de personagem efetivo de um personagem dessas raças = Dados de Vida raciais + níveis de classe + ajuste de nível.
+Nesses casos, o Nível Efetivo de Personagem (NEP) é calculado como: Dados de Vida raciais + níveis de classe + ajuste de nível.
 
-Os Dados de Vida raciais podem ser considerados uma "classe monstro" similar às classes de jogador normais. Na prática, o personagem se tornará um personagem multiclass quando ele adquirir níveis de classe. A "classe monstro" de um personagem é sempre uma classe favorecida, e ele nunca recebe penalidades de XP por possuí-la.
+Os Dados de Vida raciais funcionam como uma espécie de "classe de monstro". Na prática, quando o personagem pega seus primeiros níveis de classe, ele se torna um herói multiclasse. Essa "classe de monstro" conta sempre como classe favorecida e nunca gera penalidades de XP.
 
-Portanto, seu nível real de personagem = Dados de Vida raciais + níveis de classe, o que determina outras estatísticas, como pontos de vida, pontos de perícia, obtenção de talentos, etc.
+Portanto, o nível real de personagem = Dados de Vida raciais + níveis de classe, sendo esse valor que define seus pontos de vida, perícias e novos talentos.
 
-Além disso, ele não recebe um talento e quatro vezes os pontos de perícia no seu primeiro nível de classe como os membros das raças comuns. Em vez disso, ele já recebeu os bônus equivalentes para seu primeiro Dado de Vida racial.
+Além disso, ao pegar seu primeiro nível de classe, ele não ganha o talento inicial nem a multiplicação por quatro de perícias de 1º nível, pois já recebeu esses benefícios equivalentes com seu primeiro Dado de Vida racial.
 
-Ele pode começar sem níveis de classe, ou seja, escolher nenhuma classe para um nível inicial mais baixo. Ele pode adquiri-los depois.]]
-s_no_cls_d		= [[Algumas raças poderosas são ainda mais especiais. Essas raças têm 2 ou mais Dados de Vida raciais.
+Você pode começar a jogar com 0 níveis de classe (apenas com os DV raciais) para ter um nível inicial mais baixo e escolher as classes depois.]]
+s_no_cls_d		= [[Algumas raças poderosas já começam com 2 ou mais Dados de Vida raciais.
 
-Ao criar um personagem dessas raças, você pode escolher nenhuma classe para um nível inicial mais baixo.
+Ao criar um herói dessas raças, você pode optar por começar sem nenhuma classe para manter o nível inicial mais baixo.
 
-Você pode escolher classes mais tarde quando o personagem subir de nível.]]
+Você poderá escolher suas classes normalmente conforme subir de nível durante o jogo.]]
 
-s_ecl			= "Nível de Personagem Efetivo"
-s_add_high_lv	= "O personagem de alto nível não pode ser adicionado agora.\n\nPor favor, suba de nível seu grupo no jogo primeiro antes de fazer isso."
+s_ecl			= "Nível efetivo de personagem (NEP)"
+s_add_high_lv	= "Não é possível recrutar este personagem de nível alto agora.\n\nEvolua o nível do seu grupo no jogo antes de adicioná-lo."
 
 
 u_size_small	= [[Pequenas criaturas têm as seguintes características em comparação com criaturas médias:
 
 
-- bônus de +1 de tamanho nas rolagens de ataque e na classe de armadura.
+- +1 de bônus de tamanho nas jogadas de ataque e na classe de armadura.
 
-- penalidade de -1 de tamanho nas rolagens de ataque de manobra de combate e na defesa de manobra de combate.
+- -1 de penalidade de tamanho em jogadas de manobras de combate e defesa contra manobras.
 
-- penalidade de -4 de tamanho em testes de Intimidação e de Agarrar.
+- -4 de penalidade de tamanho em testes de Intimidação e Agarrar.
 
-- bônus de +4 de tamanho em testes de Esconder.
+- +4 de bônus de tamanho em testes de Esconder-se.
 
-- Move-se mais devagar que criaturas médias (com exceções).
+- Deslocamento mais lento que criaturas Médias (salvo exceções).
 
 - Limites de levantar e carregar são três quartos dos de personagens médios.
 
-- Usa armas de tamanho pequeno: dano menor, peso reduzido à metade e mesmo preço.]]
+- Usa armas de tamanho pequeno: dano reduzido, metade do peso e mesmo preço de compra.]]
 
 u_size_large	= [[Grandes criaturas têm as seguintes características em comparação com criaturas médias:
 
 
-- penalidade de -1 de tamanho nas rolagens de ataque e na classe de armadura.
+- -1 de penalidade de tamanho nas jogadas de ataque e na classe de armadura.
 
-- bônus de +1 de tamanho nas rolagens de ataque de manobra de combate e na defesa de manobra de combate.
+- +1 de bônus de tamanho em jogadas de manobras de combate e defesa contra manobras.
 
-- bônus de +4 de tamanho em testes de Intimidação e de Agarrar.
+- +4 de bônus de tamanho em testes de Intimidação e Agarrar.
 
-- penalidade de -4 de tamanho em testes de Esconder.
+- -4 de penalidade de tamanho em testes de Esconder-se.
 
-- Move-se mais rápido que criaturas médias (com exceções).
+- Deslocamento mais rápido que criaturas Médias (salvo exceções).
 
-- Limites de levantar e carregar são dobrados em relação aos de personagens médios.
+- Limite de carga e transporte dobrados em relação a personagens Médios.
 
-- Usa armas de tamanho grande: dano maior, peso dobrado e mesmo preço.
+- Usam armas de tamanho Grande: dano aumentado, dobro do peso e mesmo preço de compra.
 
-- Ocupa espaço e alcance de 10 pés. <c=to>(Regra da Casa: atualmente 5 pés, igual às criaturas médias.)</c>]]
+- Espaço ocupado e alcance natural de 3 metros. <c=to>(Regra da Casa: atualmente 1,5 m, igual a criaturas Médias.)</c>]]
 
 -- z_u_sz
 usizes={
-{n="Minúscimo"		,d="Semelhante a Pequeno, mas menor."},
-{n="Diminuto"	,d="Semelhante a Pequeno, mas menor."},
-{n="Minúsculo"		,d="Semelhante a Pequeno, mas menor."},
-{n="Pequeno"		,d=u_size_small},
-{n="Médio"		,d="Como criaturas médias, sem bônus ou penalidades especiais devido ao seu tamanho."},
+{n="Mínimo"		,d="Similar a Pequeno, mas em escala minúscula."},
+{n="Diminuto"	,d="Similar a Pequeno, mas muito menor."},
+{n="Miúdo"		,d="Similar a Pequeno, mas menor."},
+{n="Pequeno"	,d=u_size_small},
+{n="Médio"		,d="Criaturas de tamanho Médio não sofrem penalidades nem recebem bônus especiais devido ao seu tamanho."},
 {n="Grande"		,d=u_size_large},
-{n="Enorme"		,d="Semelhante a Grande, mas maior."},
-{n="Gigantesco"	,d="Semelhante a Grande, mas maior."},
-{n="Colossal"	,d="Semelhante a Grande, mas maior."},
+{n="Enorme"		,d="Similar a Grande, mas muito maior."},
+{n="Imenso"		,d="Similar a Grande, mas colossalmente maior."},
+{n="Colossal"	,d="A maior escala de tamanho existente, de proporções titânicas."},
 }
 
-s_eqpt_sz		= "O peso de um equipamento varia com o tamanho."
+s_eqpt_sz		= "O peso do equipamento varia de acordo com a categoria de tamanho."
 
 
 -- z_hp
-s_hd			= "Dados de Vida"	s_hd_d	= "Um dado rolado para gerar pontos de vida. Embora existam também fatores como a pontuação de Constituição, os Dados de Vida podem ser usados como uma referência importante para medir os pontos de vida de uma criatura."
-s_hds			= "Dados de Vida"	s_hds_d	= "Uma medida de poder relativo que é sinônimo de nível de personagem. Contudo, criaturas sem classe (ou certas complicações) precisam substituir a medida pelo número de Dados de Vida."
-s_hd_max		= "%s HD (d%d) Máx"
-s_hd_x_lv		= "%s HD (d%d) Valor Esperado x Nível"
-s_hd_x_clv		= "%s HD (d%d) Valor Esperado x Nível de Classe"
-s_hd_x_clv2		= "%s HD (d%d) Valor Esperado x (Nível de Classe - 1)"
-s_hp_1_x_lv		= "Mesmo que tenha penalidade de Constituição, adicione ao menos 1 ponto de vida por nível."
+s_hd			= "Dado de Vida"	s_hd_d	= "Dado rolado para determinar os pontos de vida. Além de fatores como o valor de Constituição, os Dados de Vida (DV) são a principal referência para medir a resistência de uma criatura."
+s_hds			= "Dados de Vida"	s_hds_d	= "Medida de poder equivalente ao nível de personagem. Criaturas sem classes de jogador utilizam o número de Dados de Vida (DV) como indicador de seu poder relativo."
+s_hd_max		= "%s DV (d%d) máximo"
+s_hd_x_lv		= "%s DV (d%d) valor médio x nível"
+s_hd_x_clv		= "%s DV (d%d) valor médio x nível de classe"
+s_hd_x_clv2		= "%s DV (d%d) valor médio x (nível de classe - 1)"
+s_hp_1_x_lv		= "Mesmo com penalidade de Constituição, ganha no mínimo 1 PV por nível."
 
 
 -- z_unarm z_nwpn z_mnk
-s_nwpn			= "Arma Natural"
-s_nwpns			= "Armas Naturais"
-s_nwpn_pri		= "Arma Natural Primária"
-s_nwpn_sec		= "Arma Natural Secundária"
+s_nwpn			= "Arma natural"
+s_nwpns			= "Armas naturais"
+s_nwpn_pri		= "Arma natural primária"
+s_nwpn_sec		= "Arma natural secundária"
 s_primary		= "Primária"
 s_secondary		= "Secundária"
-s_nwpn_1_p		= "Arma Natural Única"
-s_full_atk		= "Ataque Completo"
-s_full_atk_d	= "Ataques extras podem ser feitos ao usar uma ação de rodada completa para atacar. Esses ataques extras provêm do uso de duas armas, uma arma dupla, armas naturais ou outras razões."
-s_mon_adv		= "Progressão"
-s_nwpn_hr		= "O bônus mágico das armas naturais aumenta com o nível."
+s_nwpn_1_p		= "Arma natural única"
+s_full_atk		= "Ataque total"
+s_full_atk_d	= "Permite lançar múltiplos ataques ao utilizar uma ação de rodada completa. Esses ataques adicionais podem vir de combater com duas armas, armas duplas, armas naturais ou outros recursos."
+s_mon_adv		= "Evolução de monstro"
+s_nwpn_hr		= "O bônus mágico das armas naturais aumenta com o avanço de nível."
 
-s_nwpn_d		= [[Armas naturais são armas que são fisicamente parte de uma criatura.
+s_nwpn_d		= [[Armas naturais são armas que fazem parte da anatomia física da criatura.
 
 Fazer um ataque corpo a corpo com uma arma natural é considerado estar armado e não provoca ataques de oportunidade.
 
-Quando uma criatura tem múltiplas armas naturais, uma delas é a arma primária e todas as outras são secundárias (penalidade de -5 nas rolagens de ataque).
+Quando uma criatura possui múltiplas armas naturais, uma delas é a arma primária e todas as outras são secundárias (penalidade de -5 nas rolagens de ataque).
 
-Quando desarmado, a arma natural corpo a corpo primária substitui automaticamente o ataque desarmado.
+Ao lutar desarmado, a arma natural corpo a corpo primária substitui automaticamente o ataque desarmado.
 
-Armas naturais podem fornecer ataques adicionais em ataques completos ou em certas situações especiais. Por exemplo, mesmo segurando um arco longo, um lagarto pode ainda fazer ataques corpo a corpo com sua mordida.]]
+Armas naturais podem realizar ataques adicionais em ataques completos ou em certas situações especiais. Por exemplo, mesmo segurando um arco longo, um lagarto pode ainda fazer ataques corpo a corpo com sua mordida.]]
 
-s_nwpn_h		= [[Armas naturais são armas que são fisicamente parte de uma criatura.
+s_nwpn_h		= [[Armas naturais são armas que fazem parte da própria anatomia física da criatura.
 
 Uma criatura que faz um ataque corpo a corpo com uma arma natural é considerada armada e não provoca ataques de oportunidade.
 
@@ -909,7 +910,7 @@ Criaturas não recebem ataques adicionais de um alto bônus de ataque base ao us
 O número de ataques que uma criatura pode fazer com suas armas naturais depende do tipo de ataque - geralmente, uma criatura pode fazer um ataque de mordida, um ataque por garra ou tentáculo, um ataque de golpe, um ataque de ferroada ou um ataque de pancada (embora criaturas Grandes com braços ou membros semelhantes a braços possam fazer um ataque de pancada com cada braço).
 
 
-<h2 c=ty>Armas Naturais Primárias e Secundárias</h2>
+<h2 c=ty>Armas naturais primárias e secundárias</h2>
 Quando uma criatura tem mais de uma arma natural, uma delas (ou às vezes um par ou conjunto delas) é a arma primária. Todas as demais armas naturais da criatura são secundárias.
 
 A arma natural primária de uma criatura é seu ataque natural mais eficaz, geralmente devido à fisiologia, treinamento ou talento inato da criatura com a arma. Armas naturais primárias usam o bônus total de ataque da criatura, não importa quantas armas primárias ela tenha. A criatura aplica seu bônus total de Força nas rolagens de dano com suas armas naturais primárias, ou 1,5 vezes seu bônus de Força se a criatura tem apenas uma arma natural primária (por exemplo, a mordida de um lobo).
@@ -919,181 +920,181 @@ Ataques com armas naturais secundárias são menos eficazes e são feitos com pe
 Algumas criaturas combinam ataques com armas naturais e armas fabricadas quando fazem um ataque completo. Quando o fazem, o ataque com arma fabricada é considerado o ataque primário a menos que a descrição da criatura indique o contrário e quaisquer armas naturais que a criatura também use são consideradas ataques naturais secundários. Esses ataques secundários não interferem no ataque primário como ocorre ao atacar com uma arma de mão secundária, mas recebem a penalidade usual de -5 (ou -2 com o talento Multiataque) para tais ataques, mesmo se a arma natural usada for normalmente a arma natural primária da criatura.
 
 
-<h2 c=ty>Tipos de Armas Naturais</h2>
-Armas naturais têm tipos assim como outras armas. Os mais comuns são resumidos abaixo.
+<h2 c=ty>Tipos de Armas naturais</h2>
+Assim como armas comuns, as armas naturais possuem tipos de dano específicos:
 
-<b>Mordida:</b> A criatura ataca com a boca, causando dano perfurante, cortante e contundente.
+<b>Mordida:</b> A criatura ataca com as mandíbulas, causando dano perfurante, cortante e de concussão.
 
-<b>Garra ou Garra de Águia:</b> A criatura rasga com um apêndice afiado, causando dano perfurante e cortante.
+<b>Garra ou garra traseira:</b> A criatura dilacera com apêndices afiados, causando dano perfurante e cortante.
 
-<b>Golpe:</b> A criatura fere o oponente com um chifre, corno ou apêndice similar, causando dano perfurante.
+<b>Chifrada:</b> A criatura investe com chifres, galhadas ou presas frontais, causando dano perfurante.
 
-<b>Tapa ou Pancada:</b> A criatura bate os oponentes com um apêndice, causando dano contundente.
+<b>Pancada:</b> A criatura golpeia com membros pesados, cauda ou o corpo, causando dano de concussão.
 
-<b>Ferroada:</b> A criatura fura com um ferrão, causando dano perfurante. Ataques de ferroada geralmente causam dano de veneno além do dano de pontos de vida.
+<b>Ferroada:</b> A criatura perfura com um ferrão, causando dano perfurante (geralmente acompanhado de veneno).
 
-<b>Tentáculo:</b> A criatura agita os oponentes com um tentáculo poderoso, causando dano contundente (e às vezes cortante).]]
+<b>Tentáculo:</b> A criatura açoita o oponente com tentáculos vigorosos, causando dano de concussão (e as vezes cortante).]]
 
 s_natk_x		="Multiataque"
-s_natk_x_d		=[[Os ataques secundários da criatura com armas naturais recebem apenas penalidade de -2.
+s_natk_x_d		=[[Os ataques secundários da criatura com armas naturais sofrem apenas -2 de penalidade.
 
 Normal: Sem este talento, os ataques secundários da criatura com armas naturais recebem penalidade de -5.]]
 
-s_natk_2		="Ataque Natural Aprimorado"
-s_natk_2_d		=[[Escolha uma das formas de ataque natural da criatura. O dano desta arma natural aumenta um passo, como se o tamanho da criatura aumentasse uma categoria: 1d2, 1d3, 1d4, 1d6, 1d8, 2d6, 3d6, 4d6, 6d6, 8d6, 12d6.
+s_natk_2		="Ataque natural aprimorado"
+s_natk_2_d		=[[Escolha uma das armas naturais da criatura. O dano dessa arma natural aumenta em uma categoria, como se a criatura tivesse subido um patamar de tamanho: 1d2, 1d3, 1d4, 1d6, 1d8, 2d6, 3d6, 4d6, 6d6, 8d6, 12d6.
 
-Uma arma ou ataque que causa 1d10 pontos de dano aumenta da seguinte forma: 1d10, 2d8, 3d8, 4d8, 6d8, 8d8, 12d8.
+Para armas ou ataques que causam 1d10 pontos de dano, a escala progride assim: 1d10, 2d8, 3d8, 4d8, 6d8, 8d8, 12d8.
 
-Especial: Você pode adquirir este talento várias vezes, mas cada vez ele se aplica a um ataque natural diferente.]]
+Especial: Você pode escolher este talento várias vezes, aplicando-o a uma arma natural diferente a cada escolha.]]
 
-s_nac_2			="Armadura Natural Aprimorada"
-s_nac_2_d		=[[O bônus de armadura natural da criatura aumenta em 1.
+s_nac_2			="Armadura natural aprimorada"
+s_nac_2_d		=[[O bônus de armadura natural da criatura aumenta em +1.
 
-Especial: Uma criatura pode adquirir este talento várias vezes. Cada vez que a criatura obtém o talento, seu bônus de armadura natural aumenta em mais um ponto.]]
+Especial: Uma criatura pode adquirir este talento várias vezes. Cada vez que a criatura obtém o talento, seu bônus de armadura natural aumenta mais um ponto.]]
 
 
 -- misc
 s_dc_con		="CD = 10 + nível do personagem / 2 + modificador de Constituição"
 s_dc_int		="CD = 10 + nível do personagem / 2 + modificador de Inteligência"
 s_dc_mus_uncst	="CD = 10 + seu nível de classe + seu modificador de Constituição + nível da magia"
-s_terr_unkn		="Terreno Desconhecido"
-s_x_moved		="%s movido."
+s_terr_unkn		="Terreno desconhecido"
+s_x_moved		="%s se moveu."
 s_x_disappeared	="%s desapareceu."
-s_tgr_lmt		="Melhorar Ataques Desencadeados"	s_tgr_lmt_d ="Ao fazer ataques não ativos, como Ataques de Oportunidade e Cleave, também use habilidades que têm limite diário, como Smite Evil, Extreme Strike e Infinite Strike."
-s_web_mov		="Caminhada na Teia"	s_web_mov_ench_d	="Imune à teia de aranha"	s_web_mov_d	=s_web_mov_ench_d.._pm_dot
+s_tgr_lmt		="Aprimorar ataques engatilhados"	s_tgr_lmt_d ="Ao realizar ataques reativos como ataques de oportunidade e trespassar, permite aplicar também habilidades com limite diário, como Castigar o Mal, Golpe Extremo e Golpe Infinito."
+s_web_mov		="Caminhada na teia"	s_web_mov_ench_d	="Imune à teia de aranha"	s_web_mov_d	=s_web_mov_ench_d.._pm_dot
 
 
 -- z_hr_add
-s_hr				="Regras da Casa"
-s_hr_d				="Regras da casa são modificações ou extensões às regras básicas.\n\nA menos que especificado de outra forma, as regras da casa se aplicam a todas as criaturas no jogo, incluindo personagens jogadores e monstros."
-s_hro				="Regra da Casa Opcional"
-s_hr_				="Regra da Casa: "
-s_hr_opt			="Regra da Casa Opcional: "
-s_hr_plyr_atk_mod	="Quando certas regras da casa estão ativadas (ou quando seu grupo tem personagens criados com base nessas regras da casa), um bônus ou penalidade será aplicado aos testes de ataque dos personagens jogadores."
-s_hr_plyr_def_mod	="Quando certas regras da casa estão ativadas (ou quando seu grupo tem personagens criados com base nessas regras da casa), um bônus ou penalidade será aplicado às múltiplas habilidades de defesa dos personagens jogadores."
-s_hr_enmy_atk_mod	="Algumas regras da casa são mais favoráveis aos personagens jogadores. Para balancear, quando tais regras são ativadas, os inimigos recebem um bônus nos testes de ataque.\n\nQuando múltiplas regras são ativadas, o bônus total é o maior bônus, mais +1 bônus de cada regra adicional."
-s_hr_pc				="Ao usar personagens criados ou evoluídos com base nesta regra da casa, os inimigos sempre recebem um bônus nos testes de ataque mesmo que a regra da casa esteja desmarcada."
-s_hr_enmy_def_mod	="Quando certas regras da casa estão ativadas (ou quando seu grupo tem personagens criados com base nessas regras da casa), um bônus ou penalidade será aplicado às múltiplas habilidades de defesa dos inimigos."
-s_hr_based			="O personagem foi criado com base nas seguintes regra(s) da casa:"
-s_hr_rst			="Descartar modificações atuais."
-s_hr_lma			="Definir regras da casa com base nas regras padrão de Low Magic Age."
-s_hr_ogl			="Definir regras da casa com base nas regras OGL/SRD 3.5 (ou seja, desmarcar tudo)."
+s_hr				="Regras da casa"
+s_hr_d				="Regras da casa são modificações ou expansões das regras básicas do jogo.\n\nSalvo indicação em contrário, as regras da casa afetam todas as criaturas do jogo, incluindo os personagens do jogador e os monstros."
+s_hro				="Regra da casa opcional"
+s_hr_				="Regra da casa: "
+s_hr_opt			="Regra da casa opcional: "
+s_hr_plyr_atk_mod	="Quando certas regras da casa estão ativas (ou quando seu grupo possui personagens criados com base nelas), um bônus ou penalidade é aplicado às jogadas de ataque dos personagens do jogador."
+s_hr_plyr_def_mod	="Quando certas regras da casa estão ativas (ou quando seu grupo possui personagens criados com base nelas), um bônus ou penalidade é aplicado às diversas defesas dos personagens do jogador."
+s_hr_enmy_atk_mod	="Algumas regras da casa deixam os personagens muito poderosos. Para equilibrar o jogo, quando essas regras estão ativas, os inimigos recebem um bônus nas jogadas de ataque.\n\nQuando várias regras desse tipo são ativadas juntas, o bônus total equivale ao maior bônus individual, somado a +1 para cada regra adicional ativada."
+s_hr_pc				="Ao jogar com heróis criados ou evoluídos sob esta regra da casa, os inimigos sempre receberão o bônus de ataque, mesmo se a regra estiver desmarcada no momento."
+s_hr_enmy_def_mod	="Quando certas regras da casa estão ativas (ou quando seu grupo possui personagens criados com base nelas), um bônus ou penalidade é aplicado às diversas defesas dos inimigos."
+s_hr_based			="O personagem foi criado com base na(s) seguinte(s) regra(s) da casa:"
+s_hr_rst			="Descartar alterações atuais."
+s_hr_lma			="Definir regras da casa com base nas regras padrão do Low Magic Age."
+s_hr_ogl			="Definir regras com base no sistema OGL/SRD 3.5 puro (desmarcar todas as regras da casa)."
 
-s_hr_low_abi		="Compensação por Habilidades Baixas"	s_hr_low_abi_d	="+1 bônus de regra da casa a cada 8 níveis nos testes e valores relacionados às habilidades que não são a mais alta do personagem (testes de ataque, testes de resistência, classe de armadura e CD de magia, etc.), mas o modificador de habilidade equivalente não excede o modificador da habilidade mais alta.\n\nEspecial: O bônus é reduzido em 5 se a habilidade mais alta for Constituição. Quando a classe de armadura de um personagem é limitada pelo bônus máximo de Destreza, o bônus da regra da casa em sua classe de armadura é reduzido em 5."
-s_hr_no_bsb			="alterar para + nível do personagem / 2"
-s_hr_no_bab			="alterar para + nível do personagem / 2"
-s_hr_no_bab_atks	="sem ataques extras"
+s_hr_low_abi		="Compensação de atributos secundários"	s_hr_low_abi_d	="+1 de bônus de regra da casa a cada 8 níveis nas jogadas e valores ligados aos atributos secundários do personagem (ataque, resistências, CA, CD de magias, etc.), desde que o modificador resultante não ultrapasse o modificador do atributo mais alto.\n\nEspecial: O bônus é reduzido em 5 se o atributo mais alto for Constituição. Quando a CA do personagem é limitada pelo bônus máximo de Destreza, o bônus de regra da casa na CA também é reduzido em 5."
+s_hr_no_bsb			="mudar para + nível de personagem / 2"
+s_hr_no_bab			="mudar para + nível de personagem / 2"
+s_hr_no_bab_atks	="sem ataques adicionais"
 s_hr_no_bab_low		="fraco -> médio"
 s_hr_ac_lv_bns		="+ bônus de nível"
-s_hr_spl_dc			="+ nível do personagem / 2"
-s_hr_init_lv_bns	="+ nível do personagem / 2"
-s_hr_dmg_10			="Dano base da arma aumenta uma vez a cada 10 níveis de personagem"
-s_hr_fix_dmg_10		="Dano invariante aumenta uma vez a cada 10 níveis de personagem"
-s_hr_abis_10		="+1 bônus a todas as habilidades a cada 10 níveis de personagem"
-s_hr_dmg_ench_1		="Uma arma pode ter até um encantamento de dado de dano extra"
-s_hr_aln_ench_0		="Remover encantamentos de alinhamento"
-s_hr_hp_con_10		="Ao calcular pontos de vida, modificador de Constituição até 10"
-s_hr_hp_add_con		="Adicionar valor de Constituição ao total de pontos de vida"
-s_hr_def			="Defesa/Defesa Total: bônus na CA/testes de resistência/Defesa de Manobras de Combate <c=twa>(desmarcado: apenas CA)</c>"
-s_hr_ao_clv_xatks	="<t=$s_ao_nd c=fc_b>Ataque de Oportunidade</t>/<t=@pwr_cleave c=fc_b>Corte</t>: pode fazer múltiplos ataques <c=twa>(unchecked: one single attack only)</c>"
+s_hr_spl_dc			="+ nível de personagem / 2"
+s_hr_init_lv_bns	="+ nível de personagem / 2"
+s_hr_dmg_10			="Dano base da arma aumenta em uma escala a cada 10 níveis de personagem"
+s_hr_fix_dmg_10		="Bônus fixos de dano aumentam em uma escala a cada 10 níveis de personagem"
+s_hr_abis_10		="+1 em todos os atributos a cada 10 níveis de personagem"
+s_hr_dmg_ench_1		="Armas suportam no máximo um encantamento de dano extra"
+s_hr_aln_ench_0		="Remover encantamentos baseados em tendência"
+s_hr_hp_con_10		="Ao calcular PVs, limite máximo de +10 no modificador de Con"
+s_hr_hp_add_con		="Soma o valor total de Constituição aos pontos de vida"
+s_hr_def			="Lutar na defensiva/Defesa total: bônus na CA, resistências e defesa contra manobras de combate <c=twa>(desmarcado: apenas na CA)</c>"
+s_hr_ao_clv_xatks	="<t=$s_ao_nd c=fc_b>Ataque de oportunidade</t>/<t=@pwr_cleave c=fc_b>Trespassar</t>: permite lançar múltiplos ataques <c=twa>(desmarcado: apenas um único ataque)</c>"
 s_hr_wx2_no_ch		="sem acertos críticos"
-s_hr_dwpn			="como duas armas leves ao empunhar duas armas"
-s_hr_nwpn_adv		="dados de dano avançam e aumentam com o nível <c=twa>(similar ao ataque desarmado do monge)</c>"
-s_hr_mon_rd_feats	="Monstros ganham talentos aleatoriamente <c=twa>(unchecked: optimized feats selection)</c>"
+s_hr_dwpn			="conta como duas armas leves ao combater com duas armas"
+s_hr_nwpn_adv		="dados de dano de armas naturais evoluem com o nível <c=twa>(similar ao ataque desarmado do monge)</c>"
+s_hr_mon_rd_feats	="Monstros ganham talentos aleatórios <c=twa>(desmarcado: seleção otimizada de talentos)</c>"
 
-s_hr_dc				="CD aumenta com o nível do personagem (CD real = CD base + nível do personagem / 2 + modificador de Sab)."
-s_hr_mod_			="Comparado com as regras originais, esta entrada foi modificada. O original é o seguinte:\n\n"
+s_hr_dc				="A CD aumenta com o nível de personagem (CD real = CD base + nível de personagem / 2 + mod. de Sab)."
+s_hr_mod_			="Em comparação com as regras originais, esta entrada foi modificada. O texto original é o seguinte:\n\n"
 
-s_hr_no_lv_adj		="Remover <t=$s_lv_adj_nd c=fc_b>Ajuste de Nível</t>/<t=$s_race_hd_nd c=fc_b>Dados de Vida Raciais</t>"
-s_hr_abis_ex		="Melhorar as raças principais e alguns ajustes de habilidade de sub-raças"
-s_hr_spd_ex			="<t=$s_spd_s_nd c=fc_b>Velocidade Lenta</t> (<t=#race_50_nb c=fc_b>Anão</t>/<t=#race_60_nb c=fc_b>Gnomo</t>/<t=#race_70_nb c=fc_b>Halfling</t> e suas sub-raças): 20 ft. -> 25 ft."
-s_hr_shift_hard		="<t=#race_20_nb c=fc_b>Elfo</t> e suas sub-raças: ganham <t=@pwr_shift_hard c=fc_b>Passo Gracioso</t>"
-s_hr_tox_drow		="duração de inconsciente 10 -> 1"
+s_hr_no_lv_adj		="Remover <t=$s_lv_adj_nd c=fc_b>Ajuste de nível</t>/<t=$s_race_hd_nd c=fc_b>Dados de Vida raciais</t>"
+s_hr_abis_ex		="Melhorar ajustes de atributo das raças básicas e de algumas sub-raças"
+s_hr_spd_ex			="<t=$s_spd_s_nd c=fc_b>Deslocamento lento</t> (<t=#race_50_nb c=fc_b>Anão</t>/<t=#race_60_nb c=fc_b>Gnomo</t>/<t=#race_70_nb c=fc_b>Halfling</t> e suas sub-raças): 6 m -> 7,5 m"
+s_hr_shift_hard		="<t=#race_20_nb c=fc_b>Elfo</t> e suas sub-raças: ganham <t=@pwr_shift_hard c=fc_b>Passo gracioso</t>"
+s_hr_tox_drow		="duração do estado inconsciente: 10 -> 1 rodada"
 
-s_hr_no_xcls_xp_pnt	="Remover <t=$s_xcls_xp_pnt_nd c=fc_b>Penalidade de XP por Multiclasse</t>"
-s_hr_cls_aln_0		="Remover restrições de alinhamento das classes"
-s_hr_cls_race_0		="Remover restrições de raça das classes de prestígio"
-s_hr_ex_cls_0		="Remover restrições de ex-classe"
-s_hr_rage			="+2 usos por dia"
-s_hr_bbn_dr			="pontos de redução de dano = nível do bárbaro"
-s_hr_unarm_x		="ataques extras"
-s_hr_unarm_ratk_x	="ataques extras para ataque regular <c=twa>(unchecked: for full attack only)</c>"
-s_hr_mnk_ac			="limitar bônus máximo"	s_hr_mnk_ac_d	="Se a soma do bônus de Sab e do bônus de Des for maior que o maior bônus de habilidade + 4, ignore o excesso do bônus de Sab. Além disso, limite o bônus baseado no nível do monge a no máximo +6."
-s_hr_quivering_palm	="+2 usos por semana"
-s_hr_wholeness_of_body	="adicione nível x (bônus de Sab / 2) aos pontos de cura por dia"
-s_hr_mnk_dr			="pontos de redução de dano = nível do monge / 2 e não podem ser superados"
+s_hr_no_xcls_xp_pnt	="Remover <t=$s_xcls_xp_pnt_nd c=fc_b>Penalidade de XP por multiclasse</t>"
+s_hr_cls_aln_0		="Remover restrições de tendência das classes"
+s_hr_cls_race_0		="Remover restrições raciais das classes de prestígio"
+s_hr_ex_cls_0		="Remover restrições de ex-classes"
+s_hr_rage			="+2 usos diários"
+s_hr_bbn_dr			="pontos de redução de dano = nível de bárbaro"
+s_hr_unarm_x		="ataques adicionais"
+s_hr_unarm_ratk_x	="ataques adicionais em ataques comuns <c=twa>(desmarcado: apenas em ataque total)</c>"
+s_hr_mnk_ac			="limitar bônus máximo"	s_hr_mnk_ac_d	="Se a soma do bônus de Sab e bônus de Des for maior que o maior bônus de atributo + 4, ignora o excesso de Sabedoria. Além disso, limita o bônus baseado em nível de monge ao máximo de +6."
+s_hr_quivering_palm	="+2 usos semanais"
+s_hr_wholeness_of_body	="soma nível x (mod. de Sab / 2) aos pontos de cura diários"
+s_hr_mnk_dr			="pontos de redução de dano = nível de monge / 2 (impenetrável)"
 s_hr_dfl_x			="até 4 vezes"
-s_hr_smites			="+2 usos por dia; bônus de dano por nível: 1 -> 4; bônus em rolagens de ataque: +10 máx"
-s_hr_lay_on_hands	="adicione bônus de Car aos pontos de cura por dia"
-s_hr_pal_saves		="+5 Máx"
-s_hr_edl_mod		="nível efetivo de druida = nível do ranger - 3 <c=twa>(unchecked: ranger level / 2)</c>"
-s_hr_brd_mus		="pelo menos 3 usos por dia"
-s_hr_mus_atk		="+5 Máx"
-s_hr_mus_skl		="efeito em todos os testes de perícia de todos os aliados ao alcance"
-s_hr_zdd_ac_bonus	="+6 Máx"
-s_hr_zdd_def		="+4 bônus na Defesa de Manobras de Combate"
-s_hr_trap_sense		="+10 Máx"
-s_hr_zaa_xa			="+1 uso por dia a cada 2 níveis, até 3 usos por dia"
-s_hr_zaa_da			="+1 uso por dia a cada 5 níveis, até 3 usos por dia"
-s_hr_prc_dmg		="+5 de bônus em rolagens de ataque"
-s_hr_zdu_ac_int		="+6 Máx"
-s_hr_zdu_ac_def		="+4 Máx"
-s_hr_zdr_bwpn_use	="+2 usos por dia"
-s_hr_cls_dc			="Ao calcular a CD, substitua o nível de classe pelo nível do personagem / 2"
-s_hr_zat_req		="remover pré-requisitos: <t=@pwr_sa c=fc_b>Sneak Attack +2d6</t>"
-s_hr_sa_frc_add		="+2 usos por dia"
+s_hr_smites			="+2 usos diários, bônus de dano por nível: 1 -> 4, bônus no ataque: máx. +10"
+s_hr_lay_on_hands	="soma mod. de Car aos pontos de cura diários"
+s_hr_pal_saves		="máximo de +5"
+s_hr_edl_mod		="nível efetivo de druida = nível de patrulheiro - 3 <c=twa>(desmarcado: nível de patrulheiro / 2)</c>"
+s_hr_brd_mus		="pelo menos 3 usos diários"
+s_hr_mus_atk		="máximo de +5"
+s_hr_mus_skl		="afeta todos os testes de perícia de todos os aliados no alcance"
+s_hr_zdd_ac_bonus	="máximo de +6"
+s_hr_zdd_def		="+4 de bônus na defesa contra manobras de combate"
+s_hr_trap_sense		="máximo de +10"
+s_hr_zaa_xa			="+1 uso diário a cada 2 níveis (máximo de 3 usos/dia)"
+s_hr_zaa_da			="+1 uso diário a cada 5 níveis (máximo de 3 usos/dia)"
+s_hr_prc_dmg		="+5 de bônus nas jogadas de ataque"
+s_hr_zdu_ac_int		="máximo de +6"
+s_hr_zdu_ac_def		="máximo de +4"
+s_hr_zdr_bwpn_use	="+2 usos diários"
+s_hr_cls_dc			="Ao calcular a CD, substitui o nível de classe por nível de personagem / 2"
+s_hr_zat_req		="remover pré-requisito: <t=@pwr_sa c=fc_b>Ataque furtivo +2d6</t>"
+s_hr_sa_frc_add		="+2 usos diários"
 s_hr_sa_frc_act		="um uso por ação <c=twa>(desmarcado: um uso por ataque)</c>"
-s_hr_zbm_req		="remover pré-requisitos: <t=@pwr_mobility c=fc_b>Mobility</t>/<t=@pwr_cbt_exp c=fc_b>Combat Expertise</t>"
-s_hr_zbm_inc_use	="os usos diários continuam a aumentar após o nível 10"
+s_hr_zbm_req		="remover pré-requisitos: <t=@pwr_mobility c=fc_b>Mobilidade</t>/<t=@pwr_cbt_exp c=fc_b>Especialização em combate</t>"
+s_hr_zbm_inc_use	="usos diários continuam aumentando após o 10º nível"
 s_hr_zbm_act_use	="um uso por ação <c=twa>(desmarcado: um uso por ataque)</c>"
 
 s_hr_spl_cd			="Modo de conjuração: tempo de recarga <c=twa>(desmarcado: espaços de magia)</c>"
-s_hr_spl_abi_50		="Ao calcular os espaços de magia de bônus de habilidade, o valor efetivo da habilidade pode chegar a 50"
-s_hr_spl_1x3		="Definir mínimo de espaços de magia de nível-1 para 3 <c=twa>(para equilibrar a ausência de espaços de magia de nível-0)</c>"
-s_hr_sum_cha		="O modificador de Cha do invocador se aplica às habilidades físicas das criaturas invocadas (+6 máx)"
+s_hr_spl_abi_50		="Ao calcular espaços de magia bônus por atributo, valor efetivo de atributo até 50"
+s_hr_spl_1x3		="Define mínimo de 3 espaços de magia de nível 1 <c=twa>(para compensar a ausência de magias de nível 0)</c>"
+s_hr_sum_cha		="Modificador de Carisma do invocador se aplica aos atributos físicos das criaturas invocadas (máx. +6)"
 
-s_hr_heal			="CD = 10 + nível do alvo + modificador de Con do alvo<c=twa> (desmarcado: CD = 15)</c>"
-s_hr_conc			="CD baseada no nível e nos atributos<c=twa> (desmarcado: baseada em dano ou fixa)</c>"
+s_hr_heal			="CD = 10 + nível do alvo + mod. de Con do alvo <c=twa>(desmarcado: CD = 15)</c>"
+s_hr_conc			="CD baseada no nível e valores de atributo <c=twa>(desmarcado: baseada no dano ou valor fixo)</c>"
 
-s_hr_bus_evts_intr	="Eventos de Negócio Interativos"
-s_hr_bus_evts_auto	="Eventos de Negócio Não Interativos"
-s_hr_eu_dist		="Algoritmo de Distância: Distância Euclidiana <c=twa>(desmarcado: Distância OGL 3.5)</c>"	s_hr_eu_dist_t	=[[<b c=ty>Distância Euclidiana:</b>
-A distância euclidiana de um personagem (a) até uma casa (b):
+s_hr_bus_evts_intr	="Eventos comerciais interativos"
+s_hr_bus_evts_auto	="Eventos comerciais automáticos"
+s_hr_eu_dist		="Cálculo de distância: distância euclidiana <c=twa>(desmarcado: distância do D&D 3.5)</c>"	s_hr_eu_dist_t	=[[<b c=ty>Distância euclidiana:</b>
+A distância exata em linha reta de um personagem (a) até um quadrado (b):
 sqrt((a.x - b.x) ^ 2 + (a.y - b.y) ^ 2).
 
-<b c=ty>Distância OGL 3.5:</b>]]
+<b c=ty>Distância padrão do D&D 3.5:</b>]]
 
 s_hr_32_buy			="Usar compra de 32 pontos <c=twa>(desmarcado: 25 pontos padrão)</c>"
 
-s_wip				="Esta habilidade não tem uso prático no momento (WIP)."
+s_wip				="Esta habilidade ainda não possui utilidade prática no momento (em desenvolvimento)."
 
-s_fix_dmg			="Dano Invariável"	s_fix_dmg_d	=[[Este tipo de dano invariável, redução de dano, regeneração ou resistência, etc. envolve as seguintes habilidades ou valores:
+s_fix_dmg			="Dano fixo"	s_fix_dmg_d	=[[Este tipo de dano fixo, redução de dano, regeneração ou resistência afeta as seguintes habilidades e efeitos:
 
-Weapon Specialization, Greater Weapon Specialization, Two-Handed Weapon Fighting, Improved Two-Handed Weapon Fighting, Two-Weapon Rend, Point-Blank Shot, Crossbow Sniper, Bleeding Critical, Improved Bleeding Critical, Overwhelming Critical, Charge, Improved Charge, Greater Charge, Charge Weapon.
+Especialização em Arma, Especialização em Arma Maior, Combate com Arma de Duas Mãos, Combate com Arma de Duas Mãos Aprimorado, Rasgar com Duas Armas, Tiro Certeiro, Franco-Atirador de Besta, Crítico Sangrento, Crítico Sangrento Aprimorado, Crítico Esmagador, Investida, Investida Aprimorada, Investida Maior, Arma de Investida.
 
-Inspire Courage, Celestial Resistance, Fiendish Resistance, Divine Favor, Prayer, Good Hope, Crushing Despair, Consecrate, Desecrate, Bleeding, Burning, Poisoned, Corroded, Regenerating, Sickened, Luck damage bonus of wondrous items, Squeezing Damage (Empty Body, etc.), Burning Damage (Grease, Web, etc.).
+Inspirar Coragem, Resistência Celestial, Resistência Abissal, Favor Divino, Oração, Boa Esperança, Desespero Esmagador, Consagrar, Profanar, Sangrando, Queimando, Envenenado, Corroído, Regenerando, Enjoado, Bônus de dano de sorte de itens mágicos, Dano por compressão (Corpo Vazio, etc.), Dano por fogo (Graxa, Teia, etc.).
 
-<b>Monster Abilities: </b>Cruelty Aura, Healing Aura, Flaming Aura, Ptomaine Aura, Pack Attack, Rend, Bloodlust, Bloodthirsty, Blood Rage, Extreme Blood Rage, Imbue Arrow, Violent Charge, Furious Charge, Strangle, Ursine Crush, Sting, Giant Sting, Blood Drain, Ghoul Bite, Air Mastery, Earth Mastery, Water Mastery.]]
+<b>Habilidades de monstros: </b>Aura de Crueldade, Aura de Cura, Aura Flamejante, Aura de Ptomaína, Ataque em Bando, Despedaçar, Sede de Sangue, Sedento por Sangue, Fúria de Sangue, Fúria de Sangue Extrema, Imbuir Flecha, Investida Violenta, Investida Furiosa, Estrangular, Esmagamento Ursino, Ferroada, Ferroada Terrível, Drenar Sangue, Mordida de Carniçal, Maestria do Ar, Maestria da Terra, Maestria da Água.]]
 
 
 -- z_acts
 s_spd				="Velocidade"		s_spd_d="Sua velocidade indica o quão longe você pode se mover em um turno. Depende principalmente da sua raça e da armadura que está usando."
 s_spd_fmt			="Velocidade base em terra é %d quadrados."
-s_spd_r				="Velocidade Rápida"
-s_spd_m				="Velocidade Normal"
-s_spd_m_d			="Velocidade base em terra é 30 pés (6 quadrados)."
-s_spd_s				="Velocidade Lenta"
-s_spd_s_d			="Velocidade base em terra é 20 pés (4 quadrados)."
+s_spd_r				="Velocidade rápida"
+s_spd_m				="Velocidade normal"
+s_spd_m_d			="Deslocamento terrestre base de 9 metros (6 quadrados)."
+s_spd_s				="Velocidade lenta"
+s_spd_s_d			="Velocidade terrestre base de 6 metros (4 quadrados)."
 
 s_mov				="Mover"			s_mov_d		="A ação de movimento mais simples é mover sua velocidade, mas pode provocar ataques de oportunidade de inimigos adjacentes."
-s_mov_1				="Passo de 5 Pés"	s_mov_1_d	="Você pode mover 5 pés em qualquer rodada quando não realiza nenhum outro tipo de movimento.\n\nDar este passo de 5 pés não gasta ação e nunca provoca um ataque de oportunidade."
-s_mov_2				="Movimento duplo"	s_mov_2_d	="Se você não faz nada além de mover (ou seja, se usar ambas as suas ações em uma rodada para mover sua velocidade), pode mover o dobro da sua velocidade."
-s_mov_r				="Correr"			s_mov_r_d	=[[Você pode correr como uma ação de rodada completa. Quando corre, pode mover até quatro vezes sua velocidade em linha reta (ou três vezes sua velocidade se estiver usando armadura pesada).
+s_mov_1				="Passo de ajuste"	s_mov_1_d	="Você pode mover 1,5 m (1 quadrado) em qualquer rodada quando não realiza nenhum outro tipo de movimento.\n\nDar este passo de ajuste não gasta ação e nunca provoca ataques de oportunidade."
+s_mov_2				="Movimento duplo"	s_mov_2_d	="Se você dedicar a sua vez apenas para se movimentar, ou seja, usando ambas as ações da rodada para se deslocar, pode percorrer o dobro do seu deslocamento normal."
+s_mov_r				="Correr"			s_mov_r_d	=[[Você pode correr usando uma ação de rodada completa. Ao correr, você se move até quatro vezes o seu deslocamento em linha reta (ou três vezes com armadura pesada).
 
 Você perde qualquer bônus de Destreza à classe de armadura, a menos que possua o talento Correr.
 
 Você não pode correr em terreno difícil ou se não puder ver para onde está indo.]]
-s_mov_b				="Escavar"		s_mov_b_d	=[[Uma criatura com velocidade de escavação pode cavar através de terra, mas não de pedra.
+s_mov_b				="Escavar"		s_mov_b_d	=[[Criaturas com deslocamento de escavação conseguem abrir túneis pela terra macia, mas não através de rocha sólida.
 
 Criaturas não podem avançar em carga ou correr enquanto escavam.
 
@@ -1103,1007 +1104,1007 @@ s_mov_c				="Escalar"		s_mov_c_d	=[[Uma criatura com velocidade de escalada tem 
 A criatura escala na velocidade indicada enquanto escala. Se escolher uma escalada acelerada, move-se ao dobro da velocidade de escalada (ou sua velocidade terrestre base, o que for menor) e faz um único teste de Escalada com penalidade de -5. Criaturas não podem correr enquanto escalam.
 
 Uma criatura mantém seu bônus de Destreza à classe de armadura (se houver) enquanto escala, e os oponentes não recebem bônus especial em seus ataques contra uma criatura que está escalando.]]
-s_mov_f				="Voar"			s_mov_f_d	=[[Uma criatura com velocidade de voo pode mover-se pelo ar na velocidade indicada se estiver carregando no máximo uma carga leve. (Observe que armadura média não constitui necessariamente uma carga média.)
+s_mov_f				="Voar"			s_mov_f_d	=[[Criaturas com deslocamento de voo movem-se pelo ar na velocidade indicada, desde que não carreguem mais do que carga leve (armaduras médias não contam necessariamente como carga média))
 
 Criaturas voadoras não são atrapalhadas por terreno difícil e podem evitar a maioria dos obstáculos.]]
-s_mov_w				="Nadar"			s_mov_w_d	=[[Uma criatura com velocidade de nado pode mover-se na água à sua velocidade de nado sem fazer testes de Nado.
+s_mov_w				="Nadar"			s_mov_w_d	=[[Uma criatura com velocidade de nado movem-se pela água na velocidade indicada sem precisar fazer testes de Natação.
 
-Ela tem um bônus racial de +8 em qualquer teste de Nado para realizar alguma ação especial ou evitar um perigo. A criatura pode sempre optar por usar 10 em um teste de Nado, mesmo se estiver distraída ou em perigo.
+Ela tem um bônus racial de +8 em qualquer teste de Natação para realizar alguma ação especial ou evitar um perigo. A criatura pode sempre optar por usar 10 em um teste de Nado, mesmo se estiver distraída ou em perigo.
 
 A criatura pode usar a ação de correr enquanto nada, desde que nade em linha reta.]]
 
 -- z_eqpt_prof
-s_auto_prof			="\n\nEspecial: Criaturas são automaticamente proficientes com suas armas naturais, ataques desarmados e ataques de toque."
-s_wp_any			="Proficiência com Qualquer Arma"		s_wp_any_d			="Proficiente com qualquer arma."
-s_wp_nwpn			="Proficiência com Arma Natural"	s_wp_nwpn_d			="Você faz rolagens de ataque com armas naturais normalmente.\n\nNormal: Ao usar uma arma com a qual você não é proficiente, recebe penalidade de -4 nas rolagens de ataque.\n\nEspecial: Armas naturais são armas que fazem parte fisicamente de uma criatura. Uma criatura é automaticamente proficiente em suas armas naturais."
-s_wp_simple			="Proficiência com Arma Simples"	s_wp_simple_d		="Você faz rolagens de ataque com armas simples normalmente.\n\nNormal: Ao usar uma arma com a qual você não é proficiente, recebe penalidade de -4 nas rolagens de ataque.\n\nEspecial: Todos os personagens, exceto druidas, monges e magos, são automaticamente proficientes com todas as armas simples. Não precisam escolher este talento."
-s_wp_martial		="Proficiência com Arma Marcial"	s_wp_martial_d		="Você faz rolagens de ataque com armas marciais normalmente.\n\nNormal: Ao usar uma arma com a qual você não é proficiente, recebe penalidade de -4 nas rolagens de ataque.\n\nEspecial: Bárbaros, guerreiros, paladinos e patrulheiros são proficientes com todas as armas marciais. Não precisam escolher este talento."
-s_wp_martial_grp	="Proficiência com Arma Marcial"	s_wp_martial_grp_d	="Você faz rolagens de ataque com armas marciais deste grupo normalmente.\n\nNormal: Ao usar uma arma com a qual você não é proficiente, recebe penalidade de -4 nas rolagens de ataque.\n\nEspecial: Bárbaros, guerreiros, paladinos e patrulheiros são proficientes com todas as armas marciais. Não precisam escolher este talento."
-s_wp_exotic			="Proficiência com Arma Exótica"	s_wp_exotic_d		="Você faz rolagens de ataque com a arma normalmente.\n\nNormal: Ao usar uma arma com a qual você não é proficiente, recebe penalidade de -4 nas rolagens de ataque.\n\nEspecial: Comparadas às armas simples e militares, armas exóticas são relativamente raras e difíceis de usar, e requerem treinamento especializado para serem proficientes."
-s_wp_elf			="Proficiência com Arma Racial: Elfo"			s_wp_elf_d	="Elfos são proficientes com espada longa, rapier, arco longo (incluindo arco longo composto) e arco curto (incluindo arco curto composto)."
-s_wp_drow			="Proficiência com Arma Racial: Drow"			s_wp_drow_d	="Drow são proficientes com espada curta, rapier e besta de mão."
-s_wp_zas			="Proficiência com Arma de Classe: Assassino"		s_wp_zas_d	="Assassinos são proficientes com a besta (de mão, leve ou pesada), adaga, dardo, rapier, porrete, arco curto (normal e composto) e espada curta."
-s_wp_zsd			="Proficiência com Arma de Classe: Shadowdancer"	s_wp_zsd_d	="Shadowdancers são proficientes com o porrete, besta (de mão, leve ou pesada), adaga, dardo, maça, estrela da manhã, bastão, rapier, cajado, arco curto (normal e composto) e espada curta."
-s_wp_wiz			="Proficiência em Arma de Classe: Mago"			s_wp_wiz_d	="Magos são proficientes com clava, adaga, besta pesada, besta leve e cajado."
-s_wp_mnk			="Proficiência em Arma de Classe: Monge"			s_wp_mnk_d	="Monjes são proficientes com clava, besta leve, besta pesada, adaga, machado de arremesso, jalonga, kama, nunchaku, cajado, sai, shuriken, siangham e funda."
-s_wp_rog			="Proficiência em Arma de Classe: Ladino"			s_wp_rog_d	="Ladinos são proficientes com besta de mão, rapier, cajado, arco curto e espada curta."
-s_wp_drd			="Proficiência em Arma de Classe: Druida"			s_wp_drd_d	="Druidas são proficientes com clava, dardo, cajado, cimitarra, foice, lança curta, funda e lança. Também são proficientes com todos os ataques naturais (garra, mordida, etc.) de qualquer forma que assumam com forma selvagem."
-s_wp_brd			="Proficiência em Arma de Classe: Bardo"			s_wp_brd_d	="Bardos são proficientes com espada curta, espada longa, rapier, arco curto, cajado e chicote."
+s_auto_prof			="\n\nEspecial: Criaturas são automaticamente proficientes com suas próprias armas naturais, ataques desarmados e ataques de toque."
+s_wp_any			="Proficiência com qualquer arma"		s_wp_any_d			="Proficiente com qualquer tipo de arma."
+s_wp_nwpn			="Proficiência com armas naturais"		s_wp_nwpn_d			="Você faz jogadas de ataque com armas naturais normalmente.\n\nNormal: Ao empunhar uma arma com a qual não é proficiente, você sofre -4 de penalidade no ataque.\n\nEspecial: Armas naturais fazem parte da anatomia física da criatura. Toda criatura é automaticamente proficiente com suas próprias armas naturais."
+s_wp_simple			="Usar armas simples"					s_wp_simple_d		="Você faz jogadas de ataque com armas simples normalmente.\n\nNormal: Ao usar uma arma com a qual não é proficiente, você sofre -4 de penalidade no ataque.\n\nEspecial: Todos os heróis, exceto druidas, monges e magos, são automaticamente proficientes com todas as armas simples e não precisam escolher este talento."
+s_wp_martial		="Usar armas marciais"					s_wp_martial_d		="Você faz jogadas de ataque com armas marciais normalmente.\n\nNormal: Ao usar uma arma com a qual não é proficiente, você sofre -4 de penalidade no ataque.\n\nEspecial: Bárbaros, guerreiros, paladinos e patrulheiros são automaticamente proficientes com todas as armas marciais e não precisam escolher este talento."
+s_wp_martial_grp	="Usar armas marciais deste grupo"		s_wp_martial_grp_d	="Você faz jogadas de ataque com armas marciais deste grupo normalmente.\n\nNormal: Ao usar uma arma com a qual não é proficiente, você sofre -4 de penalidade no ataque.\n\nEspecial: Bárbaros, guerreiros, paladinos e patrulheiros são proficientes com todas as armas marciais e não precisam escolher este talento."
+s_wp_exotic			="Usar arma exótica"					s_wp_exotic_d		="Você faz jogadas de ataque com a arma exótica escolhida normalmente.\n\nNormal: Ao usar uma arma com a qual não é proficiente, você sofre -4 de penalidade no ataque.\n\nEspecial: Comparadas a armas simples e marciais, armas exóticas são raras e incomuns, exigindo treino especializado para serem empunhadas com eficiência."
+s_wp_elf			="Proficiência racial: Elfo"			s_wp_elf_d			="Elfos são proficientes com espada longa, rapieira, arco longo (inclusive composto) e arco curto (inclusive composto)."
+s_wp_drow			="Proficiência racial: Drow"			s_wp_drow_d			="Drows são proficientes com espada curta, rapieira e besta de mão."
+s_wp_zas			="Proficiência da classe: Assassino"		s_wp_zas_d			="Assassinos são proficientes com besta (de mão, leve ou pesada), adaga, dardo, rapieira, cassetete, arco curto (comum e composto) e espada curta."
+s_wp_zsd			="Proficiência da classe: Dançarino das sombras"	s_wp_zsd_d	="Dançarinos das sombras são proficientes com clava, besta (de mão, leve ou pesada), adaga, dardo, maça, estrela da manhã, bordão, rapieira, cassetete, arco curto (comum e composto) e espada curta."
+s_wp_wiz			="Proficiência da classe: Mago"			s_wp_wiz_d			="Magos são proficientes com clava, adaga, besta pesada, besta leve e bordão."
+s_wp_mnk			="Proficiência da classe: Monge"		s_wp_mnk_d			="Monges são proficientes com clava, besta leve, besta pesada, adaga, machado de arremesso, azagaia, kama, nunchaku, bordão, sai, shuriken, siangham e funda."
+s_wp_rog			="Proficiência da classe: Ladino"		s_wp_rog_d			="Ladinos são proficientes com besta de mão, rapieira, cassetete, arco curto e espada curta."
+s_wp_drd			="Proficiência da classe: Druida"		s_wp_drd_d			="Druidas são proficientes com clava, dardo, bordão, cimitarra, foice, lança curta, funda e lança. Também são proficientes com todas as armas naturais (garras, mordida, etc.) das formas que assumem pela habilidade forma selvagem."
+s_wp_brd			="Proficiência da classe: Bardo"		s_wp_brd_d			="Bardos são proficientes com espada curta, espada longa, rapieira, arco curto, cassetete e chicote."
 
 -- z_cm
-s_cmb			="Bônus de Manobra de Combate"
-s_cmd			="Defesa de Manobra de Combate"
-s_cm			="Manobras de Combate"			s_cm_d	=[[Durante o combate, você pode tentar executar várias manobras que podem atrapalhar ou até mesmo incapacitar seu inimigo, incluindo derrubar, agarrar, investida, arrastar e avançar. Embora essas manobras tenham resultados muito diferentes, todas usam uma mecânica semelhante para determinar o sucesso.
+s_cmb			="Bônus de manobra de combate"
+s_cmd			="Defesa contra manobras de combate"
+s_cm			="Manobras de combate"			s_cm_d	=[[Durante o combate, você pode tentar executar várias manobras que podem atrapalhar ou até mesmo incapacitar seu inimigo, incluindo derrubar, agarrar, investida, arrastar e avançar. Embora essas manobras tenham resultados muito diferentes, todas usam uma mecânica semelhante para obter sucesso.
 
 Ao usar uma manobra de combate, é necessário um teste de manobra de combate: role d20 + seu Bônus de Manobra de Combate contra a Defesa de Manobra de Combate do alvo.
 
 Bônus de Manobra de Combate (CMB) = Bônus de Ataque Base + modificador de Força + modificador de tamanho + outros modificadores (talentos, bônus circunstanciais, etc.).
 
 Defesa de Manobra de Combate (CMD) = 10 + Bônus de Ataque Base + máximo entre o modificador de Força e o de Destreza + modificador de tamanho + outros modificadores (talentos, bônus circunstanciais, etc.).]]
-s_cm1			="Mestrado em Manobras de Combate"	s_cm1_d	="Pode usar todas as manobras de combate: Derrubar, Agarrar, Investida, Arrastar, Avançar."
-s_hr_cm_cd		="<t=$s_cm_nd c=fc_b>Manobras de Combate</t>: com tempo de recarga"
-s_trip			="Derrubar"						s_trip_d		="Tente derrubar um oponente e deixá-lo prostrado."
-s_trip1			="Derrubada Aprimorada"			s_trip1_d		="+2 de bônus em ataque e defesa de derrubada, sem ataques de oportunidade dos alvos."
-s_trip2			="Derrubada Superior"				s_trip2_d		="+2 de bônus à Derrubada Aprimorada e os alvos provocam ataques de oportunidade de seus aliados (mas não de você)."
-s_grap			="Agarrar"					s_grap_d		=[[Segure e imobilize um oponente, impedindo-o de agir.
+s_cm1			="Mestria em manobras de combate"	s_cm1_d	="Permite executar todas as manobras de combate: Derrubar, Agarrar, Empurrar, Arrastar e Atropelar."
+s_hr_cm_cd		="<t=$s_cm_nd c=fc_b>Manobras de combate</t>: com tempo de recarga"
+s_trip			="Derrubar"						s_trip_d		="Tenta passar uma rasteira no oponente para deixá-lo caído no chão."
+s_trip1			="Derrubada aprimorada"			s_trip1_d		="+2 de bônus no ataque e defesa de derrubar, não provoca ataques de oportunidade do alvo."
+s_trip2			="Derrubada superior"				s_trip2_d		="+2 de bônus adicional e alvos derrubados provocam ataques de oportunidade dos seus aliados (mas não de você)."
+s_grap			="Agarrar"					s_grap_d		=[[Agarra e imobiliza um oponente, impedindo-o de agir.
 
-Primeiro, você provoca um ataque de oportunidade do alvo que está tentando agarrar, a menos que tenha Agarrar Aprimorado. Se o ataque causar dano, a tentativa de agarrar falha. Se o ataque errar ou não causar dano, prossiga para fazer um teste de agarrar.
+Tentar agarrar alguém sem o talento Agarrar Aprimorado dá ao alvo a chance de reagir com um ataque de oportunidade. Se você for ferido nesse contra-ataque, o agarrão falha na hora. Caso o golpe falhar ou não causar dano, a disputa continua com o teste de agarrar.
 
-<b>Teste de Agarrar: </b>Role d20 + seu Ataque de Manobra de Combate contra a Defesa de Manobra de Combate do alvo. Se obtiver sucesso, ambos os lados estão agora agarrados, e você causa dano ao alvo como se fosse um golpe desarmado.
+<b>Disputa de Agarrar: </b>Role 1d20 + seu Bônus de Manobra de Combate contra a Defesa contra Manobras de Combate do alvo. Se vencer, vocês dois ficam engalfinhados no chão e você ainda acerta um golpe desarmado no adversário.
 
-<b>Agarrando: </b>Ambos os lados agarrados não podem se mover, não têm quadrados ameaçados e perdem o bônus de Destreza na classe de armadura.
+<b>Na Luta Corporal: </b>Enquanto estiverem agarrados, nenhum dos dois consegue sair do lugar, ambos perdem o bônus de Destreza na classe de armadura e não conseguem ameaçar os espaços ao redor.
 
-No início de cada turno, você faz um ataque com uma arma leve, arma natural ou golpe desarmado contra o alvo. Você recebe penalidade de -4 nesses ataques.
+No começo de cada turno, você pode golpear o alvo com armas leves, armas naturais ou golpes desarmados (com -4 de penalidade).
 
-No início de cada turno, o alvo faz um teste de agarrar para escapar. Se estiver agarrado por múltiplos oponentes (várias criaturas podem agarrar um único alvo), seu teste de agarrar deve superar os resultados de teste de cada oponente.
+No começo de cada turno, a vítima tenta um teste de manobra para se soltar. Se estiver sendo segurada por mais de um inimigo, precisará superar o teste de cada um deles.
 
-Você pode encerrar o agarrar como ação livre.
+Você pode soltar o adversário a qualquer momento como uma ação livre.
 
-<b>Especial: </b>Você não pode agarrar um alvo que seja duas ou mais categorias de tamanho maiores que você.]]
-s_grap1			="Agarrar Aprimorado"			s_grap1_d		="+2 de bônus em ataque e defesa de agarrar, sem ataques de oportunidade dos alvos."
-s_grap2			="Agarrar Superior"			s_grap2_d		="+2 de bônus ao Agarrar Aprimorado e causa dano automaticamente ao alvo como se fosse um golpe desarmado a cada turno."
-s_bull_rush		="Investida"				s_bull_rush_d	="Empurre um oponente diretamente para trás."
-s_bull_rush1	="Investida Aprimorada"		s_bull_rush1_d	="+2 de bônus em ataque e defesa de investida, sem ataques de oportunidade dos alvos."
-s_bull_rush2	="Investida Superior"		s_bull_rush2_d	="+2 de bônus à Investida Aprimorada e os alvos provocam ataques de oportunidade de seus aliados (mas não de você)."
-s_drag			="Arrastar"						s_drag_d		="Arraste um oponente."
-s_drag1			="Arrasto Aprimorado"			s_drag1_d		="+2 de bônus em ataque e defesa de arrasto, sem ataques de oportunidade dos alvos."
-s_drag2			="Arrasto Superior"				s_drag2_d		="+2 de bônus ao Arrasto Aprimorado e os alvos provocam ataques de oportunidade dos seus aliados (mas não de você)."
-s_overrun		="Arremesso"					s_overrun_d		="Avance passando por cima de um oponente (e mova-se através da sua casa). Se seu ataque exceder a defesa do alvo em 5 ou mais, o alvo é derrubado."
-s_overrun1		="Arremesso Aprimorado"			s_overrun1_d	="+2 de bônus em ataque e defesa de arremesso, sem ataques de oportunidade dos alvos."
-s_overrun2		="Arremesso Superior"			s_overrun2_d	="+2 de bônus ao Arremesso Aprimorado e os alvos provocam ataques de oportunidade dos seus aliados (mas não de você) se forem derrubados pelo seu arremesso."
-s_cm_dex		="Manobras Ágeis"			s_cm_dex_d		="Ao usar manobras de combate, você pode usar seu modificador de Destreza ao invés do seu modificador de Força nos testes de manobra de combate."
-s_wis_cm		="Manobras Zen"			s_wis_cm_d		="Ao usar manobras de combate, você pode usar seu modificador de Sabedoria ao invés do seu modificador de Força nos testes de manobra de combate. Da mesma forma, você pode usar seu modificador de Sabedoria ao invés do seu modificador de Força ou Destreza na sua defesa de manobra de combate."
-s_unarm1		="Golpe Desarmado Aprimorado"	s_unarm1_d		="Você é considerado armado mesmo quando desarmado - ou seja, não provoca ataques de oportunidade de oponentes armados quando os ataca enquanto desarmado. No entanto, você ainda recebe um ataque de oportunidade de qualquer oponente que faça um ataque desarmado contra você.\n\nNormal: Sem este talento, você é considerado desarmado ao atacar com um golpe desarmado."..s_auto_prof-- +4 proficiency bonus on unarmed strikes. 
+<b>Especial: </b>Não é possível agarrar criaturas duas ou mais categorias de tamanho maiores que você.]]
+s_grap1			="Agarrar aprimorado"			s_grap1_d		="Garante +2 para agarrar e resistir a imobilizações, sem abrir brecha para ataques de oportunidade do alvo."
+s_grap2			="Agarrar maior"				s_grap2_d		="Soma +2 extras na manobra e causa dano de ataque desarmado automaticamente ao alvo a cada turno."
+s_bull_rush		="Empurrar"						s_bull_rush_d	="Empurra o adversário com tudo para trás."
+s_bull_rush1	="Empurrar aprimorado"			s_bull_rush1_d	="Garante +2 para empurrar e resistir a empurrões, sem abrir brecha para ataques de oportunidade do alvo."
+s_bull_rush2	="Empurrar maior"				s_bull_rush2_d	="Soma +2 extras na manobra, e o inimigo empurrado passa abrindo brecha para ataques de oportunidade dos seus aliados."
+s_drag			="Arrastar"						s_drag_d		="Puxa o adversário à força na sua direção."
+s_drag1			="Arrastar aprimorado"			s_drag1_d		="Garante +2 para arrastar e resistir a puxões, sem abrir brecha para ataques de oportunidade do alvo."
+s_drag2			="Arrastar maior"				s_drag2_d		="Soma +2 extras na manobra, e o inimigo arrastado abre brecha para ataques de oportunidade dos seus aliados."
+s_overrun		="Atropelar"					s_overrun_d		="Avança atropelando e passando por cima do espaço do adversário. Se superar a defesa dele por 5 ou mais, o alvo vai ao chão."
+s_overrun1		="Atropelar aprimorado"			s_overrun1_d	="Garante +2 para atropelar e resistir a investidas, sem abrir brecha para ataques de oportunidade do alvo."
+s_overrun2		="Atropelar maior"				s_overrun2_d	="Soma +2 extras na manobra, e qualquer inimigo derrubado pelo seu atropelo abre brecha para ataques de oportunidade dos seus aliados."
+s_cm_dex		="Manobras ágeis"				s_cm_dex_d		="Permite usar Destreza no lugar de Força para calcular o seu Bônus de Manobra de Combate."
+s_wis_cm		="Manobras zen"					s_wis_cm_d		="Permite usar Sabedoria no lugar de Força no seu Bônus de Manobra de Combate, e Sabedoria no lugar de Força ou Destreza na sua Defesa contra Manobras de Combate."
+s_unarm1		="Ataque desarmado aprimorado"	s_unarm1_d		="Seus punhos e chutes contam como armas letais: você ataca desarmado sem provocar ataques de oportunidade de inimigos armados e ainda pode punir quem tentar atacar você desarmado.\n\nNormal: Atacar desarmado sem este talento abre brecha para ataques de oportunidade."..s_auto_prof
 
 s_run="Correr"
-s_run_d=[[Ao correr, você se move a cinco vezes sua velocidade normal (se estiver usando armadura média, leve ou nenhuma e carregando no máximo uma carga média) ou a quatro vezes sua velocidade (se estiver usando armadura pesada ou carregando uma carga pesada). Enquanto corre, você mantém seu bônus de Destreza à classe de armadura.
+s_run_d=[[Ao correr em linha reta, você atinge até cinco vezes o seu deslocamento normal (com armadura leve, média ou sem armadura e até carga média) ou quatro vezes com armadura pesada ou carga pesada, sem perder o bônus de Destreza na classe de armadura.
 
-Se você fizer um salto após um início de corrida (veja a descrição da perícia Salto), você ganha +4 de bônus no seu teste de Salto.
+Se pegar impulso com uma corrida antes de saltar, você ganha +4 de bônus no teste de Saltar.
 
-Normal: Você se move a quatro vezes sua velocidade ao correr (se estiver usando armadura média, leve ou nenhuma e carregando no máximo uma carga média) ou a três vezes sua velocidade (se estiver usando armadura pesada ou carregando uma carga pesada), e perde seu bônus de Destreza à classe de armadura.]]
+Normal: Sem este talento, você corre no máximo quatro vezes o seu deslocamento (três vezes com armadura pesada) e fica vulnerável, perdendo o bônus de Destreza na classe de armadura.]]
 
-s_endurance="Resistência"
-s_endurance_d=[[Você recebe +4 de bônus nos seguintes testes e testes de resistência:
-testes de Natação feitos para resistir a dano não letal;
-testes de Constituição feitos para prender a respiração;
-testes de Constituição feitos para continuar correndo;
-testes de Constituição feitos para evitar dano não letal de marcha forçada;
-testes de Constituição feitos para evitar dano não letal de fome ou sede;
-testes de resistência de Fortitude feitos para evitar dano não letal de ambientes quentes ou frios;
-testes de resistência de Fortitude feitos para resistir a dano de sufocamento.
+s_endurance="Tolerância"
+s_endurance_d=[[Seu corpo aguenta o tranco das piores provações físicas, garantindo +4 de bônus em:
+Testes de Natação contra dano não-letal;
+Testes de Constituição para prender o fôlego;
+Testes de Constituição para continuar correndo;
+Testes de Constituição contra o cansaço de marchas forçadas;
+Testes de Constituição para resistir aos efeitos de fome e sede;
+Testes de Fortitude contra frio congelante ou calor sufocante;
+Testes de Fortitude para resistir à asfixia.
 
-Além disso, você pode dormir em armadura leve ou média sem ficar fatigado.
+Além disso, você pode dormir de armadura leve ou média e acordar novinho em folha, sem sofrer fadiga no dia seguinte.
 
-Normal: Um personagem sem este talento que dorme em armadura média ou mais pesada fica automaticamente fatigado no dia seguinte.
+Normal: Dormir de armadura média ou pesada deixa o personagem fatigado no dia seguinte.
 
-Especial: Um ranger recebe automaticamente Resistência como talento bônus no 3º nível. Ele não precisa selecioná-lo.]]
+Especial: Patrulheiros ganham este talento de graça no 3º nível.]]
 
-s_diehard="Inabalável"
-s_diehard_d=[[Quando reduzido a entre -1 e -9 pontos de vida, você se torna automaticamente estável. Você não precisa rolar d% para ver se perde 1 ponto de vida a cada rodada.
+s_diehard="Duro de matar"
+s_diehard_d=[[Quando sua vida cai entre -1 e -9 pontos, seu sangramento estanca sozinho, sem risco de perder vida a cada rodada.
 
-Quando reduzido a pontos de vida negativos, você pode escolher agir como se estivesse incapacitado, ao invés de moribundo. Você deve tomar essa decisão assim que for reduzido a pontos de vida negativos (mesmo que não seja o seu turno). Se não escolher agir como se estivesse incapacitado, você cai inconsciente imediatamente.
+Mesmo com a vida negativa, você consegue se manter de pé na pura força de vontade em vez de desmaiar. Você decide se continua lutando no instante em que seus pontos de vida caem abaixo de zero.
 
-Ao usar este talento, você pode realizar apenas uma ação de movimento ou uma ação padrão a cada turno, mas não ambas, e não pode realizar uma ação de rodada completa. Você pode realizar uma ação de movimento sem se ferir ainda mais, mas se executar qualquer ação padrão (ou qualquer outra ação considerada extenuante, incluindo algumas ações gratuitas, como lançar uma magia acelerada) você recebe 1 ponto de dano após concluir a ação. Se chegar a -10 pontos de vida, você morre imediatamente.
+Nesse estado crítico, você só pode fazer uma ação de movimento OU uma ação padrão por turno (nunca as duas, e nada de ações de rodada completa). Mover-se não machuca, mas realizar ações exigentes (como atacar ou conjurar magias) custa 1 ponto de vida após o ato. Se a vida bater em -10, é morte na certa.
 
-Normal: Um personagem sem este talento que é reduzido a entre -1 e -9 pontos de vida está inconsciente e moribundo.]]
+Normal: Sem este talento, cair com vida negativa significa desmaiar e começar a morrer aos poucos.]]
 
 
 s_track="Rastrear"
-s_track_d=[[Para encontrar rastros ou segui-los por 1 milha é necessário um teste de Sobrevivência bem-sucedido.
+s_track_d=[[Achar pegadas e seguir rastros por 1,5 km exige um teste bem-sucedido de Sobrevivência.
 
-Se falhar no teste de Sobrevivência, pode tentar novamente após 1 hora (ao ar livre) ou 10 minutos (em ambientes fechados) de busca.
+Se perder a trilha, você pode tentar de novo após 1 hora de buscas ao ar livre (ou 10 minutos em ambientes fechados).
 
-Você deve fazer outro teste de Sobrevivência toda vez que os rastros se tornarem difíceis de seguir.
+Um novo teste é exigido sempre que o rastro ficar confuso ou passar por terrenos difíceis.
 
-Você se move a metade da sua velocidade normal (ou à sua velocidade normal com penalidade de -5 no teste, ou até o dobro da sua velocidade normal com penalidade de -20 no teste).]]
-s_track_e=[[O CD depende da superfície e das condições prevalentes, conforme a tabela abaixo:
-<b c=tw>Superfície		CD de Sobrevivência</b>
+Você segue os rastros com metade do seu deslocamento normal (ou em velocidade normal com -5 de penalidade no teste, ou correndo com o dobro da velocidade sofrendo -20 de penalidade).]]
+s_track_e=[[A dificuldade do teste depende do tipo de terreno e do estado das pegadas:
+<b c=tw>Tipo de Terreno	Classe de Dificuldade</b>
 Solo muito macio	5
-Solo macio			10
-Solo firme			15
-Solo duro			20
+Solo macio		10
+Solo firme		15
+Solo duro		20
 
-<b c=tw>Solo Muito Macio: </b>Qualquer superfície (neve fresca, poeira espessa, lama úmida) que mantém impressões profundas e claras de pegadas.
+<b c=tw>Solo Muito Macio: </b>Neve fresca, lama úmida ou poeira espessa, onde qualquer pisada afunda e deixa marcas nítidas.
 
-<b c=tw>Solo Macio: </b>Qualquer superfície macia o suficiente para ceder à pressão, mas mais firme que lama úmida ou neve fresca, na qual uma criatura deixa pegadas frequentes porém rasas.
+<b c=tw>Solo Macio: </b>Terra batida ou grama úmida que cede ao peso, deixando pegadas rasas, mas fáceis de achar.
 
-<b c=tw>Solo Firme: </b>A maioria das superfícies externas normais (como gramados, campos, bosques, etc.) ou superfícies internas excepcionalmente macias ou sujas (tapetes grossos e pisos muito sujos ou empoeirados). A criatura pode deixar alguns vestígios (galhos quebrados ou tufos de cabelo), mas deixa apenas pegadas ocasionais ou parciais.
+<b c=tw>Solo Firme: </b>Gramados comuns, trilhas de terra seca ou pisos com carpetes. A criatura não deixa pegadas perfeitas, apenas pistas como galhos quebrados, capim amassado ou tufos de pelo.
 
-<b c=tw>Solo Duro: </b>Qualquer superfície que não mantém pegadas, como rocha nua ou um piso interno. A maioria dos leitos de rios se enquadra nesta categoria, pois quaisquer pegadas deixadas são obscurecidas ou lavadas. A criatura deixa apenas vestígios (marcas de arrasto ou seixos deslocados).
+<b c=tw>Solo Duro: </b>Pedra nua, lajotas ou leitos de rio onde a água apaga as pegadas. A presa só deixa marcas discretas de arranhões ou pedregulhos deslocados.
 
 
-Vários modificadores podem ser aplicados ao teste de Sobrevivência, conforme a tabela abaixo.
+Modificadores que afetam a busca por rastros:
 
-<b c=tw>Modificador de CD de Sobrevivência	Condição</b>
--1		Cada três criaturas no grupo rastreado
-		<c=ta>Tamanho da criatura ou criaturas rastreadas (1):</c>
-+8		Fine
-+4		Diminutive
-+2		Tiny
-+1		Small
-+0		Medium
--1		Large
--2		Huge
--4		Gargantuan
--8		Colossal
-+1		Every 24 hours since the trail was made
-+1		Every hour of rain since the trail was made
-+10		Fresh snow cover since the trail was made
+<b c=tw>Modificador de Dificuldade	Condição</b>
+–1		A cada três criaturas no grupo rastreado
+		<c=ta>Porte da presa rastreada (1):</c>
++8		Mínimo
++4		Diminuto
++2		Miúdo
++1		Pequeno
++0		Médio
+–1		Grande
+–2		Enorme
+–4		Imenso
+–8		Colossal
++1		A cada 24 horas passadas desde que o rastro foi feito
++1		A cada hora de chuva que caiu sobre a trilha
++10		Neve fresca que cobriu as pegadas
 		<c=ta>Visibilidade ruim (2):</c>
-+6		Overcast or moonless night
-+3		Moonlight
-+3		Fog or precipitation
-+5		Tracked party hides trail (and moves at half speed)
++6		Noite nublada ou sem lua
++3		Noite com luar
++3		Neblina ou chuva forte
++5		O grupo rastreado tenta apagar a própria trilha (andando com metade do deslocamento)
 
-1. Para um grupo de tamanhos mistos, aplique apenas o modificador da maior categoria de tamanho.
+1. Para grupos com criaturas de tamanhos variados, considere apenas o modificador da maior delas.
 
-2. Aplique apenas o maior modificador desta categoria.
-
-
-<b>Normal: </b>Sem este talento, você pode usar a perícia Sobrevivência para encontrar rastros, mas só pode segui-los se o CD da tarefa for 10 ou menor.
-
-Alternativamente, você pode usar a perícia Busca para encontrar uma pegada ou sinal semelhante da passagem de uma criatura usando os CDs acima, mas não pode usar Busca para seguir rastros, mesmo que outra pessoa já os tenha encontrado.
+2. Aplique apenas a maior penalidade de visibilidade.
 
 
-<b>Especial: </b>Um ranger recebe automaticamente Rastrear como talento bônus. Ele não precisa selecioná-lo.
+<b>Normal: </b>Sem este talento, você até pode achar rastros com Sobrevivência, mas só consegue seguir pistas muito óbvias (dificuldade 10 ou menor).
 
-Este talento não permite que você encontre ou siga os rastros feitos por um alvo da magia Passo sem Rastro.]]
+Você também pode achar pegadas usando Procurar com as dificuldades da tabela, mas essa perícia não serve para seguir a trilha adiante.
 
-s_track_2="Rastreador Ágil"
-s_track_2_d="A partir do 8º nível, um ranger pode se mover à sua velocidade normal enquanto segue rastros sem sofrer a penalidade normal de -5. Ele sofre apenas uma penalidade de -10 (em vez da penalidade normal de -20) ao se mover até o dobro da velocidade normal enquanto rastreia."
 
-s_pass_wood="Passo na Floresta"
-s_pass_wood_d="A partir do 7º nível, um ranger pode mover-se através de qualquer tipo de vegetação rasteira (como espinhos naturais, sarças, áreas supercrescidas e terreno similar) à sua velocidade normal e sem receber dano ou sofrer qualquer outra impedimento.\n\nNo entanto, espinhos, sarças e áreas supercrescidas que estejam encantados ou magicamente manipulados para impedir o movimento ainda o afetam."
+<b>Especial: </b>Patrulheiros recebem Rastrear como talento bônus de classe automaticamente.
+
+Este talento não permite encontrar nem seguir pegadas de alvos protegidos pela magia passos sem pegadas.]]
+
+s_track_2="Rastreador ágil"
+s_track_2_d="A partir do nível 8, o patrulheiro consegue seguir rastros no seu deslocamento normal sem sofrer a penalidade de -5 no teste. Ao correr com o dobro da velocidade enquanto rastreia, ele sofre apenas -10 de penalidade (em vez de -20)."
+
+s_pass_wood="Passo dos bosques"
+s_pass_wood_d="A partir do nível 7, o patrulheiro atravessa qualquer tipo de vegetação densa (como espinheiros naturais, arbustos fechados e charcos) em seu deslocamento normal, sem sofrer dano e sem ter o movimento reduzido.\n\nContudo, folhagens e espinhos manipulados ou criados por magia continuam bloqueando sua passagem normalmente."
 
 s_nat_terr_hide="Camuflagem"
-s_nat_terr_hide_d="Um ranger de 13º nível ou superior pode usar a perícia Esconder-se em qualquer tipo de terreno natural, mesmo que o terreno não conceda cobertura ou ocultação."
+s_nat_terr_hide_d="A partir do nível 13, o patrulheiro pode usar a perícia Esconder-se em qualquer tipo de terreno natural, mesmo que o ambiente não ofereça cobertura ou camuflagem sólida."
 
-s_nat_terr_hide_2="Esconder-se à Vista"
-s_nat_terr_hide_2_d="Enquanto estiver em qualquer tipo de terreno natural, um ranger de 17º nível ou superior pode usar a perícia Esconder-se mesmo sendo observado."
-
-
-s_cmbt_style="Estilo de Combate"
-s_cmbt_style_d=[[No 2º nível, um patrulheiro deve selecionar um dos dois estilos de combate: arco ou combate com duas armas. Essa escolha afeta os recursos de classe do personagem, mas não restringe sua seleção de talentos ou habilidades especiais de forma alguma.
-
-Se o patrulheiro escolher arco, ele é tratado como se tivesse o talento Tiro Rápido, mesmo que não possua os pré-requisitos normais para esse talento.
-
-Se o patrulheiro escolher combate com duas armas, ele é tratado como se tivesse o talento Luta com Duas Armas, mesmo que não possua os pré-requisitos normais para esse talento.
-
-Os benefícios do estilo de combate escolhido pelo patrulheiro se aplicam apenas quando ele usa armadura leve ou nenhuma armadura. Ele perde todos os benefícios de seu estilo de combate ao usar armadura média ou pesada.]]
-
-s_cmbt_style_rng="Estilo de Combate: Arco"
-s_cmbt_style_tw="Estilo de Combate: Combate com Duas Armas"
-
-s_cmbt_style_2="Estilo de Combate Aprimorado"
-s_cmbt_style_2_d=[[No 6º nível, a aptidão do patrulheiro em seu estilo de combate escolhido (arco ou combate com duas armas) melhora.
-
-Se ele escolheu arco no 2º nível, ele é tratado como se tivesse o talento Tiro Múltiplo, mesmo que não possua os pré-requisitos normais para esse talento.
-
-Se o patrulheiro escolheu combate com duas armas no 2º nível, ele é tratado como se tivesse o talento Luta com Duas Armas Aprimorada, mesmo que não possua os pré-requisitos normais para esse talento.
-
-Como antes, os benefícios do estilo de combate escolhido pelo patrulheiro se aplicam apenas quando ele usa armadura leve ou nenhuma armadura. Ele perde todos os benefícios de seu estilo de combate ao usar armadura média ou pesada.]]
-
-s_cmbt_style_3="Mestria em Estilo de Combate"
-s_cmbt_style_3_d=[[No 11º nível, a aptidão do patrulheiro em seu estilo de combate escolhido (arco ou combate com duas armas) melhora novamente.
-
-Se ele escolheu arco no 2º nível, ele é tratado como se tivesse o talento Tiro Preciso Aprimorado, mesmo que não possua os pré-requisitos normais para esse talento.
-
-Se o patrulheiro escolheu combate com duas armas no 2º nível, ele é tratado como se tivesse o talento Luta com Duas Armas Superior, mesmo que não possua os pré-requisitos normais para esse talento.
-
-Como antes, os benefícios do estilo de combate escolhido pelo patrulheiro se aplicam apenas quando ele usa armadura leve ou nenhuma armadura. Ele perde todos os benefícios de seu estilo de combate ao usar armadura média ou pesada.]]
-
-s_cmbt_style_4="Grande Mestre de Estilo de Combate"
-s_cmbt_style_4_d=[[No 16º nível, a aptidão do patrulheiro em seu estilo de combate escolhido (arco ou combate com duas armas) melhora novamente.
-
-Se ele escolheu arco no 2º nível, ele é tratado como se tivesse o talento Chuva de Flechas, mesmo que não possua os pré-requisitos normais para esse talento.
-
-Se o patrulheiro escolheu combate com duas armas no 2º nível, ele é tratado como se tivesse o talento Luta com Duas Armas Perfeita, mesmo que não possua os pré-requisitos normais para esse talento.
-
-Como antes, os benefícios do estilo de combate escolhido pelo patrulheiro se aplicam apenas quando ele usa armadura leve ou nenhuma armadura. Ele perde todos os benefícios de seu estilo de combate ao usar armadura média ou pesada.]]
-
-s_cmbt_style_tw_f	="Um patrulheiro de nível %d que escolheu o estilo de combate com duas armas é tratado como se tivesse este talento, mesmo que não possua os pré-requisitos para ele, mas apenas quando estiver usando armadura leve ou nenhuma armadura."
-s_cmbt_style_rg_f	="Um patrulheiro de nível %d que escolheu o estilo de combate de arco é tratado como se tivesse este talento, mesmo que não possua os pré-requisitos para ele, mas apenas quando estiver usando armadura leve ou nenhuma armadura."
-s_rng_no_miss_50_p	="Um personagem com pelo menos 11 níveis de patrulheiro pode se qualificar para este talento mesmo que não possua os pré-requisitos para ele, mas só pode usá-lo quando estiver usando armadura leve ou nenhuma armadura."
+s_nat_terr_hide_2="Mimetismo"
+s_nat_terr_hide_2_d="Em qualquer terreno natural, o patrulheiro de nível 17 ou superior consegue usar a perícia Esconder-se mesmo enquanto estiver sendo observado de perto."
 
 
-s_fav_enm="Inimigo Favorito"
-s_fav_enm_d=[[No 1º nível, um patrulheiro pode selecionar um tipo de criatura entre as listadas na Tabela: Inimigos Favoritos do Patrulheiro. O patrulheiro ganha um bônus de +2 em testes de Bluff, Listen, Sense Motive, Spot e Survival ao usar essas perícias contra criaturas desse tipo. Da mesma forma, ele recebe um bônus de +2 nas rolagens de dano de arma contra tais criaturas.
+s_cmbt_style="Estilo de combate"
+s_cmbt_style_d=[[No nível 2, o patrulheiro escolhe um entre dois caminhos marciais para se especializar: arquearia ou combate com duas armas. Essa escolha define os poderes concedidos pela classe, mas não restringe seus talentos gerais de forma alguma.
 
-No 5º nível e a cada cinco níveis subsequentes (10º, 15º e 20º nível), o patrulheiro pode selecionar um inimigo favorito adicional entre os listados na tabela. Além disso, a cada esse intervalo, o bônus contra qualquer inimigo favorito (incluindo o recém-selecionado, se desejado) aumenta em 2.
+Se escolher arquearia, ele ganha o benefício do talento Tiro Rápido de graça, mesmo sem cumprir os pré-requisitos normais.
 
-Se o patrulheiro escolher humanoides ou extraplanários como inimigo favorito, ele também deve escolher um subtipo associado, conforme indicado na tabela. Se uma criatura específica se enquadrar em mais de uma categoria de inimigo favorito, os bônus do patrulheiro não se acumulam; ele simplesmente usa o bônus mais alto.]]
-s_fav_enms="Inimigos Favoritos"
-s_fav_enms_d=[[Humano (humano)
-Humano (elfo)
-Humano (anão)
-Humano (gnomo)
-Humano (halfling)
-Humano (orc)
-Humano (goblinoide)
-Humano (gnoll)
-Humano (reptiliano)
-Humano (aquático)
-Extraplanário (ar)
-Extraplanário (fogo)
-Extraplanário (água)
-Extraplanário (terra)
-Extraplanário (leal)
-Extraplanário (bom)
-Extraplanário (caótico)
-Extraplanário (maligno)
-Extraplanário (nativo)
+Se escolher combate com duas armas, ele ganha o benefício do talento Combater com Duas Armas de graça, mesmo sem cumprir os pré-requisitos normais.
+
+As vantagens do estilo escolhido só funcionam enquanto ele estiver usando armadura leve ou nenhuma armadura. Vestir armadura média ou pesada anula todos os bônus do seu estilo de combate.]]
+
+s_cmbt_style_rng="Estilo de combate: arquearia"
+s_cmbt_style_tw="Estilo de combate: combate com duas armas"
+
+s_cmbt_style_2="Estilo de combate aprimorado"
+s_cmbt_style_2_d=[[No nível 6, o talento marcial do patrulheiro com seu estilo de combate escolhido evolui.
+
+Se escolheu arquearia no nível 2, ele ganha o talento Tiro Múltiplo de graça, mesmo sem cumprir os pré-requisitos normais.
+
+Se escolheu combate com duas armas no nível 2, ele ganha o talento Combater com Duas Armas Aprimorado de graça, mesmo sem cumprir os pré-requisitos normais.
+
+Como antes, os benefícios só funcionam vestindo armadura leve ou sem armadura.]]
+
+s_cmbt_style_3="Mestria em estilo de combate"
+s_cmbt_style_3_d=[[No nível 11, o domínio do patrulheiro com seu estilo atinge um patamar superior.
+
+Se escolheu arquearia no nível 2, ele ganha o talento Tiro Preciso Aprimorado de graça, mesmo sem cumprir os pré-requisitos normais.
+
+Se escolheu combate com duas armas no nível 2, ele ganha o talento Combater com Duas Armas Maior de graça, mesmo sem cumprir os pré-requisitos normais.
+
+Como antes, os benefícios só funcionam vestindo armadura leve ou sem armadura.]]
+
+s_cmbt_style_4="Grão-mestrado em estilo de combate"
+s_cmbt_style_4_d=[[No nível 16, a técnica do patrulheiro com seu estilo atinge a perfeição absoluta.
+
+Se escolheu arquearia no nível 2, ele ganha o talento Chuva de Flechas de graça, mesmo sem cumprir os pré-requisitos normais.
+
+Se escolheu combate com duas armas no nível 2, ele ganha o talento Combater com Duas Armas Perfeito de graça, mesmo sem cumprir os pré-requisitos normais.
+
+Como antes, os benefícios só funcionam vestindo armadura leve ou sem armadura.]]
+
+s_cmbt_style_tw_f	="Um patrulheiro de nível %d que escolheu o estilo de combate com duas armas recebe este talento de graça (sem cumprir pré-requisitos), mas só pode usá-lo com armadura leve ou sem armadura."
+s_cmbt_style_rg_f	="Um patrulheiro de nível %d que escolheu o estilo de arquearia recebe este talento de graça (sem cumprir pré-requisitos), mas só pode usá-lo com armadura leve ou sem armadura."
+s_rng_no_miss_50_p	="Um personagem com pelo menos nível 11 de patrulheiro se qualifica para este talento mesmo sem cumprir os pré-requisitos normais, mas só pode utilizá-lo vestindo armadura leve ou sem armadura."
+
+
+s_fav_enm="Inimigo predileto"
+s_fav_enm_d=[[No nível 1, o patrulheiro escolhe um tipo de criatura da lista de Inimigos Favoritos para estudar a fundo. Ele recebe +2 de bônus nas jogadas de dano com armas e nos testes das perícias Blefar, Observar, Ouvir, Sentir Motivação e Sobrevivência contra esse tipo de criatura.
+
+No nível 5 e a cada cinco níveis seguintes (nível 10, 15 e 20), o patrulheiro escolhe um novo inimigo predileto da lista. Além disso, a cada novo inimigo selecionado, o bônus contra um dos inimigos prediletos que ele já possui (ou contra o recém-escolhido) aumenta em +2.
+
+Se escolher humanoides ou extraplanares, é preciso selecionar um subtipo específico. Se uma criatura se encaixar em mais de uma categoria, os bônus não se acumulam, vale sempre o maior valor.]]
+s_fav_enms="Inimigos favoritos"
+s_fav_enms_d=[[Humanoide (humano)
+Humanoide (elfo)
+Humanoide (anão)
+Humanoide (gnomo)
+Humanoide (halfling)
+Humanoide (orc)
+Humanoide (goblinóide)
+Humanoide (gnoll)
+Humanoide (reptiliano)
+Humanoide (aquático)
+Extraplanar (ar)
+Extraplanar (fogo)
+Extraplanar (água)
+Extraplanar (terra)
+Extraplanar (ordem)
+Extraplanar (bem)
+Extraplanar (caos)
+Extraplanar (mal)
+Extraplanar (nativo)
 Gigante
 Fada
-Humanoide Monstruoso
+Humanoide monstruoso
 Elemental
 Aberração
 Dragão
 Animal
-Besta Mágica
-Vermes
+Besta mágica
+Verme
 Planta
 Gosma
-Mortos-vivos
-Construto]]
+Morto-vivo
+Criatura forjada]]
 
 
-s_wild_empathy="Empatia Selvagem"
-s_wild_empathy_d=[[Um patrulheiro pode melhorar a atitude de um animal. Esta habilidade funciona como um teste de Diplomacia para melhorar a atitude de uma pessoa. O patrulheiro rola 1d20 e adiciona seu nível de patrulheiro e seu bônus de Carisma para determinar o resultado do teste de empatia selvagem.
+s_wild_empathy="Empatia selvagem"
+s_wild_empathy_d=[[O patrulheiro consegue acalmar e melhorar a atitude de um animal, funcionando de forma parecida com um teste de Diplomacia para influenciar pessoas. Role 1d20 + nível de patrulheiro + bônus de Carisma para determinar o resultado da empatia selvagem.
 
-O animal doméstico típico tem uma atitude inicial de indiferente, enquanto animais selvagens geralmente são hostis.
+Animais domésticos comuns começam com uma postura indiferente, enquanto animais selvagens costumam ser hostis ou desconfiados.
 
-Para usar empatia selvagem, o patrulheiro e o animal devem ser capazes de observar um ao outro, o que significa que devem estar a até 30 pés de distância um do outro sob condições normais de visibilidade. Geralmente, influenciar um animal dessa forma leva 1 minuto, mas, como ao influenciar pessoas, pode levar mais ou menos tempo.
+Para usar esta habilidade, o patrulheiro e o animal precisam conseguir se observar mutuamente a até 9 metros de distância sob boa visibilidade. O processo costuma levar cerca de 1 minuto, podendo variar conforme a situação.
 
-O patrulheiro também pode usar esta habilidade para influenciar uma besta mágica com pontuação de Inteligência 1 ou 2, mas recebe uma penalidade de -4 no teste.]]
+Você também pode tentar influenciar bestas mágicas com valor de Inteligência 1 ou 2, mas sofre uma penalidade de -4 no teste.]]
 
-s_devotion="Devoção"	s_devotion_d="+4 bônus de moral em testes de Vontade contra magias e efeitos de encantamento."
+s_devotion="Devoção"	s_devotion_d="+4 de bônus de moral em testes de Vontade contra magias e efeitos de encantamento."
 
-s_link="Vínculo"
-s_link_d="Um druida pode manejar seu companheiro animal como ação livre, ou empurrá-lo como ação de movimento, mesmo que não tenha nenhum rank na perícia Manejar Animal.\n\nO druida recebe um bônus circunstancial de +4 em todos os testes de empatia selvagem e em testes de Manejar Animal feitos em relação a um companheiro animal."
+s_link="Elo"
+s_link_d="A druida consegue comandar seu companheiro animal com uma ação livre, ou incentivá-lo a ações arriscadas com uma ação de movimento, mesmo sem graduações na perícia Adestrar Animais.\n\nEla recebe +4 de bônus de circunstância em todos os testes de empatia selvagem e Adestrar Animais voltados ao seu companheiro."
 
-s_share_spls="Compartilhar Magias"
-s_share_spls_d=[[A critério do druida, ele pode fazer com que qualquer magia (mas não qualquer habilidade semelhante a magia) que ele lance sobre si mesmo também afete seu companheiro animal. O companheiro animal deve estar a até 5 pés dele no momento da conjuração para receber o benefício.
+s_share_spls="Compartilhar magias"
+s_share_spls_d=[[Se desejar, a druida pode fazer com que qualquer magia que lance sobre si mesma (exceto habilidades similares a magia) também afete o seu companheiro animal, desde que ele esteja a até 1,5 m de distância no momento da conjuração.
 
-Se a magia ou efeito tem duração diferente de instantânea, ela deixa de afetar o companheiro animal se este se mover a mais de 5 pés de distância e não o afetará novamente, mesmo que retorne ao druida antes que a duração termine.
+Se a magia tiver duração contínua e o animal se afastar para além de 1,5 m de distância, o efeito cessa para ele e não volta mesmo se o bicho retornar antes do término do feitiço.
 
-Adicionalmente, o druida pode lançar uma magia com alvo "Você" em seu companheiro animal (como uma magia de alcance toque) ao invés de em si mesmo. Um druida e seu companheiro animal podem compartilhar magias mesmo que as magias normalmente não afetem criaturas do tipo do companheiro (animal).]]
+Além disso, a druida pode lançar magias com alvo "Você" diretamente no companheiro animal (como magia de toque). Essa partilha funciona mesmo para feitiços que normalmente não afetam criaturas do tipo animal.]]
 
-s_anm_cmp="Companheiro Animal"
-s_anm_cmp_d=[[No 1º nível, uma druida (ranger no 4º nível) ganha um companheiro animal escolhido da lista a seguir: badger, camel, dire rat, dog, riding dog, eagle, hawk, horse (light or heavy), owl, pony, snake (Small or Medium viper), or wolf.
+s_anm_cmp="Companheiro animal"
+s_anm_cmp_d=[[No nível 1, a druida (ou patrulheiro no nível 4) ganha a lealdade de um companheiro animal escolhido na seguinte lista: texugo, camelo, rato terrível, cão, cão de montaria, águia, falcão, cavalo (leve ou pesado), coruja, pônei, serpente (víbora Pequena ou Média) ou lobo.
 
-Se a campanha ocorre total ou parcialmente em ambiente aquático, as seguintes criaturas também estão disponíveis: crocodile, porpoise, Medium shark, and squid.
+Em campanhas aquáticas ou costeiras, as seguintes opções também ficam disponíveis: crocodilo, boto, tubarão Médio e lula.
 
-Este animal é um companheiro leal que acompanha a druida em suas aventuras conforme apropriado para sua espécie.
+O animal é um parceiro fiel que acompanha a druida em suas aventuras.
 
-O companheiro de uma druida de 1º nível é completamente típico para sua espécie, exceto conforme observado abaixo. À medida que a druida avança de nível, o poder do animal aumenta conforme mostrado na tabela. Se a druida liberar seu companheiro do serviço, ela pode ganhar um novo realizando uma cerimônia que requer 24 horas ininterruptas de oração. Essa cerimônia também pode substituir um companheiro animal que tenha perecido.
+No nível 1, o animal possui as características padrão de sua espécie. Conforme a druida avança de nível, o poder do animal cresce conforme indicado na tabela. Se a druida dispensar o companheiro, poderá atrair um novo realizando um ritual sagrado de 24 horas ininterruptas de preces (o mesmo ritual serve para substituir um parceiro que tenha morrido).
 
-Uma druida de 4º nível ou superior pode selecionar de listas alternativas de animais (veja abaixo). Caso ela escolha um companheiro animal de uma dessas listas alternativas, a criatura ganha habilidades como se o nível da druida fosse menor do que realmente é. Subtraia o valor indicado no cabeçalho da lista apropriada do nível da druida e compare o resultado com a entrada de nível da druida na tabela para determinar os poderes do companheiro animal. (Se esse ajuste reduzir o nível efetivo da druida a 0 ou menos, ela não pode ter esse animal como companheiro.)
+A partir do nível 4, a druida pode escolher animais mais fortes em listas alternativas (veja abaixo). Ao escolher uma criatura mais poderosa, o bicho recebe bônus como se o nível de druida fosse menor do que o real (subtraia o ajuste indicado no cabeçalho da lista do seu nível efetivo de druida).
 
-O nível de druida efetivo de um ranger é metade do nível dele como ranger.]]
+O nível efetivo de druida de um patrulheiro equivale à metade do seu nível de patrulheiro.]]
 
-s_hr_anm_cmp_ban="Companheiros animais voadores ou aquáticos não estão disponíveis no momento."
+s_hr_anm_cmp_ban="Companheiros animais voadores ou aquáticos estão indisponíveis no momento."
 
-s_anm_cmp_adj="Ajustes do Companheiro Animal"
-s_anm_cmp_adj_d=[[A superioridade do companheiro animal de uma druida sobre um animal normal de sua espécie e possui poderes especiais, conforme descrito abaixo.
+s_anm_cmp_adj="Evolução do companheiro animal"
+s_anm_cmp_adj_d=[[O companheiro animal de uma druida é muito mais resistente e esperto que um bicho comum da mesma espécie, recebendo os seguintes bônus:
 
-<b c=tw>Nível de Classe	<x=150>HD Bônus	<x=300>Ajuste de Armadura Natural	<x=500>Ajuste Força/Des.	<x=650>Truques Bônus	<x=800>Especial</b>
-1º-2º				<x=150>+0		<x=300>+0					<x=500>+0			<x=650>1			<x=800>Link, share spells
-3º-5º				<x=150>+2		<x=300>+2					<x=500>+1			<x=650>2			<x=800>Evasion
-6º-8º				<x=150>+4		<x=300>+4					<x=500>+2			<x=650>3			<x=800>Devotion
-9º-11º			<x=150>+6		<x=300>+6					<x=500>+3			<x=650>4			<x=800>Multiattack
-12º-14º			<x=150>+8		<x=300>+8					<x=500>+4			<x=650>5			<x=800>
-15º-17º			<x=150>+10		<x=300>+10					<x=500>+5			<x=650>6			<x=800>Improved evasion
-18º-20º			<x=150>+12		<x=300>+12					<x=500>+6			<x=650>7			<x=800>
+<b c=tw>Nível de Classe	<x=150>Dados de Vida Bônus	<x=300>Armadura Natural	<x=500>For/Des	<x=650>Truques Bônus	<x=800>Especial</b>
+Nível 1–2		<x=150>+0			<x=300>+0		<x=500>+0	<x=650>1		<x=800>Elo, compartilhar magias
+Nível 3–5		<x=150>+2			<x=300>+2		<x=500>+1	<x=650>2		<x=800>Evasão
+Nível 6–8		<x=150>+4			<x=300>+4		<x=500>+2	<x=650>3		<x=800>Devoção
+Nível 9–11		<x=150>+6			<x=300>+6		<x=500>+3	<x=650>4		<x=800>Ataques múltiplos
+Nível 12–14		<x=150>+8			<x=300>+8		<x=500>+4	<x=650>5		<x=800>
+Nível 15–17		<x=150>+10			<x=300>+10		<x=500>+5	<x=650>6		<x=800>Evasão aprimorada
+Nível 18–20		<x=150>+12			<x=300>+12		<x=500>+6	<x=650>7		<x=800>
 
-<b>Animal Companion Basics: </b>Use the base statistics for a creature of the companion's kind, but make the following changes.
+<b>Estatísticas do companheiro: </b>Utilize os atributos base da espécie do animal, aplicando as modificações abaixo.
 
-<b>Class Level: </b>The character's druid level. The druid's class levels stack with levels of any other classes that are entitled to an animal companion for the purpose of determining the companion's abilities and the alternative lists available to the character.
+<b>Nível de classe: </b>O nível de druida do personagem (acumula com outras classes que concedam companheiro animal).
 
-<b>Bonus HD: </b>Extra eight-sided (d8) Hit Dice, each of which gains a Constitution modifier, as normal. Remember that extra Hit Dice improve the animal companion's base attack and base save bonuses. An animal companion's base attack bonus is the same as that of a druid of a level equal to the animal's HD. An animal companion has good Fortitude and Reflex saves (treat it as a character whose level equals the animal's HD). An animal companion gains additional skill points and feats for bonus HD as normal for advancing a monster's Hit Dice.
+<b>Dados de vida bônus: </b>Dados de Vida adicionais de oito faces (d8), cada um somando o modificador de Constituição do animal e melhorando seu bônus de ataque base e resistências. O ataque base equivale ao de uma druida de nível igual aos Dados de Vida totais do animal. Ele tem resistências boas de Fortitude e Reflexos, além de ganhar perícias e talentos extras pelo avanço de Dados de Vida.
 
-<b>Natural Armor Adj.: </b>The number noted here is an improvement to the animal companion's existing natural armor bonus.
+<b>Armadura natural: </b>Melhoria somada ao bônus de armadura natural existente do animal.
 
-<b>Str/Dex Adj.: </b>Add this value to the animal companion's Strength and Dexterity scores.
+<b>For/Des: </b>Valor adicionado aos atributos Força e Destreza do animal.
 
-<b>Bonus Tricks: </b>The value given in this column is the total number of "bonus" tricks that the animal knows in addition to any that the druid might choose to teach it (see the Handle Animal skill). These bonus tricks don't require any training time or Handle Animal checks, and they don't count against the normal limit of tricks known by the animal. The druid selects these bonus tricks, and once selected, they can't be changed.]]
+<b>Truques bônus: </b>Quantidade de truques adicionais que o animal aprende de graça, sem gastar tempo de treino nem exigir testes de Adestrar Animais (e sem contar no limite normal de truques que a espécie pode aprender).]]
 
-s_anm_cmps="Companheiros Animais Alternativos"
-s_anm_cmps_d=[[Uma druida de nível suficientemente alto pode selecionar seu companheiro animal de uma das listas a seguir, aplicando o ajuste indicado ao nível da druida (entre parênteses) para fins de determinar as características e habilidades especiais do companheiro.
+s_anm_cmps="Companheiros animais alternativos"
+s_anm_cmps_d=[[Druidas de nível avançado podem escolher companheiros animais mais fortes das seguintes listas, aplicando o redutor indicado ao seu nível de druida para calcular os bônus da tabela:
 
-<b>4º Nível ou Superior (Nível -3)</b>: Ape, Black bear, Bison, Boar, Cheetah, Crocodile(1), Dire badger, Dire bat, Dire weasel, Leopard, Monitor lizard, Large shark(1), Constrictor snake, Large viper snake, Wolverine.
+<b>Nível 4 ou superior (Nível –3)</b>: Macaco, Urso negro, Bisão, Javali, Guepardo, Crocodilo(1), Texugo Terrível, Morcego Terrível, Doninha Terrível, Leopardo, Lagarto-monitor, Tubarão Grande(1), Cobra constritora, Serpente víbora Grande, Carcaju.
 
-<b>7º Nível ou Superior (Nível -6)</b>: Brown bear, Dire wolverine, Giant crocodile, Deinonychus, Dire ape, Dire boar, Dire wolf, Elasmosaurus(1), Lion, Rhinoceros, Huge viper snake, Tiger.
+<b>Nível 7 ou superior (Nível –6)</b>: Urso pardo, Carcaju Terrível, Crocodilo Terrível, Deinonico, Macaco Terrível, Javali Terrível, Lobo Terrível, Elasmossauro(1), Leão, Rinoceronte, Serpente víbora Enorme, Tigre.
 
-<b>10º Nível ou Superior (Nível -9)</b>: Polar bear, Dire lion, Megaraptor, Huge shark(1), Giant constrictor snake, Orca whale(1).
+<b>Nível 10 ou superior (Nível –9)</b>: Urso polar, Leão Terrível, Megaraptor, Tubarão Enorme(1), Cobra constritora Terrível, Baleia orca(1).
 
-<b>13º Nível ou Superior (Nível -12)</b>: Dire bear, Elephant, Giant octopus(1).
+<b>Nível 13 ou superior (Nível –12)</b>: Urso Terrível, Elefante, Polvo Terrível(1).
 
-<b>16º Nível ou Superior (Nível -15)</b>: Dire shark(1), Dire tiger, Giant squid(1), Triceratops, Tyrannosaurus.
+<b>Nível 16 ou superior (Nível –15)</b>: Tubarão Terrível, Tigre dente-de-sabre (tigre Terrível), Lula Terrível(1), Tricerátopo, Tiranossauro.
 
 1. Disponível apenas em ambiente aquático.]]
 
-s_sum_nat	="Invocar Aliado da Natureza"	s_sum_nat_d	="Esta série de magias invoca uma (ou múltiplas) criatura natural. Ela aparece onde você designar e age imediatamente, no seu turno. Ela ataca seus oponentes da melhor forma possível."
-pwr_sum_nat_1_n="Invocar Aliado da Natureza I"	pwr_sum_nat_1_d=[[Esta magia invoca uma criatura natural. Ela aparece onde você designar e age imediatamente, no seu turno. Ela ataca seus oponentes da melhor forma possível. Se você puder se comunicar com a criatura, pode direcioná-la a não atacar, a atacar inimigos específicos ou a realizar outras ações.
+s_sum_nat	="Invocar aliado da natureza"	s_sum_nat_d	="Esta linha de magias convoca uma ou mais criaturas da natureza. O aliado surge no local indicado e age imediatamente no seu turno, atacando os inimigos com tudo o que puder."
+pwr_sum_nat_1_n="Invocar aliado da natureza I"	pwr_sum_nat_1_d=[[Esta magia conjura uma criatura da natureza leal. Ela surge no ponto escolhido e age na hora, durante o seu turno, atacando os oponentes da melhor forma possível. Se você puder se comunicar com a criatura, pode ordenar que ela ataque alvos específicos, pare de atacar ou faça outras ações.
 
-Um monstro invocado não pode invocar ou de outra forma conjurar outra criatura, nem pode usar habilidades de teletransporte ou viagem planar. Criaturas não podem ser invocadas em um ambiente que não as suporte.
+Criaturas invocadas não podem invocar outros seres nem usar poderes de teletransporte ou viagem planar, e não podem surgir em ambientes onde não consigam sobreviver.
 
-A magia conjura uma das criaturas da lista de 1º nível na tabela de Invocar Aliado da Natureza anexa. Você escolhe que tipo de criatura invocar, e pode mudar essa escolha a cada vez que lançar a magia. Todas as criaturas na tabela são neutras, salvo indicação em contrário.]]
-pwr_sum_nat_2_n="Invocar Aliado da Natureza II"	pwr_sum_nat_2_d="Esta magia funciona como Invocar Aliado da Natureza I, exceto que você pode invocar uma criatura de 2º nível ou 1d3 criaturas de 1º nível do mesmo tipo."
-pwr_sum_nat_3_n="Invocar Aliado da Natureza III"	pwr_sum_nat_3_d="Esta magia funciona como Invocar Aliado da Natureza I, exceto que você pode invocar uma criatura de 3º nível, 1d3 criaturas de 2º nível do mesmo tipo, ou 1d4+1 criaturas de 1º nível do mesmo tipo.\n\nQuando você usa uma magia de invocação para invocar uma criatura de ar, caótica, terra, maligna, de fogo, boa, legal ou aquática, ela é uma magia desse tipo."
-pwr_sum_nat_4_n="Invocar Aliado da Natureza IV"	pwr_sum_nat_4_d="Esta magia funciona como Invocar Aliado da Natureza I, exceto que você pode invocar uma criatura de 4º nível, 1d3 criaturas de 3º nível do mesmo tipo, ou 1d4+1 criaturas de nível inferior do mesmo tipo.\n\nQuando você usa uma magia de invocação para invocar uma criatura de ar, caótica, terra, maligna, de fogo, boa, legal ou aquática, ela é uma magia desse tipo."
-pwr_sum_nat_5_n="Invocar Aliado da Natureza V"	pwr_sum_nat_5_d="Esta magia funciona como Invocar Aliado da Natureza I, exceto que você pode invocar uma criatura de 5º nível, 1d3 criaturas de 4º nível do mesmo tipo, ou 1d4+1 criaturas de nível inferior do mesmo tipo.\n\nQuando você usa uma magia de invocação para invocar uma criatura de ar, caótica, terra, maligna, de fogo, boa, legal ou aquática, ela é uma magia desse tipo."
-pwr_sum_nat_6_n="Invocar Aliado da Natureza VI"	pwr_sum_nat_6_d="Esta magia funciona como Invocar Aliado da Natureza I, exceto que você pode invocar uma criatura de 6º nível, 1d3 criaturas de 5º nível do mesmo tipo, ou 1d4+1 criaturas de nível inferior do mesmo tipo.\n\nQuando você usa uma magia de invocação para invocar uma criatura de ar, caótica, terra, maligna, de fogo, boa, legal ou aquática, ela é uma magia desse tipo."
-pwr_sum_nat_7_n="Invocar Aliado da Natureza VII"	pwr_sum_nat_7_d="Esta magia funciona como summon nature's ally I, exceto que você pode invocar uma criatura de 7º nível, 1d3 criaturas de 6º nível do mesmo tipo, ou 1d4+1 criaturas de nível inferior do mesmo tipo.\n\nQuando você usa uma magia de invocação para invocar uma criatura air, chaotic, earth, evil, fire, good, lawful ou water, ela é uma magia desse tipo."
-pwr_sum_nat_8_n="Summon Nature's Ally VIII"	pwr_sum_nat_8_d="Esta magia funciona como summon nature's ally I, exceto que você pode invocar uma criatura de 8º nível, 1d3 criaturas de 7º nível do mesmo tipo, ou 1d4+1 criaturas de nível inferior do mesmo tipo.\n\nQuando você usa uma magia de invocação para invocar uma criatura air, chaotic, earth, evil, fire, good, lawful ou water, ela é uma magia desse tipo."
-pwr_sum_nat_9_n="Summon Nature's Ally IX"	pwr_sum_nat_9_d="Esta magia funciona como summon nature's ally I, exceto que você pode invocar uma criatura de 9º nível, 1d3 criaturas de 8º nível do mesmo tipo, ou 1d4+1 criaturas de nível inferior do mesmo tipo.\n\nQuando você usa uma magia de invocação para invocar uma criatura air, chaotic, earth, evil, fire, good, lawful ou water, ela é uma magia desse tipo."
-s_hr_sum_lmt="Apenas alguns tipos de criaturas estão disponíveis."
-s_sum_nats="Lista de Summon Nature's Ally"
-s_sum_nats_d=[[As magias Summon Nature's Ally invocam criaturas da lista de nível correspondente:
+A magia invoca uma criatura da lista de nível 1 da tabela correspondente. Você escolhe qual bicho chamar a cada conjuração. Todas as criaturas da lista são de tendência neutra, salvo indicação em contrário.]]
+pwr_sum_nat_2_n="Invocar aliado da natureza II"	pwr_sum_nat_2_d="Funciona como invocar aliado da natureza I, mas permite conjurar uma criatura da lista de nível 2 ou 1d3 criaturas da lista de nível 1 da mesma espécie."
+pwr_sum_nat_3_n="Invocar aliado da natureza III"	pwr_sum_nat_3_d="Funciona como invocar aliado da natureza I, mas permite conjurar uma criatura da lista de nível 3, 1d3 criaturas da lista de nível 2 ou 1d4+1 criaturas da lista de nível 1 da mesma espécie.\n\nAo conjurar criaturas ligadas a ar, caos, terra, mal, fogo, bem, ordem ou água, a magia assume o descritor correspondente."
+pwr_sum_nat_4_n="Invocar aliado da natureza IV"	pwr_sum_nat_4_d="Funciona como invocar aliado da natureza I, mas permite conjurar uma criatura da lista de nível 4, 1d3 criaturas da lista de nível 3 ou 1d4+1 criaturas de níveis inferiores da mesma espécie.\n\nAo conjurar criaturas ligadas a ar, caos, terra, mal, fogo, bem, ordem ou água, a magia assume o descritor correspondente."
+pwr_sum_nat_5_n="Invocar aliado da natureza V"	pwr_sum_nat_5_d="Funciona como invocar aliado da natureza I, mas permite conjurar uma criatura da lista de nível 5, 1d3 criaturas da lista de nível 4 ou 1d4+1 criaturas de níveis inferiores da mesma espécie.\n\nAo conjurar criaturas ligadas a ar, caos, terra, mal, fogo, bem, ordem ou água, a magia assume o descritor correspondente."
+pwr_sum_nat_6_n="Invocar aliado da natureza VI"	pwr_sum_nat_6_d="Funciona como invocar aliado da natureza I, mas permite conjurar uma criatura da lista de nível 6, 1d3 criaturas da lista de nível 5 ou 1d4+1 criaturas de níveis inferiores da mesma espécie.\n\nAo conjurar criaturas ligadas a ar, caos, terra, mal, fogo, bem, ordem ou água, a magia assume o descritor correspondente."
+pwr_sum_nat_7_n="Invocar aliado da natureza VII"	pwr_sum_nat_7_d="Funciona como invocar aliado da natureza I, mas permite conjurar uma criatura da lista de nível 7, 1d3 criaturas da lista de nível 6 ou 1d4+1 criaturas de níveis inferiores da mesma espécie.\n\nAo conjurar criaturas ligadas a ar, caos, terra, mal, fogo, bem, ordem ou água, a magia assume o descritor correspondente."
+pwr_sum_nat_8_n="Invocar aliado da natureza VIII"	pwr_sum_nat_8_d="Funciona como invocar aliado da natureza I, mas permite conjurar uma criatura da lista de nível 8, 1d3 criaturas da lista de nível 7 ou 1d4+1 criaturas de níveis inferiores da mesma espécie.\n\nAo conjurar criaturas ligadas a ar, caos, terra, mal, fogo, bem, ordem ou água, a magia assume o descritor correspondente."
+pwr_sum_nat_9_n="Invocar aliado da natureza IX"	pwr_sum_nat_9_d="Funciona como invocar aliado da natureza I, mas permite conjurar uma criatura da lista de nível 9, 1d3 criaturas da lista de nível 8 ou 1d4+1 criaturas de níveis inferiores da mesma espécie.\n\nAo conjurar criaturas ligadas a ar, caos, terra, mal, fogo, bem, ordem ou água, a magia assume o descritor correspondente."
+s_hr_sum_lmt="Apenas certos tipos de criaturas estão disponíveis."
+s_sum_nats="Lista de invocar aliado da natureza"
+s_sum_nats_d=[[As magias de Invocar Aliado da Natureza convocam criaturas da lista correspondente a cada nível:
 
-<b>Level-1: </b>Dire rat, Eagle, Monkey, Octopus(1), Owl, Porpoise(1), Small viper snake, Wolf.
+<b>Nível 1: </b>Rato Terrível, Águia, Macaco, Polvo(1), Coruja, Boto(1), Serpente víbora Pequena, Lobo.
 
-<b>Level-2: </b>Black Bear, Crocodile, Dire badger, Dire bat, Small elemental, Hippogriff, Medium Shark(1), Medium viper snake, Squid(1), Wolverine.
+<b>Nível 2: </b>Urso negro, Crocodilo, Texugo Terrível, Morcego Terrível, Elemental Pequeno, Hipogrifo, Tubarão Médio(1), Serpente víbora Média, Lula(1), Carcaju.
 
-<b>Level-3: </b>Ape, Dire weasel, Dire wolf, Giant eagle [NG], Lion, Giant owl [NG], Satyr [CN; without pipes], Large shark(1), Constrictor snake, Large viper snake, Thoqqua.
+<b>Nível 3: </b>Gorila (macaco), Doninha Terrível, Lobo Terrível, Águia Terrível [NB], Leão, Coruja Terrível [NB], Sátiro [CN; sem flauta], Tubarão Terrível(1), Cobra constritora, Serpente víbora Terrível, Thoqqua.
 
-<b>Level-4: </b>Juvenile arrowhawk, Brown bear, Giant crocodile, Deinonychus, Dire ape, Dire boar, Dire wolverine, Medium elemental, Flamebrother salamander [NE], Sea cat(1), Huge shark(1), Huge viper snake, Tiger, Juvenile tojanida(1), Unicorn [CG], Minor xorn.
+<b>Nível 4: </b>Falcão-flecha jovem, Urso pardo, Crocodilo Terrível, Deinonico, Macaco Terrível, Javali Terrível, Carcaju Terrível, Elemental Médio, Salamandra irmã-do-fogo [NM], Gato-do-mar(1), Tubarão Enorme(1), Serpente víbora Enorme, Tigre, Tojanida jovem(1), Unicórnio [CB], Xorn menor.
 
-<b>Level-5: </b>Adult arrowhawk, Polar bear, Dire lion, Elasmosaurus(1), Large elemental, Griffon, Janni, Rhinoceros, Satyr [CN; with pipes], Giant constrictor snake, Nixie, Adult tojanida(1), Orca whale(1).
+<b>Nível 5: </b>Falcão-flecha adulto, Urso polar, Leão Terrível, Elasmossauro(1), Elemental Terrível, Grifo, Janni, Rinoceronte, Sátiro [CN; com flauta], Cobra constritora terrível, Nixie, Tojanida adulto(1), Baleia orca(1).
 
-<b>Level-6: </b>Dire bear, Huge elemental, Elephant, Girallon, Megaraptor, Giant octopus(1), Pixie [NG; no special arrows; no irresistible dance], Average salamander [NE], Baleen whale(1), Average xorn.
+<b>Nível 6: </b>Urso Terrível, Elemental Enorme, Elefante, Girallon, Megaraptor, Polvo Terrível(1), Pixie [NB; sem flechas especiais; sem dança irresistível], Salamandra comum [NM], Baleia-franca(1), Xorn comum.
 
-<b>Level-7: </b>Elder arrowhawk, Dire tiger, Greater elemental, Djinni [NG], Invisible stalker, Pixie [NG; with sleep arrows; no irresistible dance], Giant squid(1), Triceratops, Tyrannosaurus, Cachalot whale(1), Elder xorn.
+<b>Nível 7: </b>Falcão-flecha ancião, Tigre dente-de-sabre (tigre Terrível), Elemental Maior, Djinni [NB], Rastreador invisível, Pixie [NB; com flechas de sono; sem dança irresistível], Lula Terrível(1), Tricerátopo, Tiranossauro, Cachalote(1), Xorn ancião.
 
-<b>Level-8: </b>Dire shark(1), Roc, Noble salamander [NE], Elder tojanida.
+<b>Nível 8: </b>Tubarão Terrível(1), Pássaro-roc, Salamandra nobre [NM], Tojanida ancião.
 
-<b>Level-9: </b>Elder elemental, Grig [NG; with fiddle], Pixie [NG; with sleep and memory loss arrows; with irresistible dance], Celestial charger unicorn.
+<b>Nível 9: </b>Elemental Ancião, Grig [NB; com violino], Pixie [NB; com flechas de sono e amnésia; com dança irresistível], Unicórnio corcel celestial.
 
-1. May be summoned only into an aquatic or watery environment.]]
+1. Disponível apenas em ambiente aquático.]]
 
-s_sel_new_fav_enm	="Escolher Novo Inimigo Predileto"
-s_sel_old_fav_enm	="Melhorar Inimigo Predileto Existente"
-s_sel_anm_cmp		="Escolher Companheiro Animal"
+s_sel_new_fav_enm	="Escolher novo inimigo predileto"
+s_sel_old_fav_enm	="Aprimorar inimigo predileto existente"
+s_sel_anm_cmp		="Escolher companheiro animal"
 s_dis				="Desativar"
-s_edl				="Nível de druida efetivo"
-s_edl_req			="Nível de druida efetivo necessário"
-s_base_stats		="Estatísticas Base"
-s_anm_cmp_adjs		="Ajustes do Companheiro Animal"
+s_edl				="Nível efetivo de druida"
+s_edl_req			="Nível efetivo de druida necessário"
+s_base_stats		="Estatísticas base"
+s_anm_cmp_adjs		="Evolução do companheiro animal"
 s_hr_fav_enm		="+1 de bônus de dano extra a cada 5 níveis"
-s_hr_anm_cmp_lv		="nível = níveis de classe relacionados ao mestre, sem ajuste de armadura natural <c=twa>(desmarcado: baseado no nível de druida efetivo)</c>"
-s_hr_sum_nat_lv		="nível do aliado é baseado nos níveis de classe relacionados ao conjurador <c=twa>(desmarcado: nível fixo)</c>"
-s_hr_share_spls		="não precisa estar adjacente ao mestre"
+s_hr_anm_cmp_lv		="nível = níveis do mestre em classes ligadas à habilidade, sem ajuste de armadura natural <c=twa>(desmarcado: baseado no nível efetivo de druida)</c>"
+s_hr_sum_nat_lv		="o nível do aliado invocado é baseado nos níveis de classe do conjurador <c=twa>(desmarcado: nível fixo)</c>"
+s_hr_share_spls		="não precisa estar colado ao mestre"
 -- z_drd
-s_nature_sense		="Sentido da Natureza"			s_nature_sense_d	="+2 de bônus em testes de Conhecimento (natureza) e Sobrevivência."
-s_no_track			="Passo Sem Rastro"		s_no_track_d		="Não deixa rastro em ambientes naturais e não pode ser rastreado. Você pode escolher deixar um rastro se desejar."
-s_res_nature		="Resistir ao Atrativo da Natureza"	s_res_nature_d		="+4 de bônus em testes de resistência contra as habilidades semelhantes a magias dos fadas."
-s_imm_tox			="Imunidade ao Veneno"		s_imm_tox_d			="Imune a todos os venenos."
-s_x_faces			="Mil Faces"		s_x_faces_d			="O personagem ganha a habilidade de mudar sua aparência à vontade, como se usasse a magia alterar a si mesmo, mas apenas enquanto estiver em sua forma normal."
-s_wild_shape		="Forma Selvagem"			s_wild_shape_d		=[[No 5º nível, um druida ganha a habilidade de se transformar em qualquer animal Pequeno ou Médio e voltar à forma original uma vez por dia. A nova forma pode ser qualquer animal com o qual ela esteja familiarizada. Mas seus Dados de Vida não podem exceder o nível de druida dela.
+s_nature_sense		="Senso da natureza"			s_nature_sense_d	="+2 de bônus nos testes de Conhecimento (natureza) e Sobrevivência."
+s_no_track			="Rastro invisível"				s_no_track_d		="Não deixa pegadas nem rastros em terrenos naturais, tornando-se impossível de ser rastreada (podendo optar por deixar pegadas se desejar)."
+s_res_nature		="Resistir à tentação das fadas"	s_res_nature_d	="+4 de bônus nos testes de resistência contra habilidades similares a magia de fadas."
+s_imm_tox			="Imunidade a venenos"			s_imm_tox_d			="Imunidade total a qualquer tipo de veneno."
+s_x_faces			="Mil faces"					s_x_faces_d			="Permite alterar a própria aparência à vontade, funcionando como a magia alterar-se (apenas enquanto estiver na sua forma normal)."
+s_wild_shape		="Forma selvagem"			s_wild_shape_d		=[[No nível 5, a druida ganha a habilidade de se transformar em qualquer animal Pequeno ou Médio e voltar à forma normal 1 vez por dia. A nova forma pode ser de qualquer animal que ela conheça, desde que os Dados de Vida do bicho não superem o seu nível de druida.
 
-Ela adquire as qualidades físicas da nova forma enquanto mantém sua própria mente. Qualidades físicas incluem tamanho natural, velocidade de movimento, bônus de armadura natural, armas naturais, pontuações de Força, Destreza e Constituição, além de ataques especiais extraordinários. Mas, ao mesmo tempo, a nova forma limitará a capacidade de falar, lançar magias e usar armas manufaturadas, etc.
+Ela assume as características físicas da nova forma (tamanho, deslocamento, armadura natural, armas naturais, Força, Destreza, Constituição e ataques especiais extraordinários), mantendo sua própria mente e personalidade. Em contrapartida, a forma animal impede falar, lançar magias e empunhar armas manufaturadas.
 
-Ela pode usar essa habilidade mais vezes por dia nos níveis 6, 7, 10 e a cada quatro níveis subsequentes (14, 18...).
+Ganha novos usos diários no nível 6, 7, 10 e a cada quatro níveis seguintes (nível 14, 18...).
 
-No 8º nível, ela ganha a habilidade de assumir a forma de um animal Grande, um animal Minúsculo no 11º nível e um animal Enorme no 15º nível.]]
-s_wild_shape_elm	="Forma Selvagem: Elemental"	s_wild_shape_elm_d	=[[No 16º nível, um druida passa a poder usar Forma Selvagem para se transformar em um elemental Pequeno, Médio ou Grande (ar, terra, fogo ou água) uma vez por dia.
+No nível 8, aprende a se transformar em animais Grandes, no nível 11, em animais Miúdos, e no nível 15, em feras Enormes.]]
+s_wild_shape_elm	="Forma selvagem: elemental"	s_wild_shape_elm_d	=[[No nível 16, a druida aprende a usar a forma selvagem para se transformar em um elemental Pequeno, Médio ou Grande (ar, terra, fogo ou água) 1 vez por dia.
 
-Essas formas elementais são adicionais ao uso normal da Forma Selvagem. Além dos efeitos normais da Forma Selvagem, o druida ganha todas as habilidades extraordinárias, sobrenaturais e semelhantes a magias do elemental. Ela também ganha os talentos do elemental enquanto mantiver a Forma Selvagem, mas mantém seu próprio tipo de criatura.
+Essa transformação elemental conta com usos separados da forma selvagem comum. Ela recebe todas as habilidades extraordinárias, sobrenaturais e similares a magia do elemental, além dos talentos da criatura enquanto mantiver a forma (embora continue com seu próprio tipo de criatura original).
 
-No 18º nível, ela pode assumir forma elemental duas vezes por dia, e no 20º nível pode fazê-lo três vezes por dia.
+No nível 18, pode assumir a forma elemental 2 vezes por dia, e no nível 20, 3 vezes por dia.
 
-No 20º nível, ela pode usar essa habilidade de Forma Selvagem para se transformar em um elemental Enorme.]]
-s_hr_trans			="HD da nova forma = nível de druida <c=twa>(desmarcado: fixo)</c>"
+No nível 20, pode se transformar em um elemental Enorme.]]
+s_hr_trans			="Dados de Vida da nova forma = nível de druida <c=twa>(desmarcado: fixo)</c>"
 -- z_brd
-s_brd_know			="Conhecimento Bardo"		s_brd_know_d	=[[Um bardo pode fazer um teste especial de conhecimento bardico com um bônus igual ao seu nível de bardo + seu modificador de Inteligência para ver se ele conhece alguma informação relevante sobre pessoas notáveis locais, itens lendários ou lugares notáveis. (Se o bardo tem 5 ou mais ranks em Conhecimento (história), ele ganha um bônus de +2 neste teste.)
+s_brd_know			="Conhecimento bárdico"		s_brd_know_d	=[[O bardo pode fazer um teste especial de conhecimento bárdico (1d20 + nível de bardo + modificador de Inteligência) para ver se lembra de histórias, boatos ou lendas sobre figuras ilustres, lugares notáveis ou itens mágicos da região (+2 de bônus se tiver 5 ou mais graduações em Conhecimento [história]).
 
-Um teste de conhecimento bardico bem-sucedido não revelará os poderes de um item mágico, mas pode dar uma pista sobre sua função geral. Um bardo não pode usar "tirar 10" ou "tirar 20" neste teste; esse tipo de conhecimento é essencialmente aleatório.
+Um sucesso não revela todas as propriedades de um item mágico, mas dá uma boa pista de seu funcionamento. Não é permitido escolher 10 nem escolher 20 neste teste.
 
-<b c=tw>DC	Tipo de Conhecimento</b>
-10	Comum, conhecido por pelo menos uma minoria substancial; lendas comuns da população local.
-20	Incomum mas disponível, conhecido por apenas algumas pessoas.
-25	Obscuro, conhecido por poucos, difícil de encontrar.
-30	Extremamente obscuro, conhecido por muito poucos, possivelmente esquecido pela maioria que já o conheceu, possivelmente conhecido apenas por aqueles que não entendem a importância do conhecimento.]]
-s_brd_mus			="Música Bardica"			s_brd_mus_d		=[[Uma vez por dia por nível de bardo, um bardo pode usar sua canção ou poesia para produzir efeitos mágicos nas criaturas ao seu redor (geralmente incluindo a si mesmo, se desejar). Embora essas habilidades se enquadrem na categoria de música bardica e as descrições falem em cantar ou tocar instrumentos, todas podem ser ativadas recitando poesia, entoando, cantando canções líricas, cantando melodias, assobiando, tocando um instrumento, ou tocando um instrumento em combinação com alguma performance falada. Cada habilidade requer tanto um nível mínimo de bardo quanto um número mínimo de ranks na perícia Perform para ser elegível; se um bardo não possui o número necessário de ranks em ao menos uma perícia Perform, ele não adquire a habilidade de música bardica até adquirir os ranks necessários.
+<b c=tw>Classe de Dificuldade	Tipo de Conhecimento</b>
+10			Conhecimento comum, lendas e boatos populares compartilhados pelo povo.
+20			Informação incomum, lendas conhecidas apenas por poucas pessoas.
+25			Segredo obscuro, difícil de encontrar e restrito a estudiosos.
+30			Mistério antiquíssimo e quase esquecido pela história.]]
+s_brd_mus			="Música de bardo"			s_brd_mus_d		=[[Uma vez por dia para cada nível de bardo que possui, o herói pode tocar ou cantar para produzir efeitos mágicos nos aliados e inimigos ao redor (incluindo a si mesmo). Qualquer tipo de performance artística funciona: cantar, recitar poemas, tocar alaúde, assobiar ou declamar versos. Cada melodia exige um nível mínimo de bardo e uma quantidade mínima de graduações na perícia Atuação.
 
-Iniciar um efeito de música bardica é uma ação padrão. Algumas habilidades de música bardica exigem concentração, o que significa que o bardo deve usar uma ação padrão a cada rodada para manter a habilidade. Mesmo ao usar música bardica que não requer concentração, um bardo não pode lançar magias, ativar itens mágicos por conclusão de magia (como pergaminhos), ou ativar itens mágicos por palavra mágica (como varinhas).
+Começar uma melodia é uma ação padrão. Habilidades que exigem concentração demandam uma ação padrão a cada rodada para serem mantidas. Enquanto estiver tocando ou cantando, o bardo não consegue conjurar magias normais nem ativar pergaminhos e varinhas.
 
-Assim como ao lançar uma magia com componente verbal, um bardo surdo tem uma penalidade de 20% c para falhar ao tentar usar música bardica. Se ele falhar, a tentativa ainda conta contra seu limite diário.]]
-s_mus_fas			="Fascinar"			s_mus_fas_d		=[[Um bardo com 3 ou mais ranks em uma perícia Perform pode usar sua música ou poesia para fazer uma ou mais criaturas ficarem fascinadas por ele. Cada criatura a ser fascinada deve estar a até 90 pés, ser capaz de ver e ouvir o bardo, e poder prestar atenção a ele. O bardo também deve ser capaz de ver a criatura. A distração de um combate próximo ou outros perigos impede que a habilidade funcione. Para cada três níveis que o bardo ganha além do 1º, ele pode atingir uma criatura adicional com um único uso desta habilidade.
+Assim como em magias com componente verbal, um bardo surdo tem 20% de chance de falhar ao tentar usar música de bardo (gastando a tentativa diária mesmo se falhar).]]
+s_mus_fas			="Fascinar"					s_mus_fas_d		=[[Com 3 ou mais graduações em Atuação, o bardo usa sua música ou poesia para hipnotizar e fascinar plateias. Cada criatura a ser fascinada deve estar a até 27 metros, enxergar e ouvir o bardo com clareza. Barulhos de combate ou perigos imediatos quebram o efeito. A cada três níveis de bardo além do nível 1, ele pode fascinar um alvo adicional com o mesmo uso.
 
-Para usar a habilidade, o bardo faz um teste de Perform. O resultado do seu teste é a CD para o teste de resistência de Vontade de cada criatura afetada contra o efeito. Se o teste de resistência da criatura for bem-sucedido, o bardo não pode tentar fascinar aquela criatura novamente por 24 horas. Se o teste falhar, a criatura fica quieta e ouve a canção, não realizando outras ações, enquanto o bardo continuar a tocar e se concentrar (até no máximo 1 rodada por nível de bardo). Enquanto fascinada, o alvo recebe penalidade de -4 em testes de perícia feitos como reações, como testes de Ouvir e Percepção. Qualquer ameaça potencial obriga o bardo a fazer outro teste de Perform e concede à criatura um novo teste de resistência contra uma CD igual ao novo resultado do teste de Perform.
+O resultado do teste de Atuação do bardo se torna a Classe de Dificuldade para o teste de Vontade das vítimas. Se o alvo passar, fica imune por 24 horas. Se falhar, fica parado ouvindo a canção em transe enquanto o bardo mantiver a apresentação e a concentração (até 1 rodada por nível de bardo), sofrendo -4 em testes de Observar e Ouvir.
 
-Qualquer ameaça óbvia, como alguém sacando uma arma, lançando uma magia ou mirando uma arma à distância no alvo, quebra automaticamente o efeito. Fascinar é um encanto (compulsão), habilidade que afeta a mente.]]
-s_mus_sug			="Sugestão"			s_mus_sug_d	=[[Um bardo de 6º nível ou superior com 9 ou mais ranks em uma perícia Perform pode fazer uma sugestão (como a magia) a uma criatura que ele já tenha fascinado (ver acima). Usar esta habilidade não interrompe a concentração do bardo no efeito de fascinar, nem permite um segundo teste de resistência contra o efeito de fascinar.
+Qualquer ameaça óbvia (como sacar uma arma ou mirar uma magia) quebra o encanto na hora. É um efeito mental de encantamento (compulsão).]]
+s_mus_sug			="Sugestão"					s_mus_sug_d		=[[No nível 6 ou superior e com 9 ou mais graduações em Atuação, o bardo pode implantar uma sugestão (como na magia de mesmo nome) em uma criatura que já esteja fascinada por sua música.
 
-Fazer uma sugestão não conta contra o limite diário de performances de música bardica do bardo. Um teste de resistência de Vontade (CD 10 + 1/2 nível do bardo + modificador de Carisma do bardo) anula o efeito.
+Usar sugestão não quebra a concentração da música nem consome uma tentativa diária adicional de música de bardo. Um teste de Vontade (Classe de Dificuldade 10 + metade do nível de bardo + modificador de Carisma) anula o efeito.
 
-Sugestão é um encanto (compulsão), habilidade que afeta a mente, dependente de linguagem.]]
-s_mus_sugs			="Sugestão em Massa"		s_mus_sugs_d	=[[Um bardo de 18º nível ou superior com 21 ou mais ranks em uma perícia Perform pode fazer a sugestão simultaneamente a qualquer número de criaturas que ele já tenha fascinado.]]
-s_mus_unspl			="Contracanto"			s_mus_unspl_d	=[[Um bardo com 3 ou mais ranks em uma perícia Perform pode usar sua música ou poesia para contrariar efeitos mágicos que dependem de som (mas não magias que simplesmente têm componentes verbais).
+É uma habilidade mental de encantamento (compulsão) dependente de idioma.]]
+s_mus_sugs			="Sugestão em massa"		s_mus_sugs_d	=[[A partir do nível 18 e com 21 ou mais graduações em Atuação, o bardo pode lançar sugestões simultâneas para qualquer número de criaturas que já estejam fascinadas pela sua música.]]
+s_mus_unspl			="Contracanto"				s_mus_unspl_d	=[[Com 3 ou mais pontos em Atuação, o bardo usa sua música para anular e combater magias e efeitos mágicos que dependam de som e fala.
 
-Cada rodada do contracanto, ele faz um teste de Perform. Qualquer criatura dentro de 30 pés do bardo (incluindo o próprio bardo) que esteja afetada por um ataque mágico sônico ou dependente de linguagem pode usar o resultado do teste de Perform do bardo no lugar de seu teste de resistência se, após rolar o teste de resistência, o resultado do teste de Perform for maior.
+A cada rodada de contracanto, o bardo faz um teste de Atuação. Qualquer criatura a até 9 metros dele (incluindo o próprio bardo) que for alvo de um ataque sônico ou mágico dependente de idioma pode usar o resultado do teste de Atuação do bardo no lugar do seu próprio teste de resistência, caso o número seja superior.
 
-Se uma criatura dentro do alcance do contracanto já estiver sob o efeito de um ataque mágico sônico ou dependente de linguagem não instantâneo, ela ganha outro teste de resistência contra o efeito a cada rodada que ouvir o contracanto, mas deve usar o resultado do teste de Perform do bardo para a defesa.
+Se alguém no alcance já estiver sob o efeito contínuo de uma magia sonora, ganha uma nova salvaguarda a cada rodada que ouvir o contracanto.
 
-Contracanto não tem efeito contra efeitos que não permitem testes de resistência. O bardo pode manter o contracanto por 10 rodadas.]]
-s_mus_atk			="Inspirar Coragem"		s_mus_atk_d		=[[Um bardo com 3 ou mais ranks em uma perícia Perform pode usar canção ou poesia para inspirar coragem em seus aliados (incluindo a si mesmo), reforçando-os contra o medo e melhorando suas habilidades de combate.
+O contracanto não tem efeito contra magias que não permitem testes de resistência. O bardo pode manter o contracanto por até 10 rodadas.]]
+s_mus_atk			="Inspirar coragem"			s_mus_atk_d		=[[Com 3 ou mais graduações em Atuação, o bardo entoa canções de batalha para inspirar seus companheiros (e a si mesmo), afastando o medo e melhorando o desempenho marcial do grupo.
 
-Para ser afetado, um aliado deve ser capaz de ouvir o bardo cantar. O efeito dura enquanto o aliado ouve o bardo cantar e por 5 rodadas depois disso.
+Para receber o benefício, o aliado precisa apenas ouvir a canção. O efeito dura enquanto a música continuar e por mais 5 rodadas após o término.
 
-Um aliado afetado recebe bônus de moral +1 em testes de resistência contra efeitos de encanto e medo e bônus de moral +1 em ataques e rolagens de dano de arma. No 8º nível, e a cada seis níveis de bardo subsequentes, esse bônus aumenta em 1 (+2 no 8º, +3 no 14º, e +4 no 20º, e assim por diante).
+Aliados afetados recebem +1 de bônus de moral em testes de resistência contra medo e encantamento, além de +1 de bônus de moral nas jogadas de ataque e dano com armas. Esse bônus aumenta em +1 no nível 8 (+2), nível 14 (+3) e nível 20 (+4).
 
-Inspirar coragem é uma habilidade que afeta a mente.]]
-s_mus_skl			="Inspirar Competência"	s_mus_skl_d		=[[Um bardo de 3º nível ou superior com 6 ou mais ranks em uma perícia Perform pode usar sua música ou poesia para ajudar um aliado (excluindo a si mesmo) a ter sucesso em uma tarefa.
+É uma habilidade que afeta a mente.]]
+s_mus_skl			="Inspirar competência"		s_mus_skl_d		=[[No nível 3 ou superior e com 6 ou mais graduações em Atuação, o bardo usa suas canções para incentivar e orientar um aliado (não aplicando a si mesmo) a ter sucesso em uma tarefa difícil.
 
-O aliado deve estar a até 30 pés e ser capaz de ver e ouvir o bardo. O bardo também deve ser capaz de ver o aliado. O aliado recebe bônus de competência +2 em testes de perícia com uma habilidade específica enquanto continuar a ouvir a música do bardo. Alguns usos desta habilidade são inviáveis. O efeito dura enquanto o bardo se concentra, até no máximo 2 minutos.
+O aliado precisa estar a até 9 metros e conseguir ver e ouvir o bardo. O companheiro ganha +2 de bônus de competência em testes de uma perícia específica enquanto ouvir a melodia. O efeito dura enquanto o bardo mantiver a concentração (até o máximo de 2 minutos).
 
-Inspirar competência é uma habilidade que afeta a mente.]]
-s_mus_hp			="Inspirar Grandeza"	s_mus_hp_d		=[[Um bardo de 9º nível ou superior com 12 ou mais ranks em uma perícia Perform pode usar música ou poesia para inspirar grandeza em si mesmo ou em um único aliado disposto dentro de 30 pés, concedendo a ele ou a ela capacidade de combate extra. Para cada três níveis que o bardo ganha além do 9º, ele pode atingir um aliado adicional com um único uso desta habilidade (dois no 12º nível, três no 15º, quatro no 18º).
+É uma habilidade que afeta a mente.]]
+s_mus_hp			="Inspirar grandeza"		s_mus_hp_d		=[[No nível 9 ou superior e com 12 ou mais graduações em Atuação, o bardo desperta um heroísmo avassalador em si mesmo ou em um aliado a até 9 metros, concedendo vigor de combate extraordinário. A cada três níveis além do nível 9, ele pode escolher um aliado adicional (dois no nível 12, três no nível 15, quatro no nível 18).
 
-Para inspirar grandeza, o bardo deve cantar e o aliado deve ouvi-lo cantar. O efeito dura enquanto o aliado ouve o bardo cantar e por 5 rodadas depois disso.
+O efeito dura enquanto o aliado ouvir a canção e por mais 5 rodadas após o término.
 
-Uma criatura inspirada com grandeza ganha 2 Dados de Vida bônus (d10), o número correspondente de pontos de vida temporários (aplique o modificador de Constituição da criatura, se houver, a esses Dados de Vida bônus), bônus de competência +2 em rolagens de ataque, e bônus de competência +1 em testes de Fortitude. Os Dados de Vida bônus contam como Dados de Vida normais para determinar o efeito de magias que dependem de Dados de Vida.
+A criatura inspirada ganha 2 Dados de Vida adicionais (d10), somando pontos de vida temporários equivalentes (com base na Constituição do alvo), +2 de bônus de competência nas jogadas de ataque e +1 de bônus de competência nos testes de Fortitude.
 
-Inspirar grandeza é uma habilidade que afeta a mente.]]
-s_mus_def			="Inspirar Heroísmo"		s_mus_def_d		=[[Um bardo de 15º nível ou superior com 18 ou mais ranks em uma perícia de Atuação pode usar música ou poesia para inspirar um tremendo heroísmo em si mesmo ou em um único aliado disposto dentro de 30 pés. Para cada três níveis de bardo que o personagem alcançar além do 15º, ele pode inspirar heroísmo em uma criatura adicional.
+É uma habilidade que afeta a mente.]]
+s_mus_def			="Inspirar heroísmo"		s_mus_def_d		=[[No nível 15 ou superior e com 18 ou mais graduações em Atuação, o bardo inspira bravura lendária em si mesmo ou em um aliado a até 9 metros. A cada três níveis de bardo além do nível 15, pode inspirar mais uma criatura.
 
-Para inspirar heroísmo, o bardo deve cantar e o aliado deve ouvir o canto do bardo por um turno completo. Uma criatura assim inspirada ganha um bônus de moral +4 em testes de resistência e um bônus de esquiva +4 na classe de armadura. O efeito dura enquanto o aliado ouvir o bardo cantar e até 5 turnos depois.
+O bardo canta durante uma rodada completa e o aliado precisa ouvi-lo. A criatura inspirada recebe +4 de bônus de moral em todos os testes de resistência e +4 de bônus de esquiva na classe de armadura. O efeito dura enquanto a música soar e por até 5 rodadas depois.
 
-Inspirar heroísmo é uma habilidade que afeta a mente.]]
-s_hr_mus_def		="efetivo ao ouvir"
-s_mus_free			="Canção da Liberdade"		s_mus_free_d	=[[Um bardo de 12º nível ou superior com 15 ou mais ranks em uma perícia de Atuação pode usar música ou poesia para criar um efeito equivalente à magia quebra de encantamento (nível de conjurador igual ao nível de bardo do personagem).
+É uma habilidade que afeta a mente.]]
+s_hr_mus_def		="passa a valer no mesmo instante em que a música é ouvida"
+s_mus_free			="Canção da liberdade"		s_mus_free_d	=[[No nível 12 ou superior e com 15 ou mais graduações em Atuação, o bardo entoa acordes libertadores capazes de quebrar feitiços, funcionando como a magia quebrar encantamento (com nível de conjurador igual ao seu nível de bardo).
 
-Usar esta habilidade requer 1 minuto de concentração e música ininterruptas, e funciona em um único alvo dentro de 30 pés. Um bardo não pode usar Canção da Liberdade em si mesmo.]]
-s_brk_ench			="Quebra de Encantamento"	s_brk_ench_d	=[[Esta magia liberta as vítimas de encantamentos, transmutações e maldições. Quebra de encantamento pode reverter até mesmo um efeito instantâneo.
+Exige 1 minuto ininterrupto de música e concentração para libertar um único alvo a até 9 metros. Não pode ser usada no próprio bardo.]]
+s_brk_ench			="Quebrar encantamento"		s_brk_ench_d	=[[Esta magia liberta alvos presos por encantamentos, transmutações e maldições, revertendo até mesmo efeitos instantâneos.
 
-Para cada efeito desse tipo, você faz um teste de nível de conjurador (1d20 + nível de conjurador, máximo +15) contra uma CD de 11 + nível de conjurador do efeito. Sucesso significa que a criatura está livre da magia, maldição ou efeito. Para um item mágico amaldiçoado, a CD é 25.
+Para cada efeito, você faz um teste de nível de conjurador (1d20 + nível de conjurador, máximo +15) contra uma Classe de Dificuldade de 11 + nível de conjurador do efeito original (ou dificuldade 25 para itens amaldiçoados). Se passar, a criatura fica livre do efeito.
 
-Se a magia for uma que não pode ser dissipada por dissipar magia, Quebra de encantamento funciona apenas se essa magia for de 5º nível ou inferior.
+Se a magia não puder ser dissipada por dissipar magia, quebrar encantamento só funciona se o feitiço original for de nível 5 ou inferior.
 
-Se o efeito provém de algum item mágico permanente, Quebra de encantamento não remove a maldição do item, mas liberta a vítima dos efeitos do item.]]
-s_hr_brk_ench		="apenas uma ação padrão"
+Se a maldição vier de um item mágico permanente, a magia liberta a vítima dos efeitos, mas não remove a maldição do objeto em si.]]
+s_hr_brk_ench		="exige apenas uma ação padrão"
 
 
 -- misc pwrs
-s_mon_pwrs				="Habilidades Especiais de Monstros"
+s_mon_pwrs				="Habilidades especiais de monstros"
 s_mon_pwrs_d			=[[Muitas criaturas têm habilidades incomuns, incluindo ataques especiais, qualidades especiais e talentos de monstro.
 
 Qualidades especiais incluem defesas, vulnerabilidades e outras habilidades especiais que não são modos de ataque.
 
-Talentos de monstro aplicam-se a habilidades mais comumente encontradas entre monstros ou relacionadas a monstros.
+Talentos de monstro são talentos voltados para criaturas e feras selvagens.
 
 Uma habilidade especial é extraordinária (Ex), semelhante a magia (Sp) ou sobrenatural (Su).]]
 
-s_race_atk_abr			= "Ódio"
-s_race_atk_abr_d		= "+1 bônus racial em jogadas de ataque contra aberrações."
-s_race_atk_gob_orc		= "Ódio"
-s_race_atk_gob_orc_d	= "+1 bônus racial em jogadas de ataque contra orcs e goblinoides."
-s_race_atk_gob_kob		= "Ódio"
-s_race_atk_gob_kob_d	= "+1 bônus racial em jogadas de ataque contra kobolds e goblinoides."
-s_race_atk_gob_orc_rep	= "Ódio"
-s_race_atk_gob_orc_rep_d= "+1 bônus racial em jogadas de ataque contra goblinoides, orcs e humanoides répteis (incluindo kobolds)."
+s_race_atk_abr			= "Inimizade racial"
+s_race_atk_abr_d		= "+1 de bônus racial nas jogadas de ataque contra aberrações."
+s_race_atk_gob_orc		= "Inimizade racial"
+s_race_atk_gob_orc_d	= "+1 de bônus racial nas jogadas de ataque contra orcs e goblinoides."
+s_race_atk_gob_kob		= "Inimizade racial"
+s_race_atk_gob_kob_d	= "+1 de bônus racial nas jogadas de ataque contra kobolds e goblinoides."
+s_race_atk_gob_orc_rep	= "Inimizade racial"
+s_race_atk_gob_orc_rep_d= "+1 de bônus racial nas jogadas de ataque contra goblinoides, orcs e humanoides reptilianos (incluindo kobolds)."
 
-s_race_def_gnt			= "Treinamento Defensivo"
-s_race_def_gnt_d		= "+4 bônus de esquiva à classe de armadura contra monstros do tipo gigante."
-s_ac_dodge_4			= "Treinamento Defensivo"
-s_ac_dodge_4_d			= "+4 bônus de esquiva à Classe de Armadura contra todas as criaturas."
+s_race_def_gnt			= "Treinamento defensivo"
+s_race_def_gnt_d		= "+4 de bônus de esquiva na classe de armadura contra monstros do tipo gigante."
+s_ac_dodge_4			= "Treinamento defensivo"
+s_ac_dodge_4_d			= "+4 de bônus de esquiva na classe de armadura contra todas as criaturas."
 
-s_dr5_cdir				="Redução de Dano 5/ferro frio"
-s_res_ace_5				="Resistência Celestial"	s_res_ace_5_d	="Resistência a ácido 5, frio 5 e eletricidade 5."
-s_res_cef_5				="Resistência Diabólica"	s_res_cef_5_d	="Resistência a frio 5, eletricidade 5 e fogo 5."
-s_res_e_5				="Resistência Elemental"	s_res_e_5_d		="Resistência a eletricidade 5."
-s_res_f_5				="Resistência Elemental"	s_res_f_5_d		="Resistência a fogo 5."
-s_res_c_5				="Resistência Elemental"	s_res_c_5_d		="Resistência a frio 5."
-s_res_a_5				="Resistência Elemental"	s_res_a_5_d		="Resistência a ácido 5."
-s_res_ene				="Resistência a Energia"	s_res_ene_d		="Uma criatura com esta qualidade especial ignora parte do dano do tipo indicado cada vez que recebe dano desse tipo (comumente ácido, frio, fogo ou eletricidade).\n\nA entrada indica a quantidade e o tipo de dano ignorado."
+s_dr5_cdir				="Redução de dano 5/ferro frio"
+s_res_ace_5				="Resistência celestial"	s_res_ace_5_d	="Resistência a ácido 5, frio 5 e eletricidade 5."
+s_res_cef_5				="Resistência infernal"	s_res_cef_5_d	="Resistência a frio 5, eletricidade 5 e fogo 5."
+s_res_e_5				="Resistência elemental"	s_res_e_5_d		="Resistência a eletricidade 5."
+s_res_f_5				="Resistência elemental"	s_res_f_5_d		="Resistência a fogo 5."
+s_res_c_5				="Resistência elemental"	s_res_c_5_d		="Resistência a frio 5."
+s_res_a_5				="Resistência elemental"	s_res_a_5_d		="Resistência a ácido 5."
+s_res_ene				="Resistência a energia"	s_res_ene_d		="A criatura ignora parte do dano do tipo indicado sempre que for atingida (geralmente ácido, frio, fogo ou eletricidade).\n\nA descrição informa a quantidade e o tipo de dano ignorado."
 s_res					="Resistência"
 
-s_dwf_u_imms			= "Imunidades dos Duergar"
-s_dwf_u_imms_d			= "Imunidade a paralisia, fantasmas e veneno."
+s_dwf_u_imms			= "Imunidades duergar"
+s_dwf_u_imms_d			= "Imunidade a paralisia, fantasmas e venenos."
 
-s_hfl_luck				= "Sorte dos Halflings"
-s_hfl_luck_d			= "+1 bônus racial em todos os testes de resistência."
+s_hfl_luck				= "Sorte dos halflings"
+s_hfl_luck_d			= "+1 de bônus racial em todos os testes de resistência."
 s_save_race_2			= "Afortunado"
-s_save_race_2_d			= "+2 bônus racial em todos os testes de resistência."
-s_res_spl_air_race_1	= "Resistência Mágica"
-s_res_spl_air_race_1_d	= "+1 bônus racial em testes de resistência contra magias de ar e efeitos semelhantes a magias. O bônus aumenta em 1 a cada 5 níveis."
-s_res_spl_fire_race_1	= "Resistência Mágica"
-s_res_spl_fire_race_1_d	= "+1 bônus racial em testes de resistência contra magias de fogo e efeitos semelhantes a magias. O bônus aumenta em 1 a cada 5 níveis."
-s_res_spl_water_race_1	= "Resistência Mágica"
-s_res_spl_water_race_1_d= "+1 bônus racial em testes de resistência contra magias de água e efeitos semelhantes a magias. O bônus aumenta em 1 a cada 5 níveis."
-s_res_spl_earth_race_1	= "Resistência Mágica"
-s_res_spl_earth_race_1_d= "+1 bônus racial em testes de resistência contra magias de terra e efeitos semelhantes a magias. O bônus aumenta em 1 a cada 5 níveis."
-s_res_spl_will_race_2	= "Resistência Mágica"
-s_res_spl_will_race_2_d	= "+2 bônus racial em testes de Vontade contra magias e habilidades semelhantes a magias."
-s_race_res_spl_2		= "Resistência Mágica"
-s_race_res_spl_2_d		= "+2 bônus racial em testes de resistência contra magias e efeitos semelhantes a magias."
-s_race_res_spl_3		= "Resistência Mágica"
-s_race_res_spl_3_d		= "+3 bônus racial em testes de resistência contra magias e efeitos semelhantes a magias."
-s_race_res_tox_2		= "Resistência ao Veneno"
-s_race_res_tox_2_d		= "+2 bônus racial em testes de resistência contra veneno."
-s_race_res_tox_3		= "Resistência ao Veneno"
-s_race_res_tox_3_d		= "+3 bônus racial em testes de resistência contra veneno."
-s_spl_res_11			= "Resistência a Magia"
+s_save_race_2_d			= "+2 de bônus racial em todos os testes de resistência."
+s_res_spl_air_race_1	= "Resistência mágica"
+s_res_spl_air_race_1_d	= "+1 de bônus racial nos testes de resistência contra magias e efeitos de ar (aumenta em +1 a cada 5 níveis)."
+s_res_spl_fire_race_1	= "Resistência mágica"
+s_res_spl_fire_race_1_d	= "+1 de bônus racial nos testes de resistência contra magias e efeitos de fogo (aumenta em +1 a cada 5 níveis)."
+s_res_spl_water_race_1	= "Resistência mágica"
+s_res_spl_water_race_1_d= "+1 de bônus racial nos testes de resistência contra magias e efeitos de água (aumenta em +1 a cada 5 níveis)."
+s_res_spl_earth_race_1	= "Resistência mágica"
+s_res_spl_earth_race_1_d= "+1 de bônus racial nos testes de resistência contra magias e efeitos de terra (aumenta em +1 a cada 5 níveis)."
+s_res_spl_will_race_2	= "Resistência mágica"
+s_res_spl_will_race_2_d	= "+2 de bônus racial nos testes de Vontade contra magias e habilidades similares a magia."
+s_race_res_spl_2		= "Resistência mágica"
+s_race_res_spl_2_d		= "+2 de bônus racial nos testes de resistência contra magias e efeitos mágicos."
+s_race_res_spl_3		= "Resistência mágica"
+s_race_res_spl_3_d		= "+3 de bônus racial nos testes de resistência contra magias e efeitos mágicos."
+s_race_res_tox_2		= "Resistência a veneno"
+s_race_res_tox_2_d		= "+2 de bônus racial nos testes de resistência contra venenos."
+s_race_res_tox_3		= "Resistência a veneno"
+s_race_res_tox_3_d		= "+3 de bônus racial nos testes de resistência contra venenos."
+s_spl_res_11			= "Resistência a magia"
 s_spl_res_11_d			= "Possui resistência a magia igual a 11 + níveis de classe."
-s_spl_res_13			= "Resistência a Magia"
+s_spl_res_13			= "Resistência a magia"
 s_spl_res_13_d			= "Possui resistência a magia igual a 13 + níveis de classe."
-s_spl_res_15			= "Resistência a Magia"
+s_spl_res_15			= "Resistência a magia"
 s_spl_res_15_d			= "Possui resistência a magia igual a 15 + níveis de classe."
 
-s_keen_senses_door		= "Sentidos Aguçados"
-s_keen_senses_door_d	= "+2 bônus racial em testes de Busca, Observação e Escuta. O personagem que simplesmente passa a menos de 1,5 m de uma porta secreta ou oculta tem direito a um teste de Busca para notá-la como se estivesse procurando ativamente."
+s_keen_senses_door		= "Sentidos aguçados"
+s_keen_senses_door_d	= "+2 de bônus racial nos testes de Observar, Ouvir e Procurar. Ao passar a até 1,5 m de uma porta secreta ou escondida, o personagem tem direito a um teste de Procurar automático para notá-la, como se estivesse procurando ativamente."
 s_craftsman				= "Artesão"
-s_craftsman_d			= "+2 bônus racial em testes de Avaliar e Artesanato relacionados a pedra ou metal."
+s_craftsman_d			= "+2 de bônus racial nos testes de Avaliação e Ofícios relacionados a pedra ou metal."
 
 
-s_unusual_stonework		= "Trabalhos em Pedra Incomuns"
-s_unusual_stonework_d	= [[Como paredes deslizantes, armadilhas de pedra, construções novas (mesmo quando construídas para combinar com as antigas), superfícies de pedra inseguras, tetos de pedra instáveis e semelhantes.
+s_unusual_stonework		= "Alvenaria incomum"
+s_unusual_stonework_d	= [[Inclui paredes falsas ou corrediças, armadilhas de pedra, construções recentes feitas para imitar as antigas, pisos de rocha solta, tetos instáveis e estruturas similares.
 
-Algo que não é pedra mas está disfarçado como pedra também conta como pedra incomum.]]
+Qualquer objeto ou mecanismo falso que não seja de pedra mas esteja disfarçado como tal também conta como alvenaria incomum.]]
 
-s_stonecunning_more		= [[O personagem que simplesmente se aproxima a 10 pés de pedra incomum pode fazer um teste de Busca como se estivesse procurando ativamente.
+s_stonecunning_more		= [[Ao passar a até 3 metros de uma alvenaria incomum, o personagem pode fazer um teste de Procurar automático para notá-la, como se estivesse investigando a área ativamente.
 
-Além disso, o personagem pode usar a perícia de Busca para encontrar armadilhas de pedra como um ladino pode.
+Além disso, ele pode usar a perícia Procurar para localizar armadilhas de pedra exatamente como um ladino faria.
 
-O personagem também pode intuir profundidade, sentindo sua profundidade aproximada subterrânea tão naturalmente quanto um humano pode sentir qual direção é para cima.]]
+O personagem também possui um senso inato de profundidade, sentindo a que distância está do subsolo com a mesma naturalidade com que sabe onde fica o teto e o chão.]]
 
-s_stonecunning			= "Conhecimento da Pedra"
-s_stonecunning_d		= "+2 de bônus racial em testes de Busca para notar <t=$s_unusual_stonework_nd c=fc_b>unusual stonework</t>. Além disso, o personagem também tem <t=$s_stonecunning_more c=fc_b>other stonework related abilities</t>."
-
-
-s_light_sensitivity		= "Sensibilidade à Luz"
-s_light_sensitivity_d	= "Ofuscado sob luz solar intensa ou dentro do raio de uma magia de luz do dia."
-s_lit_blind				= "Cegueira à Luz"
-s_lit_blind_d			= "Exposição súbita a luz intensa (como luz solar ou uma magia de luz do dia) cega você por 1 rodada. Nas rodadas subsequentes, você fica ofuscado enquanto permanecer na área afetada."
+s_stonecunning			= "Afinidade com pedra"
+s_stonecunning_d		= "+2 de bônus racial nos testes de Procurar para notar <t=$s_unusual_stonework_nd c=fc_b>alvenaria incomum</t>. Além disso, o personagem conta com <t=$s_stonecunning_more c=fc_b>outros dons ligados a pedra e rocha</t>."
 
 
-s_grab_m_2				="Aperto Aprimorado"
-s_grab_m_2_d			=[[Se uma criatura com este ataque especial acerta com uma arma corpo a corpo (geralmente uma garra ou ataque de mordida), ela causa dano normal e tenta iniciar um agarrão como ação livre sem provocar um ataque de oportunidade.
+s_light_sensitivity		= "Sensibilidade à luz"
+s_light_sensitivity_d	= "Fica ofuscado sob luz solar direta ou no raio da magia luz do dia."
+s_lit_blind				= "Cegueira pela luz"
+s_lit_blind_d			= "A exposição súbita à luz intensa (como a luz do sol ou a magia luz do dia) cega o personagem por 1 rodada. Nas rodadas seguintes, ele permanece ofuscado enquanto continuar na área iluminada."
 
-O primeiro teste de agarrão bem-sucedido não causa dano extra. Cada teste de agarrão bem-sucedido que ela realiza nas rodadas subsequentes causa automaticamente o dano indicado para o ataque que estabeleceu a pegada.
 
-Aperto aprimorado funciona apenas contra oponentes pelo menos uma categoria de tamanho menor que a criatura.]]
-s_rake					="Raspar"
-s_rake_d				=[[Uma criatura com este ataque especial ganha ataques naturais extras quando agarra seu inimigo.
+s_grab_m_2				="Agarrar aprimorado"
+s_grab_m_2_d			=[[Ao acertar um golpe corpo a corpo com arma natural (geralmente garras ou mordida), a criatura causa o dano normal do golpe e tenta iniciar um agarrão na hora como uma ação livre, sem provocar ataques de oportunidade.
 
-Normalmente, um monstro pode atacar com apenas uma de suas armas naturais enquanto está agarrando, mas um monstro com a habilidade de raspar geralmente ganha dois ataques de garra adicionais que pode usar apenas contra um oponente agarrado. Ataques de raspar não sofrem a penalidade usual de -4 por atacar com uma arma natural em um agarrão.
+O primeiro teste bem-sucedido de agarrar não causa dano extra. A cada novo teste de agarrar vencido nas rodadas seguintes, a criatura causa automaticamente o dano do golpe que estabeleceu o agarrão.
 
-Um monstro com a habilidade de raspar deve iniciar seu turno agarrando para usar seu raspar - não pode iniciar um agarrão e raspar no mesmo turno.]]
-s_constrict				="Estrupar"
-s_constrict_d			=[[Uma criatura com este ataque especial pode esmagar um oponente, causando dano contuso igual ao dano de sua arma natural primária, após fazer um teste de agarrão bem-sucedido.
+Só funciona contra oponentes pelo menos uma categoria de tamanho menores que a criatura.]]
+s_rake					="Despedaçar"
+s_rake_d				=[[A criatura ganha ataques naturais adicionais sempre que estiver agarrando um oponente.
 
-Se a criatura também possui a habilidade de aperto aprimorado, ela causa dano de estrangulamento além do dano causado pela arma usada para agarrar.]]
-s_swallow				="Engolir Inteiro"
-s_swallow_d				=[[Se uma criatura com este ataque especial iniciar seu turno com um oponente segurado em sua boca (veja Aperto Aprimorado), pode tentar um novo teste de agarrão. Se obtiver sucesso, engole sua presa, e o oponente recebe dano de mordida. A menos que indicado de outra forma, o oponente pode ser até uma categoria de tamanho menor que a criatura que engole.
+Normalmente, monstros só desferem um ataque enquanto agarram, mas quem possui esta habilidade ganha dois ataques extras com as patas traseiras exclusivos contra a presa agarrada (sem sofrer a penalidade padrão de -4 por atacar no agarrão).
 
-Ser engolido tem várias consequências, dependendo da criatura que está engolindo. Uma criatura engolida é considerada agarrada, enquanto a criatura que fez a engolida não é.
+A criatura precisa já começar o seu turno agarrando a vítima para poder usar o Despedaçar, ela não pode iniciar o agarrão e despedaça na mesma rodada.]]
+s_constrict				="Constrição"
+s_constrict_d			=[[A criatura consegue esmagar a presa, causando dano de concussão igual ao dano da sua arma natural primária sempre que vencer um teste de agarrar.
 
-Uma criatura engolida pode tentar se libertar cortando com qualquer arma leve de corte ou perfuração, ou pode simplesmente tentar escapar do agarrão.
+Se também possuir a habilidade agarrar aprimorado, ela soma o dano de constrição ao dano da própria arma usada para segurar o alvo.]]
+s_swallow				="Engolir inteiro"
+s_swallow_d				=[[Se a criatura começar o seu turno segurando uma presa na boca (veja Agarrar Aprimorado), ela pode tentar um novo teste de agarrar. Se vencer, engole a vítima de uma vez, causando o dano de mordida. Salvo indicação em contrário, a presa pode ser até uma categoria de tamanho menor que o monstro.
 
-A classe de armadura do interior de uma criatura que engole inteiro é normalmente 10 + 1/2 de seu bônus de armadura natural, sem modificadores de tamanho ou Destreza.
+Ficar dentro da barriga da criatura traz perigos diversos. A vítima engolida conta como agarrada, mas o monstro que a engoliu continua livre para lutar.
 
-Se a criatura engolida escapar do agarrão, o sucesso a devolve à boca do atacante, onde pode ser mordida ou engolida novamente.]]
-s_attach_m				="Aderir"
-s_attach_m_d			=[[Se uma criatura com esta habilidade acerta com um ataque de mordida, usa suas mandíbulas poderosas para prender-se ao corpo do oponente e causa automaticamente dano de mordida a cada rodada que permanecer aderida.
+A vítima pode tentar abrir caminho para fora rasgando a barriga do monstro com qualquer arma leve perfurante ou cortante, ou tentar se soltar do agarrão.
+
+A classe de armadura do interior do monstro normalmente é 10 + metade da sua armadura natural (sem bônus de tamanho ou Destreza).
+
+Se a vítima conseguir se soltar do agarrão, volta para a boca do monstro, correndo o risco de ser mordida ou engolida de novo.]]
+s_attach_m				="Agarrar-se"
+s_attach_m_d			=[[Ao acertar um ataque de mordida, a criatura trava suas mandíbulas no corpo do oponente e causa dano de mordida automaticamente a cada rodada em que permanecer presa.
 
 Uma criatura aderida perde seu bônus de Destreza à classe de armadura e pode ser atingida por uma arma ou agarrada.]]
-s_con_drn				="Drenagem de Sangue"
-s_con_drn_d				=[[Uma criatura com esta habilidade drena sangue causando 1d4 pontos de dano de Constituição a cada rodada que permanecer aderida.]]
-s_trip_m				="Tropeçar"
-s_trip_m_d				=[[Uma criatura com esta habilidade que acerta com um ataque de garra ou mordida pode tentar tropeçar o oponente como ação livre sem fazer um ataque de toque ou provocar um ataque de oportunidade. Se a tentativa falhar, o oponente não pode reagir para tropeçar a criatura.]]
-s_chg_fatk				="Investida"
-s_chg_fatk_d			=[[Quando uma criatura com este ataque especial faz uma investida, pode seguir com um ataque completo - incluindo ataques de raspar - se a criatura também possuir a habilidade de raspar.]]
-s_chg_dmg				="Investida Poderosa"
-s_chg_dmg_d				=[[Quando uma criatura com este ataque especial faz uma investida, seu ataque causa dano dobrado além dos benefícios e riscos normais de uma investida.]]
-s_trample				="Atropelar"
-s_trample_d				=[[Como ação de rodada completa, uma criatura com este ataque especial pode mover-se até o dobro de sua velocidade e literalmente atropelar quaisquer oponentes pelo menos uma categoria de tamanho menor que ela mesma.
+s_con_drn				="Drenar sangue"
+s_con_drn_d				=[[A criatura drena o sangue da presa, causando 1d4 pontos de dano na Constituição do alvo a cada rodada que continuar grudada.]]
+s_trip_m				="Derrubar"
+s_trip_m_d				=[[Ao acertar uma mordida ou patada, a criatura pode tentar derrubar o adversário no chão como ação livre, sem precisar de ataque de toque e sem abrir brecha para ataques de oportunidade. Se a tentativa falhar, o adversário não pode revidar tentando derrubá-la.]]
+s_chg_fatk				="Bote"
+s_chg_fatk_d			=[[Ao realizar uma investida, a criatura pode desferir um ataque total completo logo em seguida, incluindo os ataques de Despedaçar, caso possua essa habilidade.]]
+s_chg_dmg				="Investida poderosa"
+s_chg_dmg_d				=[[Ao realizar uma investida, o ataque da criatura causa dano dobrado, além de aplicar as vantagens e desvantagens normais da investida.]]
+s_trample				="Pisotear"
+s_trample_d				=[[Com uma ação de rodada completa, a criatura pode se mover até o dobro do seu deslocamento passando literalmente por cima de oponentes que sejam pelo menos uma categoria de tamanho menores que ela.
 
-Um ataque de atropelamento causa dano contuso (o dano de pancada da criatura + 1,5 vezes seu modificador de Força).]]
+O ataque de pisotear causa dano de concussão (dano de pancada da criatura + 1,5x seu modificador de Força).]]
 
-s_trample_e				=[[A criatura simplesmente precisa mover-se sobre os oponentes em seu caminho; qualquer criatura cujo espaço esteja completamente coberto pelo espaço da criatura que atropela está sujeita ao ataque de atropelamento.
+s_trample_e				=[[O monstro só precisa cruzar o caminho dos oponentes, qualquer criatura cujo espaço seja totalmente atropelado pelo corpo do monstro sofre o ataque de pisotear.
 
-Se o espaço de um alvo for maior que 5 pés, ele só é considerado atropelado se a criatura que atropela mover-se sobre todas as casas que ocupa.
+Se o alvo ocupar um espaço maior que 1,5 m, ele só é considerado pisoteado se a criatura passar por cima de todos os quadrados que ele ocupa.
 
-Se a criatura que atropela mover-se sobre apenas parte do espaço de um alvo, o alvo pode fazer um ataque de oportunidade contra a criatura que atropela com penalidade de -4.
+Se a criatura passar apenas por parte do espaço da vítima, o alvo pode fazer um ataque de oportunidade contra ela (com -4 de penalidade).
 
-Uma criatura que atropela e termina seu movimento acidentalmente em um espaço ilegal retorna à última posição legal que ocupou, ou à posição legal mais próxima, se houver uma posição legal mais próxima.
+Se o monstro terminar o movimento em um espaço inválido por acidente, ele recua até a última posição válida ocupada (ou para a mais próxima possível).
 
-Oponentes atropelados podem tentar ataques de oportunidade, mas estes recebem penalidade de -4. Se não fizerem ataques de oportunidade, os oponentes atropelados podem tentar testes de Reflexo para receber metade do dano.
+Vítimas pisoteadas podem reagir com um ataque de oportunidade com -4 de penalidade ou, se preferirem não atacar, tentar uma salvaguarda de Reflexos para sofrer apenas metade do dano.
 
-A CD de resistência contra um ataque de atropelamento de uma criatura é 10 + 1/2 dos Níveis de Golpe da criatura + modificador de Força da criatura.
+A Classe de Dificuldade para resistir ao pisotear é 10 + metade dos Dados de Vida do monstro + modificador de Força.
 
-Uma criatura que atropela só pode causar dano de atropelamento a cada alvo uma vez por rodada, não importa quantas vezes seu movimento passe sobre a criatura alvo.]]
-s_stampede				="Investida em Massa"
-s_stampede_d			=[[Um rebanho assustado de bisões foge como um grupo em direção aleatória (mas sempre para longe da fonte de perigo percebida).
+O dano de pisotear só atinge cada criatura uma única vez por rodada, não importa quantas vezes o monstro passe por cima dela durante o movimento.]]
+s_stampede				="Estouro da manada"
+s_stampede_d			=[[Uma manada de bisões em pânico foge em disparada em grupo para longe do perigo.
 
-Eles literalmente correm sobre qualquer coisa de tamanho Grande ou menor que fique em seu caminho, causando 1d12 pontos de dano para cada cinco bisões no rebanho (teste de Reflexo CD 18 para metade). A CD de resistência baseia-se na Força.]]
-s_sprint				="Corrida Rápida"
-s_sprint_d				=[[Uma vez por hora, uma criatura com esta habilidade pode mover-se dez vezes sua velocidade normal ao fazer uma investida.]]
+Eles passam por cima de qualquer criatura de tamanho Grande ou menor no caminho, causando 1d12 de dano para cada cinco bisões na manada (Reflexos CD 18 reduz à metade, baseado em Força).]]
+s_sprint				="Arrancada"
+s_sprint_d				=[[Uma vez por hora, a criatura atinge até dez vezes o seu deslocamento normal ao realizar uma investida.]]
 s_flight				="Voo"
-s_flight_d				=[[Uma criatura com esta habilidade pode cessar ou retomar o voo como ação livre. Se a habilidade for sobrenatural, torna-se ineficaz em um campo antimagia, e a criatura perde sua capacidade de voar enquanto o efeito antimagia persistir.]]
+s_flight_d				=[[A criatura pode começar ou parar de voar como uma ação livre. Se for uma habilidade sobrenatural, perde o efeito dentro de um campo antimagia, fazendo a criatura cair enquanto o campo persistir.]]
 
 s_ray_m					="Raio"
-s_ray_m_d				=[[Esta forma de ataque especial funciona como um ataque à distância. Acertar com um ataque de raio requer um teste de toque à distância bem-sucedido, ignorando armadura, armadura natural e escudo e usando o bônus de ataque à distância da criatura.
+s_ray_m_d				=[[Funciona como um ataque à distância: exige um teste de toque à distância que ignora armadura, escudo e armadura natural.
 
-Ataques de raio não têm incremento de alcance. O texto descritivo da criatura especifica o alcance máximo, os efeitos e qualquer teste de resistência aplicável.]]
-s_sonic_atk				="Ataques Sônicos"
-s_sonic_atk_d			=[[Salvo indicação em contrário, um ataque sônico segue as regras para áreas de efeito. O alcance da área é medido a partir da criatura que usa o ataque sônico.
+Raios não perdem precisão com a distância, e seu alcance máximo, efeitos e testes de resistência vêm detalhados na descrição da criatura.]]
+s_sonic_atk				="Ataques sônicos"
+s_sonic_atk_d			=[[Salvo indicação em contrário, ataques sônicos se propagam em ondas a partir da criatura. 
 
-Uma vez que um ataque sônico tenha efeito, ensurdecer o alvo ou tapar seus ouvidos não encerra o efeito.
+Uma vez que o efeito atinge o alvo, ensurdecer ou tapar os ouvidos depois não anula o problema.
 
 Tapar os ouvidos antecipadamente permite que os oponentes evitem fazer testes de resistência contra ataques sônicos que afetam a mente, mas não contra outros tipos de ataques sônicos (como os que causam dano).
 
 Tapar os ouvidos é uma ação de rodada completa e requer cera ou outro material à prova de som para colocar nos ouvidos.]]
-s_breath_wpn			="Arma de Sopro"
+s_breath_wpn			="Arma de sopro"
 s_breath_wpn_d			=[[Um ataque de arma de sopro geralmente causa dano e costuma ser baseado em algum tipo de energia.
 
 Essas armas de sopro permitem um teste de Reflexo para metade do dano (CD 10 + 1/2 dos HD raciais da criatura que exala + modificador de Con da criatura que exala). Algumas armas de sopro permitem um teste de Fortitude ou um teste de Vontade ao invés de um teste de Reflexo.
 
-Uma criatura é imune à sua própria arma de sopro salvo indicação em contrário.]]
+A criatura é imune ao seu próprio sopro.]]
 s_poison_m				="Veneno"
 s_poison_m_d			=[[Ataques de veneno causam dano inicial, como dano de habilidade ou outro efeito, ao oponente em um teste de Fortitude falho.
 
-A CD do teste de Fortitude contra esta habilidade é igual a 10 + 1/2 dos HD raciais da criatura + o modificador de Con da criatura. Um teste bem-sucedido evita (nega) o dano.
+A CD do teste de Fortitude contra esta habilidade é igual a 10 + 1/2 dos HD raciais da criatura + o modificador de Con da criatura. Um teste bem-sucedido evita nega o dano.
 
-Salvo indicação em contrário, outro teste de resistência é exigido 1 minuto depois (independentemente do resultado do primeiro teste) para evitar dano secundário.
+Além disso, outro teste de resistência é exigido 1 minuto depois (independentemente do resultado do primeiro teste) para evitar dano secundário.
 
 Uma criatura com ataque de veneno é imune ao seu próprio veneno e ao veneno de outros de sua espécie.]]
 s_poison_con			="Veneno"
-s_poison_con_d			=[[Uma criatura com esta habilidade tem uma mordida venenosa que causa dano inicial e secundário de 1d6 de Con.]]
+s_poison_con_d			=[[A mordida da criatura injeta uma toxina perigosa que drena 1d6 de Constituição no impacto e mais 1d6 de Constituição como dano secundário.]]
 s_filth_bite			="Doença"
-s_filth_bite_d			=[[Uma criatura com esta habilidade que acerta com um ataque de mordida pode infectar febre suja que causa dano de 1d3 de Destreza e 1d3 de Con.
+s_filth_bite_d			=[[A mordida imunda da criatura pode transmitir a febre do esgoto, debilitando a vítima com 1d3 de dano em Destreza e 1d3 em Constituição.
 
-A CD do teste de Fortitude contra esta habilidade é igual a 10 + 1/2 dos HD raciais da criatura + o modificador de Con da criatura. Um teste bem-sucedido evita (nega) o dano.]]
+A CD do teste de Fortitude contra esta habilidade é igual a 10 + 1/2 dos HD raciais da criatura + o modificador de Con da criatura. Um teste bem-sucedido nega o dano.]]
 s_paraly_m				="Paralisia"
 s_paraly_m_d			=[[Este ataque especial deixa a vítima imóvel.
 
-Criaturas paralisadas não podem mover-se, falar ou realizar quaisquer ações físicas. A criatura está enraizada ao chão, congelada e indefesa.
+Trava o corpo da vítima por completo: a criatura não consegue se mover, falar nem realizar ações físicas, ficando congelada e indefesa no lugar (Fortitude anula).
 
-A paralisia afeta o corpo, e um personagem geralmente pode resistir a ela com um teste de Fortitude. Ao contrário de segurar pessoa e efeitos semelhantes, um efeito de paralisia não permite um novo teste a cada rodada.
+A paralisia afeta o corpo, e um personagem geralmente pode resistir a ela com um teste de Fortitude. Um efeito de paralisia não permite um novo teste a cada rodada.
 
 Uma criatura alada que esteja voando no momento em que for paralisada não pode bater as asas e cai. Um nadador não pode nadar e pode se afogar.]]
 s_gaze					="Olhar"
 s_gaze_d				=[[Um ataque especial de olhar entra em efeito quando os oponentes olham para os olhos da criatura. O ataque pode ter quase qualquer tipo de efeito: petrificação, morte, encanto, etc.
 
-O alcance típico é 30 pés. O tipo de teste de resistência para um ataque de olhar varia, mas geralmente é um teste de Vontade ou Fortitude (CD 10 + 1/2 dos HD raciais da criatura que olha + modificador de Car da criatura que olha). Um teste de resistência bem-sucedido nega o efeito.
+O alcance típico é de 9 metros. O tipo de teste de resistência para um ataque de olhar varia, mas geralmente é um teste de Vontade ou Fortitude (CD 10 + 1/2 dos HD raciais da criatura que olha + modificador de Car da criatura que olha). Um teste de resistência bem-sucedido nega o efeito.
 
 Cada oponente dentro do alcance de um ataque de olhar deve tentar um teste de resistência a cada rodada no início de sua vez na ordem de iniciativa. Apenas olhar diretamente para uma criatura com ataque de olhar deixa o oponente vulnerável.]]
 
-s_gaze_e				=[[Os oponentes podem evitar a necessidade de fazer o teste de resistência não olhando para a criatura, de duas maneiras.
+s_gaze_e				=[[Dá para se proteger do olhar petrificante ou mortal de um monstro evitando o contato visual direto das seguintes maneiras:
 
-Desviando o Olhar: O oponente evita olhar para o rosto da criatura, olhando em vez disso para seu corpo, observando sua sombra, rastreando-a em uma superfície reflexiva, etc. Cada rodada, o oponente tem 50% chance de não precisar fazer um teste de resistência contra o ataque de olhar. A criatura com o ataque de olhar, porém, ganha ocultação contra esse oponente.
+Desviar os Olhos: O herói evita olhar no rosto da criatura, mirando no corpo, na sombra ou acompanhando os movimentos pelo reflexo em uma superfície polida. A cada rodada, há 50% de chance de escapar do efeito sem precisar rolar salvaguarda. Em contrapartida, fica mais difícil acertar o monstro, que passa a ter camuflagem contra você.
 
-Usando uma Venda: O oponente não pode ver a criatura de forma alguma (também é possível conseguir isso virando as costas para a criatura ou fechando os olhos). A criatura com o ataque de olhar ganha ocultação total contra o oponente.
+Vendar os Olhos: Fechar os olhos, lutar de costas ou amarrar uma venda no rosto anula o ataque de olhar por completo, mas deixa você lutando às cegas, o monstro ganha camuflagem total contra seus golpes.
 
-Uma criatura com ataque de olhar pode mirar ativamente como ação de ataque escolhendo um alvo dentro do alcance. Esse oponente deve tentar um teste de resistência, mas pode tentar evitar isso como descrito acima. Assim, é possível que um oponente faça um teste de resistência contra o olhar da criatura duas vezes na mesma rodada, uma antes da ação do oponente e outra durante a vez da criatura.
+O monstro também pode usar uma ação de ataque para encarar fixamente um alvo específico, forçando uma salvaguarda imediata (que também pode ser evitada pelos métodos acima). Por isso, um aventureiro pode ter que resistir ao olhar duas vezes na mesma rodada: no começo do próprio turno e na vez do monstro.
 
-Ataques de olhar podem afetar oponentes etéreos. Uma criatura é imune aos ataques de olhar de outros de sua espécie salvo indicação em contrário.
+O poder do olhar atravessa planos e atinge até alvos no Plano Etéreo. Monstros da mesma espécie são naturalmente imunes aos olhares uns dos outros.
 
-Aliados de uma criatura com ataque de olhar podem ser afetados. Todos os aliados da criatura são considerados como desviando o olhar da criatura com ataque de olhar, e têm 50% chance de não precisar fazer um teste de resistência contra o ataque de olhar a cada rodada.
+Cuidado com o fogo amigo: aliados do monstro também podem ser pegos pelo olhar, embora contem sempre como se estivessem desviando os olhos (com 50% de chance de escapar do efeito a cada rodada).
 
-A criatura também pode velar seus olhos, anulando assim sua habilidade de olhar.]]
+O monstro pode fechar ou tapar os próprios olhos quando quiser desativar o poder.]]
 
 s_fear_m				="Medo"
-s_fear_m_d				=[[Ataques de medo podem ter vários efeitos. Se um efeito de medo permite um teste de resistência, é um teste de Vontade (CD 10 + 1/2 dos HD raciais da criatura temível + modificador de Car da criatura). Todos os ataques de medo são efeitos de medo que afetam a mente.]]
-s_fear_aura				="Aura de Medo"
-s_fear_aura_d			=[[O uso desta habilidade é uma ação livre. A aura pode congelar um oponente (como o desespero de uma múmia) ou funcionar como a magia medo. Outros efeitos são possíveis. Uma aura de medo é um efeito de área. O texto descritivo fornece o tamanho e o tipo de área.]]
-s_fear_cone				="Cones de Medo"
-s_fear_cone_d			=[[Esses efeitos geralmente funcionam como a magia medo.]]
-s_fear_ray				="Raios de Medo"
-s_fear_ray_d			=[[Esses efeitos geralmente funcionam como a magia medo.]]
-s_fear_look				="Presença Aterrorizante"
-s_fear_look_d			=[[Esta qualidade especial torna a própria presença de uma criatura desconcertante para os inimigos.
+s_fear_m_d				=[[Poderes de pavor causam efeitos variados, desde hesitação até pânico descontrolado. Salvaguardas para resistir ao medo usam testes de Vontade (Classe de Dificuldade 10 + metade dos Dados de Vida raciais do monstro + modificador de Carisma). Todos são efeitos mágicos que afetam a mente.]]
+s_fear_aura				="Aura de medo"
+s_fear_aura_d			=[[Ativada instantaneamente como uma ação livre, esta aura emana uma presença sinistra que gela a espinha dos inimigos (como o pavor paralisante de uma múmia) ou espalha o efeito da magia medo pela área ao redor.]]
+s_fear_cone				="Cones de pavor"
+s_fear_cone_d			=[[Rajadas de energia aterrorizante em formato de cone que produzem os mesmos efeitos da magia medo.]]
+s_fear_ray				="Raios de pavor"
+s_fear_ray_d			=[[Disparos concentrados de puro terror que funcionam como a magia medo contra o alvo atingido.]]
+s_fear_look				="Presença aterradora"
+s_fear_look_d			=[[Avistar a criatura em combate, atacando ou sobrevoando a batalha já basta para abalar a coragem dos adversários e deixá-los apavorados.
 
-Ela entra em efeito automaticamente quando a criatura realiza algum tipo de ação dramática (como avançar, atacar ou rosnar). Oponentes dentro do alcance que testemunrem a ação podem ficar amedrontados ou abalados. O alcance costuma ser 30 pés, e a duração costuma ser 5d6 rodadas.
+Dispara automaticamente sempre que o monstro realiza uma ação intimidadora (como atacar, investir ou soltar um rugido ameaçador). Inimigos no alcance que presenciarem a cena podem ficar abalados ou apavorados. O alcance típico é de 9 metros e a duração costuma ser de 5d6 rodadas.
 
-Esta habilidade afeta apenas oponentes com menos Dados de Vida ou níveis que a criatura possui. Um oponente afetado pode resistir aos efeitos com um teste de Vontade bem-sucedido (CD 10 + 1/2 dos HD raciais da criatura aterrorizante + modificador de Car da criatura aterrorizante).
+Só afeta oponentes com menos Dados de Vida ou níveis do que o monstro. Um teste bem-sucedido de Vontade (CD 10 + metade dos Dados de Vida raciais da criatura + modificador de Carisma) resiste ao efeito.
 
-Um oponente que obtém sucesso no teste de resistência fica imune à presença aterrorizante da mesma criatura por 24 horas.
+Quem passa no teste fica imune à presença aterradora dessa mesma criatura por 24 horas.
 
-Presença aterrorizante é um efeito de medo que afeta a mente.]]
+A presença aterradora é um efeito mágico de medo que afeta a mente.]]
 
-s_abi_loss_m			="Perda de Pontuação de Habilidade"
-s_abi_loss_m_d			=[[Alguns ataques reduzem a pontuação de uma ou mais habilidades do oponente. Essa perda pode ser temporária (dano de habilidade) ou permanente (drenagem de habilidade).]]
-s_abi_dmg_m				="Dano de Habilidade"
-s_abi_dmg_m_d			=[[Este ataque danifica a pontuação de habilidade de um oponente. O texto descritivo da criatura indica a habilidade e a quantidade de dano.
+s_abi_loss_m			="Perda de atributos"
+s_abi_loss_m_d			=[[Certos ataques drenam ou danificam os atributos da vítima. Essa perda pode ser temporária (dano de atributo) ou permanente (drenagem de atributo).]]
+s_abi_dmg_m				="Dano de atributo"
+s_abi_dmg_m_d			=[[Este golpe reduz temporariamente o valor de um ou mais atributos da vítima, conforme especificado na descrição do monstro.
 
-Se um ataque que causa dano de habilidade obtém um acerto crítico, ele causa o dobro da quantidade indicada de dano (se o dano for expresso como intervalo de dados, role dois dados).
+Se o ataque que causa dano de atributo acertar um acerto crítico, o dano no atributo é dobrado (role dois dados se o dano for expresso em dados).
 
-O dano de habilidade se recupera à razão de 1 ponto por dia para cada habilidade afetada.]]
-s_abi_drn_m				="Drenagem de Habilidade"
-s_abi_drn_m_d			=[[Este efeito reduz permanentemente a pontuação de habilidade de um oponente vivo quando a criatura acerta com um ataque corpo a corpo. O texto descritivo da criatura indica a habilidade e a quantidade drenada.
+Pontos perdidos por dano de atributo são recuperados naturalmente à taxa de 1 ponto por dia para cada atributo afetado (ou restaurados por magias de cura).]]
+s_abi_drn_m				="Drenagem de atributo"
+s_abi_drn_m_d			=[[Este ataque drena e reduz permanentemente o valor de atributo de uma criatura viva ao acertar um golpe corpo a corpo. O atributo afetado e a quantidade drenada vêm detalhados na descrição do monstro.
 
-Se um ataque que causa drenagem de habilidade obtém um acerto crítico, ele drena o dobro da quantidade indicada (se o dano for expresso como intervalo de dados, role dois dados).
+Em caso de acerto crítico, a quantidade drenada é dobrada.
 
-Salvo especificação em contrário na descrição da criatura, uma criatura que drena ganha 5 pontos de vida temporários (10 em um acerto crítico) sempre que drena uma pontuação de habilidade, independentemente de quantos pontos drena. Pontos de vida temporários ganhos dessa forma duram no máximo 1 hora.
+Salvo indicação em contrário, a criatura ganha 5 pontos de vida temporários (10 em acertos críticos) toda vez que drena atributos de uma vítima, independentemente de quantos pontos drenou. Esses pontos de vida temporários duram até 1 hora.
 
-Alguns ataques de drenagem de habilidade permitem um teste de Fortitude (CD 10 + 1/2 dos HD raciais da criatura que drena + modificador de Car da criatura que drena). Se nenhum teste de resistência for mencionado, nenhum é permitido.]]
-s_ene_drn_m				="Drenagem de Energia"
-s_ene_drn_m_d			=[[Este ataque drena a energia vital de um oponente vivo e ocorre automaticamente quando um ataque corpo a corpo ou à distância acerta.
+Certos ataques de drenagem permitem teste de Fortitude (Classe de Dificuldade 10 + metade dos Dados de Vida raciais do monstro + modificador de Carisma) para anular o efeito. Se nenhuma salvaguarda for mencionada, a drenagem é automático.]]
+s_ene_drn_m				="Drenagem de energia"
+s_ene_drn_m_d			=[[Este ataque profano drena a força vital de criaturas vivas no momento do impacto de um golpe corpo a corpo ou à distância.
 
-Cada drenagem de energia bem-sucedida concede um ou mais níveis negativos. Se um ataque que inclui drenagem de energia obtém um acerto crítico, ele drena o dobro da quantidade dada.
+Cada drenagem bem-sucedido impõe um ou mais níveis negativos à vítima. Em caso de acerto crítico, a quantidade de níveis negativos aplicados é dobrada.
 
-A menos que especificado de outra forma na descrição da criatura, uma criatura drenadora ganha 5 pontos de vida temporários (10 em um acerto crítico) para cada nível negativo que concede a um oponente. Esses pontos de vida temporários duram no máximo 1 hora.]]
+Salvo indicação em contrário, o monstro ganha 5 pontos de vida temporários (10 em acertos críticos) para cada nível negativo infligido ao oponente, com duração máxima de 1 hora.]]
 
-s_ene_drn_m_e			=[[Um oponente afetado recebe penalidade de -1 em todos os testes de perícia e testes de habilidade, rolagens de ataque e testes de resistência, e perde um nível efetivo ou Dado de Vida (sempre que nível for usado em uma rolagem de dado ou cálculo) para cada nível negativo.
+s_ene_drn_m_e			=[[A cada nível negativo acumulado, a vítima sofre -1 de penalidade em testes de perícia, testes de atributo, jogadas de ataque e testes de resistência, além de perder 1 nível efetivo ou Dado de Vida para qualquer cálculo de jogo.
 
-Um conjurador perde um espaço de magia do nível mais alto de magias que pode lançar e (se aplicável) uma magia preparada desse nível; essa perda persiste até que o nível negativo seja removido.
+Conjuradores perdem um espaço de magia do círculo mais alto que conseguem lançar (e a magia preparada correspondente), perda que persiste até que o nível negativo seja removido.
 
-Os níveis negativos permanecem até que passem 24 horas ou até que sejam removidos com uma magia, como restauração. Se um nível negativo não for removido antes de 24 horas, a criatura afetada deve fazer um teste de resistência de fortitude (CD 10 + 1/2 HD racial da criatura drenadora + modificador de Car da criatura drenadora).
+Níveis negativos duram 24 horas ou até serem curados por magias como restauração. Se não forem removidos em 24 horas, a criatura afetada deve fazer um teste de Fortitude (Classe de Dificuldade 10 + metade dos Dados de Vida raciais do monstro + modificador de Carisma) para cada nível negativo.
 
-Com sucesso, o nível negativo desaparece sem dano à criatura. Com falha, o nível negativo desaparece, mas o nível da criatura também é reduzido em um. Um teste de resistência separado é exigido para cada nível negativo.]]
+Se passar no teste, o nível negativo se dissipa sem sequelas. Se falhar, o nível negativo é removido, mas o personagem perde 1 nível permanentemente. É exigido um teste separado para cada nível negativo acumulado.]]
 
 s_spl_m					="Magias"
-s_spl_m_d				=[[Às vezes, uma criatura pode lançar magias arcanas ou divinas assim como um membro de uma classe de conjurador pode (e pode ativar itens mágicos de acordo). Essas criaturas estão sujeitas às mesmas regras de conjuração que os personagens, exceto conforme segue.
+s_spl_m_d				=[[Algumas criaturas conseguem conjurar magias arcanas ou divinas como se pertencessem a uma classe conjuradora (podendo também ativar itens mágicos relacionados). Elas seguem as mesmas regras normais de magia, com as seguintes exceções:
 
-Uma criatura que conjura e que não possui mãos ou braços pode fornecer qualquer componente somático que a magia exija movendo seu corpo. Essa criatura também não necessita de componentes materiais para suas magias. Ela pode lançar a magia tocando o componente necessário (mas não se o componente estiver na posse de outra criatura) ou tendo o componente necessário em sua pessoa. Às vezes, criaturas conjuradoras utilizam o talento Esquivar Materiais para evitar lidar com componentes sem custo.
+Criaturas sem braços ou mãos realizam gestos somáticos movendo o próprio corpo. Elas ainda precisam dos componentes materiais das magias, bastando tocar o componente ou carregá-lo consigo (muitas usam o talento Esconjurar Materiais para dispensar componentes simples).
 
-Uma criatura que conjura não é realmente membro de uma classe a menos que sua entrada diga o contrário, e não ganha nenhuma habilidade de classe.
+O monstro não pertence formalmente à classe a menos que sua descrição diga o contrário, não recebendo outras habilidades daquela classe.
 
-Uma criatura com acesso a magias de clérigo deve prepará-las da maneira normal e recebe magias de domínio se anotado, mas não recebe os poderes concedidos por domínio a menos que tenha pelo menos um nível na classe de clérigo.]]
-s_spl_res				="Resistência a Magia"
-s_spl_res_d				=[[Uma criatura com resistência a magia pode evitar os efeitos de magias e habilidades semelhantes a magias que a afetem diretamente.
+Criaturas que lançam magias de clérigo precisam prepará-las normalmente e recebem magias de domínio se indicado, mas não ganham os poderes concedidos do domínio a menos que possuam níveis reais na classe clérigo.]]
+s_spl_res				="Resistência a magia"
+s_spl_res_d				=[[Criaturas com resistência a magia conseguem ignorar magias e habilidades similares a magia direcionadas contra elas.
 
-Para determinar se uma magia ou habilidade semelhante a magia funciona contra uma criatura com resistência a magia, o conjurador deve fazer um teste de nível de conjurador (1d20 + nível de conjurador).
+Para que um feitiço funcione contra esse alvo, o conjurador precisa fazer um teste de nível de conjurador (1d20 + nível de conjurador).
 
-Se o resultado for igual ou superior à resistência a magia da criatura, a magia funciona normalmente, embora a criatura ainda possa fazer um teste de resistência.]]
-s_spl_imm				="Imunidade a Magia"
-s_spl_imm_d				=[[Uma criatura com imunidade a magia evita os efeitos de magias e habilidades semelhantes a magias que a afetem diretamente. Isso funciona exatamente como resistência a magia, exceto que não pode ser superado.
+Se o resultado igualar ou superar a resistência a magia do monstro, a magia fura a proteção e afeta o alvo normalmente (embora a criatura ainda tenha direito ao seu teste de resistência padrão).]]
+s_spl_imm				="Imunidade a magia"
+s_spl_imm_d				=[[A criatura é totalmente imune aos efeitos de magias e habilidades similares a magia que a tenham como alvo. Funciona exatamente como uma resistência a magia impenetrável, que não pode ser superada por testes de conjurador.
 
-Às vezes, a imunidade a magia é condicional ou se aplica apenas a magias de determinado tipo ou nível.
+Por vezes, a imunidade é condicional ou restrita a certas escolas ou círculos de magia.
 
-Magias que não permitem resistência a magia não são afetadas pela imunidade a magia.]]
-s_summon_m				="Invocação"
-s_summon_m_d			=[[Uma criatura com a habilidade de invocação pode invocar criaturas específicas de seu tipo como se estivesse lançando a magia invocar monstro, mas geralmente tem apenas uma chance limitada de sucesso (conforme especificado na entrada da criatura). Role d%: Em caso de falha, nenhuma criatura responde ao chamado.
+Magias que ignoram resistência a magia por padrão continuam afetando criaturas com imunidade a magia.]]
+s_summon_m				="Invocar"
+s_summon_m_d			=[[A criatura pode convocar outros seres da sua própria espécie como na magia invocar monstros, geralmente com uma chance percentual de sucesso (conforme indicado em sua ficha). Role 1d%: se falhar, nenhum aliado atende ao chamado.
 
-Criaturas invocadas retornam automaticamente ao local de origem após 1 hora. Uma criatura que acabou de ser invocada não pode usar sua própria habilidade de invocação por 1 hora.
+Aliados invocados voltam para seu plano de origem após 1 hora. Uma criatura recém-invocada não pode usar seu próprio poder de invocação durante 1 hora.
 
-A maioria das criaturas com a habilidade de invocação não a usa levianamente, pois ficam vinculadas à criatura invocada. Em geral, a utilizam apenas quando necessário para salvar suas próprias vidas.
+A maioria dos monstros evita usar essa habilidade à toa para não ficar devendo favores aos aliados invocados, reservando o chamado apenas para salvar a própria pele.
 
-Um nível de magia apropriado é fornecido para cada habilidade de invocação para fins de testes de concentração e tentativas de dispersar a criatura invocada.
+Cada habilidade de invocação possui um nível de magia equivalente para fins de testes de Concentração e tentativas de dissipar a criatura invocada.
 
-Nenhum ponto de experiência é concedido para monstros invocados.]]
-s_psionics				="Psíquicos"
-s_psionics_d			=[[Estas são habilidades semelhantes a magias que uma criatura gera com o poder de sua mente. Habilidades psíquicas geralmente podem ser usadas à vontade.]]
+Derrotar criaturas invocadas não concede pontos de experiência.]]
+s_psionics				="Poderes psiônicos"
+s_psionics_d			=[[São habilidades similares a magia manifestadas puramente pela força da mente da criatura, normalmente utilizáveis à vontade.]]
 
 s_hp_reg				="Regeneração"
-s_hp_reg_d				=[[Uma criatura com esta habilidade é difícil de matar. Dano causado à criatura é tratado como dano não letal. A criatura cura automaticamente o dano não letal a uma taxa fixa por rodada (sem efeito após a morte).
+s_hp_reg_d				=[[Criaturas com esta habilidade são extremamente difíceis de matar: todo dano comum que sofrem é convertido em dano não-letal, curando-se automaticamente a uma taxa fixa a cada rodada (sem efeito após a morte).
 
-Certas formas de ataque, tipicamente fogo e ácido, causam dano letal à criatura, que não desaparece. Além disso, esses ataques específicos impedem a criatura de regenerar na rodada seguinte (ela não cura o dano e morre normalmente).
+Certas formas de ataque, quase sempre fogo e ácido, causam dano letal direto que não regenera e anulam a regeneração na rodada seguinte, permitindo que a criatura morra normalmente.
 
-Formas de ataque que não causam dano de pontos de vida ignoram a regeneração. A regeneração também não restaura pontos de vida perdidos por fome, sede ou asfixia.
+Ataques que não causam dano a pontos de vida ignoram a regeneração. A regeneração também não recupera vida perdida por fome, sede ou asfixia.
 
-Algumas criaturas regeneradoras podem fazer crescer novamente partes perdidas de seus corpos e podem recolocar membros ou partes do corpo cortados. Partes cortadas que não são recolocadas murcham e morrem normalmente.
+Muitas criaturas regenerativas conseguem regenerar partes perdidas do corpo ou colar membros decepados de volta. Membros não recolocados apodrecem normalmente.
 
-Uma criatura deve ter um valor de Constituição para possuir a habilidade de regeneração.]]
-s_fast_heal				="Cura Rápida"
-s_fast_heal_d			=[[Uma criatura com a qualidade especial de cura rápida recupera pontos de vida a uma taxa excepcionalmente alta, geralmente 1 ou mais pontos de vida por rodada.
+Apenas criaturas com valor de Constituição podem ter regeneração.]]
+s_fast_heal				="Cura acelerada"
+s_fast_heal_d			=[[A criatura recupera pontos de vida com velocidade impressionante, normalmente 1 ou mais pontos por rodada.
 
-Exceto onde indicado aqui, a cura rápida é como a cura natural. A cura rápida não restaura pontos de vida perdidos por fome, sede ou asfixia, e não permite que a criatura regenere partes do corpo perdidas. A menos que indicado de outra forma, não permite que partes do corpo perdidas sejam recolocadas.]]
-s_ene_res				="Resistência a Energia"
-s_ene_res_d				=[[Uma criatura com esta qualidade especial ignora parte do dano do tipo indicado sempre que recebe dano desse tipo (comumente ácido, frio, fogo ou eletricidade).]]
-s_ene_vul				="Vulnerabilidade a Energia"
-s_ene_vul_d				=[[Algumas criaturas têm vulnerabilidade a certo tipo de efeito de energia (tipicamente frio ou fogo). Essa criatura recebe 50% a mais de dano do que o normal do efeito, independentemente de ser permitido um teste de resistência, ou se o teste for bem-sucedido ou falhar.]]
-s_turn_res				="Resistência a Turno"
-s_turn_res_d			=[[Uma criatura com esta qualidade especial (geralmente um morto-vivo) é menos facilmente afetada por clérigos ou paladinos. Ao resolver um turno, repreensão, comando ou tentativa de fortalecimento, adicione o número indicado ao total de Dados de Vida da criatura.]]
-s_ferocity				="Feroz"
-s_ferocity_d			=[[Uma criatura com esta habilidade é um combatente tão tenaz que continua a lutar sem penalidade mesmo estando incapacitada ou morrendo.]]
+Exceto pelo ritmo acelerado, funciona exatamente como a cura natural. A cura acelerada não recupera vida perdida por fome, sede ou asfixia, e não permite regenerar nem colar membros decepados.]]
+s_ene_res				="Resistência a energia"
+s_ene_res_d				=[[A criatura ignora parte do dano do tipo indicado toda vez que for atingida por essa energia (normalmente ácido, frio, fogo ou eletricidade).]]
+s_ene_vul				="Vulnerabilidade a energia"
+s_ene_vul_d				=[[A criatura é frágil contra determinado tipo de energia (geralmente frio ou fogo), sofrendo metade do dano a mais (+50% de dano) de qualquer ataque desse elemento, passe ela no teste de resistência ou não.]]
+s_turn_res				="Resistência a expulsão"
+s_turn_res_d			=[[Esta criatura (normalmente um morto-vivo) é mais difícil de ser expulsa por clérigos ou paladinos. Ao resolver tentativas de expulsar, fascinar, comandar ou revigorar mortos-vivos, some o número indicado aos Dados de Vida totais da criatura.]]
+s_ferocity				="Ferocidade"
+s_ferocity_d			=[[A criatura é tão obstinada e feroz no combate que continua lutando com fúria total sem sofrer penalidades mesmo quando estiver incapacitada ou à beira da morte.]]
 s_rage_hurt				="Fúria"
-s_rage_hurt_d			=[[Uma criatura com esta habilidade que recebe dano em combate entra em fúria berserker no seu próximo turno, arranhando e mordendo loucamente até que ela ou seu oponente esteja morto.
+s_rage_hurt_d			=[[Ao sofrer dano em combate, a criatura entra em uma fúria selvagem no seu próximo turno, mordendo e golpeando com violência cega até que ela ou o oponente estejam mortos.
 
-Ela ganha +4 em Força, +4 em Constituição e -2 na classe de armadura.
+Ela recebe +4 em Força, +4 em Constituição e -2 na classe de armadura.
 
-A criatura não pode encerrar sua fúria voluntariamente.]]
+A criatura não pode acabar com a fúria por vontade própria.]]
 
-s_blindsight			="Visão Cega"
-s_blindsight_d			=[[Esta habilidade é semelhante à percepção cega, mas muito mais discriminatória. Usando sentidos não visuais, como sensibilidade a vibrações, olfato apurado, audição aguda ou ecolocalização, uma criatura com visão cega se movimenta e luta tão bem quanto uma criatura que vê.
+s_blindsight			="Percepção às cegas"
+s_blindsight_d			=[[Muito mais apurada que o sentido cego, esta habilidade permite que o monstro use sentidos não-visuais, como sensibilidade a vibrações, olfato refinado, audição aguçada ou ecolocalização, para manobrar e lutar com a mesma precisão de quem enxerga perfeitamente.
 
-Invisibilidade, escuridão e a maioria dos tipos de ocultação são irrelevantes, embora a criatura deva ter linha de efeito até uma criatura ou objeto para discerni-los. O alcance da habilidade é especificado no texto descritivo da criatura. Normalmente a criatura não precisa fazer testes de observar ou ouvir para notar criaturas dentro do alcance de sua visão cega.
+Invisibilidade, escuridão mágica e a maioria das formas de camuflagem são inúteis contra ela, desde que haja uma linha de efeito livre até o alvo. O alcance é indicado na descrição da criatura, e ela não precisa fazer testes de Observar ou Ouvir para notar inimigos dentro dessa área.
 
-A menos que indicado de outra forma, a visão cega é contínua, e a criatura não precisa fazer nada para usá-la. Algumas formas de visão cega, porém, devem ser ativadas como ação livre. Se for o caso, isso é indicado na descrição da criatura. Se uma criatura precisar ativar sua habilidade de visão cega, ela só obtém os benefícios da visão cega durante seu turno.
+Salvo indicação em contrário, a percepção às cegas é passiva e contínua. Caso precise ser ativada como ação livre, seus benefícios duram apenas durante o turno da criatura.
 
-Relacionado: Botos e baleias podem "ver" emitindo sons de alta frequência, inaudíveis para a maioria das outras criaturas, que lhes permitem localizar objetos e criaturas dentro de 120 pés. Uma magia silêncio anula isso e força a criatura a depender de sua visão, que é aproximadamente tão boa quanto a de um humano.]]
-s_blindsense			="Percepção Cega"
-s_blindsense_20			="Percepção Cega 20 ft."
-s_blindsense_30			="Percepção Cega 30 ft."
-s_blindsense_40			="Percepção Cega 40 ft."
-s_blindsense_60			="Percepção Cega 60 ft."
-s_blindsense_d			=[[Usando sentidos não visuais, como olfato ou audição aguçados, uma criatura com percepção cega percebe coisas que não pode ver.
+Relacionado: Botos e baleias "enxergam" por ecolocalização emitindo sons de alta frequência inaudíveis para a maioria das pessoas, detectando alvos a até 36 metros. A magia silêncio anula esse radar biológico, forçando o animal a depender da visão comum.]]
+s_blindsense			="Sentido cego"
+s_blindsense_20			="Sentido cego 6 m"
+s_blindsense_30			="Sentido cego 9 m"
+s_blindsense_40			="Sentido cego 12 m"
+s_blindsense_60			="Sentido cego 18 m"
+s_blindsense_d			=[[Usando sentidos apurados como olfato ou audição aguçada, a criatura consegue notar a presença de alvos que não pode ver diretamente.
 
-Normalmente a criatura não precisa fazer testes de Observar ou Ouvir para determinar a localização de uma criatura dentro do alcance de sua habilidade de percepção cega, desde que tenha linha de efeito até essa criatura.
+Ela não precisa de testes de Observar ou Ouvir para saber a posição exata de uma criatura no alcance (desde que haja linha de efeito livre até ela).
 
-Qualquer oponente que a criatura não pode ver ainda tem ocultação total contra a criatura com percepção cega, e a criatura ainda tem a chance normal de erro ao atacar inimigos que têm ocultação.
+Porém, qualquer inimigo invisível ainda conta com camuflagem total contra o monstro, mantendo a chance normal de erro nos ataques.
 
-Visibilidade ainda afeta o movimento de uma criatura com percepção cega. Uma criatura com percepção cega ainda é negada ao bônus de Destreza à classe de armadura contra ataques de criaturas que não pode ver.
+A falta de visibilidade ainda reduz o deslocamento do monstro, e ele continua perdendo o bônus de Destreza na classe de armadura contra golpes de inimigos que não consegue ver com os próprios olhos.
 
 Relacionado:
-Um morcego percebe e localiza criaturas dentro de 20 pés.
-Um morcego terrível usa ecolocalização para determinar a localização de criaturas dentro de 40 pés.
-Um tubarão pode localizar criaturas submersas dentro de um raio de 30 pés. Essa habilidade funciona apenas quando o tubarão está submerso.]]
-s_tremorsense			="Sensibilidade a Tremores"
-s_tremorsense_d			=[[Uma criatura com sensibilidade a tremores é sensível às vibrações no solo e pode determinar automaticamente a localização de qualquer coisa que esteja em contato com o solo.
+Morcegos comuns localizam criaturas a até 6 metros.
+Morcegos Terríveis usam ecolocalização apurada a até 12 metros.
+Tubarões detectam criaturas sob a água em um raio de 9 metros.]]
+s_tremorsense			="Sentido sísmico"
+s_tremorsense_d			=[[A criatura sente as menores vibrações no chão e localiza automaticamente qualquer coisa que esteja em contato direto com o solo.
 
-Criaturas aquáticas com sensibilidade a tremores também podem perceber a localização de criaturas que se movem através da água.
+Criaturas aquáticas com sentido sísmico também conseguem sentir a posição exata de seres se movendo através da água.
 
-O alcance da habilidade é especificado no texto descritivo da criatura.]]
-s_scent					="Cheiro"
-s_scent_d				=[[Esta habilidade extraordinária permite que uma criatura detecte inimigos que se aproximam, fareje inimigos ocultos e rastreie pelo sentido do olfato.]]
+O alcance da habilidade é especificado na descrição da criatura.]]
+s_scent					="Faro"
+s_scent_d				=[[Esta habilidade extraordinária permite farejar inimigos se aproximando, desmascarar alvos escondidos e seguir rastros pelo cheiro.]]
 
-s_scent_e				=[[Uma criatura com a habilidade de cheiro pode detectar oponentes pelo sentido do olfato, geralmente dentro de 30 pés. Se o oponente está a favor do vento, o alcance é 60 pés. Se está contra o vento, o alcance é 15 pés. Cheiros fortes, como fumaça ou lixo podre, podem ser detectados em duas vezes os alcances acima. Cheiros avassaladores, como o odor de gambá ou o fedor de troglodita, podem ser detectados em três vezes esses alcances.
+s_scent_e				=[[A criatura fareja a presença de oponentes pelo cheiro a até 9 metros de distância. A favor do vento, o alcance sobe para 18 metros, contra o vento, cai para 4,5 metros. Odores fortes (como fumaça ou lixo podre) dobram esses alcances, cheiros avassaladores (como o fedor de um troglodita) triplicam a distância.
 
-A criatura detecta a presença de outra criatura, mas não sua localização específica. Anotar a direção do cheiro é uma ação de movimento. Se ela se mover a até 5 pés da fonte do cheiro, a criatura pode determinar essa fonte.
+O faro revela que há alguém por perto, mas não o quadrado exato. Descobrir a direção do cheiro consome uma ação de movimento. Se chegar a até 1,5 m da fonte, o monstro crava a posição exata do alvo.
 
-Uma criatura com o talento Rastrear e a habilidade de cheiro pode seguir rastros pelo olfato, fazendo um teste de Sabedoria para encontrar ou seguir um rastro. O CD típico para um rastro fresco é 10. O CD aumenta ou diminui dependendo de quão forte é o odor da presa, do número de criaturas e da idade do rastro. Para cada hora que o rastro está frio, o CD aumenta em 2. A habilidade segue as regras do talento Rastrear. Criaturas que rastreiam pelo cheiro ignoram os efeitos de condições de superfície e baixa visibilidade.
+Quem possui o talento Rastrear e a habilidade faro pode seguir rastros pelo cheiro com testes de Sabedoria (a Classe de Dificuldade típica para uma trilha fresca é 10, aumentando em +2 a cada hora que o rastro esfria). Rastrear pelo cheiro ignora escuridão e condições ruins do solo.
 
-Criaturas com a habilidade de cheiro podem identificar odores familiares assim como os humanos reconhecem vistas familiares.
+Criaturas com a habilidade faro conseguem identificar odores familiares com a mesma naturalidade com que reconhecem rostos conhecidos.
 
-Água, particularmente água corrente, arruína um rastro para criaturas que respiram ar. Contudo, criaturas que respiram água e têm a habilidade de cheiro podem usá-la na água facilmente.
+Água corrente apaga o rastro para criaturas terrestres, mas seres aquáticos com faro conseguem rastrear na água sem problemas.
 
-Cheiros falsos e poderosos podem mascarar facilmente outros cheiros. A presença de tal odor estraga completamente a capacidade de detectar ou identificar criaturas corretamente, e o CD base de Sobrevivência para rastrear torna-se 20 ao invés de 10.]]
-s_scent_180				="Cheiro Aguçado"
-s_scent_180_d			=[[Uma criatura com esta habilidade pode perceber criaturas pelo cheiro em um raio de 180 pés e pode detectar sangue na água a uma distância de até 1 milha.]]
+Cheiros fortes propositais podem mascarar o rastro, elevando a Classe de Dificuldade base de Sobrevivência para 20.]]
+s_scent_180				="Faro aguçado"
+s_scent_180_d			=[[A criatura fareja seres em um raio impressionante de 54 metros  e detecta sangue na água a até 1,5 km de distância.]]
 s_telepathy				="Telepatia"
-s_telepathy_d			=[[Uma criatura com esta habilidade pode comunicar-se telepaticamente com qualquer outra criatura dentro de um certo alcance (especificado na entrada da criatura, geralmente 100 pés) que possua uma linguagem.
+s_telepathy_d			=[[A criatura pode se comunicar mentalmente com qualquer ser no alcance (geralmente 30 metros) que compreenda algum idioma.
 
-É possível direcionar múltiplas criaturas simultaneamente telepaticamente, embora manter uma conversa telepática com mais de uma criatura ao mesmo tempo seja tão difícil quanto falar e ouvir várias pessoas ao mesmo tempo.
+É possível falar com vários alvos de uma vez, embora manter conversas telepáticas simultâneas exija a mesma concentração de tentar conversar com várias pessoas falando ao mesmo tempo.
 
-Algumas criaturas têm uma forma limitada de telepatia, enquanto outras têm uma forma mais poderosa da habilidade.]]
+Algumas criaturas possuem formas mais limitadas de telepatia, enquanto outras contam com variantes de alcance muito maior.]]
 
-s_hold_breath			="Prender a Respiração"
-s_hold_breath_d			=[[Uma criatura com esta habilidade pode prender a respiração por um número de rodadas antes de correr o risco de se afogar.
+s_hold_breath			="Prender a respiração"
+s_hold_breath_d			=[[A criatura consegue segurar o fôlego por várias rodadas antes de correr risco de afogamento:
 
-Crocodilo, Boto	6 x Con
-Baleia		8 x Con
-Lizardfolk e outros	4 x Con]]
+Crocodilo, Boto		6 x Constituição
+Baleia			8 x Constituição
+Homem-lagarto e outros	4 x Constituição]]
 s_amphibious			="Anfíbio"
-s_amphibious_d			=[[Uma criatura aquática com esta habilidade pode respirar ar.]]
-s_ink_cloud				="Nuvem de Tinta"
-s_ink_cloud_d			=[[Uma criatura com esta habilidade pode emitir uma nuvem de tinta negra como carvão de 10 pés de altura por 10 pés de largura por 10 pés de comprimento (esse tamanho se aplica a polvo e lula, enquanto polvo gigante e lula gigante têm o dobro de comprimento, largura e altura) uma vez por minuto como ação livre.
+s_amphibious_d			=[[Criatura aquática que consegue respirar perfeitamente fora d'água.]]
+s_ink_cloud				="Nuvem de tinta"
+s_ink_cloud_d			=[[Uma vez por minuto como ação livre, a criatura expele uma cortina de tinta negra densa de 3 metros cúbicos (o dobro para polvos gigantes e lulas gigantes).
 
-A nuvem fornece ocultação total, que a criatura normalmente usa para escapar de uma luta perdida. Toda visão dentro da nuvem é obscurecida.]]
-s_jet					="Jato"
-s_jet_d					=[[Uma criatura com esta habilidade pode impulsionar-se para trás uma vez por rodada como ação de rodada completa, a uma certa velocidade (polvo, polvo gigante: 200 pés; lula: 240 pés; lula gigante: 320 pés).
+A nuvem concede camuflagem total, servindo como rota de fuga perfeita para escapar de lutas perigosas. A visão dentro da tinta fica completamente bloqueada.]]
+s_jet					="Propulsão"
+s_jet_d					=[[Uma vez por rodada como uma ação de rodada completa, a criatura pode disparar em linha reta para trás em alta velocidade (polvo comum e gigante: 60 m, lula: 72 m, lula gigante: 96 m).
 
-Ela deve mover-se em linha reta, mas não provoca ataques de oportunidade enquanto se impulsiona.]]
-s_dr					="Redução de Dano"	s_dr_d	=[[Uma criatura com esta qualidade especial ignora dano da maioria das armas e ataques naturais. Ferimentos curam imediatamente, ou a arma ricocheteia inofensivamente (em ambos os casos, o oponente sabe que o ataque foi ineficaz), a menos que o ataque venha de um tipo específico de arma.
+Esse jato de fuga não provoca ataques de oportunidade durante o movimento.]]
+s_dr					="Redução de dano"	s_dr_d	=[[A criatura ignora parte do dano da maioria das armas e ataques físicos. O golpe parece bater em uma couraça impenetrável ou o ferimento se fecha na hora, a menos que o ataque venha de um tipo específico de arma.
 
-<b>Formato da Descrição: </b>A quantidade de dano ignorado / o tipo de arma que anula a habilidade.
+<b>Formato: </b>Quantidade de dano ignorado / tipo de arma que supera a proteção.
 
 <b>Exemplos:</b>
-10/Mágica: 10 de dano ignorado. Uma arma mágica supera a redução de dano.
-5/Adamantino: 5 de dano ignorado. Uma arma adamantina supera a redução de dano.
-3/-: 3 de dano ignorado. Nenhuma arma anula a redução de dano.
+10/Magia: Ignora 10 de dano. Apenas armas mágicas causam dano total.
+5/Adamante: Ignora 5 de dano. Apenas armas forjadas em adamante causam dano total.
+3/-: Ignora 3 de dano. Nenhuma arma supera a redução.
 
-<b>Aumentos:</b>
-Barbaro: A partir do 7º nível, aumenta +1 a cada 3 níveis de classe subsequentes (7, 10, 13...).
-Defensor Anão: A partir do 6º nível, aumenta +1 a cada 4 níveis de classe subsequentes (6, 10, 14...).
-Senhor Elemental: A partir do 2º nível, aumenta +1 a cada 2 níveis de classe subsequentes (2, 4, 6...).]]-- z_dr
+<b>Evolução por classe:</b>
+Bárbaro: A partir do nível 7, sobe em +1 a cada 3 níveis seguintes na classe (nível 7, 10, 13...).
+Defensor anão: A partir do nível 6, sobe em +1 a cada 4 níveis seguintes na classe (nível 6, 10, 14...).
+Senhor elemental: A partir do nível 2, sobe em +1 a cada 2 níveis seguintes na classe (nível 2, 4, 6...).]]
 
-s_pass_without_trace	= "Passar sem Rastro"
-s_pass_without_trace_d	= "O(s) sujeito(s) pode(m) mover-se através de qualquer tipo de terreno e não deixar pegadas nem cheiro. Rastrear os sujeitos é impossível por meios não mágicos."
+s_pass_without_trace	= "Passos sem pegadas"
+s_pass_without_trace_d	= "Os alvos protegidos cruzam qualquer terreno sem deixar pegadas nem rastros de cheiro, tornando-se impossíveis de serem rastreados por meios não-mágicos."
 
-s_pwr_nondetection		= "Não Detecção"
-s_pwr_nondetection_d	= [[A criatura ou objeto protegido torna-se difícil de detectar por feitiços de adivinhação como clarouvido/clarividência, localizar objeto e detectar feitiços. Não Detecção também impede a localização por itens mágicos como bolas de cristal.
+s_pwr_nondetection		= "Dificultar detecção"
+s_pwr_nondetection_d	= [[Protege a criatura ou objeto contra magias de adivinhação e espionagem, como clarividência/clariaudiência, localizar objeto, detectar magias e bolas de cristal.
 
-Se uma adivinhação for tentada contra a criatura ou item protegido, o conjurador da adivinhação deve ter sucesso em um teste de nível de conjurador (1d20 + nível de conjurador) contra uma CD de 11 + o nível de conjurador do lançador que usou não detecção. Se você lançar não detecção em si mesmo ou em um item que está em sua posse, a CD é 15 + seu nível de conjurador.
+Quem tentar espionar o alvo protegido precisa passar em um teste de nível de conjurador (1d20 + nível de conjurador) contra uma Classe de Dificuldade de 11 + nível de conjurador da magia dificultar detecção (ou dificuldade 15 + nível de conjurador caso você lance a magia em si mesmo ou em um item que esteja segurando).
 
-Se lançado sobre uma criatura, não detecção protege o equipamento da criatura assim como a própria criatura.]]
+Lançada sobre uma criatura, a magia protege tanto o herói quanto todo o seu equipamento.]]
 
 -- z_esc_pwr
-s_sf_knowledge		="Talento Foco de Perícia: Conhecimento (qualquer)"
-s_sf_craft			="Talento Foco de Perícia: Artesanato (qualquer)"
-s_sf_profession		="Talento Foco de Perícia: Profissão (qualquer)"
-s_sf_perform		="Talento Foco de Perícia: Atuação (qualquer)"
-s_any_metamagic		="Qualquer talento de metamagia"
-s_mm_cft_itm_x3		="Qualquer três talentos de metamagia ou criação de itens"
-s_spl_focus_x2		="Foco de Magia em duas escolas de magia"
+s_sf_knowledge		="Foco em perícia: Conhecimento (qualquer)"
+s_sf_craft			="Foco em perícia: Ofício (qualquer)"
+s_sf_profession		="Foco em perícia: Profissão (qualquer)"
+s_sf_perform		="Foco em perícia: Atuação (qualquer)"
+s_any_metamagic		="Um talento metamágico qualquer"
+s_mm_cft_itm_x3		="Três talentos metamágicos ou de criação de itens quaisquer"
+s_spl_focus_x2		="Foco em Magia em duas escolas de magia diferentes"
 
 
 -- z_lit
-s_lit_0					= "Escuro"
-s_lit_3					= "Mais Sombrio"
-s_lit_2					= "Sombrio"
-s_lit_1					= "Brilhante"
+s_lit_0					= "Escuridão"
+s_lit_3					= "Penumbra profunda"
+s_lit_2					= "Penumbra"
+s_lit_1					= "Claro"
 s_lit_unkn				= "Iluminação desconhecida"
-s_spl_k					= "Escuridão Mágica"
+s_spl_k					= "Escuridão mágica"
 
 s_bf_lit				= "Iluminação ambiente"
 s_show_precise_lit		= "Área de iluminação precisa"
 
-s_hr_team_lit_t			= "Quando esta regra caseira está ativada, assume-se que todas as criaturas carregam uma fonte de luz, incluindo animais que normalmente não carregam uma fonte de luz."
-s_hr_team_lit			= "Uma fonte de luz carregada por uma criatura fornece iluminação apenas para o seu próprio lado"
-s_hr_lit_rng			= "Raio de iluminação sombria reduzido em 1/4"
-s_hooded_lantern		= "Lanterna com Capuz"
-s_hooded_lantern_d		= "Uma lanterna com capuz tem lados com persianas ou dobradiças. Ela ilumina claramente um raio de 30 pés e fornece iluminação sombria em um raio de 60 pés. Queima por 6 horas com um meio litro de óleo."
-s_cover_lit				= "Cobrir/descobrir fonte de luz"
-s_cover_lit_d			= "Cobrir ou descobrir o efeito da magia de luz/escuridão no local ou no personagem."
+s_hr_team_lit_t			= "Quando esta regra da casa está ativa, considera-se que todas as criaturas carregam uma fonte de luz consigo, inclusive animais que normalmente não usariam tochas ou lanternas."
+s_hr_team_lit			= "A fonte de luz portada por uma criatura ilumina apenas para a sua própria equipe"
+s_hr_lit_rng			= "Reduz o raio de penumbra em 1/4"
+s_hooded_lantern		= "Lanterna furta-fogo"
+s_hooded_lantern_d		= "A lanterna furta-fogo possui aletas articuladas para direcionar a luz. Ilumina com clareza um raio de 9 metros e projeta penumbra por mais 9 metros adicionais (raio total de 18 metros), queimando por 6 horas com um frasco de óleo."
+s_cover_lit				= "Cobrir/abrir fonte de luz"
+s_cover_lit_d			= "Cobre ou revela o efeito mágico de luz ou escuridão no local ou no personagem."
 
-s_darkvision_30			= "Visão no Escuro 30 pés"
-s_darkvision_60			= "Visão no Escuro 60 pés"
-s_darkvision_90			= "Visão no Escuro 90 pés"
-s_darkvision_120		= "Visão no Escuro 120 pés"
-s_darkvision_150		= "Visão no Escuro 150 pés"
-s_darkvision_180		= "Visão no Escuro 180 pés"
-s_darkvision_210		= "Visão no Escuro 210 pés"
-s_darkvision_240		= "Visão no Escuro 240 pés"
-s_darkvision_270		= "Visão no Escuro 270 pés"
-s_darkvision_300		= "Visão no Escuro 300 pés"
-s_darkvision			= "Visão no Escuro"
-s_darkvision_d			= "Personagens com visão no escuro podem ver no escuro. A visão no escuro é apenas em preto e branco, mas funciona como a visão normal. A presença de luz não atrapalha a visão no escuro."
-s_darkvision_b			= "Personagens com visão no escuro podem ver no escuro."
+s_darkvision_30			= "Visão no escuro 9 m"
+s_darkvision_60			= "Visão no escuro 18 m"
+s_darkvision_90			= "Visão no escuro 27 m"
+s_darkvision_120		= "Visão no escuro 36 m"
+s_darkvision_150		= "Visão no escuro 45 m"
+s_darkvision_180		= "Visão no escuro 54 m"
+s_darkvision_210		= "Visão no escuro 63 m"
+s_darkvision_240		= "Visão no escuro 72 m"
+s_darkvision_270		= "Visão no escuro 81 m"
+s_darkvision_300		= "Visão no escuro 90 m"
+s_darkvision			= "Visão no escuro"
+s_darkvision_d			= "Criaturas com visão no escuro enxergam na escuridão total em preto e branco com a mesma nitidez da visão comum. Fontes de luz próximas não atrapalham a visão no escuro."
+s_darkvision_b			= "Criaturas com visão no escuro enxergam na escuridão total."
 
-s_hr_low_light_vision	= "Visão em luz baixa trata iluminação sombria como iluminação brilhante e não pode ver mais longe"
-s_low_light_vision		= "Visão em Luz Baixa"
-s_low_light_vision_d	= "Personagens com visão em luz baixa têm olhos tão sensíveis à luz que podem ver duas vezes mais longe que o normal em luz fraca. Dobre o raio efetivo da luz brilhante e da iluminação sombria para esses personagens. Visão em luz baixa é visão em cores."
-s_low_light_vision_b	= "Personagens com visão em luz baixa podem ver duas vezes mais longe que o normal em luz fraca."
-s_low_lit_vis_4			= "Visão em Luz Baixa Superior"
-s_low_lit_vis_4_d		= "Semelhante à visão em luz baixa, você pode ver quatro vezes mais longe que o normal em luz fraca."
+s_hr_low_light_vision	= "A visão na penumbra trata áreas de penumbra como luz plena, sem enxergar além desse raio"
+s_low_light_vision		= "Visão na penumbra"
+s_low_light_vision_d	= "Personagens com visão na penumbra possuem olhos extremamente sensíveis à luz, enxergando o dobro da distância normal em ambientes pouco iluminados. O alcance da luz plena e da penumbra dobra para eles, mantendo a distinção perfeita de cores."
+s_low_light_vision_b	= "Personagens com visão na penumbra enxergam o dobro da distância normal em ambientes pouco iluminados."
+s_low_lit_vis_4			= "Visão na penumbra superior"
+s_low_lit_vis_4_d		= "Similar à visão na penumbra comum, mas permite enxergar até quatro vezes mais longe sob iluminação fraca."
 
 
-s_cover_concealment		= "Cobertura e Ocultação"
+s_cover_concealment		= "Cobertura e camuflagem"
 
 s_cover					= "Cobertura"
-s_cover_d				= [[Uma das melhores defesas disponíveis é a cobertura. Ao se proteger atrás de uma árvore, de uma parede, do lado de uma carroça ou das ameias de um castelo, você pode se proteger de ataques, especialmente ataques à distância, e também de ser avistado.
+s_cover_d				= [[Uma das melhores proteções em combate é buscar cobertura. Abrigando-se atrás de árvores, muretas, carroças ou ameias de castelos, você se protege contra ataques (principalmente disparos à distância) e dificulta que o notem.
 
-Para determinar se seu alvo tem cobertura contra seu ataque à distância, escolha um canto de seu quadrado. Se qualquer linha desse canto até qualquer canto do quadrado do alvo passar por um quadrado ou borda que bloqueie a linha de efeito ou forneça cobertura, ou por um quadrado ocupado por uma criatura, o alvo tem cobertura (+4 à CA).
+Para saber se o alvo tem cobertura contra seu ataque à distância, trace linhas imaginárias a partir de um dos cantos do seu quadrado até todos os cantos do quadrado do alvo. Se qualquer linha cruzar um obstáculo, parede ou quadrado ocupado por outra criatura, o alvo recebe cobertura (+4 na classe de armadura).
 
-Ao fazer um ataque corpo a corpo contra um alvo adjacente, seu alvo tem cobertura se qualquer linha do seu quadrado ao quadrado do alvo passar por uma parede (incluindo uma parede baixa). Ao fazer um ataque corpo a corpo contra um alvo que não esteja adjacente a você (como com uma arma de alcance), use as regras para determinar cobertura de ataques à distância.
+No corpo a corpo adjacente, o alvo ganha cobertura se houver um muro ou parapeito entre vocês. Contra alvos não-adjacentes (com armas de haste), usam-se as mesmas regras de ataque à distância.
 
-<b c=ty>Cobertura e Testes de Reflexo: </b>Cobertura concede um bônus de +2 em testes de Reflexo contra ataques que se originam ou explodem a partir de um ponto do outro lado da cobertura em relação a você, como uma arma de sopro ou um raio de relâmpago. Observe que efeitos de área, como uma bola de fogo, podem contornar cantos e assim negar esse bônus de cobertura.
+<b c=ty>Cobertura e Reflexos: </b>A cobertura concede +2 de bônus nos testes de Reflexos contra ataques que explodam ou se originem do outro lado da barreira (como sopros de dragão ou relâmpagos). Efeitos que contornam quinas (como a bola de fogo) anulam este bônus de cobertura.
 
-<b c=ty>Cobertura Suave: </b>Criaturas, até mesmo seus inimigos, podem lhe fornecer cobertura contra ataques à distância. Contudo, essa cobertura suave não fornece bônus em testes de Reflexo.
+<b c=ty>Cobertura leve: </b>Criaturas no caminho (mesmo inimigos) concedem cobertura contra disparos à distância, mas não fornecem bônus em testes de Reflexos.
 
-<b c=ty>Cobertura Superior: </b>Semelhante à cobertura, mas o alvo está coberto por uma área maior e recebe o dobro dos bônus normais de cobertura à CA e aos testes de Reflexo (para +8 e +4, respectivamente). Apenas ataques à distância podem sofrer cobertura superior; ataques corpo a corpo sofrem no máximo cobertura.
+<b c=ty>Cobertura superior: </b>Quando o alvo está quase todo escondido atrás de uma grande estrutura, os bônus dobram (+8 na classe de armadura e +4 nos testes de Reflexos). Válido apenas contra ataques à distância.
 
-<b c=ty>Cobertura Total: </b>Se você não tem linha de efeito para seu alvo (por exemplo, se ele está completamente atrás de uma parede alta), ele é considerado como tendo cobertura total contra você. Você não pode fazer um ataque contra um alvo que tem cobertura total.
+<b c=ty>Cobertura total: </b>Se não houver linha de efeito livre até o alvo (por exemplo, atrás de uma parede inteira), o alvo tem cobertura total e não pode ser alvejado diretamente.
 
-<b c=ty>Cobertura e Ataques de Oportunidade: </b>Você não pode executar um ataque de oportunidade contra um oponente com cobertura em relação a você.]]
+<b c=ty>Cobertura e ataques de oportunidade: </b>Você não pode realizar ataques de oportunidade contra alvos que tenham cobertura em relação a você.]]
 
-s_concealment			= "Ocultação"
-s_total_concealment		= "Ocultação Total"
-s_concealment_d			= [[Além da cobertura, outra forma de evitar ataques é dificultar que os oponentes saibam onde você está. Ocultação abrange todas as circunstâncias em que nada bloqueia fisicamente um golpe ou disparo, mas algo interfere na precisão do atacante. Normalmente, a ocultação é fornecida por uma área sombria, escuridão, névoa ou efeitos mágicos que dificultam localizar a posição de um alvo.
+s_concealment			= "Camuflagem"
+s_total_concealment		= "Camuflagem total"
+s_concealment_d			= [[Enquanto a cobertura depende de barreiras sólidas, a camuflagem decorre de tudo aquilo que atrapalha a visão do atacante, como sombras densas, escuridão, neblina espessa ou magias ilusórias.
 
-Ocultação concede ao sujeito de um ataque bem-sucedido uma chance de 20% c% de que o atacante tenha errado por causa da ocultação. Se o atacante acertar, o defensor faz um teste de chance de erro em percentil para evitar ser atingido. Condições múltiplas de ocultação não se acumulam.
+A camuflagem comum impõe 20% de chance de erro em ataques bem-sucedidos: mesmo acertando a jogada de ataque, o atacante precisa superar a chance de erro para acertar o golpe. Diferentes fontes de camuflagem não são cumulativas.
 
-<b c=ty>Ocultação Total: </b>Se você tem linha de efeito para um alvo mas não linha de visão (por exemplo, se ele está na escuridão, ou se você está cego), ele é considerado como tendo ocultação total contra você. Você não pode atacar o alvo, embora possa atacar um quadrado que acredita que ele ocupe. Um ataque bem-sucedido em um quadrado ocupado por um inimigo com ocultação total tem 50% de chance de erro. Além disso, você não pode executar um ataque de oportunidade contra o alvo.
+<b c=ty>Camuflagem total: </b>Se você sabe onde o alvo está mas não consegue enxergá-lo de forma alguma (na escuridão total ou enquanto estiver cego), ele conta com camuflagem total (50% de chance de erro nos ataques) e você não pode desferir ataques de oportunidade contra ele.
 
-<b c=ty>Ignorando a Ocultação: </b>A ocultação nem sempre é eficaz. Uma área sombria ou escuridão não fornece nenhuma ocultação contra um oponente com visão no escuro. Personagens com visão em luz baixa podem ver claramente a uma distância maior com a mesma fonte de luz que outros personagens.]]
+<b c=ty>Como superar a camuflagem: </b>A escuridão comum não concede camuflagem contra oponentes com visão no escuro, e heróis com visão na penumbra enxergam com clareza muito além de outras pessoas com a mesma tocha.]]
 
-s_vision_and_light		= "Visão e Luz"
-s_vision_and_light_d	= [[O campo de visão de um personagem depende da luz no campo de batalha. Quando a luz ambiente está fraca, uma fonte de luz portátil pode fornecer iluminação adicional.
-
-
-O brilho da iluminação tem um impacto significativo na visão:
-
-<b>Brilhante: </b>todos os personagens podem ver claramente.
-
-<b>Sombrio: </b>as criaturas podem ver vagamente. Criaturas dentro desta área têm ocultação.
-
-<b>Escuro: </b>as criaturas ficam efetivamente cegas. Criaturas dentro desta área têm ocultação total.
+s_vision_and_light		= "Visão e iluminação"
+s_vision_and_light_d	= [[O campo de visão de um herói depende da luz no campo de batalha. Em ambientes escuros, tochas e lanternas portáteis fornecem iluminação extra crucial.
 
 
-<b c=ty>Visão compartilhada: </b>Aliados podem compartilhar informações de visão de forma aproximada entre si, mas os modificadores de ataque reais de um personagem dependem da sua própria visão.
+A intensidade da luz dita o que você consegue ver:
 
-<b c=ty>Visão de luz baixa: </b>Personagens com visão de luz baixa (elfos, gnomos e meio-elfos) podem ver objetos duas vezes mais longe que o raio indicado.
+<b>Claro: </b>Todos enxergam perfeitamente sem nenhuma penalidade.
 
-<b c=ty>Visão no escuro: </b>Personagens com visão no escuro (anões e meio-orcs) podem ver áreas iluminadas normalmente, bem como áreas escuras dentro de 60 pés.]]
+<b>Penumbra: </b>A visão fica turva e criaturas nesta área ganham camuflagem (20% de chance de erro).
+
+<b>Escuridão: </b>Criaturas sem visão no escuro ficam cegas e alvos na área ganham camuflagem total (50% de chance de erro).
+
+
+<b c=ty>Visão compartilhada: </b>Aliados compartilham informações visuais gerais da batalha, mas as jogadas de ataque individuais dependem do que cada personagem consegue enxergar por conta própria.
+
+<b c=ty>Visão na penumbra: </b>Elfos, gnomos e meio-elfos enxergam o dobro da distância normal sob a mesma fonte de luz.
+
+<b c=ty>Visão no escuro: </b>Anões e meio-orcs enxergam perfeitamente na escuridão total a até 18 metros.]]

@@ -1,159 +1,159 @@
 -- z_mon	there are some same text in races.lua, copy & paste may needed.
 monsters={
-{n="Formiga Gigante Soldado"},
-{n="Formiga Gigante Operária"},
-{n="Formiga Gigante Zangão"},
-{n="Formiga Gigante Rainha"},
-{n="Aranha Gigante Caçadora"},
-{n="Aranha Gigante Tecelã de Teia"},
+{n="Formiga-gigante soldado"},
+{n="Formiga-gigante operária"},
+{n="Formiga-gigante zangão"},
+{n="Formiga-gigante rainha"},
+{n="Aranha-gigante caçadora"},
+{n="Aranha-gigante tecelã"},
 
-{n="Rato Gigante"},
+{n="Rato gigante"},
 {n="Rato Terrível"},
 {n="Lobo"},
 {n="Lobo Terrível"},
 {n="Javali"},
 {n="Javali Terrível"},
-{n="Urso Pardo"},
+{n="Urso-pardo"},
 {n="Urso Terrível"},
 
 {n="Salamandra"},
-{n="Lagarto Tóxico"},
-{n="Lagarto Elétrico"},
+{n="Lagarto venenoso"},
+{n="Lagarto elétrico"},
 {n="Basilisco"},
 
-{n="Goblin Recruta"},
-{n="Goblin Batedor"},
-{n="Goblin Cortador"},
-{n="Goblin Empalador"},
-{n="Goblin Ladino"},
-{n="Goblin Atirador"},
-{n="Goblin Incendiário"},
-{n="Goblin Sussurrador de Sapos"},
+{n="Goblin recruta"},
+{n="Goblin batedor"},
+{n="Goblin degolador"},
+{n="Goblin empalador"},
+{n="Goblin ladino"},
+{n="Goblin atirador"},
+{n="Goblin incendiário"},
+{n="Goblin encantador de sapos"},
 
-{n="Bugbear Escultor de Carne"},
-{n="Bugbear Caçador de Sangue"},
-{n="Bugbear Estrangulador"},
-{n="Bugbear Chefe"},
+{n="Bugbear retalhador"},
+{n="Bugbear farejador de sangue"},
+{n="Bugbear estrangulador"},
+{n="Bugbear chefe tribal"},
 
-{n="Hobgoblin Recruta"},
-{n="Hobgoblin Soldado"},
-{n="Hobgoblin Arqueiro"},
-{n="Hobgoblin Patrulheiro"},
-{n="Hobgoblin Sacerdote de Guerra"},
-{n="Hobgoblin Conjurador de Guerra"},
-{n="Comandante Hobgoblin"},
-{n="Senhor da Guerra Hobgoblin"},
+{n="Hobgoblin recruta"},
+{n="Hobgoblin soldado"},
+{n="Hobgoblin arqueiro"},
+{n="Hobgoblin patrulheiro"},
+{n="Hobgoblin clérigo de guerra"},
+{n="Hobgoblin conjurador de guerra"},
+{n="Hobgoblin comandante"},
+{n="Hobgoblin senhor da guerra"},
 
-{n="Kobold Mineiro"},
-{n="Kobold Escaramuçador"},
-{n="Kobold Atirador"},
-{n="Kobold Escudo de Dragão"},
-{n="Kobold Feiticeiro de Wyrm"},
-{n="Kobold Sacerdote de Wyrm"},
+{n="Kobold minerador"},
+{n="Kobold escaramuçador"},
+{n="Kobold fundeiro"},
+{n="Kobold escudo de dragão"},
+{n="Kobold feiticeiro dracônico"},
+{n="Kobold sacerdote dracônico"},
 
-{n="Buscador de Escama Verde"},
-{n="Brutamontes de Escama Negra"},
-{n="Caçador de Escama Verde"},
-{n="Místico do Pântano de Escama Verde"},
-{n="Magus de Escama Venenosa"},
-{n="Feiticeiro de Dragão de Escama Negra"},
+{n="Escama-verde rastreador"},
+{n="Escama-negra brutamontes"},
+{n="Escama-verde caçador"},
+{n="Escama-verde místico do pântano"},
+{n="Escama-venenosa mago"},
+{n="Escama-negra feiticeiro dracônico"},
 
-{n="Caçador de Gnoll"},
-{n="Saqueador Gnoll"},
-{n="Combatente de Garras Gnoll"},
-{n="Caçador Gnoll"},
-{n="Mestre da Caça Gnoll"},
-{n="Líder de Alcateia Gnoll"},
+{n="Gnoll caçador furtivo"},
+{n="Gnoll saqueador"},
+{n="Gnoll lutador de garras"},
+{n="Gnoll caçador"},
+{n="Gnoll mestre da caça"},
+{n="Gnoll líder da matilha"},
 
-{n="Servente Orc"},
-{n="Batedor Orc"},
-{n="Assaltante Orc"},
-{n="Fúria de Sangue Orc"},
-{n="Curandeiro Bruxo de Cicatrizes Orc"},
-{n="Mestre das Lâminas Orc"},
-{n="Chefe Orc"},
-{n="Arqueiro Orog"},
-{n="Chefe Orog"},
+{n="Orc peão"},
+{n="Orc batedor"},
+{n="Orc saqueador"},
+{n="Orc furioso de sangue"},
+{n="Orc xamã das cicatrizes"},
+{n="Orc mestre das lâminas"},
+{n="Orc chefe tribal"},
+{n="Orog arqueiro"},
+{n="Orog chefe tribal"},
 
 {n="Ogro"},
-{n="Rei Ogro"},
+{n="Rei ogro"},
 
 {n="Troll"},
-{n="Troll de Guerra"},
-{n="Grande Mestra Troll"},
+{n="Troll de guerra"},
+{n="Grande matriarca troll"},
 
-{n="Espadachim Rato-Lobisomem"},
-{n="Besteiro Rato-Lobisomem"},
+{n="Homem-rato espadachim"},
+{n="Homem-rato besteiro"},
 
-{n="Lobo-homem"},
-{n="Lorde Lobo-homem"},
+{n="Lobisomem"},
+{n="Lorde lobisomem"},
 
 {n="Minotauro"},
 {n="Medusa"},
 
-{n="Lâminas da Morte Drow"},
-{n="Mestre Besteiro Venenoso Drow"},
-{n="Sacerdotisa Drow"},
-{n="Mestre Drow"},
+{n="Drow lâminas mortais"},
+{n="Drow mestre da besta venenosa"},
+{n="Drow sacerdotisa"},
+{n="Drow senhora"},
 
-{n="Recruta Humano Espadachim"},
-{n="Recruta Humano Besteiro"},
-{n="Clérigo Humano"},
-{n="Arcebispo Humano"},
-{n="Mago Humano"},
-{n="Arqueiro Élfico"},
-{n="Arqueiro Arcano Élfico"},
-{n="Batedor Élfico"},
-{n="Guarda Anão"},
-{n="Combatente Anão"},
-{n="Hipnotizador Gnomo"},
-{n="Atirador Halfling"},
-{n="Ladrão Halfling"},
-{n="Líder Assassino Halfling"},
-{n="Berserker Meio-orc"},
+{n="Humano espadachim recruta"},
+{n="Humano besteiro recruta"},
+{n="Humano clérigo"},
+{n="Humano arcebispo"},
+{n="Humano mago"},
+{n="Elfo arqueiro"},
+{n="Elfo arqueiro arcano"},
+{n="Elfo batedor"},
+{n="Anão guarda"},
+{n="Anão esmagador"},
+{n="Gnomo hipnotizador"},
+{n="Halfling fundeiro"},
+{n="Halfling ladrão"},
+{n="Halfling líder assassino"},
+{n="Meio-orc berserker"},
 
-{n="Guerreiro Esqueleto"},
-{n="Arqueiro Esqueleto"},
-{n="Esqueleto Decrepito"},
-{n="Campeão Esquelético"},
+{n="Esqueleto guerreiro"},
+{n="Esqueleto arqueiro"},
+{n="Esqueleto decrépito"},
+{n="Campeão esquelético"},
 {n="Zumbi"},
-{n="Zumbi da Peste"},
-{n="Lorde Zumbi"},
+{n="Zumbi da peste"},
+{n="Lorde zumbi"},
 {n="Carniçal"},
-{n="Carniçal da Horda"},
+{n="Carniçal da horda"},
 {n="Vampiro"},
-{n="Filho de Vampiro"},
-{n="Lorde Vampiro"},
+{n="Cria vampírica"},
+{n="Lorde vampiro"},
 {n="Lich"},
 {n="Demilich"},
 
-{n="Golem de Argila"},
-{n="Guarda Golem de Pedra"},
-{n="Golem de Obsídia"},
-{n="Defensor Golem de Ferro"},
-{n="Servo de Engrenagens"},
-{n="Soldado de Engrenagens"},
+{n="Golem de argila"},
+{n="Golem de pedra guardião"},
+{n="Golem de obsidiana"},
+{n="Golem de ferro defensor"},
+{n="Servo mecânico"},
+{n="Soldado mecânico"},
 
---{n="Air Elemental"},
---{n="Fire Elemental"},
---{n="Water Elemental"},
---{n="Earth Elemental"},
+--{n="Elemental do ar"},
+--{n="Elemental do fogo"},
+--{n="Elemental da água"},
+--{n="Elemental da terra"},
 }
 
 s_abi_mods_ex=[[
-<b c=tg>+2 One Ability Score: </b>Personagens humanos recebem um bônus de +2 em um atributo de sua escolha na criação, para representar sua natureza variada.
+<b c=tg>+2 em um atributo: </b>Personagens humanos recebem um bônus de +2 em um atributo à sua escolha na criação para representar sua natureza versátil.
 
-<b c=tg>+2 Dex, +2 Int, <c=tr>-2 Con: </c></b>Elfos são ágeis, tanto no corpo quanto na mente, mas sua forma é frágil.
+<b c=tg>+2 Des, +2 Int, <c=tr>-2 Con: </c></b>Elfos são ágeis de corpo e mente, mas possuem uma constituição frágil.
 
-<b c=tg>+2 One Ability Score: </b>Personagens meio-elfos recebem um bônus de +2 em um atributo de sua escolha na criação, para representar sua natureza variada.
+<b c=tg>+2 em um atributo: </b>Personagens meio-elfos recebem um bônus de +2 em um atributo à sua escolha na criação para representar sua natureza versátil.
 
-<b c=tg>+2 Con, +2 Wis, <c=tr>-2 Cha: </c></b>Anões são ao mesmo tempo resistentes e sábios, mas também um pouco rudes.
+<b c=tg>+2 Con, +2 Sab, <c=tr>-2 Car: </c></b>Anões são resistentes e sábios, mas também um tanto ranzinzas.
 
-<b c=tg>+2 Int, +2 Cha, <c=tr>-2 Str: </c></b>Gnômios são fisicamente fracos, mas surpreendentemente resistentes, e sua atitude os torna naturalmente agradáveis.
+<b c=tg>+2 Int, +2 Car, <c=tr>-2 For: </c></b>Gnomos são fisicamente fracos, mas surpreendentemente resistentes, e seu jeito de ser os torna naturalmente simpáticos.
 
-<b c=tg>+2 Dex, +2 Cha, <c=tr>-2 Str: </c></b>Halflings são ágeis e de vontade forte, mas sua pequena estatura os torna mais fracos que outras raças.
+<b c=tg>+2 Des, +2 Car, <c=tr>-2 For: </c></b>Halflings são ágeis e determinados, mas sua baixa estatura os torna mais fracos que outras raças.
 
-<b c=tg>+2 Str, +2 Con, <c=tr>-2 Int, -2 Cha: </c></b>Meio-orcs são fortes, mas sua linhagem orc os torna pouco refinados e grosseiros.
+<b c=tg>+2 For, +2 Con, <c=tr>-2 Int, -2 Car: </c></b>Meio-orcs são fortes, mas sua linhagem orc os torna obtusos e rudes.
 ]]
 
 
@@ -162,307 +162,307 @@ s_abi_mods_ex=[[
 
 s_hum			= "Humano"
 s_hum_d			= [[
-Humanos possuem uma motivação excepcional e grande capacidade de resistir e expandir, e por isso são atualmente a raça dominante no mundo.
+Os humanos possuem uma determinação excepcional e uma enorme capacidade de resistir e se expandir, sendo atualmente a raça dominante no mundo.
 
-Seus impérios e nações são vastos e extensos, e os cidadãos dessas sociedades gravam seus nomes com a força de seus braços de espada e o poder de suas magias.
+Seus impérios e nações são vastos e prósperos, e os cidadãos dessas sociedades gravam seus nomes na história com a força de suas espadas e o poder de suas magias.
 
-Ambiciosos, às vezes heroicos, e sempre confiantes, os humanos têm a capacidade de trabalhar juntos em direção a objetivos comuns, o que os torna uma força a ser reconhecida.
+Ambiciosos, alguma vezes heroícos e sempre confiantes, os humanos têm a capacidade de se unir por objetivos comuns, criando uma força impressionante.
 
-Embora de vida curta comparada a outras raças, sua energia e motivação ilimitadas lhes permitem alcançar muito em suas breves existências.
+Embora tenham vidas curtas em comparação a outras raças, sua energia sem limites e sua ousadia permitem que realizem grandes feitos em seu breve tempo de vida.
 ]]
 s_hum_eds={
 [race_ed_dd1]=[[
-Humanos possuem uma motivação excepcional e grande capacidade de resistir e expandir, e por isso são atualmente a raça dominante no mundo. Seus impérios e nações são vastos e extensos, e os cidadãos dessas sociedades gravam seus nomes com a força de seus braços de espada e o poder de suas magias. A humanidade é melhor caracterizada por sua turbulência e diversidade, e as culturas humanas variam de tribos selvagens porém honoráveis a famílias nobres decadentes e adoradoras do diabo nas cidades mais cosmopolitas. A curiosidade e ambição dos humanos frequentemente triunfam sobre sua predileção por um estilo de vida sedentário, e muitos deixam suas casas para explorar os inúmeros cantos esquecidos do mundo ou liderar exércitos poderosos para conquistar seus vizinhos, simplesmente porque podem.
+Os humanos possuem uma determinação excepcional e uma grande capacidade de resistir e se expandir, sendo atualmente a raça dominante no mundo. Seus impérios e nações são vastos e prósperos, e os cidadãos dessas sociedades gravam seus nomes na história com a força de suas espadas e o poder de suas magias. A humanidade se caracteriza principalmente por sua turbulência e diversidade, abrangendo desde tribos selvagens, porém honradas, até famílias nobres decadentes que adoram demônios nas cidades mais cosmopolitas. A curiosidade e a ambição dos humanos frequentemente superam seu apreço por uma vida pacata, levando muitos a deixarem seus lares para explorar os incontáveis recantos esquecidos do mundo ou liderar exércitos poderosos para conquistar seus vizinhos, simplesmente porque podem.
 
-A sociedade humana é uma estranha amalgama de nostalgia e futurismo, encantada com as glórias passadas e lembrando com saudade as "eras douradas", mas ao mesmo tempo rápida em descartar tradição e história e lançar-se em novas empreitadas. Relíquias do passado são mantidas como preciosas antiguidades e peças de museu, pois os humanos adoram colecionar coisas - não apenas relíquias inanimadas, mas também criaturas vivas - para exibir para seu divertimento ou para servir ao seu lado. Outras raças sugerem que esse comportamento se deve a um impulso profundo de dominar e afirmar poder na psique humana, um impulso de tomar, cultivar ou domar as coisas e lugares selvagens do mundo. Aqueles com uma visão mais caridosa acreditam que os humanos são simplesmente colecionadores de experiências, e as coisas que tomam e guardam, sejam vivas, mortas ou nunca vivas, são apenas símbolos para lembrar os lugares que visitaram, as coisas que viram e as façanhas que realizaram. Seu valor presente e futuro é apenas um bônus; seu valor real está em ser um lembrete contínuo do progresso inevitável da humanidade.
+A sociedade humana é um estranho mescla de nostalgia e futurismo, fascinada por glórias passadas e "eras de ouro" lembradas com saudosismo, mas ao mesmo tempo pronta para descartar tradições e a história em busca de novos empreendimentos. Relíquias do passado são preservadas como antiguidades valiosas e peças de museu, já que os humanos adoram colecionar coisas, não apenas relíquias inanimadas, mas também criaturas vivas, seja para exibir por puro entretenimento ou para servi-los. Outras raças sugerem que esse comportamento decorre de um impulso enraizado na psique humana de dominar e afirmar poder, uma ânsia de tomar, cultivar ou domesticar os seres e lugares selvagens do mundo. Aqueles com uma visão mais generosa acreditam que os humanos são apenas colecionadores de experiências, e que as coisas que tomam e guardam, sejam vivas, mortas ou inanimadas, são apenas lembranças dos lugares por onde passaram, do que viram e dos feitos que realizaram. Seu valor presente ou futuro é mero bônus. Seu verdadeiro valor reside em servir como lembrete contínuo do inevitável progresso da humanidade.
 
-Humanos em muitos lugares são fascinados por raças e culturas mais antigas, embora às vezes fiquem frustrados ou até desprezando tradições antigas (para eles) e ultrapassadas. Suas atitudes em relação a outras raças são, portanto, uma curiosa mistura de exotismo e até fetichismo, embora geralmente com um nível muito superficial de compreensão e apreciação dessas culturas, junto a uma arrogância profundamente enraizada que faz com que a maioria dos humanos tenha dificuldade em se ver como algo diferente do padrão padrão da sociedade. Estudiosos humanos envolvidos no estudo de outras raças - que poderiam ser assumidos como os mais cosmopolitas e bem versados em sua natureza e cultura - frequentemente provaram não ser melhores que os membros menos instruídos de sua própria raça quando se trata de realmente reduzir a distância social. Humanos são gregários, frequentemente amigáveis, e dispostos a se misturar e interagir com os outros, mas sua completa inconsciencia sobre a marginalização casual dos demais é o que tanto incomoda outras raças ao lidar com eles.
+Em muitos lugares, os humanos são fascinados por raças e culturas mais antigas, embora por vezes fiquem frustrados ou até desdenhosos em relação a tradições ancestrais e (a seu ver) ultrapassadas. Sua atitude em relação a outras raças é, portanto, uma curiosa mistura de exotismo e até fascínio superficial, acompanhada de uma arrogância profundamente enraizada que dificulta que a maioria dos humanos se veja como algo diferente do padrão fundamental da sociedade. Eruditos humanos dedicados ao estudo de outras raças (que deveriam ser os mais cosmopolitas e conhecedores de sua natureza e cultura) muitas vezes se mostram tão despreparados quanto os indivíduos menos instruídos ao tentar diminuir de fato a distância social. Os humanos são sociáveis, com frequência amigáveis e dispostos a interagir, mas sua total insensibilidade diante da marginalização casual de terceiros é o que tanto irrita as outras raças no convívio com eles.
 
-Claro, ignorância bem-intencionada e desajeitada e a superioridade numérica não são as únicas coisas que fazem outras raças desconfiar dos humanos. Muitos exemplos podem ser encontrados ao longo da história onde a xenofobia e intolerância humanas levaram ao isolamento social, opressão civil, purgas sangrentas, inquisicões, violência de multidões e guerra aberta. Os humanos não são a única raça que odeia o que é diferente entre eles, mas parecem ter uma suscetibilidade à propaganda do medo e à suspeita, seja sobre raça, idioma, religião, classe, gênero ou outra diferença. Cidadãos humanos mais moderados frequentemente ficam inertes enquanto seus compatriotas mais extremistas dominam a conversa política e cultural, porém há também muitos que se opõem aos extremistas e incorporam um espírito de unidade além das diferenças, transcendendo barreiras e formando alianças e relacionamentos, tanto grandes quanto pequenos, através de todas as cores, crenças, países ou espécies.
+É claro que a ignorância bem-intencionada e a superioridade numérica não são as únicas razões para que outras raças desconfiem dos humanos. A história está repleta de exemplos em que a xenofobia e a intolerância humanas resultaram em isolamento social, opressão civil, expurgos sangrentos, inquisições, violência de multidões e guerras abertas. Os humanos não são a única raça que rejeita o que é diferente, mas parecem especialmente suscetíveis ao alarmismo e à desconfiança, seja por etnia, idioma, religião, classe social ou qualquer outra diferença. Cidadãos humanos mais moderados muitas vezes assistem impassíveis enquanto seus compatriotas extremistas dominam o debate político e cultural, mas também há muitos que se opõem ao extremismo e personificam um espírito de união além das diferenças, superando barreiras e forjando alianças e laços, grandes e pequenos, através de qualquer fronteira, crença, origem ou espécie.
 ]],
 [race_ed_dd2]=[[
 
 ]],
 [race_ed_phy]=[[
-As características físicas dos humanos são tão variadas quanto os climas do mundo. Desde os tribais de pele escura dos continentes do sul até os invasores pálidos e bárbaros das terras do norte, os humanos possuem uma grande variedade de cores de pele, tipos de corpo e traços faciais.
+As características físicas dos humanos são tão variadas quanto os climas do mundo. Dos membros de tribos de pele escura dos continentes do sul aos invasores bárbaros e pálidos das terras do norte, os humanos possuem uma enorme diversidade de tons de pele, tipos físicos e feições.
 
-De modo geral, a cor da pele dos humanos tende a ser mais escura quanto mais próximo do equador vivem. Ao mesmo tempo, a estrutura óssea, cor e textura do cabelo, cor dos olhos e uma série de características fenotípicas faciais e corporais variam imensamente de um local para outro. Os ossos das bochechas podem ser altos ou largos, os narizes aquilinos ou chatos, e os lábios cheios ou finos; os olhos variam amplamente em tonalidade, alguns profundos nas órbitas e outros com pregas epicânticas completas.
+De modo geral, a pele dos humanos tende a ser mais escura quanto mais próximos da linha do equador viverem. Ao mesmo tempo, a estrutura óssea, a cor e a textura dos cabelos, a tonalidade dos olhos e inúmeros traços fenotípicos faciais e corporais variam imensamente de uma região para outra. As maçãs do rosto podem ser salientes ou largas, os narizes aquilinos ou achatados, e os lábios grossos ou finos, já os olhos exibem as mais diversas cores, alguns fundos nas órbitas e outros com dobras epicânticas bem definidas.
 
-A aparência dificilmente é aleatória, e semelhanças familiares, tribais ou nacionais frequentemente permitem que os conhecedores identifiquem a origem de um humano à primeira vista, ou ao menos façam um bom palpite.
+A aparência, é claro, não é puramente aleatória: semelhanças familiares, tribais ou nacionais frequentemente permitem que observadores atentos identifiquem a origem de um humano à primeira vista, ou ao menos façam um bom palpite.
 
-As origens dos humanos também são indicadas por seus estilos tradicionais de decoração corporal, não apenas nas roupas ou joias usadas, mas também em penteados elaborados, piercings, tatuagens e até escarificação.
+A origem dos humanos também se revela em seus estilos tradicionais de ornamentação corporal, não apenas nas roupas ou joias que usam, mas também em penteados elaborados, piercings, tatuagens e até escarificações.
 ]],
 [race_ed_soc]=[[
-A sociedade humana compreende uma multidão de governos, atitudes e estilos de vida. Embora as culturas humanas mais antigas remontem suas histórias a milhares de anos, comparada às sociedades de outras raças como elfos e anões, a sociedade humana parece estar em constante fluxo, à medida que impérios se fragmentam e novos reinos substituem os antigos.
+A sociedade humana abrange uma infinidade de governos, posturas e estilos de vida. Embora as culturas humanas mais antigas tenham suas origens há milhares de anos, quando comparadas às sociedades de elfos e anões, a civilização humana parece estar em constante transformação, com impérios que se fragmentam e novos reinos que absorvem os antigos.
 
-Em geral, os humanos são conhecidos por sua flexibilidade, engenhosidade e ambição. Outras raças às vezes invejam os humanos por sua adaptabilidade aparentemente ilimitada, não tanto biologicamente, mas pela disposição de ir além do conhecido e avançar para o que quer que os aguarde.
+Em geral, os humanos são conhecidos por sua flexibilidade, engenhosidade e ambição. Outras raças por vezes invejam sua adaptabilidade aparentemente sem limites, não tanto no sentido biológico, mas em sua disposição de ir além do conhecido e enfrentar o que quer que os aguarde.
 
-Embora muitos, ou até a maioria dos humanos individualmente, estejam satisfeitos em permanecer dentro de sua rotina confortável, há um espírito intrépido de descoberta endêmico aos humanos como espécie que os impulsiona a buscar possibilidades além de todo horizonte.
+Embora muitos indivíduos humanos se contentem em permanecer em sua rotina confortável, há um espírito intrépido de descoberta próprio da espécie que os impulsiona a buscar possibilidades além de cada horizonte.
 ]],
 [race_ed_rel]=[[
-Os humanos são férteis, e sua ambição e números frequentemente os impulsionam a entrar em contato com outras raças durante períodos de expansão territorial e colonização. Em muitos casos, essa tendência leva à violência e à guerra, porém os humanos também são rápidos em perdoar e forjar alianças com raças que não tentam igualá-los ou superá-los em violência.
+Os humanos são fecundos, e seu ímpeto e superioridade numérica frequentemente os colocam em contato com outras raças durante períodos de expansão territorial e colonização. Em muitos casos, essa tendência leva à violência e à guerra, mas os humanos também são rápidos em perdoar e forjar alianças com povos que não tentem rivalizar ou superá-los em agressividade.
 
-Orgulhosos, às vezes ao ponto de arrogância, os humanos podem ver os anões como bêbados avarentos, os elfos como fúteis afeminados, os halflings como ladrões covardes, os gnomos como maníacos distorcidos, e os meio-elfos e meio-orcs como constrangimentos - mas a diversidade da raça entre seus próprios membros também torna muitos humanos bastante aptos a aceitar os outros como são.
+Orgulhosos, por vezes a ponto da arrogância, os humanos podem enxergar anões como beberrões avarentos, elfos como almofadinhas fúteis, halflings como ladrões covardes, gnomos como maníacos excêntricos e meio-elfos e meio-orcs como vergonhas ambulantes, mas a própria diversidade interna da raça também torna muitos humanos excepcionalmente capazes de aceitar os outros como são.
 
-Os humanos podem ficar tão absorvidos em seus próprios assuntos que permanecem ignorantes da língua e da cultura dos outros, e alguns levam essa ignorância a um extremo odioso de intolerância, opressão e raramente até extermínio de outros que percebem como perigosos, estranhos ou "impuros". Felizmente, embora tais incidentes e movimentos possam manchar toda a humanidade aos olhos de alguns, eles são mais frequentemente a exceção do que a regra.
+Os humanos podem ficar tão absortos em seus próprios assuntos que permanecem ignorantes quanto à língua e à cultura alheias, e alguns levam essa ignorância ao extremo odioso da intolerância, opressão e, raramente, até do extermínio daqueles que consideram perigosos, estranhos ou "impuros". Felizmente, embora tais episódios possam manchar a imagem de toda a humanidade aos olhos de alguns, eles costumam ser a exceção, e não a regra.
 ]],
 [race_ed_aln]=[[
-A humanidade talvez seja a mais diversa de todas as raças comuns, com capacidade tanto para grande mal quanto para bem ilimitado. Alguns humanos se agrupam em vastas hordas bárbaras, enquanto outros constroem cidades extensas que se estendem por milhas. Como um todo, a maioria dos humanos é neutra, porém tendem a se congregar em nações e civilizações com alinhamentos específicos.
+A humanidade é talvez a mais diversificada de todas as raças comuns, com capacidade tanto para a mais pura maldade quanto para a mais nobre bondade. Alguns humanos se reúnem em vastas hordas bárbaras, enquanto outros constroem cidades imensas que se estendem por quilômetros. No geral, a maioria dos humanos é neutra, mas eles tendem a se congregar em nações e civilizações com tendências específicas.
 
-Os humanos também possuem a mais ampla variedade de deuses e religiões, carecendo dos laços com a tradição que outras raças têm e estando ávidos para se voltar a quem lhes ofereça glória ou proteção.
+Os humanos também veneram o mais amplo panteão de deuses e religiões, sem os fortes laços de tradição de outras raças e sempre prontos a recorrer a qualquer divindade que lhes ofereça glória ou proteção.
 ]],
 [race_ed_adv]=[[
-A ambição por si só impulsiona inúmeros humanos, e para muitos, a aventura serve como um meio para um fim, seja riqueza, fama, status social ou conhecimento arcano. Alguns seguem carreiras de aventureiro simplesmente pela emoção do perigo.
+A ambição por si só move incontáveis humanos e, para muitos, a vida de aventureiro serve como um meio para alcançar um fim: seja riqueza, fama, prestígio social ou conhecimento arcano. Alguns poucos abraçam a carreira de aventureiro apenas pela emoção do perigo.
 
-Os humanos provêm de inúmeras regiões e origens, e, como tal, podem ocupar qualquer papel dentro de um grupo de aventureiros.
+Os humanos são oriundos das mais diversas regiões e origens, sendo capazes de desempenhar qualquer função em um grupo de aventureiros.
 ]],
 [race_ed_nam]=[[
-Ao contrário de outras raças, que geralmente aderem a tradições específicas e histórias compartilhadas, a diversidade da humanidade resultou em um conjunto quase infinito de nomes.
+Ao contrário de outras raças, que costumam se apegar a tradições específicas e histórias compartilhadas, a diversidade da humanidade resultou em uma variedade quase infinita de nomes.
 
-Os humanos de uma tribo bárbara do norte têm nomes muito diferentes dos que provêm de uma nação subtropical de marinheiros e comerciantes.
+Os humanos de uma tribo bárbara do norte possuem nomes muito diferentes daqueles oriundos de uma nação subtropical de marinheiros e mercadores.
 
-Mesmo humanos que falam a mesma língua podem ter nomes tão variados quanto suas crenças e aparências, dependendo de suas origens.
+Mesmo humanos que falam o mesmo idioma podem ter nomes tão variados quanto suas crenças e aparências, a depender de suas origens.
 ]],
 }
 
 
 s_elf			= "Elfo"
 s_elf_d			= [[
-Altos, nobres e frequentemente arrogantes, os elfos são longevos e sutis mestres da natureza selvagem.
+Altos, nobres e frequentemente altivos, os elfos vivem por séculos e são mestres sutis da natureza selvagem.
 
-Os elfos se destacam nas artes arcanas. Frequentemente utilizam seu vínculo intrínseco com a natureza para forjar novas magias e criar itens maravilhosos que, como seus criadores, parecem quase imunes aos desgastes do tempo.
+Os elfos se destacam nas artes arcanas. Muitas vezes, eles usam sua ligação intrínseca com a natureza para criar novas magias e forjar itens maravilhosos que, assim como seus criadores, parecem quase imunes à ação do tempo.
 
-Uma raça reservada e frequentemente introvertida, os elfos podem dar a impressão de serem indiferentes aos infortúnios dos outros.
+Um povo reservado e muitas vezes introspectivo, os elfos podem passar a impressão de serem indiferentes ao sofrimento alheio.
 ]]
 s_elf_eds={
 [race_ed_dd1]=[[
-Os elfos longevos são filhos do mundo natural, semelhantes em muitos aspectos superficiais às criaturas feéricas, embora com diferenças fundamentais. Enquanto as fadas estão verdadeiramente ligadas à flora e fauna de seus lares, existindo como vozes quase imortais e guardiãs da selva, os elfos são mortais que estão em sintonia com o mundo natural ao seu redor. Os elfos buscam viver em equilíbrio com a natureza e compreendê-la melhor que a maioria dos outros mortais. Parte desse entendimento é místico, mas outra parte provém das longas vidas dos elfos, o que lhes confere perspectivas de longo prazo. Os elfos podem esperar permanecer ativos no mesmo local por séculos. Por necessidade, devem aprender a manter estilos de vida sustentáveis, e isso é mais fácil quando trabalham com a natureza, em vez de tentar dobrá-la à sua vontade.
+Os longevos elfos são filhos do mundo natural, semelhantes em muitos aspectos superficiais às criaturas feéricas, embora com diferenças fundamentais. Enquanto os seres feéricos são intrinsecamente ligados à flora e à fauna de seus lares, existindo como vozes e guardiões quase imortais da natureza selvagem, os elfos são mortais em perfeita sintonia com o mundo natural ao seu redor. Os elfos buscam viver em equilíbrio com a natureza e a compreendem melhor do que a maioria dos outros mortais. Parte dessa compreensão é mística, mas outra parte igual provém de sua longa expectativa de vida, o que lhes confere uma visão de longo alcance. Um elfo pode esperar viver no mesmo local por séculos. Por necessidade, eles aprendem a manter um estilo de vida sustentável, e a forma mais fácil de fazer isso é trabalhando em harmonia com a natureza, em vez de tentar curvá-la à sua vontade.
 
-No entanto, seus vínculos com a natureza não são inteiramente motivados pelo pragmatismo. Os corpos dos elfos mudam lentamente ao longo do tempo, assumindo uma representação física de seus estados mentais e espirituais, e aqueles que habitam uma região por um longo período acabam se adaptando fisicamente ao ambiente, notavelmente adquirindo coloração que reflete o entorno local.
+No entanto, essa ligação com a natureza não é motivada apenas pelo pragmatismo. O corpo dos elfos muda lentamente com o passar do tempo, refletindo fisicamente seus estados mentais e espirituais. Aqueles que habitam uma região por um longo período adaptam-se fisicamente aos arredores, principalmente adquirindo uma coloração que reflete o ambiente local.
 
-Os elfos valorizam sua privacidade e tradições, e embora frequentemente demorem a fazer amigos tanto em nível pessoal quanto nacional, uma vez que um forasteiro é aceito como camarada, as alianças resultantes podem durar gerações. Os elfos sentem grande prazer em forjar alianças com raças que compartilham ou superam suas longas vidas, e frequentemente trabalham para fazer amizade com dragões, forasteiros e fadas. Por outro lado, os elfos que passam suas vidas entre raças de curta duração costumam desenvolver uma percepção distorcida da mortalidade e tornam-se melancólicos, como resultado de observar onda após onda de companheiros envelhecerem e morrerem diante de seus olhos.
+Os elfos valorizam sua privacidade e tradições e, embora costumem demorar a fazer amizades (tanto no nível pessoal quanto no diplomático), uma vez que um estrangeiro é aceito como companheiro, essa aliança pode durar por gerações. Os elfos têm grande apreço em forjar alianças com raças que compartilham ou superam sua longa longevidade, buscando com frequência a amizade de dragões, criaturas extraplanares e seres feéricos. Por outro lado, os elfos que passam a vida entre raças de vida curta costumam desenvolver uma percepção distorcida da mortalidade e tornam-se melancólicos, fruto de testemunharem sucessivas gerações de companheiros envelhecerem e morrerem diante de seus olhos.
 ]],
 [race_ed_dd2]=[[
 ]],
 [race_ed_phy]=[[
-Geralmente mais altos que os humanos, os elfos possuem um físico gracioso e esguio, acentuado por suas orelhas longas e pontiagudas. No entanto, é um engano considerá-los fracos ou frágeis, pois os membros finos de um elfo podem conter um poder surpreendente.
+Geralmente mais altos que os humanos, os elfos possuem um porte físico esguio e gracioso, realçado por orelhas longas e pontiagudas. É um erro, contudo, considerá-los fracos ou frágeis, pois os membros delgados de um elfo guardam uma força surpreendente.
 
-Seus olhos são largos e em forma de amêndoa, com pupilas grandes e de cores vibrantes. A coloração dos elfos como um todo varia enormemente, sendo muito mais diversa que a das populações humanas. Contudo, como sua coloração costuma combinar com o ambiente, os elfos de uma mesma comunidade podem parecer bastante semelhantes. Elfos que habitam florestas costumam apresentar variações de verde, marrom e bronze nos cabelos, olhos e até na pele.
+Seus olhos são grandes e amendoados, com pupilas amplas e de cores vibrantes. A tonalidade geral dos elfos varia bastante, sendo muito mais diversa que a das populações humanas. No entanto, como sua coloração costuma se harmonizar com o ambiente em que vivem, os elfos de uma mesma comunidade podem ser muito parecidos entre si. Elfos da floresta, por exemplo, costumam apresentar variações de verde, castanho e bronze nos cabelos, olhos e até no tom de pele.
 
-Embora as vestes élficas frequentemente realcem a beleza do mundo natural, os elfos que vivem em cidades tendem a se adornar com as últimas modas. Onde elfos urbanos encontram outros citadinos, os elfos costumam ser os criadores de tendências de moda.
+Embora as vestimentas élficas frequentemente se inspirem na beleza do mundo natural, os elfos que vivem em cidades costumam se vestir com o que há de mais recente na moda. Onde quer que convivam com outros povos urbanos, os elfos costumam ditar as tendências de estilo.
 ]],
 [race_ed_btl]=[[
-Os elfos são guerreiros cautelosos e dedicam tempo para analisar seus oponentes e o local da batalha, se possível, maximizando sua vantagem usando emboscadas, atiradores de elite e camuflagem. Preferem disparar de cobertura e recuar antes de serem encontrados, repetindo a manobra até que todos os seus inimigos estejam mortos.
+Os elfos são guerreiros cautelosos que dedicam tempo para analisar seus oponentes e o campo de batalha sempre que possível, maximizando suas vantagens por meio de emboscadas, atiradores de elite e camuflagem. Eles preferem disparar sob cobertura e recuar antes de serem descobertos, repetindo a tática até que todos os inimigos sejam derrotados.
 
-Preferem arcos longos, arcos curtos, rapieiras e espadas longas. No corpo-a-corpo, os elfos são graciosos e mortais, usando manobras complexas que são belas de observar. Seus magos frequentemente utilizam magias de sono durante o combate, pois estas não afetam outros elfos.
+Eles têm preferência por arcos longos, arcos curtos, rapieiras e espadas longas. No combate corpo a corpo, os elfos são graciosos e letais, empregando manobras complexas e elegantes de se observar. Seus magos costumam usar magias de sono durante a batalha, pois elas não afetam outros elfos.
 ]],
 [race_ed_soc]=[[
-Muitos elfos sentem um vínculo com a natureza e se esforçam para viver em harmonia com o mundo natural. Embora, como a maioria, prefiram terras abundantes onde os recursos são plentiful, quando são forçados a viver em climas mais rigorosos, trabalham arduamente para proteger e pastorear a generosidade da região, aprendendo a maximizar os benefícios que recebem do pouco que pode ser colhido. Quando conseguem esculpir uma vida sustentável e confiável em desertos e terras áridas, sentem orgulho como sociedade pela conquista. Embora isso os torne excelentes guias para forasteiros que fazem amizade e precisam viajar por tais terras, seu desdém por aqueles que não aprenderam a viver da escassa terra como eles faz com que tais amigos sejam raros.
+Muitos elfos sentem um profundo elo com a natureza e se esforçam para viver em perfeita harmonia com ela. Embora, como a maioria, prefiram terras férteis onde os recursos são abundantes, quando forçados a viver em climas mais inóspitos, eles se empenham em proteger os recursos da região e aprendem a tirar o máximo proveito do pouco que a terra oferece. Quando conseguem estabelecer uma vida sustentável e segura em desertos e ermos, sentem grande orgulho desse feito coletivo. Embora isso os torne excelentes guias para estrangeiros aliados que precisem cruzar essas terras, o desdém por aqueles que não aprenderam a sobreviver da escassez torna essas amizades raras.
 
-Elfos têm um dom inato para artesanato e arte, especialmente ao trabalhar com madeira, osso, marfim ou couro. A maioria, porém, acha desagradável manipular terra e pedra, preferindo evitar forja, trabalhos em pedra e cerâmica. Quando tal trabalho precisa ser feito dentro de uma comunidade, alguns elfos podem se sentir atraídos por ele, mas independentemente de sua habilidade, esses "trabalhadores da terra" são geralmente vistos por outros elfos como um pouco estranhos. Nas sociedades élficas mais insulares, podem até ser tratados como classe baixa.
+Os elfos possuem um dom inato para o artesanato e para as artes, especialmente ao trabalhar madeira, osso, marfim ou couro. A maioria, contudo, considera desagradável manusear terra e pedra, preferindo evitar a forja, a cantaria e a cerâmica. Quando tais ofícios são necessários na comunidade, alguns poucos elfos podem se dedicar a eles, mas, independentemente de sua habilidade, esses "artesãos da terra" costumam ser vistos pelos demais com certo estranhamento. Nas sociedades élficas mais tradicionais e isoladas, eles podem até ser tratados como uma classe inferior.
 
-Elfos também apreciam a palavra escrita, a magia e a pesquisa meticulosa. Suas mentes naturalmente aguçadas e sentidos, combinados com sua paciência inata, os tornam particularmente aptos à magia. A pesquisa arcana e a realização são vistas tanto como metas práticas, alinhadas com ser soldado ou arquiteto, quanto como empreendimentos artísticos tão grandiosos quanto poesia ou escultura. Dentro da sociedade élfica, magos são mantidos em extrema alta estima como mestres de uma arte poderosa e esteticamente valorizada. Outros conjuradores não são desprezados, mas não recebem o mesmo louvor que os magos élficos.
+Os elfos também têm grande apreço pela palavra escrita, pela magia e pelo estudo minucioso. Suas mentes e sentidos naturalmente aguçados, somados a uma paciência inata, os tornam especialmente aptos para a magia dos magos. A pesquisa e os feitos arcanos são vistos tanto como objetivos práticos (comparáveis a ser um soldado ou arquiteto) quanto como empreendimentos artísticos tão nobres quanto a poesia ou a escultura. Na sociedade élfica, os magos são tidos em altíssima estima, reverenciados como mestres de uma arte tão poderosa quanto esteticamente refinada. Outros conjuradores não chegam a ser desprezados, mas não recebem o mesmo prestígio dedicado aos magos élficos.
 ]],
 [race_ed_rel]=[[
-Elfos tendem a desprezar outras raças, considerando-as impulsivas e precipitadas, porém, individualmente, são excelentes juízes de caráter. Em muitos casos, um elfo passará a valorizar um membro específico de outra raça, vendo esse indivíduo como merecedor e respeitável, enquanto ainda despreza a raça como um todo. Se confrontado com esse comportamento, o elfo frequentemente não entende por que seu "amigo especial" está chateado, pois o elfo percebe que o amigo é "muito melhor que o resto de sua espécie". Mesmo os elfos que reconhecem esse preconceito devem vigiar constantemente seus pensamentos para que tais visões não contaminem seu raciocínio.
+Os elfos tendem a desdenhar de outras raças, julgando-as precipitadas e impulsivas, mas, no plano individual, são excelentes juízes de caráter. Em muitos casos, um elfo pode passar a valorizar um membro específico de outra raça, enxergando-o como digno e respeitável, sem deixar de menosprezar o povo daquele indivíduo como um todo. Se confrontado sobre essa atitude, o elfo costuma não entender por que seu "amigo especial" se ofende ao ouvir que é "muito melhor do que o restante de sua espécie". Mesmo os elfos que reconhecem esse preconceito precisam policiar a si mesmos constantemente para evitar que tais ideias afetem seu julgamento.
 
-Elfos não são tão tolos a ponto de desprezar todos os aspectos de outras raças e culturas. Um elfo pode não querer um vizinho anão, mas será o primeiro a reconhecer a habilidade dos anões em forjar e sua tenacidade ao enfrentar ameaças de orcs. Elfos consideram os gnomos curiosidades estranhas (e às vezes perigosas), mas reconhecem seu talento mágico como digno de elogio e respeito. Halflings são frequentemente vistos com certa pena, pois esses pequenos parecem à deriva, sem um lar tradicional. Elfos são fascinados pelos humanos, que parecem viver poucos curtos anos tão plenamente quanto um elfo vive séculos. De fato, muitos elfos se apaixonam por humanos, como evidenciado pelo número de meio-elfos no mundo. Contudo, elfos têm dificuldade em aceitar cruzamentos de qualquer tipo e geralmente repudiam tais descendentes. Eles também encaram meio-orcs com desconfiança e suspeita, presumindo que possuam os piores aspectos das personalidades de orc e humano.
+Os elfos, porém, não são tolos a ponto de ignorar os méritos de outras culturas. Um elfo pode não querer um vizinho anão, mas será o primeiro a reconhecer a maestria dos anões na forja e sua tenacidade contra as ameaças dos orcs. Os elfos veem os gnomos como curiosidades estranhas (e por vezes perigosas), mas consideram seu talento mágico digno de louvor e respeito. Já os halflings costumam despertar certa piedade, pois esse povo pequenino parece aos elfos viver à deriva, sem um lar ancestral. Os elfos são fascinados pelos humanos, que parecem viver em poucos anos uma vida tão intensa quanto um elfo leva séculos para experimentar. De fato, muitos elfos se apaixonam por humanos, como comprova o número de meio-elfos no mundo. Os elfos, no entanto, têm dificuldade em aceitar mestiços de qualquer tipo e costumam renegar tais rebentos. Da mesma forma, olham para os meio-orcs com desconfiança, presumindo que carreguem os piores traços das personalidades orc e humana.
 ]],
 [race_ed_aln]=[[
-Elfos são emocionais e caprichosos, porém valorizam a bondade e a beleza. A maioria dos elfos é caótico bom, desejando que todas as criaturas estejam seguras e felizes, mas relutando em sacrificar a liberdade pessoal ou a escolha para alcançar tais objetivos.
+Os elfos são passionais e temperamentais, mas valorizam a bondade e a beleza. A maioria dos elfos é caótica e boa, desejando que todas as criaturas vivam em segurança e felizes, mas sem disposição para sacrificar a liberdade pessoal ou o livre-arbítrio para atingir tais objetivos.
 
-Servindo como exemplo de arte pessoal e liberdade de expressão, ao invés de buscar alguma gratificação física básica.
+Eles buscam servir como exemplo de arte pessoal e liberdade de expressão, em vez de buscar a mera satisfação de prazeres mundanos.
 ]],
 [race_ed_adv]=[[
-Muitos elfos embarcam em aventuras por desejo de explorar o mundo, deixando seus reinos isolados para recuperar a magia élfica esquecida ou buscar reinos perdidos estabelecidos há milênios por seus ancestrais.
+Muitos elfos partem em aventuras pelo desejo de explorar o mundo, deixando seus reinos reclusos para resgatar magias élficas esquecidas ou buscar reinos perdidos fundados há milênios por seus ancestrais.
 
-Essa necessidade de ver um mundo mais amplo é aceita por suas sociedades como parte natural de se tornar indivíduos maduros e experientes. Espera-se que tais elfos retornem em algumas décadas e retomem suas vidas em suas terras natais, enriquecidos tanto em tesouros quanto em visão de mundo. Para os elfos criados entre humanos, porém, a vida dentro de seus lares - vendo amigos e familiares envelhecer e morrer rapidamente - costuma ser sufocante, e a vida efêmera e sem amarras de um aventureiro tem um apelo natural.
+Essa necessidade de conhecer o mundo exterior é aceita em suas sociedades como uma etapa natural do amadurecimento. Espera-se que esses elfos retornem após algumas décadas para retomar a vida em suas terras natais, enriquecidos tanto em tesouros quanto em sabedoria. Para os elfos criados entre humanos, contudo, a vida cotidiana (vendo amigos e entes queridos envelhecerem e morrerem rapidamente) costuma ser sufocante, fazendo com que a vida efêmera e livre de um aventureiro tenha um apelo natural.
 
-Elfos geralmente evitam combate corpo a corpo devido à sua relativa fragilidade, preferindo engajar inimigos à distância. A maioria vê o combate como desagradável mesmo quando necessário, e prefere que seja concluído o mais rápido possível, de preferência sem chegar perto o suficiente para sentir o cheiro de seus adversários. Essa preferência por fazer guerra à distância, combinada com sua precisão natural e domínio do arcano, incentiva elfos a seguir classes como magos e rangers.
+Os elfos geralmente evitam o combate corpo a corpo devido à sua fragilidade relativa, preferindo enfrentar os inimigos à distância. A maioria enxerga a batalha como algo desagradável, mesmo quando necessária, e prefere encerrá-la o mais rápido possível, de preferência sem chegar perto o bastante para sentir o cheiro de seus adversários. Essa preferência por combater à distância, combinada à sua pontaria natural e afinidade com o arcano, incentiva os elfos a seguirem classes como magos e patrulheiros.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Caladrel, Heldalel, Lanliss, Meirdrarel, Seldlon, Talathel, Variel, Zordlon.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Amrunelara, Dardlara, Faunra, Jathal, Merisiel, Oparal, Soumral, Tessara, Yalandlara.
 ]],
 }
 
 
 s_drow="Drow"
-s_drow_c="Esta elfa de pele escura está em pose pronta para a batalha, com cabelos prateados e olhos brancos e sem pupilas."
-s_drow_fav_cls="Drows masculinos preferem classes marciais ou de furtividade que os aproximam de seus inimigos e de seus lares, como soldados ou espiões. Drows femininas tipicamente assumem classes que se prestam à liderança, como bardos e especialmente clérigos. Ambos os gêneros possuem um talento inato para as artes arcanas, e podem ser magos ou invocadores."..add_hr("Alterou a classe favorita dos drows de Mago (masculino) ou Clérigo (feminino) para Mago temporariamente.")
+s_drow_c="Esta elfa de pele escura mantém uma postura pronta para a batalha, com cabelos prateados e olhos brancos sem pupilas."
+s_drow_fav_cls="Os homens drow preferem classes marciais ou furtivas que os coloquem próximos de seus inimigos e de seus lares, atuando como soldados ou espiões. Já as mulheres drow costumam assumir classes voltadas à liderança, como bardas e, principalmente, clérigas. Ambos os gêneros possuem um talento inato para as artes arcanas, podendo se tornar magos ou invocadores."..add_hr("Classe favorecida dos drow alterada temporariamente de mago (homens) ou clérigo (mulheres) para mago.")
 s_drow_traits=[[
-<b c=tg>+2 Dex, +2 Int, +2 Cha, <c=tr>-2 Con: </c></b>Comparado a outros elfos, drow são mais elegantes, inteligentes e cheios de um estranho encanto.]]
+<b c=tg>+2 Des, +2 Int, +2 Car, <c=tr>-2 Con: </c></b>Em comparação a outros elfos, os drow são mais elegantes, inteligentes e dotados de um charme peculiar.]]
 .."\n\n"..xs_lbl("s_spl_res_11")
 .."\n\n"..xs_lbl("s_res_spl_will_race_2")
 .."\n\n"..[[
-<b>Proficiência em Armas: </b>Proficiência com espada curta, florete e besta de mão. <c=tr>Esta característica substitui a proficiência em armas do alto elfo.</c>
+<b>Proficiência com armas: </b>Proficiente com espada curta, rapieira e besta de mão. <c=tr>Este traço substitui a proficiência com armas do alto-elfo.</c>
 
-<b>Sentidos: </b><t=@pwr_darkvision_120 c=fc_b>Visão no Escuro 120 ft.</t> <c=tr>Esta característica substitui a visão de pouca luz do alto elfo.</c>]]
+<b>Sentidos: </b><t=@pwr_darkvision_120 c=fc_b>Visão no escuro 36 m</t> <c=tr>Este traço substitui a visão na penumbra do alto-elfo.</c>]]
 .."\n\n"..xs_lbl_r("s_lit_blind")
 .."\n\n"..[[
-<b>Qualidades Especiais: </b><t=@pwr_tox_drow c=fc_b>Veneno</t>.
+<b>Qualidades especiais: </b><t=@pwr_tox_drow c=fc_b>Veneno</t>.
 
-<b>Habilidades Semelhantes a Magia: </b>Pode conjurar <t=@pwr_sp_lt_0_dance c=fc_b>luzes dançantes</t>, <t=@pwr_sp_dk_2 c=fc_b>escuridão</t>, <t=@pwr_sp_lt_1_fey c=fc_b>fogo feérico</t> uma vez por dia cada. Nível de conjurador é igual ao nível do personagem.
+<b>Habilidades similares a magia: </b>Pode conjurar <t=@pwr_sp_lt_0_dance c=fc_b>luzes dançantes</t>, <t=@pwr_sp_dk_2 c=fc_b>escuridão</t> e <t=@pwr_sp_lt_1_fey c=fc_b>fogo das fadas</t> uma vez ao dia cada. O nível de conjurador é igual ao nível do personagem.
 ]]
 s_drow_langs=[[
-<b>Línguas Automáticas: </b>Comum, Élfico e Subcomum.
-<b>Línguas Bônus: </b>Abissal, Aquano, Dracônico, Língua de Sinais Drow, Gnômico e Goblínico.
+<b>Idiomas automáticos: </b>Comum, élfico e subterrâneo.
+<b>Idiomas adicionais: </b>Abissal, aquan, dracônico, linguagem de sinais drow, gnômico e goblin.
 
-<c=twc>Drow falam Comum, Élfico e Subcomum.</c>
+<c=twc>Os drow falam comum, élfico e subterrâneo.</c>
 ]]
 s_drow_d=[[
-Reflexos sombrios dos elfos da superfície, os drow são caçadores das sombras que se esforçam para apagar a luz do mundo.
+Reflexos sombrios dos elfos da superfície, os drow são caçadores das sombras empenhados em apagar a luz do mundo.
 
-Também chamados de elfos negros, os drow são criaturas mágicas poderosas que tipicamente servem demônios, e apenas sua natureza caótica os impede de se tornarem uma ameaça ainda maior.
+Também conhecidos como elfos negros, os drow são criaturas mágicas poderosas que costumam servir a demônios. Apenas sua natureza caótica os impede de se tornarem uma ameaça ainda maior.
 
-Um seleto grupo abandona a sociedade depravada e niilista de sua raça para trilhar um caminho heroico.
+Uma minoria seleta abandona a sociedade depravada e niilista de seu povo para trilhar um caminho heroico.
 ]]
 s_drow_eds={
 [race_ed_dd1]=[[
-Cruéis e astutos, os drow são um reflexo sombrio da raça élfica. Também chamados de elfos negros, habitam profundamente sob a terra em cidades elaboradas esculpidas na rocha de cavernas ciclópeas. Drow raramente se revelam ao povo da superfície, preferindo permanecer lendas enquanto avançam suas agendas sinistras por meio de procuradores e agentes.
+Cruéis e astutos, os drow são o reflexo sombrio da raça élfica. Também chamados de elfos negros, habitam as profundezas do subterrâneo em cidades elaboradas, esculpidas na rocha de cavernas ciclópicas. Os drow raramente se revelam aos povos da superfície, preferindo permanecer como lendas enquanto avançam seus planos sinistros por meio de intermediários e agentes.
 
-Drow não têm amor por ninguém além de si mesmos, e são hábeis em manipular outras criaturas. Embora não nasçam malvados, a malignidade está enraizada em sua cultura e sociedade, e os inconformistas raramente sobrevivem por muito tempo.
+Os drow não têm apreço por ninguém além de si mesmos e são mestres em manipular outras criaturas. Embora não nasçam maus, a malignidade está profundamente enraizada em sua cultura e sociedade, e os dissidentes raramente sobrevivem por muito tempo.
 
-Algumas histórias dizem que, dadas as circunstâncias certas, um elfo particularmente odioso pode se transformar em drow, embora tal transformação exija um indivíduo verdadeiramente hediondo.
+Algumas histórias contam que, sob as circunstâncias certas, um elfo especialmente odioso pode se transformar em um drow, embora tal transformação exigisse um indivíduo verdadeiramente hediondo.
 ]],
 [race_ed_dd2]=[[
-Embora relacionados aos elfos, os drow são, na melhor das hipóteses, um primo vil e maligno. Às vezes chamados de elfos negros, essas criaturas astutas vagueiam pelas cavernas e túneis do mundo subterrâneo, governando vastas cidades subterrâneas através do medo e da força. Adorando demônios e escravizando a maioria das raças que encontram, os drow estão entre os habitantes do submundo mais temidos e odiados.
+Embora aparentados com os elfos, os drow são, no máximo, seus primos vis e malignos. Por vezes chamados de elfos negros, essas criaturas astutas espreitam pelas cavernas e túneis do mundo subterrâneo, governando vastas cidades sob a terra por meio do medo e da força. Adorando demônios e escravizando quase todas as raças que encontram, os drow estão entre os habitantes mais temidos e odiados das profundezas.
 
-Drow são mais baixos e um pouco mais esguios que seus parentes que vivem na superfície, mas são fisicamente semelhantes. Drow têm pele escura, variando de preto a um tom roxo enevoado. A maioria dos drow tem cabelo branco ou prateado e olhos brancos ou vermelhos, embora outras cores não sejam desconhecidas.
+Os drow são mais baixos e um pouco mais esguios do que seus parentes da superfície, mas no geral são fisicamente semelhantes. Possuem pele escura, variando do preto a um tom arroxeado fosco. A maioria tem cabelos brancos ou prateados e olhos brancos ou vermelhos, embora outras cores não sejam impossíveis.
 
-A sociedade drow é governada por uma nobreza poderosa, que por sua vez é dirigida por matriarcas sádicas e perigosas que constantemente conspiram contra casas rivais e parentes inferiores dentro de suas próprias famílias. A maioria dos drow são os soldados comuns e a cidadania decadente, com atributos base conforme apresentado aqui - os nobres drow são mais poderosos e perigosos, e são detalhados abaixo.
+A sociedade drow é governada por uma nobreza poderosa, por sua vez liderada por matriarcas sádicas e perigosas que tramam e conspiram constantemente contra casas rivais e parentes de menor escalão em suas próprias famílias. A maior parte dos drow é composta por soldados comuns e cidadãos decadentes, com atributos básicos conforme apresentados aqui; os nobres drow são mais poderosos e perigosos, sendo detalhados a seguir.
 ]],
 [race_ed_phy]=[[
-Drow têm estatura semelhante à dos humanos, mas compartilham a constituição esguia e as características dos elfos, incluindo as distintas orelhas longas e pontiagudas.
+Os drow possuem estatura semelhante à dos humanos, mas compartilham o porte físico esguio e as feições dos elfos, incluindo as distintas orelhas longas e pontiagudas.
 
-Seus olhos não têm pupilas e geralmente são totalmente brancos ou vermelhos. A pele dos drow varia de preto carvão a um roxo sombrio. Seu cabelo costuma ser branco ou prateado, embora alguma variação não seja desconhecida.
+Seus olhos não têm pupilas e costumam ser inteiramente brancos ou vermelhos. A pele varia do negro-carvão a um roxo-escuro. Os cabelos são tipicamente brancos ou prateados, embora variações não sejam desconhecidas.
 ]],
 [race_ed_btl]=[[
-Em combate, drow são totalmente impiedosos, com pouca consideração por justiça ou misericórdia.
+Em combate, os drow são completamente impiedosos, sem qualquer consideração por justiça ou misericórdia.
 
-Preferem atacar de emboscada ou atrair inimigos para situações onde claramente têm a vantagem. Drow geralmente revestem suas flechas com um veneno potente.
+Eles preferem atacar a partir de emboscadas ou atrair os inimigos para situações em que tenham clara vantagem. Os drow costumam cobrir suas flechas e virotes com um veneno potente.
 
-Se as coisas se voltarem contra eles, drow fogem rapidamente, deixando escravos e servos para cobrir sua fuga.
+Se a situação se voltar contra eles, os drow fogem rapidamente, deixando escravos e lacaios para trás para cobrir sua retirada.
 ]],
 [race_ed_soc]=[[
-A sociedade drow é tradicionalmente orientada por classes e matriarcal. Drow machos geralmente desempenham papéis marciais, defendendo a espécie de ameaças externas, enquanto drow fêmeas assumem posições de liderança e autoridade.
+A sociedade drow é tradicionalmente matriarcal e dividida em castas. Os homens drow costumam desempenhar funções militares, defendendo o povo contra ameaças externas, enquanto as mulheres assumem cargos de liderança e autoridade.
 
-Reforçando esses papéis de gênero, um em cada 20 drow nasce com habilidades excepcionais e, portanto, é considerado nobre, e a maioria desses drow especiais são fêmeas.
+Reforçando esses papéis, um em cada 20 drow nasce com habilidades excepcionais e é considerado parte da nobreza, sendo a maioria desses indivíduos do sexo feminino.
 
-Casas nobres definem a política drow, com cada casa governada por uma matriarca nobre e composta por famílias menores, empreendimentos comerciais e companhias militares. Cada casa também está associada a um patrono senhor demoníaco.
+As casas nobres ditam a política drow, cada qual governada por uma nobre matriarca e formada por famílias menores, empreendimentos comerciais e companhias militares. Cada casa também é associada a um lorde demônio como patrono.
 
-Os drow são fortemente motivados por interesse próprio e avanço individual, o que molda sua cultura com intrigas fervilhantes e política, enquanto drow comuns buscam o favor da nobreza, e a nobreza ascende ao poder através de uma combinação de assassinato, sedução e traição.
+Os drow são fortemente movidos pela ambição pessoal e pelo próprio progresso, o que molda sua cultura com intrigas e disputas políticas constantes, enquanto os plebeus disputam os favores da nobreza, e os nobres ascendem ao poder combinando assassinatos, sedução e traição.
 ]],
 [race_ed_rel]=[[
-Os drow têm um forte senso de superioridade racial e dividem os não-drow em dois grupos: escravos e aqueles que ainda não são escravos.
+Os drow possuem um forte sentimento de superioridade racial e dividem os outros povos em dois grupos: escravos e aqueles que ainda não foram escravizados.
 
-Na prática, porém, raças que podem compartilhar inclinações semelhantes (como hobgoblins e orcs) e aqueles que servem voluntariamente podem ser tratados como raças servas e receber uma medida de confiança e um posto modesto na sociedade drow. Outros, como anões, gnomos e halflings, são considerados aptos apenas para o chicote. Drow manipuladores deleitam-se em explorar o caráter fraco dos humanos.
+Na prática, contudo, raças que compartilham inclinações semelhantes (como hobgoblins e orcs) ou que servem de bom grado podem ser tratadas como raças serviçais, recebendo certo grau de confiança e posições modestas na sociedade drow. Outros, como anões, gnomos e halflings, são considerados dignos apenas do chicote. Manipuladores, os drow sentem prazer em explorar a fraqueza de caráter dos humanos.
 
-Finalmente, o ódio dos drow pelos elfos diferencia esses seres de todas as outras raças, e os elfos negros desejam nada mais que arruinar tudo sobre seus primos da superfície.
+Por fim, o ódio dos drow pelos elfos os coloca à parte de todas as outras raças: os elfos negros nada mais desejam além de arruinar tudo o que diz respeito aos seus primos da superfície.
 ]],
 [race_ed_aln]=[[
-Os drow valorizam o poder e a sobrevivência, e não se desculpam por quaisquer escolhas vilãs que façam para garantir sua sobrevivência. Afinal, eles não apenas sobrevivem à adversidade - eles a conquistam. Não têm uso para a compaixão e são implacáveis com seus inimigos, tanto antigos quanto contemporâneos.
+Os drow priorizam o poder e a sobrevivência acima de tudo e não hesitam em tomar decisões vis para garantir sua subsistência. Afinal, eles não apenas sobrevivem às adversidades mas as conquistam. Não têm qualquer apreço pela compaixão e jamais perdoam seus inimigos, sejam eles ancestrais ou recentes.
 
-Os drow mantêm as características élficas de forte emoção e paixão, mas as canalizam por meios negativos, como ódio, vingança, sede de poder e sensação carnal crua. Consequentemente, a maioria dos drow é caótico mau.
+Os drow mantêm a intensidade emocional e a paixão típicas dos elfos, mas as canalizam por vias sombrias, como ódio, vingança, sede de poder e prazeres carnais desmedidos. Consequentemente, a maioria dos drow é caótica e má.
 ]],
 [race_ed_adv]=[[
-Conquistadores e escravizadores, os drow são impulsionados a expandir seu território, e muitos buscam resolver antigas rixas contra nações élficas e anãs em locais ruinosos e sombrios de poder contestado na superfície.
+Conquistadores e escravagistas, os drow são movidos pela expansão de seu território, e muitos buscam acertar contas antigas com as nações de elfos e anões em ruínas e locais sombrios de poder disputado na superfície.
 
-Drow machos preferem classes marciais ou furtivas que os aproximam de seus inimigos e de seus lares, como soldados ou espiões. Drow fêmeas tipicamente assumem classes que se prestam à liderança, como bardos e especialmente clérigos. Ambos os gêneros têm um talento inato para as artes arcanas, e podem ser magos ou invocadores.
+Os homens drow preferem classes marciais ou furtivas que os coloquem próximos de seus inimigos e de seus lares, atuando como soldados ou espiões. Já as mulheres drow costumam assumir classes voltadas à liderança, como bardas e, principalmente, clérigas. Ambos os gêneros possuem um talento inato para as artes arcanas, podendo se tornar magos ou invocadores.
 
-Drow são naturalmente antipaladinos, mas os machos são frequentemente desencorajados desse caminho, pois a nobreza feminina se sente desconfortável com a ideia de machos de vontade forte com instintos autônomos e um relacionamento direto com um senhor demoníaco.
+Os drow são antipaladinos naturais, mas os homens costumam ser desencorajados a seguir esse caminho, pois a nobreza feminina se incomoda com a ideia de homens de temperamento forte, com instintos autônomos e uma ligação direta com um lorde demônio.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Arcavato, Drovic, Firyin, Kaelmourn, Mirrendier, Pharnox, Syrendross, Zov.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Belmarniss, Cylellinth, Ilvaria, Johysis, Loscivia, Tyvorhan, Ulumbralya, Volundeil.
 ]],
 }
 
 
-s_drow_n="Nobre Drow"
-s_drow_n_var_n="Drow Excepcional"
-s_drow_n_var_d="Como drow excepcionais nascidos com poderes especiais, os nobres drow têm todos os traços raciais dos drow, com as seguintes exceções:"
-s_drow_n_fav_cls="Os nobres drow são esmagadoramente femininos, e tipicamente assumem classes como clérigos que se prestam à liderança."
+s_drow_n="Nobre drow"
+s_drow_n_var_n="Drow excepcional"
+s_drow_n_var_d="Como drow excepcionais nascidos com poderes especiais, os nobres drow possuem todos os traços raciais dos drow, com as seguintes exceções:"
+s_drow_n_fav_cls="Os nobres drow são esmagadoramente mulheres e costumam assumir classes voltadas à liderança, como clériga."
 s_drow_n_traits=[[
-<b c=tg>+4 Destreza, +2 Inteligência, +2 Sabedoria, +2 Carisma, <c=tr>-2 Constituição: </c></b>Nobre drow são muito ágeis, observadores e regais.
+<b c=tg>+4 Des, +2 Int, +2 Sab, +2 Car, <c=tr>-2 Con: </c></b>Drow nobres são extremamente ágeis, observadores e imponentes.
 
-<b>Habilidades Semelhantes a Magia: </b>Pode conjurar <t=@pwr_sp_lt_0_dance c=fc_b>dancing lights</t>, <t=@pwr_sp_dk_3 c=fc_b>deeper darkness</t>, <t=@pwr_sp_lt_1_fey c=fc_b>faerie fire</t>, <t=@pwr_sp_fear1 c=fc_b>cause fear</t>, <t=@pwr_sp_false_life c=fc_b>false life</t>, e <t=@pwr_sp_shield_of_faith c=fc_b>shield of faith</t> a cada vontade. Também pode conjurar <t=@pwr_sp_divine_favor c=fc_b>divine favor</t>, <t=@pwr_sp_dispel c=fc_b>dispel magic</t>, e <t=@pwr_sp_hold_person c=fc_b>hold person</t> uma vez por dia cada. O nível de conjurador é igual ao nível de personagem.{hr_splk}
+<b>Habilidades similares a magia: </b>Pode conjurar <t=@pwr_sp_lt_0_dance c=fc_b>luzes dançantes</t>, <t=@pwr_sp_dk_3 c=fc_b>escuridão profunda</t>, <t=@pwr_sp_lt_1_fey c=fc_b>fogo das fadas</t>, <t=@pwr_sp_fear1 c=fc_b>causar medo</t>, <t=@pwr_sp_false_life c=fc_b>vitalidade ilusória</t> e <t=@pwr_sp_shield_of_faith c=fc_b>escudo da fé</t> à vontade. Também pode conjurar <t=@pwr_sp_divine_favor c=fc_b>favor divino</t>, <t=@pwr_sp_dispel c=fc_b>dissipar magia</t> e <t=@pwr_sp_hold_person c=fc_b>imobilizar pessoa</t> uma vez ao dia cada. O nível de conjurador é igual ao nível do personagem.{hr_splk}
 ]]
-s_drow_n_hr_splk="Nobres drow podem conjurar dancing lights, deeper darkness, faerie fire, feather fall e levitate a vontade, e têm detect magic como uma habilidade constante semelhante a magia. Um nobre drow também pode conjurar divine favor, dispel magic e suggestion uma vez por dia cada. Em alguns casos, as habilidades semelhantes a magia de um nobre drow podem variar, embora o nível de uma habilidade semelhante a magia específica não varie. O nível de conjurador de um nobre drow para suas habilidades semelhantes a magia é igual ao nível de personagem."
+s_drow_n_hr_splk="Drows nobres podem conjurar luzes dançantes, escuridão profunda, fogo das fadas, queda suave e levitação à vontade, além de possuírem detectar magia como uma habilidade similar a magia constante. Um nobre drow também pode conjurar favor divino, dissipar magia e sugestão uma vez ao dia cada. Em alguns casos, as habilidades similares a magia de um nobre drow podem variar, embora o nível de uma habilidade específica permaneça o mesmo. O nível de conjurador de um nobre drow para suas habilidades similares a magia é igual ao seu nível de personagem."
 s_drow_n_d=[[
-Cerca de um a cada 20 drow nasce com poderes especiais desde o nascimento - a esmagadora maioria desses drow excepcionais são fêmeas, e, como resultado, a sociedade drow tende a ser matriarcal por natureza.
+Cerca de um em cada 20 drow é agraciado com poderes especiais desde o nascimento. A esmagadora maioria desses drow excepcionais é do sexo feminino e, como resultado, a sociedade drow tende a ser matriarcal por natureza.
 
-Esses nascimentos especiais são planejados e incentivados entre a casta dominante, e são muito mais prováveis quando a mãe tem ascendência nobre. Estranhamente, o status do pai parece não aumentar nem diminuir as chances de uma criança nascer como nobre drow.
+Esses nascimentos especiais são planejados e incentivados entre a casta dominante, sendo muito mais prováveis de ocorrer quando a mãe possui linhagem nobre. Curiosamente, a posição social do pai parece não aumentar nem diminuir as chances de a criança nascer como um nobre drow.
 
-Crianças drow comuns nascidas de nobres geralmente são mortas - sacrificadas a um dos muitos deuses demônios aos quais os drow oferecem adoração.
+Crianças drow comuns nascidas de nobres costumam ser sacrificadas a um dos muitos deuses demoníacos venerados pelos drow.
 
-É raro que um nobre drow nasça de pais comuns, mas aqueles que o são geralmente assassinam seus pais ou família antes de atingirem a maioridade para esconder a verdade de sua origem humilde e facilitar o processo de ingresso em uma das casas nobres da sociedade.
+É raro um nobre drow nascer de pais plebeus, mas aqueles que nascem, costumam assassinar seus pais ou familiares antes de atingirem a maioridade, a fim de ocultar a verdade sobre sua origem humilde e facilitar sua aceitação em uma das casas nobres da sociedade.
 
-Nobres drow são mais poderosos que a maioria de seus semelhantes, e, como tal, ascendem rapidamente ao poder dentro de suas casas. O avanço na hierarquia de uma casa nobre drow costuma ser realizado através de uma combinação de assassinato, sedução e traição, levando a maioria dos drow no poder a ser excessivamente paranoica.
+Os nobres drow são mais poderosos do que a maioria de seus semelhantes e, por isso, ascendem rapidamente ao poder dentro de suas casas. O avanço na hierarquia de uma casa nobre drow geralmente se dá por meio de uma combinação de assassinato, sedução e traição, o que torna a maioria dos líderes drow extremamente paranoica.
 ]]
 
 
 s_hfe			= "Meio-elfo"
 s_hfe_d			= [[
-Frequentemente presos entre os mundos de suas raças progenitoras, os meio-elfos são uma raça de graça e contradição.
+Frequentemente divididos entre os mundos de suas raças progenitoras, os meio-elfos são um povo marcado tanto pela graça quanto pela contradição.
 
-Sua herança dupla e dons naturais frequentemente criam diplomatas e pacificadores brilhantes, mas os meio-elfos costumam ser suscetíveis a um isolamento intenso e até melancólico, percebendo que nunca são realmente parte da sociedade élfica ou humana.
+Sua dupla herança e seus dons naturais costumam formar diplomatas brilhantes e pacificadores, mas os meio-elfos são suscetíveis a um isolamento intenso e melancólico ao perceberem que jamais farão parte, de fato, da sociedade élfica ou humana.
 ]]
 s_hfe_eds={
 [race_ed_dd1]=[[
-Elfos há muito atraem o olhar cobiçoso de outras raças. Sua generosa longevidade, afinidade mágica e graça inerente contribuem para a admiração ou inveja amarga de seus vizinhos. De todas as suas características, porém, nenhuma encanta tanto seus associados humanos quanto sua beleza. Desde que as duas raças entraram em contato, os humanos consideram os elfos como modelos de perfeição física, vendo nesses seres justos versões idealizadas de si mesmos. Por sua vez, muitos elfos acham os humanos atraentes apesar de seus modos comparativamente bárbaros, e são atraídos pela paixão e impetuosidade com que os membros da raça mais jovem vivem suas breves vidas.
+Os elfos há muito atraem os olhares cobiçosos de outras raças. Sua longa longevidade, afinidade mágica e graça inerente alimentam tanto a admiração quanto a inveja amarga de seus vizinhos. De todos os seus traços, contudo, nenhum fascina tanto os humanos quanto sua beleza. Desde o primeiro contato entre as duas raças, os humanos enxergam os elfos como modelos de perfeição física, vendo nesse belo povo versões idealizadas de si mesmos. Por sua vez, muitos elfos acham os humanos atraentes, a despeito de seus costumes comparativamente rústicos, sentindo-se atraídos pela paixão e impetuosidade com que os membros dessa raça mais jovem vivem suas vidas breves.
 
-Às vezes, essa infatução mútua leva a relacionamentos românticos. Embora geralmente de curta duração, mesmo pelos padrões humanos, tais casos podem levar ao nascimento de meio-elfos, uma raça descendente de duas culturas porém herdeira de nenhuma. Meio-elfos podem procriar entre si, mas mesmo esses "sangue puro" meio-elfos tendem a ser vistos como bastardos tanto por humanos quanto por elfos. Presos entre o destino e o desprezo, os meio-elfos frequentemente se veem como os filhos do meio do mundo.
+Por vezes, esse fascínio mútuo resulta em relacionamentos românticos. Embora costumem ser passageiros até para os padrões humanos, tais encontros podem levar ao nascimento de meio-elfos, um povo descendente de duas culturas, mas herdeiro de nenhuma. Meio-elfos podem procriar entre si, mas até mesmo esses meio-elfos de "sangue puro" tendem a ser vistos como bastardos tanto por humanos quanto por elfos. Encurralados entre o destino e o escárnio, os meio-elfos muitas vezes se enxergam como os filhos do meio do mundo.
 ]],
 [race_ed_dd2]=[[
 
 ]],
 [race_ed_phy]=[[
-Meio-elfos são mais altos que humanos, mas mais baixos que elfos. Eles herdam a constituição esguia e traços agradáveis de sua linhagem élfica, mas a cor da pele normalmente é ditada pelo lado humano.
+Os meio-elfos são mais altos que os humanos, porém mais baixos que os elfos. Eles herdam o porte esguio e as feições atraentes de sua linhagem élfica, mas o tom de pele normalmente segue o de sua herança humana.
 
-Embora meio-elfos mantenham as orelhas pontiagudas dos elfos, as deles são mais arredondadas e menos pronunciadas. Seus olhos tendem a ter forma humana, mas apresentam uma gama exótica de cores, do âmbar ou violeta ao verde esmeralda e azul profundo.
+Embora preservem as orelhas pontiagudas dos elfos, as suas são mais arredondadas e menos pronunciadas. Seus olhos tendem a ter formato similar ao humano, mas exibem uma gama exótica de cores, que vão do âmbar e violeta ao verde-esmeralda e azul-profundo.
 
-Entretanto, esse padrão muda para meio-elfos de descendência drow. Esses elfos quase invariavelmente apresentam o cabelo branco ou prateado do pai drow, e frequentemente têm pele cinza escura que adquire um tom arroxeado ou azulado sob a luz certa, enquanto a cor dos olhos geralmente favorece a do pai humano.
+Esse padrão muda para meio-elfos de ascendência drow. Esses indivíduos quase sempre carregam os cabelos brancos ou prateados do progenitor drow e, na maioria das vezes, possuem pele cinzenta que ganha um tom arroxeado ou azulado sob a iluminação adequada, enquanto a cor dos olhos costuma puxar ao progenitor humano.
 ]],
 [race_ed_soc]=[[
-Sua falta de uma pátria e cultura unificadas obriga os meio-elfos a permanecerem versáteis, capazes de se adaptar a quase qualquer ambiente. Embora frequentemente considerados atraentes para ambas as raças pelos mesmos motivos de seus pais, os meio-elfos raramente se encaixam nem entre humanos nem entre elfos, pois ambas as raças veem neles muita evidência da outra. Essa falta de aceitação pesa muito sobre muitos meio-elfos, porém outros são fortalecidos por seu status único, vendo na ausência de uma cultura formalizada a liberdade suprema. Como resultado, os meio-elfos são incrivelmente adaptáveis, capazes de ajustar suas mentalidades e talentos a quaisquer sociedades em que se encontrem.
+A ausência de uma terra natal e de uma cultura unificada força os meio-elfos a serem versáteis, capazes de se adaptar a quase qualquer ambiente. Embora sejam frequentemente considerados atraentes por ambas as raças pelos mesmos motivos de seus pais, os meio-elfos raramente se integram de verdade entre humanos ou elfos, pois ambos os povos enxergam neles traços evidentes demais do outro lado. Essa falta de aceitação pesa sobre muitos meio-elfos, mas outros se fortalecem com essa condição única, vendo na ausência de tradições rígidas a liberdade definitiva. Como resultado, os meio-elfos são incrivelmente adaptáveis, moldando seus talentos e sua mentalidade a qualquer sociedade em que se encontrem.
 
-Mesmo os meio-elfos bem-vindos por um lado de sua herança frequentemente se veem presos entre culturas, pois são encorajados, persuadidos ou até forçados a assumir responsabilidades diplomáticas entre humanos e elfos. Muitos meio-elfos sobem à ocasião desse serviço, vendo-o como uma chance de provar seu valor a ambas as raças. Outros, porém, passam a ressentir as pressões e suposições impostas por ambas as raças e transformam qualquer oportunidade de intermediar poder, fazer a paz ou avançar o comércio entre humanos e elfos em um exercício de lucro pessoal.
+Mesmo os meio-elfos bem acolhidos por um dos lados de sua linhagem muitas vezes se veem divididos entre duas culturas, sendo incentivados, persuadidos ou até forçados a assumir responsabilidades diplomáticas entre a humanidade e o povo élfico. Muitos meio-elfos se mostram à altura dessa tarefa, enxergando-a como uma oportunidade de provar seu valor para ambos os povos. Outros, porém, passam a ressentir a pressão e as cobranças impostas por ambos os lados, transformando qualquer ocasião de mediar poder, selar a paz ou promover o comércio entre humanos e elfos em benefício puramente pessoal.
 ]],
 [race_ed_rel]=[[
-Meio-elfos compreendem a solidão e sabem que o caráter costuma ser menos produto da raça do que da experiência de vida. Como tal, eles costumam estar abertos a amizades e alianças com outras raças, e são menos propensos que a maioria a confiar nas primeiras impressões ao formar opiniões sobre novos conhecidos.
+Os meio-elfos compreendem a solidão e sabem que o caráter costuma ser fruto das experiências de vida, e não da raça. Por isso, costumam estar abertos a amizades e alianças com outros povos, sendo menos propensos do que a maioria a julgar novas pessoas por primeiras impressões.
 
-Enquanto muitas raças se unem para produzir descendentes mistos de notável poder, como meio-orcs, meio-dragões e meio-demônios, os meio-elfos parecem ocupar uma posição única aos olhos de seus progenitores e do resto do mundo. Aqueles humanos que admiram os elfos veem os meio-elfos como um elo ou ponte viva entre as duas raças. Mas essa atitude frequentemente impõe expectativas injustas e padrões elevados aos meio-elfos, e rapidamente se transforma em desprezo quando eles não correspondem aos grandes destinos que outros lhes atribuem. Além disso, os meio-elfos criados por ou na companhia de elfos frequentemente têm a metade humana de sua ascendência rotulada como mero obstáculo, algo a ser superado com a devida imersão e instrução nos caminhos élficos, e até os mentores élficos mais bem-intencionados costumam pressionar seus pupilos meio-elfos a rejeitar metade de si mesmos para "melhorar" a si mesmos. A exceção são os poucos meio-elfos nascidos de humanos e drow. Não muito diferentes da maioria dos meio-orcs, tais uniões geralmente nascem da violência e selvageria que deixam a criança indesejada pela mãe, se não morta de imediato. Além disso, como as características físicas dos meio-drow marcam claramente sua ascendência, construir uma reputação baseada em feitos e caráter ao invés de herança é mais desafiador para eles. Até os mais empáticos dos outros meio-elfos recuam ao ver um meio-drow.
+Embora diversas raças se unam para gerar descendentes mestiços de notável poder, como meio-orcs, meio-dragões e meio-demônios, os meio-elfos ocupam uma posição singular aos olhos de seus progenitores e do resto do mundo. Os humanos que admiram o povo élfico enxergam os meio-elfos como uma ponte viva entre as duas raças. Essa atitude, no entanto, costuma impor expectativas injustas e padrões inalcançáveis sobre os meio-elfos, transformando-se rapidamente em desprezo quando eles não correspondem aos grandes destinos traçados por terceiros. Além disso, os meio-elfos criados entre elfos muitas vezes veem seu lado humano ser tratado como mero obstáculo a ser superado por meio da disciplina e dos costumes élficos, e até os mentores mais bem-intencionados costumam pressioná-los a rejeitar metade de sua identidade em prol do "próprio aprimoramento". A exceção fica por conta dos raros meio-elfos nascidos da união entre humanos e drow. De forma similar à maioria dos meio-orcs, tais uniões costumam nascer da violência e da selvageria, deixando a criança rejeitada pela mãe, quando não assassinada logo ao nascer. Além disso, como os traços físicos dos meio-drow denunciam claramente sua origem, construir uma reputação pautada em feitos e caráter, em vez de linhagem, é um desafio ainda maior para eles. Até mesmo os meio-elfos mais compreensivos costumam hesitar diante de um meio-drow.
 
-Entre outras raças, os meio-elfos formam laços únicos e frequentemente inesperados. Anões, apesar de sua tradicional desconfiança dos elfos, veem a ascendência humana de um meio-elfo como algo esperançoso, e os tratam como meio-humanos ao invés de meio-elfos. Além disso, enquanto os anões são de longa vida, a expectativa de vida dos robustos é mais próxima da de um meio-elfo do que a de qualquer um de seus pais. Como resultado, meio-elfos e anões frequentemente formam laços duradouros, sejam de amizade, negócios ou até rivalidade competitiva.
+Com outras raças, os meio-elfos criam laços únicos e muitas vezes inesperados. Os anões, a despeito de sua histórica desconfiança em relação aos elfos, veem a metade humana de um meio-elfo com bons olhos e tendem a tratá-lo mais como "meio-humano" do que como "meio-elfo". Ademais, embora os anões vivam muito, a expectativa de vida desse povo robusto é mais próxima à de um meio-elfo do que a de qualquer um de seus pais. Como resultado, meio-elfos e anões costumam forjar alianças duradouras, sejam de amizade, negócios ou até rivalidade competitiva.
 
-Gnomos e halflings frequentemente veem os meio-elfos como uma curiosidade. Aqueles meio-elfos que se viram empurrados às margens da sociedade, verdadeiramente sem um lar, tipicamente consideram gnomos e halflings frívolos e dignos de desprezo, mas secretamente invejam seus modos aparentemente despreocupados. Gnomos e halflings astutos e empreendedores às vezes se associam a um meio-elfo para aventuras ou até empreendimentos comerciais, usando a participação do meio-elfo para conferir a seus próprios projetos um ar de legitimidade que não conseguem obter sozinhos.
+Gnomos e halflings costumam ver os meio-elfos como curiosidades. Aqueles meio-elfos marginalizados pela sociedade, sem um verdadeiro lar, costumam achar gnomos e halflings frívolos e fúteis, mas secretamente invejam seu estilo de vida despreocupado. Gnomos e halflings perspicazes e empreendedores às vezes se associam a um meio-elfo em aventuras ou empreendimentos comerciais, aproveitando a presença dele para dar a seus projetos um ar de legitimidade que dificilmente conquistariam sozinhos.
 
-Talvez as relações mais peculiares e dicotômicas existam entre meio-elfos e meio-orcs. Aqueles meio-orcs e meio-elfos que foram criados entre seus parentes não humanos normalmente se veem como inimigos odiados e antigos. Contudo, meio-elfos marginalizados pela sociedade sentem uma profunda, quase instantânea afinidade com meio-orcs, sabendo que seus fardos são frequentemente ainda mais difíceis por causa de sua aparência e natureza um tanto brutamontes. Nem todos os meio-orcs estão inclinados ou capazes de entender tal empatia, mas os que o fazem frequentemente se encontram com um diplomata, interlocutor e apologista dedicado. Por sua parte, os meio-orcs geralmente retribuem o favor atuando como guarda-costas ou intimidadores, e assumem outros papéis singularmente adequados às suas formas musculosas.
+Talvez as relações mais peculiares e contraditórias ocorram entre meio-elfos e meio-orcs. Aqueles criados entre suas famílias não humanas normalmente enxergam uns aos outros como inimigos mortais ancestrais. No entanto, meio-elfos que foram marginalizados pela sociedade sentem uma empatia profunda e quase instantânea pelos meio-orcs, sabendo que o fardo deles costuma ser ainda mais pesado devido à sua aparência e natureza imponente. Nem todos os meio-orcs são capazes ou dispostos a retribuir essa compreensão, mas os que o fazem ganham um diplomata dedicado, um mediador e um defensor leal. Por sua vez, os meio-orcs costumam retribuir a gentileza atuando como guarda-costas ou intimidadores, assumindo funções ideais para seu porte avantajado.
 ]],
 [race_ed_aln]=[[
-O isolamento dos meio-elfos influencia fortemente seus caracteres e filosofias. A crueldade não lhes é natural, nem se encaixar ou dobrar-se às convenções sociais - como resultado, a maioria dos meio-elfos é caótico bom.
+O isolamento dos meio-elfos molda profundamente seu caráter e suas filosofias. A crueldade não lhes é natural, assim como a conformidade ou a submissão a convenções sociais e como resultado, a maioria dos meio-elfos é caótica e boa.
 
-A falta de uma cultura unificada dos meio-elfos os torna menos propensos a recorrer à religião, mas aqueles que o fazem geralmente seguem as fés comuns de sua terra natal. Outros chegam à religião e ao culto mais tarde em suas vidas, especialmente se foram feitos sentir parte de uma comunidade através da fé ou do trabalho de figuras clericais.
+A falta de uma cultura unificada faz com que sejam menos propensos a buscar a religião, mas aqueles que o fazem geralmente seguem as crenças comuns de sua terra natal. Outros encontram a fé mais tarde na vida, especialmente quando acolhidos por uma comunidade religiosa ou pelo trabalho de clérigos.
 
-Alguns meio-elfos sentem o chamado do divino, mas vivem além da instrução religiosa formal da sociedade. Esses indivíduos frequentemente veneram ideias e conceitos como liberdade, harmonia ou equilíbrio, ou as forças primordiais do mundo. Ainda outros gravitam em direção a deuses há muito esquecidos, encontrando conforto e afinidade na ideia de que até mesmo divindades podem ser negligenciadas.
+Alguns meio-elfos sentem o chamado divino, mas vivem à margem das doutrinas formais da sociedade. Esses indivíduos costumam cultuar ideais e conceitos como liberdade, harmonia ou equilíbrio, bem como as forças primordiais da natureza. Outros ainda se voltam para deuses há muito esquecidos, encontrando conforto na ideia de que até mesmo divindades podem ser deixadas de lado.
 ]],
 [race_ed_adv]=[[
-Meio-elfos tendem a ser itinerantes, vagando pelas terras em busca de um lugar que finalmente possam chamar de lar. O desejo de provar seu valor à comunidade e estabelecer uma identidade pessoal - ou até um legado - impulsiona muitos aventureiros meio-elfos a vidas de bravura.
+Os meio-elfos tendem a ser itinerantes, vagando pelo mundo em busca de um lugar que possam finalmente chamar de lar. O desejo de provar seu valor perante a comunidade e forjar uma identidade própria, ou até mesmo um legado, impulsiona muitos aventureiros meio-elfos a uma vida de bravura.
 
-Alguns meio-elfos afirmam que, apesar de sua longevidade, percebem a passagem do tempo mais como humanos do que como elfos, e são impulsionados a acumular riqueza, poder ou fama cedo na vida para que possam passar o resto de seus anos desfrutando disso.
+Alguns meio-elfos afirmam que, apesar de sua longevidade, percebem a passagem do tempo mais como humanos do que como elfos, sentindo-se motivados a acumular riquezas, poder ou renome logo no início da vida para desfrutar o restante de seus anos com tranquilidade.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Calathes, Encinal, Iradli, Kyras, Narciso, Quinray, Seltyiel, Zirul.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Cathran, Elsbeth, Iandoli, Kieyanna, Lialda, Maddela, Reda, Tamarie.
 ]],
 }
@@ -470,104 +470,104 @@ Cathran, Elsbeth, Iandoli, Kieyanna, Lialda, Maddela, Reda, Tamarie.
 
 s_dwf			= "Anão"
 s_dwf_d			= [[
-Esses defensores baixos e corpulentos de fortalezas montanhosas são frequentemente vistos como severos e sem humor.
+Baixos e robustos defensores de fortalezas montanhosas, esses guerreiros são frequentemente vistos como severos e sisudos.
 
-Conhecidos por minerar os tesouros da terra e forjar itens magníficos a partir de minério e pedras preciosas, eles têm uma afinidade incomparável com as riquezas das profundezas da terra.
+Conhecidos por minerar os tesouros do mundo e forjar itens magníficos a partir de minérios e gemas preciosas, eles possuem uma afinidade incomparável com as riquezas das profundezas da terra.
 
-Anões também tendem ao tradicionalismo e isolamento, o que às vezes se manifesta como xenofobia.
+Os anões também têm forte inclinação ao tradicionalismo e ao isolamento, o que por vezes se manifesta como desconfiança com forasteiros.
 ]]
 s_dwf_eds={
 [race_ed_dd1]=[[
-Anões são uma raça estoica porém severa, instalados em cidades esculpidas dos corações das montanhas e ferozmente determinados a repelir as depredações de raças selvagens como orcs e goblins. Mais que qualquer outra raça, os anões adquiriram reputação de artesãos sombrios e sem humor da terra. Pode-se dizer que sua história molda a disposição sombria de muitos anões, pois residem em altas montanhas e reinos perigosos sob a terra, constantemente em guerra com gigantes, goblins e outros horrores semelhantes.
+Os anões são um povo estoico e severo, estabelecido em cidades esculpidas no coração das montanhas e ferozmente determinado a repelir as incursões de raças selvagens, como orcs e goblins. Mais do que qualquer outro povo, os anões ganharam a reputação de artesões sérios e rigorosos. Pode-se dizer que sua própria história molda esse temperamento sombrio, já que vivem em picos elevados e em reinos subterrâneos perigosos, em guerra constante contra gigantes, goblins e outros horrores.
 
-Anões são amantes da história e da tradição, e sua longa expectativa de vida leva a muito menos mudanças geracionais em atitudes, estilos, modas e tendências do que raças de vida curta exibem. Se algo não está quebrado, eles não consertam nem mudam; e se está quebrado, consertam ao invés de substituir. Econômicos por natureza, os anões relutam em descartar qualquer coisa a menos que esteja realmente arruinada e impossibilitada de ser reparada. Ao mesmo tempo, a atenção meticulosa, quase obsessiva, aos detalhes e à durabilidade de seu artesanato torna isso raro, pois as coisas que produzem são feitas para durar. Como resultado, edifícios, obras de arte, ferramentas, utensílios domésticos, vestimentas, armas e praticamente tudo o mais feito pelos anões ainda é usado regularmente numa idade em que tais itens seriam relegados a peças de museu, prateleiras de antiguidades empoeiradas ou sucata de ferro-velho por outras raças. Juntos, esses traços criam a impressão de que os anões são uma raça congelada no tempo.
+Apreciadores da história e da tradição, os anões possuem uma longa expectativa de vida, o que resulta em muito menos rupturas geracionais em posturas, estilos e tendências em comparação a raças de vida mais breve. Se algo não está quebrado, eles não consertam nem mudam, e se quebra, preferem consertar a substituir. Econômicos por natureza, os anões relutam em descartar qualquer coisa a menos que esteja completamente arruinada e sem conserto. Ao mesmo tempo, a atenção meticulosa e quase obsessiva aos detalhes e à durabilidade em seu artesanato faz disso um evento raro, pois tudo o que produzem é feito para durar. Como resultado, construções, obras de arte, ferramentas, utensílios domésticos, vestimentas, armas e praticamente qualquer objeto forjado por anões continuam em uso diário em uma época em que, para outras raças, já teriam virado peças de museu, relíquias empoeiradas ou sucata. No conjunto, esses traços criam a impressão de que os anões são um povo congelado no tempo.
 
-Nada poderia estar mais longe da verdade, porém, pois os anões são tanto pensativos quanto imaginativos, dispostos a experimentar, sempre ansiosos para refinar e aperfeiçoar uma nova técnica ou produto antes de passar para o próximo. Os anões alcançaram talentos de metalurgia, alvenaria e engenharia que consistentemente superaram os avanços tecnológicos de outras raças, embora algumas raças não anãs tenham usado magia para complementar e aperfeiçoar suas próprias criações para alcançar os mesmos fins por meios místicos ao invés de mundanos. Eles também são uma raça caracterizada por coragem obstinada e dedicação em concluir tarefas, quaisquer que sejam os riscos. Esses traços levaram os anões a explorar e se estabelecer em ambientes extremos que fariam outras raças recuarem. Das profundezas mais sombrias do submundo aos picos mais altos das montanhas, de cidadelas de ferro enferrujado ao longo de costas rochosas desoladas a zigurates de selva compactos, os anões estabeleceram seus enclaves e redutos, mantendo-os contra todos os invasores ou perecendo até o último e deixando apenas seus monumentos duradouros como legado.
+Nada poderia estar mais longe da verdade: os anões são ponderados e criativos, dispostos a experimentar, embora sempre focados em aprimorar e aperfeiçoar uma nova técnica ou produto antes de partir para o próximo. Eles alcançaram feitos em metalurgia, cantaria e engenharia que superaram consistentemente os avanços tecnológicos de outros povos, embora certas raças usem magia para aprimorar suas próprias criações por vias místicas, em vez de mundanas. São também marcados por uma coragem obstinada e pela determinação de concluir qualquer tarefa, custe o que custar. Esses traços levaram os anões a explorar e habitar ambientes extremos que fariam outras raças recuarem de medo. Das profundezas mais escuras do subterrâneo aos picos montanhosos mais altos, de cidadelas de ferro em costas rochosas desoladas a zigurates atarracados na selva, os anões ergueram seus enclaves e fortalezas, defendendo-os contra qualquer invasor ou lutando até o último homem, deixando seus monumentos eternos como único legado.
 
-Embora se diga que os anões não são aventureiros ou inventivos, seria mais preciso dizer que mantêm foco e dedicação em cada tarefa que empreendem e em cada mudança que adotam, avaliando tais mudanças minuciosamente antes de adotá-las de coração. Quando confrontados com novas circunstâncias e novas necessidades, reagem aplicando ferramentas e técnicas testadas sistematicamente, usando métodos existentes sempre que possível ao invés de tentar inventar soluções novas para cada situação. Se a necessidade exigir, porém, lançam-se com igual vigor no desenvolvimento do próximo procedimento perfeito para demolir os obstáculos que surgem em seu caminho. Uma vez alcançado o objetivo desejado, concentram-se em consolidar cada novo pedaço de território ou avanço conceitual. Assim, os anões raramente se sobrecarregam, mas também podem perder oportunidades de tomar a iniciativa e maximizar as vantagens que criam.
+Embora digam que os anões não sejam ousados ou criativos, seria mais correto dizer que eles possuem foco e dedicação a cada tarefa e a cada mudança, avaliando tudo com rigor antes de abraçar qualquer novidade. Diante de novas situações e necessidades, reagem utilizando ferramentas e técnicas consagradas de forma sistemática, recorrendo a métodos existentes sempre que possível, em vez de tentarem inventar soluções inéditas a cada instante. Se houver necessidade, dedicam-se com o mesmo empenho para desenvolver o método ideal para derrubar qualquer obstáculo no caminho. Uma vez alcançado o objetivo, concentram-se em consolidar cada novo território ou conhecimento. Assim, os anões raramente se expõem a riscos desnecessários, mas também podem perder oportunidades de tomar a iniciativa e maximizar as vantagens que conquistam.
 ]],
 [race_ed_dd2]=[[
 ]],
 [race_ed_phy]=[[
-Anões são uma raça baixa e robusta, e medem cerca de um pé a menos que a maioria dos humanos, com corpos largos e compactos que explicam sua aparência corpulenta.
+Os anões são baixos e parrudos, sendo cerca de 30 cm mais baixos que a maioria dos humanos, com corpos largos e compactos que dê a eles uma estrutura robusta.
 
-Anões masculinos e femininos se orgulham do comprimento de seus cabelos, e os homens frequentemente decoram suas barbas com uma variedade de presilhas e tranças intrincadas. Um anão masculino totalmente barbeado é um sinal certo de loucura, ou pior - ninguém familiarizado com sua raça confia em um anão sem barba.
+Tanto os homens quanto as mulheres anãs se orgulham do comprimento de seus cabelos, e os homens costumam enfeitar as barbas com diversos broches e tranças variadas. Um anão de rosto raspado é sinal certo de loucura, ou coisa pior. Ninguém que conheça esse povo confia em um homem anão sem barba.
 ]],
 [race_ed_btl]=[[
-Anões são especialistas em combate, usando efetivamente o ambiente e executando ataques grupais bem planejados.
+Os anões são peritos em combate, aproveitando o terreno com maestria e executando ataques em grupo bem coordenados.
 
-Raramente usam magia nas lutas, pois têm poucos magos ou feiticeiros (mas clérigos anões se lançam na batalha tão vigorosamente quanto seus companheiros guerreiros).
+Eles raramente usam magia em batalha, já que contam com poucos magos ou feiticeiros (embora os clérigos anões lutem com o mesmo fervor dos demais guerreiros).
 
-Se tiverem tempo para se preparar, podem construir armadilhas de queda ou outras armadilhas envolvendo pedra.
+Se tiverem tempo para se preparar, podem erguer armadilhas de desmoronamento ou outros feitos de pedra.
 
-Além do machado de guerra anão e do martelo arremessado, os anões também usam martelos de guerra, picaretas, arcos curtos, bestas pesadas e maças.
+Além do machado de guerra anão e do martelo de arremesso, os anões também empunham martelos de guerra, picaretas, arcos curtos, bestas pesadas e maças.
 ]],
 [race_ed_soc]=[[
-As grandes distâncias entre as cidadelas montanhosas dos anões explicam muitas das diferenças culturais que existem dentro de sua sociedade.
+As grandes distâncias entre as cidadelas montanhosas dos anões explicam muitas das diferenças culturais existentes em sua sociedade.
 
-Apesar dessas fissuras, anões ao redor do mundo são caracterizados por seu amor à alvenaria, sua paixão por artesanato e arquitetura em pedra e metal, e seu ódio feroz a gigantes, orcs e goblinoides. Em alguns enclaves remotos, como áreas onde essas raças são incomuns ou desconhecidas, a fixação dos anões em segurança e proteção combinada com sua natureza bastante pugnaz os leva a encontrar inimigos ou ao menos rivais onde quer que se estabeleçam.
+Apesar dessas divisões, os anões de todo o mundo compartilham o amor pelo trabalho em cantaria, a paixão pelo artesanato e arquitetura em pedra e metal, e o ódio visceral por gigantes, orcs e goblinoides. Em alguns enclaves remotos onde essas ameaças são raras ou desconhecidas, a obsessão anã por segurança, somada ao seu temperamento briguento, faz com que encontrem inimigos, ou ao menos rivais, onde quer que se estabeleçam.
 
-Embora não sejam precisamente militaristas, aprenderam há muito tempo que aqueles sem machados podem ser despedaçados por eles, e assim anões em todo lugar são treinados para estar prontos a impor seus direitos e reivindicações pela força de armas. Quando sua paciência com a diplomacia se esgota, os anões não hesitam em adotar o que chamam de "negociações agressivas".
+Embora não sejam puramente militaristas, aprenderam há muito tempo que aqueles desprovidos de machados acabam cortados por eles, por isso, anões de todas as partes são treinados para defender seus direitos e reivindicações pela força das armas. Quando a paciência diplomática se esgota, não hesitam em adotar o que chamam de "negociações agressivas".
 ]],
 [race_ed_rel]=[[
-Anões e orcs convivem há muito tempo próximos um do outro, e compartilham uma história de violência tão antiga quanto ambas as raças. Anões geralmente desconfiam e evitam meio-orcs.
+Anões e orcs há muito habitam terras próximas e compartilham uma história de violência tão antiga quanto as próprias raças. Os anões geralmente desconfiam dos meio-orcs e os evitam.
 
-Eles consideram elfos, gnomos e halflings frágeis demais, volúveis ou "bonitos" demais para merecer respeito adequado.
+Eles consideram elfos, gnomos e halflings frágeis demais, volúveis ou "delicados" para merecerem seu devido respeito.
 
-É com os humanos que os anões compartilham o vínculo mais forte, pois a natureza industriosa dos humanos e seus apetites robustos se aproximam mais do ideal anão.
+É com os humanos que os anões mantêm a ligação mais forte, pois a dedicação ao trabalho e o apetite vigoroso da humanidade são o que mais se aproxima do ideal anão.
 ]],
 [race_ed_aln]=[[
-Anões são guiados por honra e tradição.
+Os anões são movidos pela honra e pela tradição.
 
-Embora frequentemente sejam estereotipados como distantes, têm um forte senso de amizade e justiça, e quem conquista sua confiança entende que, embora trabalhem duro, divertem-se ainda mais - especialmente quando há uma boa cerveja envolvida.
+Embora costumem ser rotulados como ranzinzas e distantes, possuem um senso profundo de amizade e justiça, aqueles que conquistam sua confiança descobrem que, se eles trabalham duro, festejam com ainda mais vigor. Especialmente quando há boa cerveja na mesa!
 
 A maioria dos anões é leal e boa.
 ]],
 [race_ed_adv]=[[
-Embora aventureiros anões sejam raros comparados aos humanos, podem ser encontrados na maioria das regiões do mundo. Anões frequentemente deixam os limites de seus redutos para buscar glória para seus clãs, encontrar riquezas que enriqueçam as fortalezas-casa de seu nascimento, ou reconquistar cidadelas anãs caídas de inimigos raciais.
+Embora aventureiros anões sejam raros em comparação aos humanos, eles podem ser encontrados na maior parte do mundo. Os anões costumam deixar a segurança de suas fortalezas para buscar glória para seus clãs, conquistar riquezas para guarnecer seus lares natais ou retomar antigas cidadelas anãs tomadas por inimigos ancestrais.
 
-A guerra anã costuma ser caracterizada por combates em túneis e combate corpo a corpo, e, como tal, a maioria dos anões tende a classes como guerreiros e bárbaros.
+A guerra anã é marcada por combates em túneis e confrontos corpo a corpo, por isso, a maioria dos anões tende a seguir classes como guerreiro e bárbaro.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Dolgrin, Grunyar, Harsk, Kazmuk, Morgrym, Rogar.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Agna, Bodill, Ingra, Kotri, Rusilka, Yangrit.
 ]],
 }
 
 
 s_dwf_u="Duergar"
-s_dwf_u_c="Este anão calvo e de barba longa tem pele cinza opaca, sobrancelhas arqueadas baixas e olhos que parecem absorver ao invés de refletir a luz."
+s_dwf_u_c="Este anão calvo e de barba longa possui pele cinza-opaca, sobrancelhas arqueadas e olhos que parecem absorver a luz em vez de refleti-la."
 s_dwf_u_traits=[[
-<b c=tg>+2 Con, <c=tr>-4 Cha: </c></b>Duergar são robustos, mas também beligerantes.]]
-.."\n\n"..xs_lbl_post_r("s_dwf_u_imms", "Este traço substitui o bônus racial +2 dos anões das colinas em testes de resistência contra veneno.")
+<b c=tg>+2 Con, <c=tr>–4 Car: </c></b>Duergar são vigorosos, mas também beligerantes.]]
+.."\n\n"..xs_lbl_post_r("s_dwf_u_imms", "Este traço substitui o bônus racial de +2 nos testes de resistência contra veneno do anão da colina.")
 .."\n\n"..[[
-<b>Furtivo: </b>+4 racial bonus on Move Silently checks.
+<b>Furtivo: </b>Bônus racial de +4 em testes de Mover-se em Silêncio.
 
-<b>Sentidos Aguçados: </b>+1 racial bonus on Spot and Listen checks.
+<b>Sentidos aguçados: </b>Bônus racial de +1 em testes de Observar e Ouvir.
 
-<b>Sentidos: </b><t=@pwr_darkvision_120 c=fc_b>Visão no Escuro 120 pés.</t> <c=tr>Este traço substitui a visão no escuro de 60 pés do anão das colinas.</c>]]
+<b>Sentidos: </b><t=@pwr_darkvision_120 c=fc_b>Visão no escuro 36 m</t> <c=tr>Este traço substitui a visão no escuro 18 m do anão da colina.</c>]]
 .."\n\n"..xs_lbl_r("s_light_sensitivity")
 .."\n\n"..[[
-<b c=tr>-Weapon Proficiency: </b>Ao contrário de outros anões, duergar não têm familiaridade com o machado de guerra anão e o urgrosh anão.
+<b c=tr>-Proficiência com armas: </b>Ao contrário de outros anões, os duergar não possuem familiaridade com o machado de guerra anão e o urgrosh anão.
 
-<b>Spell-Like Abilities: </b>Pode conjurar <t=@pwr_sp_bulls_strength c=fc_b>força do touro</t> e <t=@pwr_sp_protection_from_arrows c=fc_b>proteção contra flechas</t> uma vez por dia cada, como um mago de nível duas vezes o nível de classe do duergar (nível de conjurador mínimo 3º); essas habilidades afetam apenas o duergar e o que ele carrega.{hr_splk}
+<b>Habilidades similares a magia: </b>Pode conjurar <t=@pwr_sp_bulls_strength c=fc_b>força do touro</t> e <t=@pwr_sp_protection_from_arrows c=fc_b>proteção contra flechas</t> uma vez ao dia cada como um mago com o dobro do nível de classe do duergar (nível mínimo de conjurador 3), essas habilidades afetam apenas o duergar e os objetos que ele carrega.{hr_splk}
 ]]
-s_dwf_u_hr_splk="ampliar pessoa, invisibilidade."
+s_dwf_u_hr_splk="aumentar pessoa, invisibilidade."
 s_dwf_u_langs=[[
-<b>Línguas Automáticas: </b>Common, Dwarven, and Undercommon.
-<b>Línguas Bônus: </b>Draconic, Giant, Goblin, Orc, and Terran.
+<b>Idiomas automáticos: </b>Comum, anão e subterrâneo.
+<b>Idiomas adicionais: </b>Dracônico, gigante, goblin, orc e terran.
 
-<c=twc>Duergar falam Dwarven, Common, e Undercommon.</c>
+<c=twc>Os duergar falam anão, comum e subterrâneo.</c>
 ]]
 s_dwf_u_d=[[
-Duergar, às vezes chamados anões cinzentos, habitam comunidades profundas no subsolo e parecem versões mais escuras e retorcidas de seus parentes mais benevolentes.
+Os duergar, por vezes chamados de anões cinzentos, habitam comunidades nas profundezas do subterrâneo e parecem versões mais sombrias e cruéis de seus parentes da superfície.
 
-Anões e duergar já foram uma única raça, mas os anões deixaram as profundezas em busca de suas fortalezas nas montanhas. Duergar ainda se consideram os únicos verdadeiros anões e os herdeiros legítimos de tudo que está sob a superfície do mundo.
+Anões e duergar já foram uma única raça, mas os anões abandonaram as profundezas para erguer suas fortalezas nas montanhas. Os duergar ainda se consideram os únicos anões verdadeiros e os legítimos herdeiros de tudo o que jaz sob a superfície do mundo.
 
-Essas criaturas malignas odeiam seus primos de pele mais clara. Elas guerreiam com outros anões, chegando até a se aliar a outras criaturas subterrâneas de tempos em tempos. Duergar veem a vida como um trabalho incessante que só termina com a morte.
+Esses seres malignos odeiam seus primos de pele mais clara. Eles guerreiam contra outros anões, chegando a se aliar a outras criaturas subterrâneas de tempos em tempos. Para os duergar, a vida é um trabalho árduo e incessante que só termina com a morte.
 ]]
 s_dwf_u_eds={
 [race_ed_dd1]=[[
@@ -575,26 +575,26 @@ s_dwf_u_eds={
 [race_ed_dd2]=[[
 ]],
 [race_ed_phy]=[[
-Em aparência, duergar se assemelham a anões de pele cinza, barbados porém carecas, com olhos frios e sem luz.
+Na aparência, os duergar lembram anões de pele cinzenta, barbados, porém calvos, com olhos frios e sem brilho.
 
-Sua pele é de um cinza opaco, como se fosse esfregada com pó ou cinzas, mas essa coloração natural lhes permite mesclar-se melhor ao ambiente subterrâneo.
+Sua pele tem um tom cinza-opaco, como se estivesse coberta de poeira ou cinzas, mas trata-se de uma pigmentação natural que lhes permite se camuflar melhor no ambiente subterrâneo.
 
-A maioria dos duergar são carecas (até as fêmeas), e vestem roupas sóbrias projetadas para se camuflar na pedra. Em suas cavernas podem usar joias, mas estas são sempre mantidas opacas.
+A maioria dos duergar é calva (inclusive as mulheres) e veste roupas discretas, feitas para se mesclar à pedra. Em seus covis, podem usar joias, mas sempre foscas e sem brilho.
 ]],
 [race_ed_btl]=[[
-Em combate, duergar atiram com bestas à distância, depois trocam para o martelo de guerra após algumas rodadas. Se estiverem em menor número, ou diante de ameaça suficiente, um duergar usará suas habilidades semelhantes a magias e começará a atacar seus inimigos.
+Em combate, os duergar disparam com bestas à distância e, após algumas rodadas, empunham seus martelos de guerra. Em menor número ou diante de grande ameaça, o duergar utiliza suas habilidades similares a magia e passa a golpear ferozmente seus inimigos.
 
-Eles preferem capturar prisioneiros em batalha ao invés de matança indiscriminada, exceto com anões da superfície, que são mortos sem hesitação.
+Eles preferem fazer prisioneiros em batalha a cometer massacres indiscriminados, com exceção dos anões da superfície, que são mortos sem hesitação.
 ]],
 [race_ed_soc]=[[
 ]],
 [race_ed_rel]=[[
-Primos dos anões, duergar são criaturas de temperamento agressivo que detestam intrusos em seus domínios subterrâneos.
+Primos dos anões, os duergar são criaturas de temperamento hostil que odeiam intrusos em seus domínios subterrâneos. Habitam cavernas subterrâneas longe de qualquer resquício de luz. Detestam todas as raças que vivem sob o sol, mas esse ódio se apequena diante do desprezo que sentem por seus primos anões da superfície.
 
-Habitam cavernas subterrâneas longe do toque da luz. Detestam todas as raças que vivem sob o sol, mas esse ódio empalidece diante do desprezo que sentem por seus primos anões da superfície.
+Eles são um povo de escravagistas. Contudo, enquanto prisioneiros de outras raças costumam ser submetidos a trabalhos extenuantes, os anões capturados costumam ser executados imediatamente.
 ]],
 [race_ed_aln]=[[
-Embora esses anões sejam tipicamente malignos e poucos possam ser descritos como algo além de vil e cruel, honra e manter a palavra dada significam tudo para eles, e poucos raros se tornam companheiros de aventura leais.
+Embora esses anões sejam tipicamente maus e poucos possam ser descritos como algo além de vis e cruéis, a honra e a palavra dada significam tudo para eles, e raros indivíduos chegam a se tornar companheiros de aventura leais.
 ]],
 [race_ed_adv]=[[
 ]],
@@ -605,105 +605,105 @@ Embora esses anões sejam tipicamente malignos e poucos possam ser descritos com
 
 s_gnm			= "Gnomo"
 s_gnm_d			= [[
-Expatriados da estranha terra dos fey, esses pequenos povos têm reputação de comportamento volúvel e excêntrico.
+Originários do reino feérico, esses pequeninos têm fama de comportamento excêntrico e imprevisível.
 
-Muitos gnômios são artesãos e inventores caprichosos, criando dispositivos estranhos alimentados por magia, alquimia e sua imaginação excêntrica.
+Muitos gnomos são artífices e inventores brilhantes, criando engenhocas estranhas movidas a magia, alquimia e imaginação sem limites.
 
-Gnômios têm uma necessidade insaciável de novas experiências que frequentemente os coloca em apuros.
+Os gnomos possuem uma sede insaciável por novas experiências, o que frequentemente os coloca em apuros.
 ]]
 s_gnm_eds={
 [race_ed_dd1]=[[
-Gnômios são parentes distantes dos fey, e sua história conta de um tempo em que viviam no misterioso reino dos fey, um lugar onde as cores são mais vivas, as terras selvagens mais indômitas e as emoções mais primais. Forças desconhecidas expulsaram os antigos gnômios desse reino há muito tempo, forçando-os a buscar refúgio neste mundo; apesar disso, os gnômios nunca abandonaram completamente suas raízes fey nem se adaptaram à cultura mortal. Embora gnômios não sejam mais verdadeiramente fey, sua herança fey pode ser vista em seus poderes mágicos inatos, em suas naturezas frequentemente caprichosas e em suas visões sobre a vida e o mundo.
-Gnômios podem ter as mesmas preocupações e motivações que membros de outras raças, mas com a mesma frequência são impulsionados por paixões e desejos que os não-gnômios consideram excêntricos na melhor das hipóteses, e sem sentido na pior. Um gnômio pode arriscar sua vida para provar a comida na mesa de um gigante, para alcançar o fundo de um poço apenas porque seria o lugar mais baixo que já esteve, ou para contar piadas a um dragão - e para o gnômio esses objetivos são tão valiosos quanto pesquisar uma nova magia, acumular grande riqueza ou derrotar uma poderosa força do mal. Embora tais atos aparentemente volúveis e impulsivos não sejam universais entre os gnômios, são suficientemente comuns para que a raça como um todo tenha ganhado reputação de ser impetuosa e, ao menos, um pouco louca.
+Os gnomos são parentes distantes das criaturas feéricas, e suas lendas narram uma era em que habitavam o reino místico das fadas, um lugar onde as cores são mais vivas, a natureza mais selvagem e as emoções mais intensas. Forças desconhecidas expulsaram os antigos gnomos daquele plano há muito tempo, forçando-os a buscar refúgio neste mundo; apesar disso, eles nunca abandonaram de vez suas raízes feéricas nem se adaptaram por completo à cultura dos mortais. Embora já não sejam fadas de verdade, sua herança feérica transparece em sua magia inata, em sua índole caprichosa e em sua visão de mundo singular.
 
-Combinado com seu tamanho diminuto, coloração vibrante e falta de preocupação com a opinião dos outros, essas atitudes fizeram com que os gnômios fossem amplamente considerados pelas demais raças como alienígenas e estranhos. Por sua vez, os gnômios frequentemente se surpreendem com o quão semelhantes são as outras raças comuns e civilizadas. Parece mais estranho para um gnômio que humanos e elfos compartilhem tantas semelhanças do que o fato de os gnômios não o fazerem. De fato, os gnômios costumam confundir seus aliados ao tratar todos que não são gnômios como parte de um único e vasto coletivo não-gnômio.
+Os gnomos podem ter os mesmos anseios e motivações de outras raças, mas com igual frequência são movidos por paixões que os outros povos acham excêntricas, quando não absurdas. Um gnomo pode arriscar a própria pele só para provar a comida na mesa de um gigante, descer ao fundo de um fosso apenas para visitar o lugar mais baixo em que já esteve, ou contar piadas para um dragão, para ele, esses objetivos são tão nobres quanto pesquisar um feitiço novo, acumular ouro ou derrotar um vilão terrível. Embora tais rompantes impulsivos não sejam universais, são comuns o bastante para render a toda a raça a fama de imprudente e um pouco biruta.
 
+Somadas ao tamanho miúdo, à coloração vibrante e ao total desdém pela opinião alheia, essas atitudes fazem com que os gnomos sejam vistos por outros povos como seres estranhos e exóticos. Os gnomos, por sua vez, acham espantoso como as outras raças civilizadas são parecidas entre si: parece-lhes muito mais estranho que humanos e elfos compartilhem tantas semelhanças do que o fato de os gnomos serem tão diferentes. Na verdade, eles frequentemente confundem os aliados ao tratar qualquer um que não seja gnomo como parte de uma única e vasta raça de "não-gnomos".
 ]],
 [race_ed_dd2]=[[
 ]],
 [race_ed_phy]=[[
-Gnômios são uma das menores das raças comuns, geralmente medindo pouco mais de 90 cm de altura. Apesar de seus corpos pequenos, porém, gnômios são extremamente resilientes, e não tão fracos quanto muitos de seus inimigos supõem. Embora sua estatura diminuta reduza sua capacidade de se mover rapidamente, gnômios frequentemente treinam para tirar proveito de seu tamanho, especialmente ao enfrentar inimigos muito maiores que eles.
+Os gnomos estão entre as menores raças comuns, medindo pouco mais de 90 cm de altura. Apesar do porte franzino, são extremamente resistentes e longe de serem tão frágeis quanto muitos inimigos presumem. Embora a baixa estatura reduza seu deslocamento, os gnomos treinam para tirar proveito do tamanho, especialmente ao lutar contra adversários muito maiores.
 
-A coloração dos gnômios varia tanto que muitos forasteiros presumem que gnômios costumam usar tintas e ilusões para mudar os tons de pele e cabelo. Embora gnômios certamente não rejeitem aprimoramentos cosméticos (e possam desejar mudar sua aparência apenas para ver quão extravagantes podem ficar), seus tons naturais realmente abrangem um arco-íris de cores. Seus cabelos tendem a cores vibrantes como o laranja flamejante das folhas de outono, o verde exuberante das florestas na primavera, ou os vermelhos e roxos profundos das flores silvestres em plena floração. Da mesma forma, seus tons de pele variam de marrons terrosos a rosas florais, e gnômios com pele preta, azul pastel ou até verde não são desconhecidos. A coloração dos gnômios tem pouca relação com a hereditariedade, já que a cor dos pais e demais parentes não parece influenciar a aparência do gnômio.
+A coloração dos gnomos varia tanto que muitos forasteiros acreditam que eles usem tinturas e ilusões para alterar o tom da pele e dos cabelos. Embora não vejam problema algum em truques cosméticos, suas tonalidades naturais cobrem um verdadeiro arco-íris: os cabelos puxam para cores vivas como o laranja-fogo das folhas de outono, o verde-folha da primavera ou o púrpura de flores silvestres; a pele varia de tons terrosos a rosados florais, não sendo raros gnomos de pele azul-pastel ou verde-clara. A aparência de um gnomo quase não depende de hereditariedade, e a cor dos pais pouco influencia o visual dos filhos.
 
-Gnômios possuem características faciais altamente mutáveis, e suas proporções frequentemente não correspondem ao padrão de outras raças humanoides. Muitos têm bocas e olhos exageradamente grandes, um efeito que pode ser tanto perturbador quanto impressionante, dependendo do indivíduo. Outros podem ter traços extremamente pequenos espalhados por uma face quase vazia, ou combinar olhos chocantemente grandes com uma boca diminuta e um nariz pequeno como um botão. Gnômios raramente se orgulham ou se envergonham de suas feições, mas membros de outras raças costumam fixar-se na característica mais proeminente de um gnômio e usá-la como foco de insultos ou afeto.
+Os gnomos possuem feições faciais muito expressivas que nem sempre seguem as proporções de outros humanoides. Muitos têm olhos e bocas desproporcionalmente grandes, um efeito que pode ser tanto fascinante quanto perturbador; outros exibem traços delicados espalhados por um rosto liso, ou misturam olhos arregalados com bocas minúsculas e narizes de botão. Os gnomos não sentem vaidade nem vergonha de suas feições, mas membros de outras raças costumam fixar a atenção no traço mais marcante de um gnomo para elogiar ou fazer piada.
 ]],
 [race_ed_btl]=[[
-Gnômios preferem engano e dissimulação ao invés de confronto direto.
+Os gnomos preferem a distração e o ardil ao confronto direto.
 
-Eles preferem confundir ou envergonhar inimigos (exceto goblinoides ou kobolds) a matá-los.
+Eles acham muito mais graça em confundir e ridicularizar os adversários (salvo goblinoides e kobolds) do que em matá-los.
 
-Gnômios fazem uso intenso de magia de ilusão e de emboscadas e armadilhas cuidadosamente preparadas sempre que podem.
+Sempre que podem, fazem uso pesado de magias de ilusão, armadilhas engadas e emboscadas meticulosamente preparadas.
 ]],
 [race_ed_soc]=[[
-Ao contrário da maioria das raças, os gnomos geralmente não se organizam dentro das estruturas sociais clássicas. Cidades de gnomos são incomuns e reinos de gnomos quase desconhecidos. Além disso, os gnomos não têm tendência particular a se reunir em bairros específicos, mesmo quando um grande número deles vive entre outras raças. Embora leis específicas destinadas a conter o impacto potencial dos gnomos em uma sociedade possam exigir um "bairro de gnomos", e a pressão social às vezes faça todos os não-gnomos se mudarem de áreas com alta população de gnomos, deixados à própria vontade, os gnomos tendem a se espalhar uniformemente pelas comunidades que os aceitam.
+Ao contrário da maioria dos povos, os gnomos geralmente não se organizam em estruturas sociais tradicionais. Cidades exclusivamente gnômicas são raras e reinos de gnomos são quase inexistentes. Além disso, eles não costumam se concentrar em bairros próprios mesmo quando vivem em grande número entre outras raças. Embora leis locais às vezes criem um "bairro dos gnomos", deixados livres, eles se espalham de forma homogênea por qualquer comunidade que os acolha.
 
-No entanto, mesmo quando os gnomos são comuns dentro de uma comunidade como grupo, os gnomos individuais tendem a estar sempre em movimento. Criaturas caprichosas por natureza, eles normalmente viajam sozinhos ou com companheiros temporários, sempre buscando experiências novas e mais empolgantes. Eles raramente formam relacionamentos duradouros entre si ou com membros de outras raças, preferindo perseguir ofícios, profissões ou coleções com uma paixão que beira o fanatismo. Se um gnomo se estabelece em uma área ou permanece com um grupo por um período mais longo, isso quase sempre resulta de algum benefício que a área oferece a uma vocação ou obsessão à qual o gnomo se dedicou.
+Contudo, mesmo onde são numerosos, os indivíduos estão quase sempre em movimento. Criaturas inconstantes por natureza, costumam viajar sós ou com companheiros temporários, sempre atrás de experiências inéditas. Raramente criam laços duradouros entre si ou com outras raças, dedicando-se a ofícios, profissões ou coleções com uma paixão que beira o fanatismo. Se um gnomo decide se fixar em um local por muito tempo, é quase sempre por causa de alguma facilidade que o lugar oferece para sua obsessão do momento.
 
-Apesar de suas origens extremamente variadas e da falta de uma pátria unificadora, os gnomos possuem alguns traços culturais comuns. Os gnomos machos têm uma estranha predileção por chapéus e coberturas de cabeça incomuns, frequentemente usando o adereço mais caro e ostentoso que podem pagar (e que suas carreiras escolhidas permitem usar sem causar problemas). As fêmeas raramente cobrem a cabeça, mas ostentam orgulhosamente penteados elaborados e excêntricos que frequentemente incluem pentes e enfeites de cabeça intricados e joias.
+Apesar da falta de uma terra natal, os gnomos compartilham hábitos culturais curiosos: os homens têm uma paixão excêntrica por chapéus extravagantes, usando os modelos mais caros e chamativos que puderem pagar; já as mulheres raramente cobrem a cabeça, exibindo penteados elaborados enfeitados com pentes de joias e tiaras rebuscadas.
 ]],
 [race_ed_rel]=[[
-Os gnomos têm dificuldade em interagir com as outras raças, tanto em níveis emocionais quanto físicos. De várias maneiras, o simples fato de as outras raças verem os gnomos como estranhos é, para os gnomos, a coisa mais estranha nas outras raças, e isso gera uma forte falta de terreno comum onde compreensão e relacionamentos possam ser construídos. Quando dois gnomos se encontram, geralmente assumem que pode ser alcançado um acordo mutuamente benéfico, não importando quão diferentes sejam suas crenças e tradições. Mesmo que isso não se confirme, os gnomos continuam buscando pontos em comum em suas interações. A incapacidade ou falta de vontade dos membros de outras raças de fazer o mesmo esforço ao lidar com gnomos é tanto frustrante quanto confusa para a maioria dos gnomos.
+Os gnomos têm certa dificuldade para interagir com outras raças, tanto no plano físico quanto no emocional. O próprio fato de os outros povos acharem os gnomos estranhos é a coisa que os gnomos acham mais esquisita nas outras raças, o que dificulta achar um terreno comum para o diálogo. Quando dois gnomos se encontram, presumem logo que podem chegar a um acordo vantajoso para ambos, por mais diferentes que sejam suas crenças; já a recusa de outras raças em fazer esse mesmo esforço soa frustrante e incompreensível para eles.
 
-De várias maneiras, a forte conexão dos gnomos com uma ampla gama de ideias aparentemente desconexas é o que dificulta que outras raças construam relacionamentos com eles. O humor dos gnomos, por exemplo, costuma focar em pegadinhas físicas, apelidos rimados sem sentido e esforços para convencer outros de mentiras escandalosas que desafiam toda credibilidade. Os gnomos acham esses esforços hilariamente engraçados, mas suas pegadinhas muitas vezes parecem maliciosas ou sem sentido para as outras raças, enquanto os gnomos tendem a considerar as raças mais altas como gigantes lentos e desajeitados.
+O humor gnômico, focado em pegadinhas físicas, apelidos rimados sem sentido e mentiras descaradas contadas com a maior seriedade, faz os gnomos caírem na gargalhada, mas costuma parecer bobo ou maldoso para os outros povos, que os gnomos acabam rotulando como gigantes chatos e sem graça.
 
-Os gnomos se dão razoavelmente bem com halflings e humanos, que ao menos têm algumas tradições de humor bizarro e semelhante ao dos gnomos. Os gnomos geralmente sentem que anões e meio-orcs precisam se divertir mais, e tentam trazer leveza às suas vidas com truques, piadas e histórias escandalosas que as raças mais sisudas simplesmente não conseguem entender. Os gnomos respeitam os elfos, mas frequentemente ficam frustrados com o ritmo lento com que os membros da raça de longa vida tomam decisões. Para os gnomos, ação é sempre melhor que inação, e muitos gnomos carregam vários projetos altamente envolvidos consigo o tempo todo para se manterem entretidos durante os períodos de descanso.
+Eles se dão bem com halflings e humanos, que ao menos entendem um pouco de seu humor peculiar. Acham que anões e meio-orcs precisam relaxar e tentam animá-los com piadas e truques que essas raças sérias simplesmente não engolem. Respeitam os elfos, mas se irritam com a lentidão daquele povo para tomar decisões: para um gnomo, agir é sempre melhor que esperar, e muitos carregam projetos manuais consigo para se distrair nos momentos de descanso.
 ]],
 [race_ed_aln]=[[
-Embora os gnomos sejam trapaceiros impulsivos, com motivos às vezes inescrutáveis e métodos igualmente confusos, seus corações geralmente estão no lugar certo.
+Embora sejam trapaceiros impulsivos, com métodos confusos e motivações incompreensíveis, seu coração costuma estar no lugar certo.
 
-O que pode parecer um ato malicioso para um não-gnomo é mais provavelmente um esforço para apresentar novos conhecidos a novas experiências, por mais desagradáveis que sejam.
+O que parece maldade para um não gnomo é quase sempre uma tentativa estabanada de apresentar novas experiências aos companheiros, por mais desconfortáveis que sejam.
 
-Os gnomos são propensos a fortes surtos de emoção e se sentem mais em paz dentro do mundo natural.
+Os gnomos sentem fortes arroubos de emoção e encontram paz profunda em meio à natureza.
 ]],
 [race_ed_adv]=[[
-A propensão dos gnomos ao wanderlust, curiosidade profunda e desejo de dominar habilidades e línguas estranhas ou esotéricas os torna aventureiros naturais. Eles frequentemente se tornam errantes para experimentar novos aspectos da vida, pois nada é tão novo quanto os inúmeros perigos que os aventureiros enfrentam. Muitos gnomos veem a aventura como o único propósito valioso na vida, e buscam aventuras sem outro motivo senão vivenciá-las.
+O espírito aventureiro, a curiosidade intensa e a vontade de dominar perícias e idiomas exóticos fazem dos gnomos aventureiros naturais. Eles caem na estrada para viver novidades, pois nada é tão imprevisível quanto os perigos que um aventureiro enfrenta. Muitos enxergam a exploração como o único propósito válido da vida.
 
-Outros gnomos desejam encontrar algum saber perdido ou material que tenha ligação com sua vocação escolhida e acreditam que apenas tesouros de dragões e ruínas antigas podem conter o saber que precisam, o que pode fazer com que gnomos que se consideram padeiros ou tecelões sejam tão habilidosos como aventureiros quanto aqueles que se declaram magos ou batedores.
+Outros partem em busca de conhecimentos perdidos ou materiais raros ligados à sua profissão, acreditando que apenas tesouros de dragões e ruínas ancestrais guardam os segredos de que precisam, fazendo com que padeiros e tecelões gnomos sejam tão aventureiros quanto magos e batedores.
 
-Os gnomos são fisicamente fracos comparados a muitas raças, e veem isso como um simples fato da vida a ser planejado adequadamente. A maioria dos gnomos aventureiros compensa sua fraqueza com propensão à feitiçaria ou música bardica, enquanto outros recorrem à alquimia ou armas exóticas para obter vantagem nos conflitos.
+Fisicamente mais fracos que outros povos, os gnomos encaram isso como um detalhe prático a ser contornado: compensam a menor força física com feitiçaria, música de bardo, alquimia ou armas exóticas para equilibrar a luta.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Abroshtor, Bastargre, Halungalom, Krolmnite, Poshment, Zarzuket, Zatqualmie.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Besh, Fijit, Lini, Majet, Neji, Pai, Queck, Trig.
 ]],
 }
 
 
 s_gnm_s="Svirfneblin"
-s_gnm_s_c="Este gnomo calvo tem pele cinza rochosa e um físico magro. Seus olhos pálidos são excessivamente grandes e expressivos."
-s_gnm_s_fav_cls="Svirfneblin são furtivos, rápidos e observadores, e a vocação de ladino vem naturalmente a eles."
+s_gnm_s_c="Este gnomo calvo tem pele cinzenta como pedra e físico esguio. Seus olhos claros são grandes e muito expressivos."
+s_gnm_s_fav_cls="Furtivos, rápidos e observadores, a vocação de ladino é natural para os svirfneblin."
 s_gnm_s_traits=[[
-<b c=tg>+2 Dex, +2 Wis, <c=tr>-2 Str, -4 Cha: </c></b>Svirfneblin são rápidos e observadores, mas relativamente fracos e emocionalmente distantes.]]
+<b c=tg>+2 Des, +2 Sab, <c=tr>–2 For, –4 Car: </c></b>Svirfneblin são ágeis e atentos, mas fisicamente mais fracos e emocionalmente distantes.]]
 .."\n\n"..xs_lbl("s_spl_res_11")
-.."\n\n"..xs_lbl_post_r("s_save_race_2"	,"Esta característica substitui o bônus racial do gnomo das rochas em testes de resistência contra ilusões.")
-.."\n\n"..xs_lbl_post_r("s_ac_dodge_4"	,"Esta característica substitui o bônus de esquiva do gnomo das rochas contra gigantes.")
-.."\n\n"..xs_lbl_2("s_stonecunning"		,"Assim como os anões, os gnomos profundos têm um sexto sentido para trabalhos em pedra também.")
+.."\n\n"..xs_lbl_post_r("s_save_race_2"	,"Este traço substitui o bônus racial contra ilusões do gnomo da rocha.")
+.."\n\n"..xs_lbl_post_r("s_ac_dodge_4"	,"Este traço substitui o bônus de esquiva contra gigantes do gnomo da rocha.")
+.."\n\n"..xs_lbl_2("s_stonecunning"		,"Assim como os anões, os gnomos das profundezas têm sexto sentido para alvenaria em pedra.")
 .."\n\n"..[[
-<b>Segredo: </b>bônus racial de +2 em testes de Esconder, que melhora para +4 subterrâneo.
+<b>Furtividade subterrânea: </b>Bônus racial de +2 em testes de Esconder-se (+4 no subterrâneo).
 
-<b>Sentidos: </b><t=@pwr_darkvision_120 c=fc_b>Visão no Escuro 120 pés.</t> e <t=@pwr_low_light_vision c=fc_b>visão em luz baixa</t>.
+<b>Sentidos: </b><t=@pwr_darkvision_120 c=fc_b>Visão no escuro 36 m</t> e <t=@pwr_low_light_vision c=fc_b>visão na penumbra</t>.
 
-<b>Habilidades Semelhantes a Magia: </b>Pode lançar <t=@pwr_sp_blindness_deafness c=fc_b>blindness/deafness</t>, <t=@pwr_sp_blur c=fc_b>blur</t>, <t=@pwr_sp_doom c=fc_b>doom</t> uma vez por dia cada. O nível de conjurador equivale ao nível do personagem. A CD de resistência é baseada em Carisma e inclui um modificador racial de +4.{hr_splk}
+<b>Habilidades similares a magia: </b>Pode lançar <t=@pwr_sp_blindness_deafness c=fc_b>cegueira/surdez</t>, <t=@pwr_sp_blur c=fc_b>desfoque</t> e <t=@pwr_sp_doom c=fc_b>condenação</t> 1 vez ao dia cada. Nível de conjurador igual ao nível de personagem. A CD é baseada em Carisma (com bônus racial de +4).{hr_splk}
 
-<b>Nondetection (Su): </b>Possui uma habilidade contínua de <t=$s_pwr_nondetection_nd c=fc_b>nondetection</t> como a magia. O nível de conjurador equivale ao nível do personagem.
+<b>Dificultar detecção (Sob): </b>Possui a habilidade constante <t=$s_pwr_nondetection_nd c=fc_b>dificultar detecção</t> como a magia. Nível de conjurador igual ao nível do personagem.
 ]]
-s_gnm_s_hr_splk="cegueira/surdez, desfoque, disfarçar a si mesmo."
+s_gnm_s_hr_splk="cegueira/surdez, desfoque, disfarçar-se."
 s_gnm_s_langs=[[
-<b>Línguas Automáticas: </b>Common, Gnome, and Undercommon.
-<b>Línguas Bônus: </b>Dwarven, Elven, Giant, Goblin, Orc, and Terran.
+<b>Idiomas automáticos: </b>Comum, gnômico e subterrâneo.
+<b>Idiomas adicionais: </b>Anão, élfico, gigante, goblin, orc e terran.
  
-<c=twc>Svirfneblin speak Gnome, Common, and Undercommon.</c>
+<c=twc>Svirfneblin falam gnômico, comum e subterrâneo.</c>
 ]]
 s_gnm_s_d=[[
-Também chamados de gnomos profundos, svirfneblin são um ramo recluso da raça gnômica. Diz-se que habitam grandes cidades profundamente subterrâneas. Eles mantêm a localização dessas cidades em segredo para protegê-las de seus inimigos mortais.
+Também chamados de gnomos das profundezas, os svirfneblin são uma ramificação reclusa da raça dos gnomos. Vivem em grandes cidades no subterrâneo profundo, mantendo a localização em segredo para se protegerem de inimigos mortais.
 
-Criaturas sérias com pele cinza ardósia, esses gnomos diferem muito de seus primos da superfície ao escolher viver nas profundezas sombrias e proteger o mundo acima das criaturas repugnantes que compartilham suas câmaras, cofres e túneis.
+Seres sérios de pele cinza-ardósia, diferem muito dos seus primos da superfície por habitarem as profundezas e protegerem o mundo superior contra as criaturas asquerosas das cavernas.
 
-Eles são resistentes à magia das criaturas repugnantes que compartilham seu ambiente subterrâneo e empunham magia protetora poderosa.
+Eles resistem com bravura à magia das criaturas do subterrâneo e empunham poderosas proteções mágicas.
 ]]
 s_gnm_s_eds={
 [race_ed_dd1]=[[
@@ -711,22 +711,22 @@ s_gnm_s_eds={
 [race_ed_dd2]=[[
 ]],
 [race_ed_phy]=[[
-Svirfneblin têm pele fibrosa, cor de pedra, geralmente marrom médio a cinza acinzentado. Os machos são calvos, e as fêmeas têm cabelos grisalhos e finos.
+Os svirfneblin têm pele rija cor de pedra, variando do marrom ao cinza-amarronzado. Os homens são calvos e as mulheres têm cabelos cinzentos e ralos.
 
-A expectativa de vida média dos svirfneblin é de 250 anos.
+A expectativa de vida média de um svirfneblin é de 250 anos.
 ]],
 [race_ed_btl]=[[
 ]],
 [race_ed_soc]=[[
 ]],
 [race_ed_rel]=[[
-Svirfneblin são um ramo recluso da raça gnomo. Eles habitam subterrâneos em cidades ocultas, seguros dos elfos negros e de outras raças subterrâneas.
+Os svirfneblin habitam cidades subterrâneas ocultas, a salvo de elfos negros e de outras raças das profundezas.
 
-Svirfneblin desconfiam de forasteiros e frequentemente se escondem ao se aproximarem. Svirfneblin são tão sérios quanto seus primos da superfície são caprichosos.
+Desconfiam de forasteiros e costumam se esconder quando alguém se aproxima. São tão sérios quanto seus primos da superfície são brincalhões.
 
-Os laços de um svirfneblin com o reino etéreo dos fey são muito mais fortes que os de seus parentes gnômicos da superfície, e isso os torna ou estranhamente desapegados de suas emoções ou violentamente imprevisíveis em seus surtos.
+Sua ligação com o reino feérico é muito mais intensa que a dos gnomos da superfície, o que os torna emocionalmente frios ou propensos a explosões imprevisíveis de agressividade.
 
-Svirfneblin lutam há muito tempo guerras contra os duergar, e têm dificuldade em distinguir duergar de outros anões.
+Guerreiam há séculos contra os duergar e têm dificuldade em distinguir duergar de outros anões.
 ]],
 [race_ed_aln]=[[
 ]],
@@ -739,59 +739,59 @@ Svirfneblin lutam há muito tempo guerras contra os duergar, e têm dificuldade 
 
 s_hfl			= "Halfling"
 s_hfl_d			= [[
-Membros desta raça diminuta encontram força na família, na comunidade e em sua própria sorte inata e aparentemente inesgotável.
+Os membros dessa raça pequenina encontram sua força na família, na comunidade e em sua própria sorte inata e aparentemente inesgotável.
 
-Embora sua curiosidade feroz às vezes entre em conflito com seu senso comum intrínseco, os halflings são otimistas eternos e oportunistas astutos com uma incrível habilidade de sair das piores situações.
+Embora sua imensa curiosidade às vezes entre em conflito com seu bom senso nato, os halflings são eternos otimistas e oportunistas astutos, com um talento inacreditável para escapar das piores enrascadas.
 ]]
 s_hfl_eds={
 [race_ed_dd1]=[[
-Otimistas e alegres por natureza, abençoados com uma sorte incomum e impulsionados por um forte desejo de viajar, os halflings compensam sua baixa estatura com abundância de bravura e curiosidade. Ao mesmo tempo excitáveis e descontraídos, os halflings gostam de manter um temperamento equilibrado e um olhar atento às oportunidades, e não são tão propensos a explosões violentas ou emocionais como algumas das raças mais voláteis. Mesmo nas garras da catástrofe, os halflings quase nunca perdem o senso de humor. Sua capacidade de encontrar humor no absurdo, não importa quão grave seja a situação, frequentemente permite que os halflings se distanciem levemente dos perigos que os cercam. Esse senso de desapego também pode ajudá-los a se proteger de terrores que poderiam imobilizar seus aliados.
+Otimistas e bem-humorados por natureza, abençoados com uma sorte formidável e movidos por uma constante vontade de viajar, os halflings compensam a baixa estatura com uma abundância de bravura e curiosidade. Ao mesmo tempo entusiasmados e tranquilos, gostam de manter a calma e os olhos sempre abertos para oportunidades, não sendo tão propensos a rompantes violentos ou emocionais quanto raças mais instáveis. Mesmo à beira da catástrofe, os halflings quase nunca perdem o senso de humor. Sua capacidade de achar graça no absurdo, por mais grave que seja a situação, frequentemente lhes permite manter certo distanciamento dos perigos ao redor. Esse desprendimento também ajuda a protegê-los de terrores que paralisariam seus aliados.
 
-Halflings são oportunistas inveterados. Eles acreditam firmemente que podem transformar qualquer situação a seu favor, e às vezes saltam alegremente para o problema sem nenhum plano sólido para se livrar dele se as coisas derem errado. Frequentemente incapazes de se defender fisicamente das durezas do mundo, sabem quando ceder ao vento e quando se esconder. Ainda assim, a curiosidade dos halflings costuma sobrepujar seu bom senso, levando a decisões ruins e escapadas estreitas. Embora experiências duras às vezes ensinem aos halflings uma medida de cautela, raramente os fazem perder completamente a fé em sua sorte ou deixar de acreditar que o universo, de alguma forma estranha, existe para seu entretenimento e nunca realmente os deixaria em perigo.
+Os halflings são oportunistas incorrigíveis. Eles acreditam piamente que podem virar qualquer situação a seu favor e, por vezes, se lançam de cabeça em apuros sem nenhum plano sólido de fuga caso as coisas deem errado. Incapazes de se defender fisicamente dos rigores do mundo na maioria das vezes, sabem quando se curvar diante do vento e quando se esconder. No entanto, a curiosidade dos halflings frequentemente supera o bom senso, levando a decisões precipitadas e fugas por um triz. Embora a dura experiência por vezes lhes ensine um pouco de cautela, raramente os faz perder a fé na própria sorte ou deixar de acreditar que o universo, de alguma forma curiosa, existe para seu divertimento e jamais permitiria que sofressem um mal real.
 
-Embora sua curiosidade os impulsione a buscar novos lugares e experiências, os halflings possuem um forte senso de lar e conforto, frequentemente gastando além de suas posses para melhorar o conforto da vida doméstica. Sem dúvida, os halflings apreciam luxo e conforto, mas têm razões igualmente fortes para transformar suas casas em vitrines. Os halflings consideram esse impulso de dedicar tempo, dinheiro e energia à melhoria de suas moradias um sinal tanto de respeito pelos estranhos quanto de afeto por seus entes queridos. Seja para seus próprios parentes de sangue, amigos queridos ou convidados de honra, os halflings embelezam suas casas para expressar seus sentimentos por aqueles que recebem dentro. Até mesmo halflings viajantes costumam decorar suas carroças ou levar alguns objetos preciosos para adornar seus acampamentos.
+Embora a curiosidade os impulsione a desbravar novos lugares e experiências, os halflings possuem um profundo apego ao lar e à família, muitas vezes gastando além de suas posses para aumentar o conforto doméstico. Sem dúvida, eles apreciam o luxo e o aconchego, mas têm motivos igualmente nobres para tornar suas casas impecáveis: consideram a dedicação de tempo, dinheiro e energia na melhoria do lar uma prova de respeito aos forasteiros e de carinho por seus entes queridos. Seja para a família de sangue, amigos queridos ou hóspedes de honra, os halflings embelezam suas moradas como forma de expressar afeição por quem acolhem. Mesmo os halflings viajantes costumam enfeitar suas carroças ou carregar lembranças estimadas para adornar seus acampamentos.
 ]],
 [race_ed_dd2]=[[
 ]],
 [race_ed_phy]=[[
-Halflings atingem uma altura humilde de 3 pés. Preferem andar descalços, o que faz as solas de seus pés ficarem aproximadamente calejadas. Mechas de pelos grossos e encaracolados aquecem a parte superior de seus pés largos e bronzeados. Sua pele tende a um rico tom de canela e seus cabelos a tons claros de marrom. As orelhas de um halfling são pontiagudas, mas proporcionalmente não muito maiores que as de um humano.
+Os halflings atingem uma modesta estatura de cerca de 90 cm de altura. Eles preferem andar descalços, o que torna a sola de seus pés áspera e calejada. Tufos de pelos grossos e cacheados cobrem o peito de seus pés largos e bronzeados. Sua pele tende a um tom canela quente e os cabelos a tonalidades claras de castanho. As orelhas dos halflings são pontiagudas, mas proporcionalmente não muito maiores que as de um humano.
 
-Halflings preferem roupas simples e modestas. Embora estejam dispostos e capazes de se vestir bem se a situação exigir, seu impulso racial de permanecer discretamente em segundo plano os torna vestimentas bastante conservadoras na maioria das situações. Entretenedores halflings, por outro lado, ganham a vida atraindo atenção, e tendem a exagerar com trajes chamativos e vistosos.
+Os halflings preferem roupas simples e modestas. Embora estejam dispostos a se vestir com elegância quando a ocasião exige, a tendência inata de passar despercebidos os leva a trajes bastante discretos na maior parte do tempo. Por outro lado, artistas e animadores halflings vivem de chamar a atenção e costumam exagerar com fantasias espalhafatosas e chamativas.
 ]],
 [race_ed_btl]=[[
-Halflings prefer lutar defensivamente, geralmente se escondendo e lançando ataques à distância à medida que o inimigo se aproxima.
+Os halflings preferem lutar na defensiva, geralmente se escondendo e realizando ataques à distância conforme o inimigo se aproxima.
 
-Suas táticas são muito semelhantes às dos elfos, mas dão mais ênfase à cobertura e ao disfarce e menos à mobilidade.
+Suas táticas se assemelham muito às dos elfos, mas dão maior ênfase à cobertura e à ocultação do que à mobilidade.
 ]],
 [race_ed_soc]=[[
-Em vez de colocar sua fé em impérios ou grandes causas, muitos halflings preferem focar nas virtudes mais simples e humildes de suas famílias e comunidades locais. Halflings não reivindicam uma pátria cultural e não controlam assentamentos maiores que assembleias rurais de cidades livres. Na maioria das vezes, vivem aos pés de seus primos humanos nas cidades humanas, sobrevivendo como podem com os restos das sociedades maiores. Muitos halflings levam vidas perfeitamente satisfatórias à sombra de seus vizinhos maiores, enquanto alguns preferem vidas mais nômades, viajando pelo mundo e experimentando tudo o que ele tem a oferecer.
+Em vez de depositar sua fé em impérios ou grandes causas, muitos halflings preferem se concentrar nas virtudes mais simples e humildes de suas famílias e comunidades locais. Os halflings não reivindicam uma pátria ancestral e não controlam povoados maiores do que vilas rurais livres. Na maioria das vezes, vivem lado a lado com seus primos humanos nas grandes cidades, ganhando a vida como podem a partir das sobras de sociedades maiores. Muitos halflings levam vidas plenamente realizadas à sombra de seus vizinhos de maior estatura, enquanto outros preferem uma vida nômade, viajando pelo mundo e vivenciando tudo o que ele tem a oferecer.
 
-Halflings confiam em costumes e tradições para manter sua própria cultura. Possuem uma extensa história oral repleta de histórias importantes sobre heróis populares que exemplificam virtudes halfling específicas, mas de outra forma veem pouco propósito em estudar a história por si só. Dada a escolha entre uma verdade sem sentido e uma fábula útil, halflings quase sempre optam pela fábula. Essa tendência ajuda a explicar ao menos parte da famosa adaptabilidade dos halflings. Halflings olham para o futuro e acham muito fácil abandonar o peso de rancores antigos ou obrigações que arrastam tantas outras raças.
+Os halflings se apoiam em costumes e tradições para preservar sua cultura. Possuem uma rica tradição oral repleta de lendas sobre heróis folclóricos que personificam as virtudes do seu povo, mas veem pouco sentido no estudo formal da história por si só. Diante da escolha entre uma verdade inútil e uma fábula proveitosa, quase sempre optam pela fábula. Essa inclinação ajuda a explicar a famosa adaptabilidade dos halflings: eles olham para o futuro e acham facílimo se desvencilhar do peso de rancores ancestrais ou obrigações antigas que tanto atormentam outras raças.
 ]],
 [race_ed_rel]=[[
-Um halfling típico se orgulha de sua capacidade de passar despercebido pelas outras raças - uma característica que permite a muitos halflings se destacarem em furtos e trapaças. A maioria dos halflings conhece bem a visão estereotipada que as outras raças têm deles como resultado, e se esforça para ser aberta e amigável com as raças maiores quando não está tentando permanecer invisível.
+O halfling típico se orgulha de sua capacidade de passar despercebido por outras raças, um traço que permite a muitos se destacarem no furto e na trapaça. A maioria dos halflings tem plena consciência do estereótipo que os outros povos criam a seu respeito e se esforça para ser solícita e amigável com as raças maiores quando não está tentando não ser vista.
 
-Eles se dão bastante bem com gnomos, embora a maioria dos halflings veja essas criaturas excêntricas com uma boa dose de cautela. Halflings respeitam elfos e anões, mas essas raças costumam viver em regiões remotas, longe dos confortos da civilização que os halflings desfrutam, limitando assim as oportunidades de interação. Em geral, apenas meio-orcs são evitados pelos halflings, pois seu grande tamanho e natureza violenta são um pouco intimidadoras demais para a maioria dos halflings lidarem.
+Eles se dão razoavelmente bem com os gnomos, embora encarem essas criaturas excêntricas com uma boa dose de cautela. Os halflings respeitam elfos e anões, mas esses povos costumam viver em regiões remotas, longe do conforto da civilização que os halflings tanto apreciam, o que limita as oportunidades de contato. De modo geral, apenas os meio-orcs são evitados pelos halflings, pois seu porte imponente e sua natureza violenta são intimidantes demais para a maioria dos pequenos lidar.
 
-Halflings coexistem bem com humanos como regra geral, mas como algumas sociedades humanas mais agressivas valorizam os halflings como escravos, eles tentam não ficar muito complacentes. Halflings valorizam fortemente sua liberdade, especialmente a capacidade de viajar em busca de novas experiências e a autonomia que isso requer. Contudo, práticos e flexíveis como sempre, halflings escravizados raramente revidam diretamente contra seus mestres. Quando possível, esperam a oportunidade perfeita e então simplesmente escapam. Às vezes, se escravizados por tempo suficiente, os halflings chegam a adotar seus proprietários como novas famílias. Embora ainda sonhem com fuga e liberdade, esses halflings também tiram o melhor de suas vidas.
+Os halflings costumam coexistir bem com os humanos, mas, como algumas sociedades humanas mais agressivas os cobiçam como escravos, procuram não baixar a guarda. Os halflings valorizam imensamente sua liberdade, especialmente a autonomia de viajar em busca de novas experiências. No entanto, práticos e flexíveis como sempre, halflings escravizados raramente enfrentam seus senhores diretamente: quando possível, aguardam a oportunidade perfeita e simplesmente escapam sem deixar rastro. Às vezes, se mantidos cativos por muito tempo, chegam a adotar seus donos como nova família. Embora ainda sonhem com a fuga e a liberdade, esses halflings procuram tirar o melhor proveito da vida que têm.
 ]],
 [race_ed_aln]=[[
-Halflings são leais aos seus amigos e famílias, mas como habitam um mundo dominado por raças duas vezes maiores que eles, aprenderam a lidar com o fato de que às vezes precisam remexer e revirar para sobreviver. A maioria dos halflings é neutra como resultado.
+Os halflings são leais aos amigos e à família, mas, por viverem em um mundo dominado por raças com o dobro de seu tamanho, aprenderam que às vezes é preciso se virar como podem para sobreviver. Como resultado, a maioria dos halflings é neutra.
 
-Embora geralmente façam questão de respeitar as leis e endossar os preconceitos de suas comunidades, os halflings dão ainda mais ênfase ao senso comum inato do indivíduo. Quando um halfling discorda da sociedade em geral, ele fará o que acha melhor.
+Embora costumem demonstrar respeito às leis e concordar publicamente com os costumes locais de suas comunidades, os halflings dão valor ainda maior ao bom senso individual. Quando um halfling discorda da sociedade à sua volta, ele simplesmente faz o que julga melhor.
 
-Sempre práticos, os halflings frequentemente adoram a divindade mais favorecida por seus vizinhos maiores e mais poderosos. A deusa da sorte e da viagem parece um ajuste natural para a maioria dos halflings, e oferecer-lhe uma breve oração de vez em quando é apenas senso comum.
+Sempre práticos, os halflings costumam prestar culto à divindade mais venerada por seus vizinhos maiores e mais poderosos. A deusa da sorte e das viagens parece uma escolha natural para a maioria dos pequeninos, e fazer-lhe uma prece rápida de vez em quando é puro bom senso.
 ]],
 [race_ed_adv]=[[
-Sua sorte inerente combinada com sua insaciável vontade de viajar faz dos halflings candidatos ideais para vidas de aventura. Embora estejam perfeitamente dispostos a guardar quaisquer objetos de valor que encontrem, os halflings costumam se importar mais com as novas experiências que a aventura lhes traz do que com qualquer recompensa material. Os halflings tendem a ver o dinheiro como um meio de tornar suas vidas mais fáceis e confortáveis, não como um fim em si mesmo.
+A sorte inata aliada à insaciável vontade de viajar torna os halflings candidatos ideais para a vida de aventureiro. Embora embolsem com gosto qualquer objeto de valor que encontrem pelo caminho, costumam se importar mais com as experiências que a aventura proporciona do que com qualquer recompensa material. Os halflings tendem a ver o dinheiro como um meio de tornar a vida mais fácil e confortável, e não como um fim em si mesmo.
 
-Outros vagabundos assim costumam tolerar essa raça curiosa na esperança de que um pouco de sua sorte mística se transfira. Os halflings não veem nada de errado em incentivar essa crença, não apenas em seus companheiros de viagem, mas também no mundo em geral. Muitos tentam usar sua reputação de sorte para negociar tarifas reduzidas ao viajar de navio ou caravana, ou até mesmo por uma estadia de uma noite em uma estalagem. Eles têm sucesso misto, mas há histórias suficientes circulando sobre a boa fortuna que acontece com quem viaja com halflings para fazer até o mais cético hesitar. Claro, alguns suspeitam que os halflings deliberadamente espalham esses relatos exatamente por esse motivo.
+Outros aventureiros costumam tolerar essa raça curiosa na esperança de que um pouco de sua sorte mística seja contagiosa. Os halflings não veem problema algum em alimentar essa crença, tanto entre seus companheiros de viagem quanto perante o mundo. Muitos tentam usar sua fama de afortunados para pechinchar descontos em viagens de navio, caravanas ou até para conseguir pernoite em estalagens. O sucesso varia, mas há histórias suficientes sobre a boa fortuna de quem viaja com halflings para fazer até o mais cético hesitar. É claro que há quem suspeite que os próprios halflings espalhem esses boatos exatamente por esse motivo.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Antal, Boram, Hyrgan, Jamir, Lem, Miro, Sumak, Tribin, Uldar, Vraxim.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Anafa, Bellis, Etune, Filiu, Irlana, Marra, Pressi, Rilka, Sistra, Wyssal, Yamyra.
 ]],
 }
@@ -799,393 +799,393 @@ Anafa, Bellis, Etune, Filiu, Irlana, Marra, Pressi, Rilka, Sistra, Wyssal, Yamyr
 
 s_hfo			= "Meio-orc"
 s_hfo_d			= [[
-Frequentemente ferozes e selvagens, às vezes nobres e resolutos, os meio-orcs podem manifestar as melhores e piores qualidades de suas raças parentais.
+Frequentemente ferozes e selvagens, por vezes nobres e resolutos, os meio-orcs podem manifestar as melhores e as piores qualidades de suas raças progenitoras.
 
-Muitos meio-orcs lutam para manter suas naturezas mais bestiais sob controle a fim de personificar os valores mais heroicos da humanidade.
+Muitos meio-orcs lutam para conter seus impulsos mais bestiais a fim de personificar os valores mais heroicos da humanidade.
 
-Infelizmente, muitos forasteiros veem os meio-orcs como abominações sem esperança, desprovidas de civilidade, se não monstros indignos de pena ou negociação.
+Infelizmente, muitos forasteiros enxergam os meio-orcs como abominações incorrigíveis e desprovidas de civilidade, quando não como monstros indignos de piedade ou diálogo.
 ]]
 s_hfo_eds={
 [race_ed_dd1]=[[
-Visto pelas raças civilizadas, os meio-orcs são monstruosidades, resultado de perversão e violência - seja ou não isso realmente verdade.
+Aos olhos das raças civilizadas, os meio-orcs são monstruosidades, fruto de perversão e violência, seja isso verdade ou não.
 
-Meio-orcs raramente são fruto de uniões amorosas e, como tal, geralmente são forçados a crescer rápido e duro, lutando constantemente por proteção ou para fazer um nome para si mesmos. Como um todo, os meio-orcs ressentem esse tratamento e, em vez de assumir o papel de vítima, tendem a reagir, inconscientemente confirmando os preconceitos ao seu redor.
+Os meio-orcs raramente nascem de uniões afetuosas e, por isso, costumam ser forçados a amadurecer de forma dura e rápida, lutando constantemente por proteção ou para conquistar seu próprio espaço. Em geral, eles ressentem esse tratamento e, em vez de se colocarem como vítimas, tendem a reagir com agressividade, confirmando sem querer os preconceitos daqueles ao seu redor.
 
-Alguns meio-orcs temidos, desconfiados e desprezados conseguem surpreender seus detratores com grandes feitos e sabedoria inesperada - embora às vezes seja mais fácil quebrar alguns crânios. Alguns meio-orcs passam a vida inteira provando aos orcs de sangue puro que são tão ferozes quanto eles. Outros optam por tentar se integrar à sociedade humana, demonstrando constantemente que não são monstros. Sua necessidade de sempre provar seu valor incentiva os meio-orcs a buscar poder e grandeza dentro da sociedade ao seu redor.
+Alguns meio-orcs temidos, marginalizados e desprezados conseguem surpreender seus detratores com grandes feitos e uma sabedoria inesperada, embora,  seja bem mais fácil simplesmente quebrar alguns crânios. Certos meio-orcs passam a vida inteira provando aos orcs puros que são tão ferozes quanto eles. Outros preferem tentar se integrar à sociedade humana, demonstrando a todo instante que não são monstros. Essa necessidade constante de provar seu próprio valor incentiva os meio-orcs a buscarem poder e destaque na sociedade em que vivem.
 ]],
 [race_ed_dd2]=[[
 
 ]],
 [race_ed_phy]=[[
-Meio-orcs geralmente herdam uma boa combinação das características físicas de seus pais. Eles são tão altos quanto humanos, com constituições poderosas e um pouco mais pesados, graças aos músculos.
+Os meio-orcs costumam herdar uma combinação equilibrada das características físicas de seus pais. São tão altos quanto os humanos, com porte físico avantajado e um pouco mais pesados, graças à sua musculatura densa.
 
-Apresentam pigmentação verde-acinzentada, testas inclinadas, mandíbulas proeminentes, dentes destacados e pelos corporais grossos. Seus dentes caninos frequentemente crescem o suficiente para protrair da boca, e essas "presas", combinadas com sobrancelhas espessas e orelhas ligeiramente pontiagudas, conferem-lhes a aparência notoriamente bestial.
+Apresentam pigmentação esverdeada ou acinzentada, testas inclinadas, mandíbulas proeminentes, dentes salientes e pelos corporais espessos. Seus caninos costumam crescer a ponto de despontar para fora da boca, e essas "presas", somadas a sobrancelhas pesadas e orelhas ligeiramente pontiagudas, conferem-lhes sua notória aparência bestial.
 
-Embora os meio-orcs possam ser impressionantes, poucos os descrevem como belos. Apesar dessas evidentes características orc, os meio-orcs são tão variados quanto seus pais humanos.
+Embora os meio-orcs possam ser imponentes, poucos os descreveriam como belos. A despeito desses traços orcs evidentes, a variedade entre os meio-orcs é tão ampla quanto a de seus progenitores humanos.
 
-Meio-orcs que viveram entre ou perto de orcs têm cicatrizes, em conformidade com a tradição orc.
+Meio-orcs que viveram entre os orcs ou próximos a eles trazem cicatrizes pelo corpo, em conformidade com as tradições tribais.
 ]],
 [race_ed_soc]=[[
-Ao contrário dos meio-elfos, onde ao menos parte da discriminação da sociedade nasce da inveja ou atração, os meio-orcs recebem o pior dos dois mundos: fisicamente mais fracos que seus parentes orcs, eles também tendem a ser temidos ou atacados diretamente por humanos que não se dão ao trabalho de distinguir entre orcs completos e meio-sangues. Mesmo nas melhores condições, os meio-orcs nas sociedades civilizadas não são exatamente aceitos e tendem a ser valorizados apenas por suas habilidades físicas. Por outro lado, líderes orcs são conhecidos por deliberadamente gerar meio-orcs, já que os mestiços compensam sua falta de força física com maior astúcia e agressividade, tornando-os líderes naturais e conselheiros estratégicos.
+Diferente dos meio-elfos, cuja discriminação social nasce ao menos em parte da inveja ou do fascínio, os meio-orcs ficam com o pior dos dois mundos: fisicamente mais fracos que seus parentes orcs, também tendem a ser temidos ou atacados abertamente por humanos que não se dão ao trabalho de distinguir um mestiço de um orc puro. Mesmo nas melhores circunstâncias, os meio-orcs não chegam a ser plenamente aceitos em sociedades civilizadas, sendo valorizados quase exclusivamente por sua força física. Por outro lado, chefes orcs costumam gerar meio-orcs de propósito, pois os mestiços compensam a menor força bruta com maior astúcia e determinação, tornando-se líderes naturais e conselheiros estratégicos.
 
-Dentro das tribos orcs, os meio-orcs se esforçam constantemente para provar seu valor em combate e com talentos de força. Meio-orcs criados dentro de tribos orcs são mais propensos a afiar suas presas e cobrir-se com tatuagens tribais. Líderes tribais reconhecem silenciosamente que os meio-orcs são frequentemente mais inteligentes que seus primos orcs e frequentemente os aprendem ao xamã da tribo, onde sua astúcia pode eventualmente fortalecer a tribo. O aprendizado com um xamã é uma distinção brutal e muitas vezes de curta duração, porém, e aqueles meio-orcs que sobrevivem a isso ou se tornam influentes na tribo ou são eventualmente forçados a partir.
+Nas tribos orcs, os meio-orcs passam a vida tentando provar seu valor no combate e em demonstrações de força. Aqueles criados entre os orcs têm maior probabilidade de afiar as presas com limas e cobrir o corpo com tatuagens tribais. Os líderes tribais sabem perfeitamente que os meio-orcs costumam ser mais inteligentes que seus primos orcs e costumam colocá-los como aprendizes do xamã da tribo, onde sua astúcia poderá fortalecer o bando. No entanto, o aprendizado com um xamã é uma distinção brutal e que frequentemente custa a vida do aprendiz. Os poucos meio-orcs que sobrevivem a esse rito tornam-se influentes na tribo ou acabam forçados a abandoná-la.
 
-Os meio-orcs têm uma experiência muito mais mista na sociedade humana, onde muitas culturas os veem como pouco mais que monstros. Muitas vezes não conseguem nem conseguir um trabalho normal, sendo pressionados a servir nas forças militares ou vendidos à escravidão. Nessas culturas, os meio-orcs costumam levar vidas furtivas, escondendo sua natureza sempre que possível. O submundo sombrio da sociedade costuma ser o lugar mais acolhedor, e muitos meio-orcs acabam servindo como executores para guildas de ladrões ou outros tipos de crime organizado.
+Na sociedade humana, a experiência dos meio-orcs é ainda mais incerta, já que muitas culturas os veem como pouco mais que monstros. Frequentemente impedidos de conseguir trabalhos comuns, são forçados a se alistar no exército ou acabam vendidos como escravos. Sob essas condições, costumam levar vidas furtivas, ocultando sua natureza sempre que possível. O submundo do crime costuma ser o ambiente mais receptivo, e muitos meio-orcs acabam atuando como capangas de guildas de ladrões ou de outras organizações criminosas.
 
-Menos comumente, cidades humanas podem permitir aos meio-orcs uma existência mais normal, até mesmo possibilitando o desenvolvimento de pequenas comunidades próprias. Essas comunidades geralmente se concentram nos distritos de arena, nas forças militares ou em organizações mercenárias onde sua força bruta é valorizada e sua aparência tende a ser ignorada. Mesmo cercado por seus semelhantes, a vida de meio-orc não é fácil. Bullying e confrontos físicos são fáceis para um povo criado com poucos outros exemplos de comportamento. Contudo, é um dos melhores lugares para jovens meio-orcs crescerem sem preconceito, e esses pequenos enclaves são um dos poucos locais onde casamentos e filhos de meio-orc são realmente aceitos e às vezes apreciados.
+Mais raramente, cidades humanas permitem aos meio-orcs uma existência mais comum, possibilitando até a formação de pequenas comunidades próprias. Esses núcleos costumam surgir ao redor de distritos de arenas, guarnições militares ou companhias mercenárias, onde a força bruta é valorizada e a aparência tende a ser relevada. Mesmo cercada por seus semelhantes, a vida de um meio-orc não é fácil: intimidações e brigas físicas surgem com facilidade em um povo criado com poucos outros referenciais de conduta. Ainda assim, esses enclaves são os melhores locais para jovens meio-orcs crescerem livres de preconceitos, sendo dos raros lugares onde casamentos e filhos meio-orcs são verdadeiramente bem-vindos e estimados.
 
-Ainda mais raramente, certas culturas humanas chegam a abraçar os meio-orcs por sua força. Existem histórias de lugares onde as pessoas veem crianças meio-orc como uma bênção e buscam parceiros meio-orc ou orc. Nessas culturas, os meio-orcs levam vidas não muito diferentes das dos humanos de sangue puro.
+Em casos ainda mais raros, certas culturas humanas acolhem os meio-orcs por sua força. Há relatos de regiões onde crianças meio-orcs são vistas como uma bênção e onde pessoas buscam ativamente amantes orcs ou meio-orcs. Nesses locais, os meio-orcs levam vidas praticamente idênticas às dos humanos de sangue puro.
 ]],
 [race_ed_rel]=[[
-Elfos e anões tendem a ser os menos receptivos aos meio-orcs, vendo neles uma semelhança excessiva com seus inimigos raciais, e outras raças não são muito mais compreensivas.
+Elfos e anões costumam ser os povos mais intransigentes com os meio-orcs, enxergando neles uma semelhança excessiva com seus inimigos históricos, e as outras raças não se mostram muito mais compreensivas.
 
-Uma vida de perseguição deixa o meio-orc médio cauteloso e propenso à ira, porém quem consegue romper seu exterior selvagem pode encontrar um núcleo bem escondido de empatia. Sociedades humanas com poucos problemas de orcs tendem a ser as mais acolhedoras, e meio-orcs que vivem nelas podem frequentemente encontrar trabalho como mercenários e executores. Mesmo em lugares onde há tolerância geral aos meio-orcs, no entanto, muitos humanos os maltratam quando podem escapar das consequências.
+Uma vida inteira de perseguição torna o meio-orc típico desconfiado e pavio-curto, contudo, aqueles que conseguem romper sua carapaça selvagem podem encontrar um fundo de empatia bem resguardado. Sociedades humanas que sofrem pouco com ataques orcs tendem a ser mais acolhedoras, e os meio-orcs que vivem ali costumam encontrar trabalho como mercenários e seguranças. Mesmo onde há tolerância geral, contudo, muitos humanos ainda os maltratam quando têm certeza da impunidade.
 
-Meio-orcs invejam o grau de aceitação que os meio-elfos têm na sociedade humana e élfica e ressentem sua beleza física, que contrasta fortemente com a aparência brutamontes dos meio-orcs. Enquanto os meio-orcs evitam antagonizar diretamente seus primos mestiços, não hesitarão em miná-los se a oportunidade surgir.
+Os meio-orcs invejam a aceitação que os meio-elfos desfrutam entre humanos e elfos e ressentem sua beleza física, que contrasta nitidamente com sua própria aparência rústica. Embora evitem antagonizar abertamente seus primos mestiços, não hesitam em sabotá-los se surgir uma boa oportunidade.
 
-De todas as outras raças, os meio-orcs são mais simpáticos aos halflings, que frequentemente têm uma vida igualmente difícil. Os meio-orcs respeitam a capacidade dos halflings de se misturar e desaparecer e admiram sua perspectiva perpetuamente alegre da vida apesar das dificuldades. Os halflings não apreciam esse fato porque geralmente estão ocupados demais evitando os grandes e intimidador meio-orcs.
+De todas as outras raças, os meio-orcs são mais compreensivos com os halflings, que frequentemente enfrentam um destino igualmente árduo na vida. Os meio-orcs respeitam a habilidade dos halflings de se camuflar e sumir de vista, admirando seu otimismo constante mesmo diante das adversidades. Os halflings, porém, dificilmente percebem essa simpatia, pois costumam estar ocupados demais fugindo dos grandalhões intimidadores.
 ]],
 [race_ed_aln]=[[
-Forçados a viver entre orcs brutais ou como exilados solitários em terras civilizadas, a maioria dos meio-orcs é amarga, violenta e reclusa. O mal vem facilmente a eles, mas não são maus por natureza - ao contrário, a maioria dos meio-orcs é caótico neutro, tendo aprendido pela longa experiência que não há sentido em fazer nada além do que lhes beneficie diretamente.
+Forçados a viver entre orcs brutais ou como párias solitários em terras civilizadas, a maioria dos meio-orcs torna-se amarga, violenta e reclusa. A maldade é fácil, mas não são maus por natureza. Na verdade, a maior parte dos meio-orcs é caótica e neutra, tendo aprendido com a dura experiência que de nada adianta agir a não ser em benefício próprio.
 
-Meio-orcs adoram os deuses humanos ou orcs venerados na região onde foram criados. Aqueles que vivem ao lado dos humanos geralmente adoram deuses humanos da guerra, da liberdade ou da destruição. Meio-orcs criados em tribos orcs sentem-se mais atraídos pelos deuses do sangue, do fogo e do ferro - dependendo mais de qual deus a tribo adora do que da preferência pessoal dos meio-orcs.
+Os meio-orcs cultuam os deuses humanos ou orcs venerados na região onde foram criados. Aqueles que vivem entre humanos costumam adorar divindades da guerra, da liberdade ou da destruição. Já os criados em tribos orcs sentem-se mais atraídos pelos deuses do sangue, do fogo e do ferro, dependendo mais das divindades cultuadas pela tribo do que de preferências pessoais.
 
-Muitos meio-orcs são contraditórios em relação à religião, ou ignoram-na completamente, ou se envolvem profundamente nela tentando encontrar sentido em uma vida cheia de ódio e incompreensão; até mesmo um meio-orc conjurador divino pode lutar com dúvidas e raiva sobre religião e fé.
+Muitos meio-orcs mantêm uma postura contraditória quanto à religião: ou a ignoram por completo, ou se dedicam profundamente a ela em busca de sentido para uma vida repleta de ódio e incompreensão, até mesmo um conjurador divino meio-orc pode lutar contra dúvidas e mágoas em relação à sua fé.
 ]],
 [race_ed_adv]=[[
-Altamente independentes, muitos meio-orcs adotam vidas de aventura por necessidade, buscando escapar de seus passados dolorosos ou melhorar sua situação através da força dos braços. Outros, mais otimistas ou desesperados por aceitação, assumem o manto de cruzados para provar seu valor ao mundo.
+Firmemente independentes, muitos meio-orcs abraçam a vida de aventureiro por necessidade, buscando escapar de um passado doloroso ou melhorar de vida pela força das armas. Outros, mais otimistas ou desesperados por aceitação, assumem o papel de cruzados para provar seu valor ao mundo.
 
-Meio-orcs criados em sociedades orcs frequentemente adotam os caminhos brutais ao seu redor, tornando-se combatentes, bárbaros ou patrulheiros. Meio-orcs que sobrevivem ao treinamento de xamã podem eventualmente suceder seus mestres como xamãs tribais, ou fugir da tribo e praticar sua magia como exilados ou exploradores. Meio-orcs têm a mesma probabilidade de ter filhos que possuam um talento inato para a feitiçaria quanto qualquer outra raça, sendo os tipos mais comuns de feiticeiros.
+Meio-orcs criados em tribos orcs costumam adotar os costumes rudes de seu povo, tornando-se guerreiros, bárbaros ou patrulheiros. Os que sobrevivem ao treinamento com xamãs podem suceder seus mestres na liderança espiritual da tribo ou fugir para praticar sua magia como andarilhos e exploradores. Os meio-orcs têm tanta chance de gerar filhos com talento inato para a feitiçaria quanto qualquer outra raça.
 
-Nas sociedades humanas, os meio-orcs têm algumas opções a mais. Muitos acham fácil aproveitar a força bruta e trabalhar como mercenários ou guardas de caravanas. O crime é outra rota fácil para os meio-orcs, já que há muitos criminosos procurando um braço forte. Clérigos meio-orcs em comunidades humanas são bastante raros; os meio-orcs mais religiosos costumam se voltar (ou ser empurrados) para os aspectos marciais do serviço religioso e tornam-se paladinos. Meio-orcs geralmente carecem da paciência e do dinheiro necessários para se tornar um mago.
+Nas sociedades humanas, os meio-orcs contam com mais opções. Muitos aproveitam a força bruta para trabalhar como mercenários ou guardas de caravana. O crime é outro caminho comum, pois não faltam criminosos em busca de braços fortes. Clérigos meio-orcs em comunidades humanas são raros. Os mais devotos costumam ser direcionados para as vertentes marciais da fé, tornando-se paladinos. Os meio-orcs geralmente não dispõem da paciência nem dos recursos financeiros necessários para se tornarem magos.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Ausk, Davor, Hakak, Kizziar, Makoa, Nesteruk, Tsadok.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Canan, Drogheda, Goruza, Mazon, Shirish, Tevaga, Zeljka.
 ]],
 }
 
 
 s_orc			= "Orc"
-s_orc_c			= "Esta criatura selvagem parece uma versão bestial de um humano selvagem, com pele verde-cinza e cabelo preto e oleoso."
+s_orc_c			= "Esta criatura selvagem parece uma versão bestial de um humano primitivo, com pele cinza-esverdeada e cabelos pretos e oleosos."
 s_orc_d			= [[
-Selvagens, brutais e difíceis de matar, os orcs são frequentemente a praga de regiões selvagens remotas e profundezas de cavernas.
+Selvagens, brutais e difíceis de abater, os orcs costumam ser o flagelo dos ermos distantes e das profundezas das cavernas.
 
-Muitos orcs tornam-se bárbaros temíveis, pois são musculosos e propensos a fúrias sangrentas.
+Muitos orcs se tornam bárbaros temíveis, pois são musculosos e propensos a fúrias sanguinárias.
 
-Aqueles poucos que conseguem controlar sua sede de sangue tornam-se excelentes aventureiros.
+Os raros indivíduos capazes de controlar sua sede de sangue tornam-se excelentes aventureiros.
 ]]
 s_orc_eds={
 [race_ed_dd1]=[[
-Orcs são agressivos, insensíveis e dominadores. Bullying por natureza, eles respeitam força e poder como as maiores virtudes.
+Os orcs são agressivos, insensíveis e dominadores. Tiranos por natureza, respeitam a força e o poder como as maiores das virtudes.
 
-Em um nível quase instintivo, os orcs acreditam que têm direito a tudo o que desejam, a menos que alguém mais forte os impeça de tomar. Eles raramente se esforçam fora do campo de batalha, a menos que sejam forçados a isso; essa atitude decorre não apenas da preguiça, mas também de uma crença enraizada de que o trabalho deve fluir pela ordem hierárquica até recair sobre os ombros dos fracos.
+Em um nível quase instintivo, os orcs acreditam ter direito a tudo o que desejam, a menos que alguém mais forte os impeça de tomar. Raramente se esforçam fora do campo de batalha, exceto sob coerção, essa atitude decorre não apenas da preguiça, mas da crença enraizada de que o trabalho deve escorrer pela hierarquia até recair sobre os ombros dos mais fracos.
 
-Eles tomam escravos de outras raças, homens orcs brutalizam mulheres orcs, e ambos abusam de crianças e idosos, sob o pretexto de que quem é fraco demais para se defender merece pouco mais que uma vida de sofrimento. Cercados o tempo todo por inimigos amargos, os orcs cultivam uma atitude de indiferença à dor, temperamentos violentos e uma feroz disposição para cometer atos indescritíveis de vingança contra quem ousar desafiá-los.
+Eles escravizam membros de outras raças, os homens orcs tiranizam as mulheres e ambos maltratam crianças e anciãos, sob a premissa de que qualquer um fraco demais para revidar merece pouco mais que uma vida de sofrimento. Cercados o tempo todo por inimigos ferozes, os orcs cultivam indiferença à dor, temperamentos cruéis e uma disposição implacável para cometer vinganças hediondas contra qualquer um que ouse desafiá-los.
 ]],
 [race_ed_dd2]=[[
-Junto com sua força bruta e intelecto comparativamente baixo, a principal diferença entre orcs e os humanoides civilizados é sua atitude. Como cultura, os orcs são violentos e agressivos, com os mais fortes governando o resto através do medo e da brutalidade.
+Além da força bruta e do intelecto comparativamente reduzido, a principal diferença entre os orcs e os humanoides civilizados é sua conduta. Como cultura, os orcs são violentos e agressivos, e os mais fortes governam os demais pelo medo e pela brutalidade.
 
-Eles tomam o que querem pela força, e não hesitam em massacrar ou escravizar vilas inteiras quando podem escapar impunes.
+Eles tomam o que querem pela força e não hesitam em massacrar ou escravizar vilarejos inteiros quando têm certeza da impunidade.
 
-Eles têm pouco tempo para delicadezas ou detalhes, e seus acampamentos e vilas tendem a ser imundos, construções precárias repletas de brigas de bêbados, lutas em poços e outros entretenimentos sádicos.
+Não têm tempo para sutilezas ou detalhes, e seus acampamentos e aldeias costumam ser lugares imundos e caindo aos pedaços, repletos de brigas de bêbados, lutas em fossos e outros entretenimentos sádicos.
 
-Faltando paciência para a agricultura e capazes apenas de pastorear os animais mais robustos e autossuficientes, os orcs quase sempre acham mais fácil tomar o que alguém mais construiu do que criar coisas por conta própria.
+Sem paciência para a agricultura e capazes de pastorear apenas os animais mais rústicos e autossuficientes, os orcs quase sempre acham mais fácil saquear o que os outros construíram do que produzir algo por conta própria.
 
-São arrogantes e rapidamente irritam-se quando desafiados, mas só se preocupam com a honra na medida em que isso lhes traz benefício direto.
+São arrogantes e pavio-curto quando desafiados, mas só se preocupam com honra na medida em que isso lhes traga vantagens diretas.
 
-Um orc adulto masculino tem aproximadamente 1,80 m de altura e pesa cerca de 95 kg. Orcs e humanos se cruzam frequentemente, embora isso seja quase sempre resultado de invasões e captura de escravos, e não de uniões consensuais. Muitas tribos orcs criam deliberadamente meio-orcs e os criam como seus próprios, pois a prole mais inteligente torna-se excelentes estrategistas e líderes para suas tribos.
+Um macho orc adulto tem cerca de 1,80 m de altura e pesa em torno de 95 kg. Orcs e humanos se cruzam com frequência, embora isso seja quase sempre resultado de invasões e escravização, e não de uniões consensuais. Muitas tribos orcs geram meio-orcs de propósito e os criam como iguais, pois essa prole mais inteligente forma excelentes estrategistas e líderes para o bando.
 ]],
 [race_ed_phy]=[[
-Um orc adulto masculino tem pouco mais de 1,80 m de altura e pesa cerca de 95 kg. As fêmeas são ligeiramente menores. Construídos de forma poderosa, os orcs geralmente ficam apenas alguns centímetros mais altos que a maioria dos humanos, mas possuem muito mais massa muscular; seus ombros largos e quadris grossos e robustos costumam lhes dar um passo ligeiramente cambaleante.
+Um orc macho adulto mede pouco mais de 1,80 m de altura e pesa cerca de 95 kg. As fêmeas são um pouco menores. De constituição musculosa, os orcs costumam ser apenas alguns centímetros mais altos que a maioria dos humanos, mas possuem massa muscular muito superior, seus ombros largos e quadris pesados costumam lhes conferir um andar ligeiramente oscilante.
 
-Normalmente têm pele verde opaca, cabelo escuro e áspero, orelhas lupinas, olhos vermelhos e brilhantes, e dentes proeminentes semelhantes a presas. Orcs consideram cicatrizes um sinal de distinção e frequentemente as utilizam como forma de arte corporal.
+Geralmente possuem pele verde-opaca, cabelos escuros e ásperos, orelhas lupinas, olhos vermelhos pequenos e dentes proeminentes semelhantes a presas. Os orcs consideram as cicatrizes uma marca de distinção e frequentemente as utilizam como adorno corporal.
 
-Orcs preferem usar cores vivas que muitos humanos considerariam desagradáveis, como vermelho sangue, amarelo mostarda, amarelo-verde e roxo profundo. Seu equipamento é sujo e descuidado.
+Os orcs preferem vestir cores berrantes que muitos humanos achariam desagradáveis, como vermelho-sangue, amarelo-mostarda, verde-oliva e roxo-escuro. Seus equipamentos costumam ser sujos e malcuidados.
 ]],
 [race_ed_btl]=[[
-Orcs são proficientes com todas as armas simples, preferindo aquelas que causam o maior dano no menor tempo. Muitos orcs que seguem a classe guerreiro ou combatente também adquirem proficiência com o falchion ou o machado grande como arma marcial.
+Os orcs são proficientes com todas as armas simples, preferindo aquelas que causam mais dano no menor tempo possível. Muitos orcs que adotam a classe combatente ou guerreiro também ganham proficiência com o falchion ou com o machado grande como arma marcial.
 
-Eles gostam de atacar de ocultação e montar emboscadas, e obedecem às regras de guerra (como honrar uma trégua) apenas enquanto for conveniente para eles.
+Eles gostam de atacar a partir de posições ocultas e preparar emboscadas, e só respeitam as regras da guerra (como honrar uma trégua) enquanto isso lhes for conveniente.
 ]],
 [race_ed_soc]=[[
-Orcs geralmente vivem em meio à miséria e ao caos constante, e a intimidação e violência brutal são a cola que mantém a cultura orc unida. Eles resolvem disputas fazendo ameaças cada vez mais macabras até que, quando um rival não recua, o conflito escalona para um derramamento de sangue real. Orcs que vencem essas brigas ferozes não só se sentem livres para tomar o que quiserem do perdedor, como também frequentemente se entregam a violações físicas humilhantes, mutilações casuais e até mesmo assassinatos descarados.
+Os orcs costumam viver em meio à sujeira e ao caos constante, sendo a intimidação e a violência brutal o cimento que mantém sua cultura unida. Eles resolvem disputas fazendo ameaças cada vez mais macabras até que, se o rival não recuar, o conflito descamba para o derramamento de sangue. Os orcs vitoriosos nessas brigas ferozes não apenas se sentem no direito de tomar tudo o que quiserem do perdedor, como também costumam recorrer a humilhações físicas, mutilações casuais e até assassinatos diretos.
 
-Orcs raramente dedicam tempo a melhorar suas casas ou pertences, pois isso apenas encoraja um orc mais forte a tomá-los. Na verdade, sempre que possível, preferem ocupar edifícios e comunidades originalmente construídos por outras raças.
+Os orcs raramente perdem tempo aprimorando suas moradas ou pertences, já que isso apenas atrairia um orc mais forte para tomá-los. Na verdade, sempre que possível, preferem ocupar construções e povoados erguidos originalmente por outros povos.
 ]],
 [race_ed_rel]=[[
-Orcs admiram a força acima de tudo. Mesmo membros de raças inimigas podem às vezes conquistar o respeito relutante de um orc, ou ao menos sua tolerância, se quebrarem seu nariz vezes suficientes.
+Os orcs admiram a força acima de tudo. Até mesmo membros de povos inimigos conseguem, às vezes, arrancar o respeito relutante de um orc, ou ao menos sua tolerância, se quebrarem o nariz dele vezes suficientes.
 
-Orcs consideram anões e elfos com uma estranha mistura de ódio feroz, ressentimento taciturno e um traço de cautela. Eles respeitam o poder e, em certo nível, entendem que essas duas raças os mantiveram à distância por eras incontáveis. Embora nunca percam a oportunidade de atormentar um anão ou elfo que caia em suas garras, tendem a agir cautelosamente a menos que tenham certeza da vitória. Orcs descartam halflings e gnomos como fracos que mal valem o esforço de escravizá-los. Frequentemente consideram meio-elfos, que parecem menos ameaçadores que elfos de sangue puro mas possuem muitas características élficas, como alvos particularmente atraentes. Orcs veem os humanos como uma raça de ovelhas com alguns lobos vivendo entre eles. Eles matam ou oprimem livremente humanos fracos demais para se defender, mas sempre mantêm um olho na saída mais próxima caso encontrem um humano formidável.
+Os orcs encaram anões e elfos com uma mistura singular de ódio feroz, ressentimento amargo e certa cautela. Eles respeitam o poder e, no fundo, compreendem que essas duas raças conseguiram contê-los por eras sem fim. Embora nunca percam a chance de torturar um anão ou elfo que caia em suas garras, tendem a agir com prudência a menos que a vitória seja certa. Os orcs desprezam halflings e gnomos como fracos que mal valem o esforço da escravidão. Frequentemente veem os meio-elfos, que parecem menos ameaçadores que os elfos puros mas trazem traços élficos, como presas especialmente atraentes. Os orcs veem os humanos como um rebanho de ovelhas com alguns lobos infiltrados: matam ou oprimem sem piedade os humanos fracos demais para se defender, mas mantêm sempre um olho na saída mais próxima caso esbarrem com um guerreiro formidável.
 
-Orcs encaram meio-orcs com uma estranha mistura de desprezo, inveja e orgulho. Embora mais fracos que os orcs típicos, esses mestiços geralmente são mais inteligentes, mais astutos e melhores líderes. Tribos lideradas, ou ao menos aconselhadas, por meio-orcs costumam ser mais bem-sucedidas que aquelas lideradas por orcs de sangue puro. Em um nível mais fundamental, os orcs acreditam que cada meio-orc também representa um orc exercendo domínio sobre uma raça mais fraca.
+Os orcs encaram os meio-orcs com uma estranha mistura de desprezo, inveja e orgulho. Embora mais fracos que os orcs puros, esses mestiços costumam ser mais inteligentes, astutos e líderes superiores. Tribos lideradas, ou aconselhadas, por meio-orcs costumam ser bem mais bem-sucedidas do que aquelas comandadas por orcs de sangue puro. Em um nível mais básico, os orcs acreditam que cada meio-orc também representa o domínio de um orc sobre uma raça mais fraca.
 ]],
 [race_ed_aln]=[[
-Orcs têm poucas qualidades redentoras. A maioria é violenta, cruel e egoísta. Conceitos como honra ou lealdade geralmente lhes parecem falhas de caráter estranhas que tendem a afetar membros das raças mais fracas. Orcs tipicamente não são apenas malignos, mas também caóticos, embora aqueles com maior autocontrole possam inclinar-se ao mal legal.
+Os orcs possuem pouquíssimas qualidades redentoras. A maioria é violenta, cruel e egoísta. Conceitos como honra e lealdade costumam soar para eles como falhas de caráter esquisitas que afligem as raças mais fracas. Os orcs costumam ser não apenas maus, mas caóticos por excelência, embora indivíduos com maior autocontrole possam se inclinar para o leal e mau.
 
-Orcs rezam a deuses do fogo, da guerra e do sangue, frequentemente criando "panteões" tribais ao combinar esses aspectos em conceitos exclusivamente orc.
+Os orcs oram para deuses do fogo, da guerra e do sangue, frequentemente formando "panteões" tribais que combinam esses aspectos em conceitos puramente orcs.
 ]],
 [race_ed_adv]=[[
-Orcs geralmente deixam suas tribos apenas após perderem em uma luta de poder. Enfrentando humilhação, escravidão ou até a morte nas mãos de seus próprios, eles optam por viver e trabalhar com membros de outras raças.
+Os orcs costumam deixar suas tribos apenas após serem derrotados em disputas de poder. Diante da humilhação, escravidão ou até da morte nas mãos dos seus semelhantes, preferem partir para viver e lutar ao lado de outras raças.
 
-Orcs que não conseguem controlar seus temperamentos e o impulso instintivo de dominar raramente duram muito depois de se aventurarem por conta própria.
+Os orcs incapazes de controlar o temperamento e o ímpeto instintivo de dominação raramente sobrevivem por muito tempo ao trilharem seu próprio caminho.
 
-Embora os orcs que conseguem se adaptar a outras sociedades frequentemente desfrutem dos luxos e confortos que essas sociedades podem oferecer, ainda tendem a sonhar em retornar ao lar, conquistar poder e buscar vingança.
+Embora os orcs que conseguem se virar em outras sociedades costumem apreciar os luxos e confortos que elas proporcionam, ainda sonham em retornar à sua terra natal para tomar o poder e saciar sua sede de vingança.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Arkus, Carrug, Felzak, Murdut, Prabur.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Female Names:</c>
 Durra, Grillgiss, Ilyat, Krugga, Leffit, Olbin, Trisgrak.
 ]],
 }
 
 
 s_goblinoid		= "Goblinóide"
-s_goblinoid_d	= [[
-Goblinoides são humanoides furtivos que vivem caçando e saqueando.
-Goblinoides comuns incluem goblins, bugbears e hobgoblins. Todos falam Goblin.]]-- ...raiding and who all speak Goblin
+s_goblinoid_d	= [[Os Goblinóides são humanoides furtivos que vivem da caça e de saques.
 
-s_goblinoid_aln		= "A Natureza do Mal Goblinóide"
-s_goblinoid_aln_d	= [[Goblins, hobgoblins e bugbears, apesar de apresentarem semelhanças superficiais, cada um representa um rosto diferente do mal.
+Entre os Goblinóides mais comuns estão os goblins, bugbears e hobgoblins. Todos falam goblin.]]-- ...raiding and who all speak Goblin
 
-Hobgoblins são ordenados e metódicos em seu mal, formando vastos exércitos, bandos de guerra e nações despóticas.
+s_goblinoid_aln		= "A natureza da maldade Goblinóide"
+s_goblinoid_aln_d	= [[Goblins, hobgoblins e bugbears, apesar de suas semelhanças superficiais, representam cada qual uma face distinta do mal.
 
-Goblins são o mal primal, buscando apenas crueldade e vitimização mesquinha onde quer que a encontrem, seja entre sua própria espécie ou contra seus vizinhos.
+Os hobgoblins são metódicos e organizados em sua maldade, formando vastos exércitos, bandos de guerra e nações despóticas.
 
-Ainda assim, o mal personificado pelo bugbear pode ser o mais aterrorizante, pois eles buscam ativamente infligir dor e sofrimento da maneira mais destrutiva possível.
+Os goblins personificam o mal primitivo, buscando apenas a crueldade e o tormento mesquinho onde quer que os encontrem, seja entre seus semelhantes ou contra seus vizinhos.
 
-Quando um hobgoblin mata, é por tradição e ordem. Quando um goblin mata, é por diversão. Mas quando um bugbear empunha sua lâmina, ele mata somente quando pode garantir que o assassinato causará dor e sofrimento máximos àqueles que sua arma não tocar; para um bugbear, o verdadeiro objetivo do assassinato é atingir não a vítima, mas aqueles que eram queridos pela vítima.]]
+Contudo, o mal personificado pelos bugbears talvez seja o mais aterrorizante, pois eles buscam ativamente infligir dor e sofrimento das formas mais destrutivas possíveis.
+
+Quando um hobgoblin mata, é por tradição e ordem. Quando um goblin mata, é por diversão. Mas quando um bugbear ergue sua lâmina, ele mata apenas quando tem certeza de que o assassinato causará o máximo de dor e sofrimento àqueles que sua arma não tocar, para um Bugbear, o verdadeiro objetivo do massacre não é atingir a vítima, mas sim aqueles que a amavam.]]
 
 
 s_gob	= "Goblin"
-s_gob_c	= "Esta criatura tem apenas cerca de três pés de altura, seu corpo magro e humanoide é ofuscado por sua cabeça larga e desengonçada."
+s_gob_c	= "Esta criatura mal atinge 90 cm de altura, com um corpo franzino e humanoide ofuscado por uma cabeça larga e desengonçada."
 s_gob_d	= [[
-Pirómaníacos loucos com tendência a cometer violência indescritível, os goblins são a menor das raças goblinóides.
+Piromaníacos ensandecidos com tendência a cometer violências hediondas, os goblins são os menores entre os povos Goblinóides.
 
-Embora sejam uma raça que ama diversão, seu humor costuma ser cruel e doloroso.
+Embora sejam criaturas festivas, seu senso de humor costuma ser sádico e cruel.
 
-Os goblins aventureiros lutam constantemente contra seu lado sombrio e travesso para conviver com os outros. Poucos são realmente bem-sucedidos.
+Goblins aventureiros lutam constantemente contra seu lado ardiloso e maligno para conseguir conviver com os outros. Poucos têm sucesso de verdade.
 ]]
 s_gob_eds={
 [race_ed_dd1]=[[
-Goblins são uma raça de criaturas infantis com natureza destrutiva e voraz que os torna quase universalmente odiados. Fracos e covardes, os goblins são frequentemente manipulados ou escravizados por criaturas mais fortes que precisam de soldados descartáveis e destrutivos. Os goblins que dependem de sua própria astúcia para sobreviver vivem nas margens da sociedade e se alimentam de lixo e dos membros mais fracos de raças mais civilizadas. A maioria das outras raças os vê como parasitas virulentos que se mostraram impossíveis de exterminar.
+Os goblins são criaturas infantis com uma índole destrutiva e voraz que os torna quase universalmente desprezados. Fracos e covardes, são frequentemente manipulados ou escravizados por criaturas mais fortes que necessitam de bucha de canhão descartável e destrutiva. Os goblins que dependem da própria esperteza para sobreviver habitam as margens da sociedade, alimentando-se de carniça, lixo e dos indivíduos mais indefesos das raças civilizadas. A maioria dos outros povos os enxerga como parasitas virulentos impossíveis de exterminar.
 
-Goblins podem comer quase tudo, mas preferem uma dieta de carne e consideram a carne de humanos e gnomos uma iguaria rara e difícil de obter. Embora temam as raças maiores, a memória curta e o apetite insaciável dos goblins fazem com que frequentemente entrem em guerra ou realizem saques contra outras raças para saciar seus impulsos perniciosos e encher seus vastos despensas.
+Os goblins comem quase qualquer coisa, mas preferem carne e consideram a carne de humanos e gnomos uma iguaria rara e difícil de obter. Embora temam as raças maiores, a memória curta e o apetite sem fundo dos goblins fazem com que entrem em guerra ou realizem saques constantes contra outros povos para saciar seus impulsos nefastos e lotar suas despensas.
 ]],
 [race_ed_dd2]=[[
-Goblins preferem habitar cavernas, entre grandes e densos matagais de cardos e espinheiros, ou em estruturas construídas e depois abandonadas por outros. Poucos goblins têm o impulso de construir suas próprias estruturas. Costas são preferidas, pois os goblins adoram vasculhar lixo e destroços numa busca interminável por tesouros entre os resíduos de raças mais civilizadas.
+Os goblins preferem habitar cavernas, em meio a matagais densos de espinheiros e urtigas, ou em construções erguidas e depois abandonadas por outros povos. Pouquíssimos goblins têm a iniciativa de construir seus próprios lares. As áreas litorâneas são suas favoritas, pois os goblins adoram revirar entulhos e destroços trazidos pela maré em uma busca interminável por tesouros no lixo das raças mais civilizadas.
 
-O ódio dos goblins é profundo, e poucas coisas inspiram sua ira mais do que gnomos (que há muito lutam contra goblins), cavalos (que assustam enormemente os goblins) e cães comuns (que os goblins consideram imitações pálidas de cães goblin).
+O ódio dos goblins é profundo, e poucas coisas despertam tanto sua fúria quanto gnomos (que há muito lutam contra eles), cavalos (que os aterrorizam tremendamente) e cães comuns (que os goblins consideram imitações medíocres dos cães-goblins).
 
-Goblins também são bastante supersticiosos e tratam a magia com uma mistura de admiração e medo. Eles costumam atribuir magia ao mundano, com fogo e escrita adquirindo poder místico na sociedade goblin. O fogo é muito amado pelos goblins por sua capacidade de causar grande destruição e porque não requer tamanho ou força para ser manejado, mas as palavras escritas são odiadas. Goblins acreditam que a escrita rouba palavras da sua cabeça e, como resultado dessa crença, são universalmente analfabetos.
+Os goblins também são bastante supersticiosos e tratam a magia com uma mistura servil de espanto e pavor. Costumam atribuir poderes místicos ao que é mundano: o fogo e a escrita, por exemplo, possuem significado mágico na sociedade goblin. O fogo é adorado por sua capacidade de causar imensa destruição sem exigir força ou tamanho para ser domado. Já as palavras escritas são odiadas. Os goblins acreditam que escrever rouba as palavras da cabeça de quem as lê e, por isso, são universalmente analfabetos.
 
-Goblins são vorazes e podem comer o peso de seu corpo em comida diariamente sem engordar. As tocas de goblins sempre têm inúmeras despensas e armazéns. Embora prefiram carne humana e de gnomo, um goblin não recusa nenhum alimento - exceto, talvez, vegetais.
+Os goblins são vorazes e conseguem comer o equivalente ao próprio peso corporal em comida todos os dias sem engordar. Os covis dos goblins sempre contam com inúmeras despensas e depósitos. Embora prefiram carne de humano e de gnomo, um goblin nunca recusa comida, com exceção de legumes e verduras.
 ]],
 [race_ed_phy]=[[
-Goblins são humanoides curtos e feios que medem de 3 a 3-1/2 pés de altura e pesam de 40 a 45 libras. Seus corpos magros são coroados por cabeças desproporcionalmente grandes e geralmente sem pelos, com orelhas enormes. Seus apetites vorazes são bem servidos por suas bocas enormes repletas de dentes irregulares.
+Os goblins são humanoides baixos e feios, que medem de 90 cm a 1 metro de altura e pesam entre 18 e 20 kg. Seus corpos franzinos sustentam cabeças desproporcionais e quase sempre calvas, com orelhas gigantescas. Seu apetite insaciável é bem servido por bocas imensas repletas de dentes pontiagudos e serrilhados.
 
-A cor da pele de um goblin varia de amarelo a qualquer tonalidade de laranja até um vermelho profundo; geralmente todos os membros de uma mesma tribo têm cor semelhante. Seus olhos costumam ser opacos e vidrados, variando de vermelho a amarelo.
+A cor da pele de um goblin varia do amarelo a qualquer tom de laranja até o vermelho-escuro. Geralmente, todos os membros de uma mesma tribo compartilham tonalidades semelhantes. Seus olhos costumam ser foscos e vidrados, variando do vermelho ao amarelo.
 
-Goblins vestem roupas de couro escuro, tendendo a cores apagadas e sujas.
+Os goblins vestem trajes de couro escuro, tendendo a tons opacos e com aspecto encardido.
 ]],
 [race_ed_btl]=[[
-Ser intimidado por criaturas maiores e mais fortes ensinou os goblins a explorar as poucas vantagens que têm: números abundantes e engenhosidade maliciosa. O conceito de luta justa é sem sentido em sua sociedade. Eles preferem emboscadas, superioridade numérica, truques sujos e qualquer outra vantagem que possam criar.
+Serem constantemente oprimidos por criaturas maiores e mais fortes ensinou aos goblins a tirar proveito das poucas vantagens que possuem: superioridade numérica e malícia ardilosa. O conceito de luta justa não tem sentido algum em sua sociedade. Eles dão preferência a emboscadas, superioridade esmagadora, golpes baixos e qualquer outra trapaça que consigam inventar.
 
-Goblins têm pouca compreensão de estratégia e são naturalmente covardes, tendendo a fugir do campo se a batalha virar contra eles. Contudo, com supervisão adequada, podem implementar planos razoavelmente complexos, e nessas circunstâncias seus números podem ser uma vantagem mortal.
+Os goblins têm pouca noção de estratégia e são covardes por natureza, tendendo a fugir do campo se a batalha se voltar contra eles. Sob a supervisão adequada, contudo, conseguem executar planos razoavelmente complexos, situação em que seus números se tornam uma vantagem letal.
 ]],
 [race_ed_soc]=[[
-Violentos mas férteis, os goblins existem em estruturas tribais primitivas com mudanças constantes de poder. Raramente capazes de sustentar suas próprias necessidades por meio de agricultura ou caça e coleta, as tribos goblin vivem onde há abundância de comida ou perto de lugares de onde podem roubá-la. Como são incapazes de construir fortificações significativas e foram expulsos da maioria dos locais de fácil acesso, os goblins tendem a viver em locais desagradáveis e remotos, e suas pobres habilidades de construção e planejamento garantem que habitem principalmente em cavernas rudimentares, aldeias improvisadas e estruturas abandonadas. Poucos goblins são hábeis com ferramentas ou habilidosos na agricultura, e os raros itens de algum valor que possuem são geralmente implementos descartados por humanos ou outras culturas civilizadas.
+Violentos, porém prolíficos, os goblins se organizam em estruturas tribais primitivas com constantes disputas de poder. Raramente capazes de suprir as próprias necessidades pela agricultura ou pela caça e coleta, as tribos goblins vivem onde a comida é abundante ou perto de locais onde possam roubá-la. Por serem incapazes de erguer fortificações sólidas e terem sido expulsos dos locais mais acessíveis, tendem a habitar regiões inóspitas e remotas; sua falta de habilidade construtiva e de planejamento faz com que vivam sobretudo em cavernas rústicas, aldeias decadentes e estruturas abandonadas. Poucos goblins levam jeito para ferramentas ou agricultura, e os raros itens de valor que possuem costumam ser ferramentas descartadas por humanos ou outros povos civilizados.
 
-Os apetites dos goblins e o planejamento deficiente levam a pequenas tribos dominadas pelos guerreiros mais fortes. Mesmo os líderes goblins mais resistentes descobrem rapidamente que sua sobrevivência depende de realizar incursões frequentes para garantir fontes de comida e eliminar os jovens mais agressivos da tribo. Tanto os goblins masculinos quanto as fêmeas são feios e cruéis, e ambos os sexos têm a mesma probabilidade de ascender a posições de poder em uma tribo.
+O apetite voraz e o péssimo planejamento resultam em pequenas tribos dominadas pelos combatentes mais fortes. Até os líderes mais resistentes logo descobrem que sua sobrevivência depende de realizar saques frequentes para garantir comida e eliminar os jovens mais agressivos do bando. Tanto os homens quanto as mulheres goblins são cruéis e agressivos, e ambos os sexos têm chances iguais de ascender a posições de comando na tribo.
 
-Os bebês goblin são quase totalmente autossuficientes pouco depois do nascimento, e esses infantes são tratados quase como animais de estimação. Muitas tribos criam seus filhos em comunidade em gaiolas ou currais onde os adultos podem praticamente ignorá-los. A mortalidade é alta entre os jovens goblins, e quando os adultos deixam de alimentá-los ou a comida escasseia, os jovens aprendem cedo que o canibalismo às vezes é o melhor meio de sobrevivência em uma tribo goblin.
+Os filhotes de goblin tornam-se quase autossuficientes pouco após o nascimento, sendo tratados quase como animais de estimação. Muitas tribos criam seus jovens comunitariamente em jaulas ou cercados onde os adultos podem ignorá-los na maior parte do tempo. A mortalidade é altíssima entre os jovens goblins e, quando os adultos deixam de alimentá-los ou a comida escasseia, eles aprendem bem cedo que o canibalismo às vezes é a única forma de sobreviver em uma tribo goblin.
 ]],
 [race_ed_rel]=[[
-Os goblins tendem a ver outros seres como fontes de comida, o que gera relações ruins com a maioria das raças civilizadas. Os goblins frequentemente sobrevivem nas margens da civilização humana, predando viajantes fracos ou perdidos e ocasionalmente saqueando pequenos assentamentos para saciar seus apetites vorazes.
+Os goblins tendem a enxergar outros seres como fontes de alimento, o que resulta em péssimas relações com a maioria das raças civilizadas. Eles costumam sobreviver nas margens da civilização humana, atacando viajantes indefesos ou perdidos e realizando saques esporádicos em pequenos vilarejos para saciar seu apetite insaciável.
 
-Eles têm uma animosidade especial contra os gnomos, e celebram a captura ou a morte dessas vítimas com um banquete. Das raças mais comuns, os meio-orcs são os mais tolerantes com os goblins, compartilhando uma ascendência similar e enfrentando o mesmo ódio em muitas sociedades. No entanto, os goblins geralmente desconhecem a simpatia dos meio-orcs e os evitam porque são maiores, mais cruéis e menos saborosos que outros humanoides.
+Eles nutrem uma aversão especial pelos gnomos, comemorando a captura ou morte de tais vítimas com grandes banquetes. Entre as raças mais comuns, os meio-orcs são os mais tolerantes com os goblins, compartilhando uma ancestralidade semelhante e enfrentando o mesmo preconceito em várias sociedades. Os goblins, contudo, ignoram essa simpatia e evitam os meio-orcs por serem maiores, mais cruéis e muito menos saborosos que outros humanoides.
 ]],
 [race_ed_aln]=[[
-Os goblins são gananciosos, caprichosos e destrutivos por natureza, e, portanto, a maioria é neutra ou maligna caótica.
+Os goblins são gananciosos, caprichosos e destrutivos por natureza; por isso, a maioria é neutra e má ou caótica e má.
 ]],
 [race_ed_adv]=[[
-Aventureiros goblin são geralmente curiosos e inclinados a explorar o mundo, embora muitas vezes sejam mortos por seus próprios atos tolos ou caçados por seus atos aleatórios de destruição. Sua natureza perniciosa torna a interação com raças civilizadas quase impossível, por isso os goblins tendem a aventurar-se nas margens da civilização ou nas áreas selvagens.
+Goblins aventureiros costumam ser curiosos e dispostos a explorar o mundo, embora frequentemente acabem mortos pelas próprias tolices ou caçados por seus atos inconsequentes de destruição. Sua índole nociva torna a convivência com povos civilizados quase impossível; por isso, os goblins tendem a se aventurar nos confins da civilização ou pelos ermos.
 
-Indivíduos aventureiros que sobrevivem tempo suficiente frequentemente montam cães goblin ou outras montarias exóticas, e focam no arco para evitar confrontos próximos com inimigos maiores. Conjuradores goblin preferem magia de fogo e bombas sobre quase todos os outros métodos de espalhar o caos.
+Os indivíduos que sobrevivem por tempo suficiente costumam cavalgar cães-goblins ou outras montarias exóticas, concentrando-se no combate com arco para evitar confrontos corpo a corpo contra inimigos maiores. Já os conjuradores goblins preferem magias de fogo e bombas acima de quase qualquer outro meio de semear o caos.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Boorgub, Gogmurch, Rotfoot, Zobmaggle.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Geedra, Goomluga, Hoglob, Luckums.
 ]],
 }
 
 
 s_gob_h		= "Hobgoblin"
-s_gob_h_c	= "Com altura semelhante à de um humano, esta criatura musculosa de pele laranja observa ao redor com olhos pequenos e atentos."
+s_gob_h_c	= "Com a mesma altura de um humano, esta criatura musculosa de pele alaranjada espreita ao redor com olhos pequenos e atentos."
 s_gob_h_d	= [[
-Hobgoblins são primos maiores dos goblins. Essas criaturas são as mais disciplinadas e militaristas das raças goblinoides.
+Os hobgoblins são primos maiores dos goblins, sendo os mais disciplinados e militaristas entre os povos Goblinóides.
 
-Altos, duros como pregos e fortemente construídos, os hobgoblins seriam uma vantagem para qualquer grupo de aventureiros, se não fosse o fato de que tendem a ser cruéis e malévolos, e frequentemente mantêm escravos.
+Altos, duros na queda e de constituição forte, os hobgoblins seriam uma adição valiosa a qualquer grupo de aventureiros, não fosse o fato de serem cruéis, maliciosos e adeptos da escravidão.
 ]]
 s_gob_h_eds={
 [race_ed_dd1]=[[
-Ferozes e militaristas, os hobgoblins sobrevivem por conquista. As matérias-primas para alimentar suas máquinas de guerra vêm das incursões, e seus armamentos e construções provêm do trabalho de escravos até a morte.
+Ferrenhos e militaristas, os hobgoblins sobrevivem da conquista. A matéria-prima que abastece suas máquinas de guerra provém de saques, e suas armas e fortalezas são erguidas pelo trabalho extenuante de escravos até a morte.
 
-Naturalmente ambiciosos e invejosos, os hobgoblins buscam melhorar a si mesmos às custas dos outros de sua espécie, mas em batalha deixam de lado diferenças mesquinhas e lutam com disciplina que rivaliza a dos melhores soldados.
+Naturalmente ambiciosos e invejosos, os hobgoblins buscam ascender às custas de seus próprios semelhantes; em batalha, contudo, deixam de lado as rivalidades mesquinhas e lutam com uma disciplina comparável à dos melhores soldados.
 
-Os hobgoblins têm pouco amor ou confiança uns nos outros, e ainda menos pelos forasteiros. A vida desses brutamontes consiste em dever para com os de posição superior, dominação dos inferiores e raras oportunidades de alcançar glória pessoal e elevar seu status.
+Os hobgoblins nutrem pouco afeto ou confiança entre si, e menos ainda por forasteiros. A vida para esses brutamontes resume-se ao dever perante os superiores, ao domínio sobre os subordinados e a raras oportunidades de conquistar glória pessoal para elevar sua posição.
 ]],
 [race_ed_dd2]=[[
-Hobgoblins são militaristas e férteis, uma combinação que os torna bastante perigosos em algumas regiões. Eles se reproduzem rapidamente, substituindo membros caídos por novos soldados e mantendo seus números apesar das vicissitudes da guerra. Geralmente precisam de pouca razão para declarar guerra, mas na maioria das vezes essa razão é capturar novos escravos - a vida como escravo em um covil de hobgoblin é brutal e curta, e novos escravos são sempre necessários para substituir os que caem ou são devorados.
+Os hobgoblins são militaristas e prolíficos, uma combinação que os torna extremamente perigosos em várias regiões. Eles se multiplicam com rapidez, repondo as baixas com novos soldados e mantendo seus contingentes a despeito dos reveses da guerra. Geralmente precisam de poucos pretextos para declarar guerra, e o mais comum é a captura de novos escravos, a vida de um cativo em um covil hobgoblin é brutal e curta, e novos braços são sempre necessários para substituir aqueles que sucumbem ou são devorados.
 
-De todas as raças goblinoides, o hobgoblin é de longe o mais civilizado. Eles veem os bugbears maiores e mais solitários como ferramentas a serem contratadas e usadas quando apropriado, geralmente para missões específicas envolvendo assassinato e furtividade, e encaram seus parentes goblins menores com uma mistura de vergonha e frustração. Hobgoblins admiram a tenacidade dos goblins, porém a natureza imprevisível de seus diminutos parentes e a predileção por fogo os tornam adições indesejáveis às tribos ou assentamentos hobgoblin. No entanto, a maioria das tribos hobgoblin inclui um pequeno grupo de goblins, tipicamente ocupando os cantos mais indesejáveis do assentamento.
+De todos os povos Goblinóides, o hobgoblin é de longe o mais civilizado. Eles encaram os bugbears, maiores e mais solitários, como ferramentas a serem contratadas quando oportuno, geralmente para missões pontuais de assassinato e furtividade, e olham para seus primos goblins menores com uma mistura de vergonha e frustração. Embora admirem a tenacidade dos goblins, a natureza imprevisível e o fascínio pelo fogo desses pequenos parentes os tornam presenças indesejadas nas tribos ou fortalezas hobgoblins. Ainda assim, a maioria das comunidades hobgoblins abriga um pequeno grupo de goblins, quase sempre confinados aos cantos mais deploráveis do assentamento.
 
-Muitas tribos hobgoblin combinam seu amor pela guerra com intelectos aguçados. A ciência de máquinas de cerco, alquimia e façanhas complexas de engenharia fascinam a maioria dos hobgoblins, e aqueles que são particularmente habilidosos são tratados como heróis e invariavelmente garantem posições de alto escalão na tribo. Escravos com mentes analíticas são muito valorizados, e, como tal, incursões a cidades anãs são comuns.
+Muitas tribos hobgoblins aliam a paixão pela guerra a um intelecto afiado. A ciência das máquinas de cerco, a alquimia e as grandes obras de engenharia fascinam a maior parte dos hobgoblins, e os mais habilidosos são tratados como heróis e invariavelmente conquistam altos postos na hierarquia tribal. Escravos com mentes analíticas são altamente valorizados, motivo pelo qual os ataques a cidades anãs são corriqueiros.
 
-É bem sabido que hobgoblins desconfiam e até desprezam a magia, particularmente a magia arcana. Seus xamãs são tratados com uma mistura de medo e respeito, e geralmente são forçados a viver sozinhos nas margens do covil da tribo. É quase inaudito encontrar um hobgoblin praticando magia arcana, ou como os hobgoblins a chamam, \"magia élfica\". Essa é a raiz do ódio deles à magia - o ódio dos hobgoblins aos elfos.
+É fato notório que os hobgoblins desconfiam e até desprezam a magia, em especial a magia arcana. Seus xamãs são tratados com uma mistura de temor e respeito, sendo geralmente forçados a viver isolados nos limites do acampamento tribal. É quase inaudito ver um hobgoblin praticando magia arcana, ou, como eles costumam chamar, "magia de elfo". Essa é a raiz de sua aversão à magia: o ódio profundo que os hobgoblins nutrem pelos elfos.
 ]],
 [race_ed_phy]=[[
-Um hobgoblin tem 5 pés de altura (alguns centímetros a menos que a média humana) e pesa 160 libras. Exceto pelo tamanho, os hobgoblins têm forte semelhança física com seus primos goblins.
+Um hobgoblin mede cerca de 1,50 m de altura (alguns centímetros mais baixo que a média humana) e pesa cerca de 72 kg. Salvo pelo tamanho, eles guardam forte semelhança física com seus primos goblins.
 
-Robustos e musculosos, seus braços longos, torsos grossos e pernas relativamente curtas lhes conferem uma estatura quase semelhante a de um macaco, e seus rostos largos e orelhas pontiagudas dão a seus traços um leve aspecto felino.
+Robustos e musculosos, seus braços longos, troncos espessos e pernas relativamente curtas lhes conferem um porte quase simiesco, enquanto os rostos largos e as orelhas pontiagudas dão às suas feições um aspecto sutilmente felino.
 
-A cor do cabelo dos hobgoblins varia de marrom avermelhado escuro a cinza escuro. Eles têm pele laranja escura ou vermelho-laranja. Machos grandes têm narizes azuis ou vermelhos. Os olhos dos hobgoblins são amarelados ou marrom escuro, enquanto seus dentes são amarelos.
+A cor dos cabelos dos hobgoblins varia do castanho-avermelhado ao cinza-escuro. Sua pele é laranja-escura ou vermelho-alaranjada. Machos de grande porte costumam ter narizes azulados ou avermelhados. Os olhos são amarelados ou castanho-escuros, e os dentes são amarelados.
 
-Suas vestes tendem a ser de cores vivas, frequentemente vermelho sangue com couro tingido de preto.
+Suas vestimentas costumam ter cores vivas, frequentemente vermelho-sangue com couros tingidos de preto.
 ]],
 [race_ed_btl]=[[
-Hobgoblins têm forte compreensão de estratégia e tática e são capazes de executar planos de batalha sofisticados. Sob a liderança de um estrategista ou tático habilidoso, sua disciplina pode ser um fator decisivo.
+Os hobgoblins possuem excelente domínio de estratégia e tática, sendo plenamente capazes de executar planos de batalha sofisticados. Sob o comando de um estrategista experiente, sua disciplina costuma ser o fator decisivo em combate.
 
-Hobgoblins odeiam elfos e os atacam primeiro, preferindo-os a outros oponentes.
+Os hobgoblins odeiam elfos e sempre os atacam primeiro, com prioridade sobre qualquer outro oponente.
 ]],
 [race_ed_soc]=[[
-Hobgoblins vivem em tiranias militaristas, cada comunidade sob o domínio absoluto de um general hobgoblin. Todo hobgoblin em um assentamento recebe treinamento militar, com os que se destacam servindo no exército e os demais ficando para funções mais servil. Aqueles considerados inadequados para o serviço militar têm pouca posição social, mal acima dos escravos favorecidos. Apesar disso, a sociedade hobgoblin é de certa forma igualitária. Gênero e nascimento não oferecem barreira ao avanço, que é determinado quase que exclusivamente pelo mérito pessoal de cada indivíduo.
+Os hobgoblins vivem em tiranias militaristas, com cada comunidade sob o comando absoluto de um general hobgoblin. Todos os indivíduos de um assentamento recebem treinamento marcial: aqueles que se destacam servem no exército, enquanto o restante assume funções braçais. Os considerados inaptos para o serviço militar possuem baixo prestígio social, ficando pouco acima dos escravos de confiança. Apesar disso, a sociedade hobgoblin é, à sua maneira, igualitária: gênero e linhagem não representam barreiras para a ascensão, que é definida quase que exclusivamente pelo mérito de cada indivíduo.
 
-Hobgoblins evitam fortes vínculos, até mesmo com seus jovens. Os acasalamentos são questões de conveniência, e quase sempre limitados a hobgoblins de mesma patente. Qualquer bebê resultante é retirado da mãe e desmamado à força após 3 semanas de idade. Os jovens amadurecem rapidamente - a maioria leva no máximo 6 meses para aprender a falar e cuidar de si mesmos. A infância dos hobgoblins dura apenas 14 anos, um período desprovido de alegria, repleto de treinamento brutal na arte da guerra.
+Os hobgoblins evitam laços afetivos profundos, até mesmo com seus filhos. O acasalamento é uma questão de conveniência, quase sempre restrito a parceiros de mesma patente. Qualquer filhote é retirado da mãe e desmamado à força com apenas 3 semanas de vida. Os jovens amadurecem depressa: a maioria não leva mais de 6 meses para aprender a falar e cuidar de si. A infância de um hobgoblin dura breves 14 anos, um período sombrio repleto de treinamento brutal na arte da guerra.
 ]],
 [race_ed_rel]=[[
-Hobgoblins veem as outras raças como nada mais que ferramentas-implementos a serem escravizados, subjugados e postos para trabalhar. Sem escravos, a sociedade hobgoblin colapsaria, tão dependente é dela do trabalho roubado. Um escravo ferido, enfermizo ou desafiante é como uma ferramenta quebrada, lixo inútil a ser descartado com o lixo do dia. Não surpreendentemente, as comunidades hobgoblin não consideram nenhuma outra raça como amiga, e poucas como aliadas.
+Os hobgoblins enxergam outras raças como meras ferramentas ou instrumentos a serem escravizados, subjugados e postos para trabalhar. Sem escravos, a sociedade hobgoblin ruiria, de tão dependente que é da mão de obra forçada. Um escravo ferido, doente ou rebelde é como uma ferramenta quebrada: lixo inútil a ser descartado com os restos do dia. Não por acaso, as comunidades hobgoblins não consideram nenhuma outra raça amiga, e pouquíssimas como aliadas.
 
-Elfos e anões ganham inimizade especial, e são diabólicamente difíceis de transformar em escravidão adequada, pois ambas as raças mantêm feudos de sangue contra os goblins. Halflings e meio-orcs são escravos especialmente valorizados - os primeiros por suas habilidades ágeis e a facilidade de prendê-los ao colar, e os últimos por seu talento em prosperar nas condições mais duras. Hobgoblins têm pouco amor pelo resto dos goblinos, embora tipicamente tratem os escravos goblinoides melhor do que as outras raças.
+Elfos e anões recebem uma aversão especial e são incrivelmente difíceis de dobrar à escravidão, pois ambos mantêm rivalidades de sangue históricas contra os povos goblins. Já halflings e meio-orcs são cativos especialmente cobiçados: os primeiros por suas habilidades ágeis e pela facilidade com que se submetem ao jugo, e os últimos por sua capacidade de render sob as condições mais severas. Os hobgoblins nutrem pouco apreço pelo restante dos Goblinóides, embora costumem tratar escravos de sua própria linhagem melhor do que fazem com outras raças.
 ]],
 [race_ed_aln]=[[
-A vida dos hobgoblins não é nada se não for ordenada e hierárquica, e os hobgoblins inclinam-se fortemente para os alinhamentos leais. Embora não sejam intrinsecamente malignos, o treinamento insensível e brutal que preenche a infância curta dos hobgoblins deixa a maioria amargurada e cheia de ódio. Hobgoblins de alinhamento bom são os menos numerosos, e quase exclusivamente consistem de indivíduos criados em outras culturas. Mais numerosos, porém ainda raros, são os hobgoblins de inclinação caótica, frequentemente exilados expulsos pelos déspotas de suas terras natais.
+A vida de um hobgoblin é essencialmente ordenada e hierárquica, e eles se inclinam fortemente para tendências leais e ordeiras. Embora não sejam inerentemente maus, o treinamento desumano e brutal que preenche sua breve infância deixa a maioria amargurada e cheia de rancor. Hobgoblins de tendência boa são raríssimos, resumindo-se quase que exclusivamente a indivíduos criados em outras culturas. Mais numerosos, embora ainda incomuns, são os de inclinação caótica, quase sempre exilados expulsos pelos déspotas de suas terras natais.
 
-A religião, como a maioria das atividades não militaristas, tem pouca importância para a maioria dos hobgoblins. A maioria presta um serviço de fachada a um ou mais deuses e ocasionalmente faz oferendas para ganhar favores ou afastar a má sorte. Aqueles hobgoblins que sentem um chamado religioso mais forte veneram deuses e demônios temíveis e tirânicos.
+A religião, como a maioria das atividades não militares, pouco importa para a maior parte dos hobgoblins. Quase todos prestam homenagens superficiais a uma ou mais divindades, fazendo oferendas ocasionais para atrair favores ou afastar a má sorte. Os poucos que sentem um chamado religioso mais fervoroso costumam venerar deuses tirânicos e diabos temíveis.
 ]],
 [race_ed_adv]=[[
-Aventureiros hobgoblins tendem a ser iconoclastas, solitários que se irritam sob a rígida hierarquia da vida militar. Outros fugiram ou foram exilados em desgraça por demonstrarem fraqueza ou covardia. Alguns abrigam o sonho de um dia retornar ao bando hobgoblin repleto de riqueza e histórias de grandes feitos. Poucos servem a generais hobgoblins visionários, que enviam os jovens mais promissores ao mundo para que possam, algum dia, retornar como poderosos heróis da causa hobgoblin.
+Hobgoblins aventureiros tendem a ser iconoclastas, indivíduos solitários que se rebelam contra a hierarquia rígida da vida militar. Outros fugiram ou foram banidos em desonra por demonstrarem fraqueza ou covardia. Alguns alimentam o sonho de retornar um dia ao convívio de seu povo cobertos de riquezas e histórias de grandes feitos. Uns poucos servem a generais visionários, que enviam os jovens mais promissores pelo mundo para que um dia retornem como grandes heróis da causa hobgoblin.
 
-Hobgoblins inclinam-se para classes marciais, particularmente guerreiros, monges e ladinos. As artes arcanas são desconfiadas na sociedade hobgoblin e, consequentemente, seus praticantes são raros.
+Os hobgoblins se inclinam para classes marciais, especialmente guerreiros, monges e ladinos. As artes arcanas despertam desconfiança na sociedade hobgoblin e, consequentemente, seus praticantes são raros.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Aronok, Bankanir, Dorduken, Fentanas, Grur, Hagors, Kalmant, Malgroar, Slatark, Talogan.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Arinet, Eloqi, Eskani, Horinnia, Korumun, Moranassa, Moritla, Nimanisi, Noranillim, Vortiga.
 ]],
 }
 
 
 s_gob_b		= "Bugbear"
-s_gob_b_c	= "Esta criatura de pelagem escura empunha uma maça de espinhos, seus pequenos olhos leiteiros cintilam com a emoção da morte iminente."
+s_gob_b_c	= "Esta criatura de pelagem escura empunha uma maça-estrela com cravos, com pequenos olhos branco-leitosos que brilham com a emoção do abate iminente."
 s_gob_b_d	= [[
-O bugbear é o maior das raças goblinoides, um bruto desengonçado que se ergue pelo menos uma cabeça mais alto que a maioria dos humanos.
+O bugbear é o maior entre os povos Goblinóides, um brutamontes imponente que fica pelo menos uma cabeça acima da maioria dos humanos.
 
-Bugbears são cruéis por natureza e matam por diversão. Humanos são a presa preferida de um bugbear, e a maioria considera a carne da humanidade como um alimento básico. Troféus macabros de orelhas ou dedos são decorações comuns de bugbear.
+Os bugbears são cruéis por natureza e matam por puro divertimento. Humanos são suas presas favoritas, e a maioria considera a carne humana a base de sua dieta. Troféus macabros de orelhas ou dedos são adornos comuns entre eles.
 
-Eles são solitários, preferindo viver e matar por conta própria ao invés de formar tribos de sua espécie, embora não seja incomum encontrar pequenos bandos de bugbears trabalhando juntos. Preferem caos em menor escala que lhes permite manter seus atos favoritos (assassinato e tortura) em um nível mais pessoal.
+São criaturas solitárias que preferem viver e caçar por conta própria a formar tribos, embora não seja raro encontrar pequenos bandos cooperando entre si. Eles dão preferência a atos de caos em menor escala, o que lhes permite manter seus passatempos favoritos (assassinato e tortura) em um nível mais pessoal.
 ]]
-s_gob_b_fav_cls="Bugbears preferem emboscar oponentes sempre que possível. Eles se destacam como ladinos."
+s_gob_b_fav_cls="Bugbears preferem emboscar seus oponentes sempre que possível. Eles se destacam como ladinos."
 s_gob_b_traits=[[
-<b c=tg>+4 Str, +2 Dex, +2 Con, <c=tr>-2 Cha: </c></b>Bugbears são fortes e saudáveis, mas sua natureza cruel e assassina é repugnante.
+<b c=tg>+4 For, +2 Des, +2 Con, <c=tr>–2 Car: </c></b>Bugbears são fortes e vigorosos, mas sua índole cruel e assassina é repulsiva.
 
-<b>Dados de Vida Raciais: </b>Um bugbear começa com três níveis de humanoide, que fornecem Dados de Vida 3d8.
+<b>Dados de Vida raciais: </b>Um bugbear começa com três níveis de humanoide, que concedem 3d8 Dados de Vida.
 
-<b>Perícias Raciais: </b>Os níveis humanoides de um bugbear concedem pontos de perícia iguais a 6 x (2 + modificador de Int). Suas perícias de classe são Climb, Hide, Listen, Move Silently, Search, e Spot.
+<b>Perícias raciais: </b>Os níveis de humanoide do bugbear concedem pontos de perícia iguais a 6 x (2 + modificador de Int). Suas perícias de classe são Escalar, Esconder-se, Ouvir, Mover-se em Silêncio, Procurar e Observar.
 
-<b>Talentos Raciais: </b>Os níveis humanoides de um bugbear concedem dois talentos.
+<b>Talentos raciais: </b>Os níveis de humanoide do bugbear concedem dois talentos.
 
-<b>Proficiência em Armas e Armaduras: </b>Proficiência com armas simples, armadura leve e escudos.
+<b>Proficiência com armas e armaduras: </b>Proficiente com armas simples, armaduras leves e escudos.
 
-<b>Armadura: </b>+3 bônus de armadura natural.
+<b>Armadura: </b>Bônus de +3 na armadura natural.
 
-<b>Furtivo: </b>+4 bônus racial em testes de Move Silently.
+<b>Furtivo: </b>Bônus racial de +4 em testes de Mover-se em Silêncio.
 ]]
 s_gob_b_langs=[[
-<b>Línguas Automáticas: </b>Comum e Goblin.
-<b>Línguas Bônus: </b>Dracônico, Élfico, Gigante, Gnoll e Orc.
+<b>Idiomas automáticos: </b>Comum e goblin.
+<b>Idiomas adicionais: </b>Dracônico, élfico, gigante, gnoll e orc.
 
-<c=twc>Bugbears falam Goblin e Comum.</c>
+<c=twc>Bugbears falam goblin e comum.</c>
 ]]
 s_gob_b_eds={
 [race_ed_dd1]=[[
-Bugbears são solitários, preferindo viver e matar por conta própria ao invés de formar tribos de sua espécie.
+Os bugbears são solitários, preferindo viver e caçar por conta própria a formar tribos com seus semelhantes.
 
-No entanto, não é incomum encontrar pequenos bandos de bugbears trabalhando juntos, ou habitando tribos de goblins ou hobgoblins onde funcionam como guardas de elite ou carrascos.
+Ainda assim, não é incomum encontrar pequenos bandos de bugbears cooperando entre si, ou vivendo em tribos de goblins e hobgoblins onde atuam como guardas de elite ou carrascos.
 
-Bugbears não formam grandes tocas como goblins ou nações como hobgoblins; preferem caos em menor escala que lhes permite manter seus atos favoritos (assassinato e tortura) em um nível mais pessoal.
+Eles não formam tocas populosas como os goblins nem nações como os hobgoblins; preferem o caos em menor escala, o que lhes permite manter seus passatempos favoritos (o assassinato e a tortura) em um nível mais íntimo e pessoal.
 
-Bugbears têm mais probabilidade que outros goblinoides de viver vidas solitárias. Sua aversão a ser arrastado pelas fraquezas e necessidades dos outros os torna intrinsecamente desconfiados até mesmo de seus próprios clãs e famílias imediatas.
+Os bugbears são mais propensos que os outros Goblinóides a levar vidas solitárias. Sua aversão a serem atrasados pelas fraquezas e necessidades alheias faz com que desconfiem por natureza até mesmo de seus próprios clãs e famílias imediatas.
 
-Bugbears são bem adequados à sobrevivência solo - seus sentidos excelentes permitem identificar ameaças enquanto ainda estão longe o suficiente para evitar aquelas que são grandes demais para superar, e sua furtividade natural os ajuda a viajar despercebidos para lugares ocultos onde podem dormir ou armazenar um estoque de suprimentos.
+Os bugbears são perfeitamente talhados para a sobrevivência solo: seus sentidos apurados lhes permitem identificar ameaças a uma distância segura o bastante para evitar confrontos desfavoráveis, e sua furtividade natural os ajuda a viajar sem serem vistos até refúgios ocultos onde possam dormir ou estocar provisões.
 
-É claro que bugbears solitários são mais vulneráveis a serem caçados quando doentes ou feridos, e o conhecimento dessa fraqueza os mantém cautelosos. Um bugbear ferido sozinho busca presas fracas o bastante para representar pouco risco, ainda que espere que a presa seja forte o bastante para ser atormentada por semanas ou meses.
+É claro que um bugbear solitário fica mais vulnerável a ser caçado quando adoece ou se fere, e a consciência dessa fraqueza o mantém prudente. Um bugbear ferido procura presas fracas o bastante para não representarem risco, ao mesmo tempo em que anseia que elas resistam o suficiente para serem atormentadas por semanas ou meses.
 ]],
 [race_ed_dd2]=[[
-Quando um bugbear solitário começa a ficar frágil com a idade, ele deve ou convencer um grupo a aceitá-lo, ou se esconder nas sombras, evitando todos os riscos e saudoso das glórias passadas.
+Quando um bugbear solitário começa a fraquejar com a idade, precisa convencer um grupo a acolhê-lo ou viver espreitando pelas sombras, evitando qualquer perigo e remoendo glórias passadas.
 
-Embora bugbears não sejam criaturas generosas, um clã de bugbears de tamanho razoável costuma estar disposto a acolher um ancião por duas razões.
+Embora os bugbears não sejam criaturas generosas, um clã de bom tamanho costuma estar disposto a aceitar um ancião por dois motivos principais.
 
-Primeiro, a enfermidade do recém-chegado o torna menos ameaçador para os líderes existentes do clã.
+Primeiro, a debilidade física do recém-chegado faz com que ele represente pouca ameaça aos líderes atuais do bando.
 
-Segundo, um bugbear velho é considerado um bugbear astuto, provável de conhecer os segredos de perseguir silenciosamente e matar. Embora bugbears tenham pouco uso para a maioria das outras formas de conhecimento, lições confiáveis e anedotas sobre esses assuntos são valorizadas tanto como sabedoria quanto como entretenimento.
+Segundo, um bugbear velho é considerado um bugbear astuto, conhecedor dos segredos para perseguir e matar em silêncio. Como os bugbears pouco se importam com a maioria das outras formas de conhecimento, lições e relatos práticos sobre caça e assassinato são valorizados tanto como sabedoria quanto como entretenimento.
 ]],
 [race_ed_phy]=[[
-Bugbears são os maiores dos goblinoides, medindo quase 7 pés de altura - ou seriam se ficassem totalmente eretos, mas a maioria dos bugbears prefere uma postura encurvada. Essas criaturas corpulentas pesam até 400 libras.
+Os bugbears são os maiores entre os Goblinóides, atingindo quase 2,10 m de altura, ou atingiriam, se andassem eretos, mas a maioria prefere uma postura curvada. Essas criaturas corpulentas pesam até 180 kg.
 
-Eles têm traços faciais semelhantes aos de goblins e hobgoblins, porém em rostos mais baixos e mais largos. Seus rostos são nus, mas o resto de seus corpos é coberto por pelos ásperos e desgrenhados que frequentemente ficam emaranhados ou apontam em ângulos estranhos.
+Apresentam traços faciais semelhantes aos de goblins e hobgoblins, porém em rostos mais largos e atarracados. Suas faces são desprovidas de pelos, mas o restante do corpo é coberto por uma pelagem espessa e áspera, quase sempre emaranhada ou arrepiada em ângulos estranhos.
 
-Apesar de seus músculos volumosos e massa prodigiosa, bugbears se movem com graça e furtividade surpreendentes. Basta observar um bugbear perseguindo sua presa, sua forma volumosa e pesada deslizando silenciosamente por espaços que parecem pequenos demais para ele passar, para deixar os observadores inquietos.
+Apesar dos músculos avantajados e da massa formidável, os bugbears movem-se com impressionante graça e furtividade. Ver um bugbear espreitar sua presa, sua silhueta pesada e maciça deslizando em silêncio absoluto por frestas que parecem pequenas demais para ele, é o suficiente para aterrorizar qualquer observador.
 ]],
 [race_ed_btl]=[[
-Bugbears preferem emboscar oponentes sempre que possível.
+Os bugbears preferem emboscar seus oponentes sempre que possível.
 
-Ao caçar, normalmente enviam batedores à frente do grupo principal que, se avistarem presas, retornam para relatar e chamar reforços.
+Durante a caçada, costumam enviar batedores à frente do grupo principal; ao avistarem uma presa, eles retornam para avisar o bando e trazer reforços.
 
-Os ataques de bugbear são coordenados, e suas táticas são sólidas, ainda que não brilhantes.
+Os ataques dos bugbears são coordenados e suas táticas são sólidas, ainda que não brilhantes.
 ]],
 [race_ed_soc]=[[
-O clã típico de bugbear é pouco mais que uma família com um histórico de não trair uns aos outros excessivamente, e por isso é extremamente frágil. Um bugbear pode decidir que prefere caçar membros de seu próprio clã a vítimas mais distantes; a escassez frequentemente força as famílias de bugbear a lutar entre si por comida e abrigo, e um bugbear pode simplesmente atacar outro sem nenhum motivo. Nenhuma lei ou tradição estabilizadora impede que um único incidente se transforme em um conflito total. Conflitos frequentemente dilaceram o frágil clã, a menos que um novo líder surja das carnificinas e imponha uma aparência de ordem.
+O clã típico de bugbears é pouco mais que uma família com um histórico de não se trair com tanta frequência, sendo, portanto, extremamente frágil. Um bugbear pode decidir que prefere caçar membros do próprio clã a buscar presas distantes; a escassez frequentemente força as famílias a lutarem entre si por comida e abrigo, e um bugbear pode simplesmente atacar outro sem motivo algum. Não há leis ou tradições estáveis para impedir que um incidente isolado se transforme em guerra total. Conflitos internos costumam despedaçar o frágil clã, a menos que um novo líder surja da carnificina e imponha uma aparência de ordem.
 
-As poucas sociedades estáveis de bugbear tendem a se dividir em duas categorias amplas: guetos de bugbear e cabais. Nos guetos de bugbear, vários desses seres vivem sob as regras (e olhos vigilantes) de um governo mais estável. Em alguns casos, isso é um único governante poderoso, como um gigante ou um dragão. Esse governante deve ser poderoso ou astuto o suficiente para incutir medo suficiente nos bugbears a ponto de impedir que causem problemas dentro de seus domínios, o que raramente é fácil. Esses governantes utilizam bugbears como espiões, torturadores e polícia secreta, aproveitando sua crueldade natural, vigilância e furtividade para manter as outras facções sob controle.
+As raras sociedades estáveis de bugbears costumam se dividir em duas categorias: guetos e cabalas. Nos guetos de bugbears, vários desses seres vivem sob as regras (e o olhar atento) de um governo mais estruturado. Em certos casos, trata-se de um único governante poderoso, como um gigante ou dragão. Esse líder precisa ser forte ou astuto o bastante para impor medo suficiente aos bugbears e impedi-los de causar tumultos em suas terras, o que raramente é fácil. Tais governantes empregam bugbears como espiões, torturadores e executores secretos, aproveitando sua crueldade natural, vigilância e furtividade para manter as demais facções na linha.
 
-Guetos de bugbear também se formam ocasionalmente em sociedades mais organizadas, especialmente entre hobgoblins. Nesses casos, os bugbears são tratados como cidadãos de segunda classe e forçados a servir como batedores e tropas mercenárias. Embora cada bugbear possa ser capaz de matar qualquer hobgoblin, as milícias organizadas de hobgoblins frequentemente conseguem manter os bugbears fragmentados e egoístas sob controle e esmagar quaisquer rebeliões contra o domínio hobgoblin.
+Guetos de bugbears também surgem ocasionalmente em sociedades mais organizadas, sobretudo entre os hobgoblins. Nesses casos, os bugbears são tratados como cidadãos de segunda classe e forçados a atuar como batedores e tropas mercenárias. Embora um bugbear isolado seja capaz de derrotar qualquer hobgoblin em combate individual, as milícias organizadas de hobgoblins conseguem conter os desunidos e egoístas bugbears, esmagando qualquer rebelião contra seu domínio.
 
-Bugbears em tais sociedades ordenadas são frequentemente mais selvagens e irritados que seus parentes mais livres, revoltando-se contra as limitações que os impedem de criar pânico e caos como desejam. Embora alguns fujam para tentar vidas solitárias, um exército bem organizado ou uma tirania pode convencer pequenos grupos de bugbears de que é melhor servir e viver do que rebelar-se e morrer.
+Bugbears em sociedades organizadas costumam ser mais selvagens e revoltados que seus parentes livres, enfurecendo-se contra as restrições que os impedem de semear o pânico e o caos a seu bel-prazer. Embora alguns fujam para tentar a vida solo, um exército bem estruturado ou uma tirania consegue incutir nesses pequenos bandos a ideia de que é melhor servir e viver do que se rebelar e morrer.
 
-A segunda forma de sociedade de bugbear é a ainda mais rara cabal, onde um pequeno grupo de bugbears governa uma população maior de outros humanoides - frequentemente goblins, orcs ou kobolds. Uma cabal de bugbears não pode ser considerada um governo ou mesmo um clã no sentido verdadeiro dessas palavras. É, antes, uma gangue de brutamontes que conseguiu tomar o controle de outro grupo através de puro bullying e extorsão. Embora a cabal tenha a palavra final na comunidade, ela deixa os detalhes da governança para os funcionários do grupo sujeito.
+A segunda forma de organização, ainda mais rara, é a cabala, na qual um pequeno bando de bugbears governa sobre uma população maior de outros humanoides, geralmente goblins, orcs ou kobolds. Uma cabala de bugbears não pode ser considerada um governo nem um clã no sentido estrito da palavra: trata-se, na verdade, de uma gangue de tiranos que assumiu o controle de outro grupo por meio de intimidação e extorsão puras. Embora a cabala tenha a palavra final na comunidade, deixa a administração prática a cargo de servos do povo subjugado.
 
-Embora possa parecer que ser um agente da cabal seja a melhor posição dentro de tal assentamento, os bugbears gostam de aterrorizar seus agentes mais importantes tanto quanto amam criar medo e miséria entre seus súditos de baixa hierarquia. Uma cabal de bugbear governa através do medo e de demonstrações aleatórias de força, e seus súditos aprendem rapidamente que a melhor forma de sobreviver é não chamar atenção alguma. Entretanto, como alguém precisa atender às necessidades do governo, os bugbears forçam membros seniores da população a fazer esse trabalho, e os torturam se falharem em suas funções.
+Embora possa parecer que ser um lacaio de confiança da cabala seja a melhor posição no vilarejo, os bugbears sentem tanto prazer em aterrorizar seus principais agentes quanto em disseminar o medo e a miséria entre os servos comuns. A cabala governa pelo terror e por demonstrações aleatórias de força, e seus súditos logo aprendem que a melhor maneira de sobreviver é não chamar atenção alguma. Contudo, como alguém precisa manter o assentamento funcionando, os bugbears forçam os membros mais antigos da população a realizar esse trabalho, torturando-os impiedosamente se falharem em suas funções.
 ]],
 [race_ed_rel]=[[
-Bugbears são os terrores que fazem outros humanoides temer a noite. São assassinos cruéis movidos tão intensamente pela necessidade de causar medo, dor e miséria quanto pela busca de comida e abrigo.
+Os bugbears são os terrores que fazem os outros humanoides temerem a noite. São assassinos cruéis movidos tanto pela ânsia de provocar medo, dor e desgraça quanto pela busca por comida e abrigo.
 
-Um bugbear não se importa com outras criaturas, nem mesmo com membros de sua própria família, e não tem motivações além de encontrar a melhor forma de saciar suas sombrias paixões.
+Um bugbear não se importa com nenhuma outra criatura, nem mesmo com membros de sua própria família, e não possui motivações além de encontrar as melhores formas de saciar suas paixões sombrias.
 ]],
 [race_ed_aln]=[[
-Bugbears são cruéis por natureza e matam por diversão.
+Os bugbears são cruéis por natureza e matam por diversão.
 
-Bugbears, quando se voltam para a religião, favorecem deuses do assassinato e da violência, com vários senhores demônios sendo seus favoritos.
+Quando se voltam para a religião, os bugbears dão preferência a divindades do assassinato e da violência, tendo grande predileção por diversos lordes demônios.
 ]],
 [race_ed_adv]=[[
 ]],
@@ -1195,171 +1195,171 @@ Bugbears, quando se voltam para a religião, favorecem deuses do assassinato e d
 
 
 s_kobold	= "Kobold"
-s_kobold_c	= "Este pequeno humanoide reptiliano tem pele escamosa, um focinho repleto de dentes minúsculos e uma cauda longa."
+s_kobold_c	= "Este pequeno humanoide reptiliano tem pele escamada, focinho repleto de dentes miúdos e uma cauda longa."
 s_kobold_d	= [[
-Kobolds são criaturas da escuridão, encontradas mais comumente em enormes tocas subterrâneas ou nos cantos escuros da floresta onde o sol não consegue alcançar.
+Os kobolds são criaturas da escuridão, encontrados principalmente em enormes tocas subterrâneas ou nos recantos sombrios da floresta onde a luz do sol não alcança.
 
-Considerando-se descendentes dos dragões, os kobolds têm estaturas diminutas, mas egos enormes.
+Considerando-se legítimos herdeiros dos dragões, os kobolds possuem estatura diminuta, mas um ego descomunal.
 
-Alguns poucos podem assumir mais traços dracônicos que seus semelhantes, e muitos são poderosos feiticeiros e ladinos astutos.
+Poucos escolhidos manifestam traços dracônicos mais fortes que seus semelhantes, e muitos se tornam feiticeiros poderosos e ladinos astutos.
 ]]
 s_kobold_eds={
 [race_ed_dd1]=[[
-Kobolds são fracos, covardes e fervem com um ressentimento festivo pelo resto do mundo, especialmente pelos membros de raças que parecem mais fortes, mais inteligentes ou superiores a eles de alguma forma. Eles proclamam orgulhosamente parentesco com dragões, mas por trás de todo o fanfarrão, a comparação com seus gloriosos primos deixa os kobolds com um profundo sentimento de inadequação.
+Os kobolds são fracos, covardes e fervilham com um ressentimento amargo contra o restante do mundo, em especial contra membros de raças que pareçam mais fortes, inteligentes ou superiores de qualquer forma. Eles reivindicam com orgulho o parentesco com os dragões, mas, por trás de tanta bravata, a comparação com seus primos gloriosos desperta nos kobolds um profundo sentimento de inferioridade.
 
-Embora sejam trabalhadores, inteligentes e abençoados com um talento natural para dispositivos mecânicos e mineração, passam seus dias alimentando rancores e ódios ao invés de celebrar seus próprios dons. As táticas dos kobolds se especializam em armadilhas e emboscadas, mas eles apreciam tudo que lhes permite ferir outros sem se colocar em risco.
+Embora sejam trabalhadores dedicados, engenhosos e dotados de talento natural para mecanismos e mineração, passam os dias alimentando rancores e ódios em vez de valorizar os próprios dons. As táticas dos kobolds são especializadas em armadilhas e emboscadas, e eles apreciam qualquer estratégia que lhes permita ferir os outros sem se colocar em risco.
 
-Frequentemente, eles buscam capturar ao invés de matar, descarregando suas frustrações nas vítimas indefesas que arrastam de volta para suas tocas claustrofóbicas.
+Muitas vezes, preferem capturar a matar, descarregando suas frustrações nas vítimas indefesas que arrastam para seus covis claustrofóbicos.
 ]],
 [race_ed_dd2]=[[
-Kobolds são criaturas da escuridão, encontradas mais comumente em enormes tocas subterrâneas ou nos cantos escuros da floresta onde o sol não consegue alcançar. Devido às suas semelhanças físicas, os kobolds proclamam em voz alta serem descendentes dos dragões, destinados a governar a terra sob as asas de seus grandes primos divinos, mas a maioria dos dragões tem pouco uso para esses pestes irritantes.
+Os kobolds são criaturas da escuridão, encontradas principalmente em enormes tocas subterrâneas ou nos recantos sombrios da floresta onde o sol não penetra. Devido às suas semelhanças físicas, os kobolds proclamam aos quatro ventos que são herdeiros da linhagem dracônica, destinados a governar a terra sob as asas de seus grandiosos primos divinos, embora a maioria dos dragões não dê a menor importância a essas pragas irritantes.
 
-Embora falem em alto volume sobre direito divino e destino manifesto, os kobolds têm plena consciência de sua própria fraqueza. Covardes e conspiradores, nunca lutam de forma justa se podem evitá-la, preferindo montar emboscadas e traições, se esconder em suas tocas atrás de inúmeras armadilhas rudimentares porém engenhosas, ou avançar sobre o inimigo em vastas hordas latentes.
+Embora façam discursos inflamados sobre direito divino e destino manifesto, os kobolds têm plena consciência da própria fraqueza. Covardes e conspiradores, nunca lutam de forma justa se puderem evitar: preferem preparar emboscadas e traições, entrincheirar-se em suas tocas atrás de inúmeras armadilhas rústicas porém engenhosas, ou atropelar o inimigo em hordas imensas e barulhentas.
 
-A coloração dos kobolds varia até entre irmãos da mesma ninhada, abrangendo as cores dos dragões cromáticos, sendo o vermelho o mais comum, mas kobolds brancos, verdes, azuis e pretos também não são raros.
+A coloração dos kobolds varia até entre irmãos da mesma ninhada de ovos, abrangendo os tons dos dragões cromáticos: o vermelho é o mais comum, mas kobolds brancos, verdes, azuis e pretos não são incomuns.
 ]],
 [race_ed_phy]=[[
-Kobolds são humanoides reptilianos baixos, com tendências covardes e sádicas. A maioria tem entre 2 a 2-1/2 pés de altura e pesa de 35 a 45 libras.
+Os kobolds são humanoides reptilianos baixos, com tendências covardes e sádicas. A maioria mede de 60 a 75 cm de altura e pesa entre 16 e 20 kg.
 
-A pele escamosa dos kobolds varia de marrom ferrugíneo escuro a preto ferrugíneo. Essas peles espessas variam em cor, e a maioria tem escamas que combinam com a tonalidade de uma das variedades de dragões cromáticos, sendo as escamas vermelhas predominantes. Alguns poucos kobolds, porém, apresentam cores mais exóticas como laranja ou amarelo, o que em algumas tribos eleva ou diminui o status de um indivíduo aos olhos de seus companheiros.
+A pele escamada dos kobolds varia do castanho-ferrugem escuro a um tom preto-ferrugem. Esse couro espesso apresenta cores variadas, e a maioria possui escamas que correspondem aos tons das variedades de dragões cromáticos, com predominância das escamas vermelhas. Alguns raros kobolds exibem cores mais exóticas, como laranja ou amarelo, o que em certas tribos pode elevar ou rebaixar o prestígio do indivíduo perante o grupo.
 
-Eles têm olhos vermelhos brilhantes e caudas não preênseis. Frequentemente, os rostos dos kobolds são curiosamente desprovidos de expressão, pois preferem mostrar suas emoções simplesmente balançando as caudas. Possuem mandíbulas poderosas para criaturas de seu tamanho e garras notáveis nas mãos e nos pés.
+Possuem olhos vermelhos brilhantes e caudas não preênseis. O rosto dos kobolds costuma ser curiosamente inexpressivo, pois eles preferem demonstrar emoções simplesmente agitando a cauda. Têm mandíbulas poderosas para criaturas de seu porte e garras visíveis nas mãos e nos pés.
 
-Kobolds vestem roupas esfarrapadas, preferindo vermelho e laranja.
+Os kobolds vestem roupas esfarrapadas, preferindo tons de vermelho e laranja.
 ]],
 [race_ed_btl]=[[
-Kobolds gostam de atacar com probabilidades esmagadoras - pelo menos duas para uma - ou com truques; se as probabilidades caírem abaixo desse limite, geralmente fogem. Contudo, atacam gnomos à vista se seus números forem iguais.
+Os kobolds gostam de atacar com ampla superioridade numérica, pelo menos dois para um, ou recorrendo a trapaças; se a proporção cair abaixo disso, costumam fugir. No entanto, atacam gnomos à primeira vista se estiverem em igualdade numérica.
 
-Eles iniciam uma luta disparando projéteis, avançando apenas quando percebem que seus inimigos foram enfraquecidos. Sempre que podem, os kobolds armam emboscadas perto de áreas armadilhadas.
+Eles iniciam a luta disparando com fundas, partindo para o combate corpo a corpo apenas quando percebem que seus adversários já foram enfraquecidos. Sempre que podem, preparam emboscadas perto de áreas repletas de armadilhas.
 ]],
 [race_ed_soc]=[[
-Kobolds prosperam em espaços apertados longe da luz do sol. A maioria vive em vastas tocas profundas sob a terra, mas alguns preferem fazer seus lares sob emaranhados de árvores e arbustos supercrescidos.
+Os kobolds prosperam em espaços apertados e longe da luz do sol. A maioria habita vastas tocas subterrâneas nas profundezas da terra, mas alguns preferem construir seus lares sob emaranhados de árvores densas e arbustos.
 
-Guardando sua maldade para outras raças, a maioria dos kobolds se dá bem com seus próprios. Embora disputas e rivalidades ocorram, os anciãos que governam as comunidades kobold tendem a resolver esses conflitos rapidamente.
+Guardando a maldade para as outras raças, a maioria dos kobolds convive bem com os seus semelhantes. Embora brigas e desavenças aconteçam, os anciãos que lideram as comunidades costumam resolver esses conflitos rapidamente.
 
-Kobolds adoram capturar escravos, saboreando a chance de atormentá-los e humilhá-los. Também são covardes e pragmáticos, e frequentemente acabam se curvando diante de seres mais poderosos. Se essas criaturas forem de outra raça humanoide, os kobolds costumam tramar libertar-se da subjugação o mais rápido possível. Contudo, se o senhor supremo for uma criatura dracônica ou monstruosa poderosa, os kobolds não sentem vergonha em se submeter e frequentemente derramam adoração sobre seu novo líder. Isso é especialmente verdadeiro se os kobolds servirem a um dragão verdadeiro, que tendem a venerar de forma absoluta.
+Os kobolds adoram fazer escravos, aproveitando qualquer oportunidade para atormentá-los e humilhá-los. São também covardes e práticos, muitas vezes se curvando perante seres mais poderosos. Se esses mestres forem de outra raça humanoide, os kobolds costumam tramar para se libertar do jugo o mais rápido possível. No entanto, se o soberano for uma criatura dracônica ou monstruosa poderosa, os kobolds não veem desonra alguma na submissão e cobrem o novo líder de bajulações. Isso é especialmente verdade quando servem a um dragão verdadeiro, a quem costumam venerar abertamente.
 ]],
 [race_ed_rel]=[[
-Kobolds frequentemente fervilham de ódio e ciúmes, mas sua cautela inata garante que só ajam sobre esses impulsos quando têm a vantagem. Se não puderem satisfazer com segurança seu desejo de ferir fisicamente e degradar membros de outras raças, recorrem a insultos cuidadosos e "pegadinhas" em vez disso.
+Os kobolds costumam ferver de ódio e inveja, mas sua cautela inata garante que ajam de acordo com esses impulsos apenas quando estão em clara vantagem. Se não puderem satisfazer com segurança a vontade de ferir e humilhar membros de outras raças, recorrem a insultos calculados e pegadinhas cruéis.
 
-Eles consideram tanto anões quanto elfos como rivais mortais. Kobolds temem o poder bruto dos meio-orcs e ressentem os humanos pelo status dominante que essa raça desfruta. Eles acreditam que meio-elfos combinam as melhores qualidades de ambas as raças parentais, o que parece fundamentalmente injusto para os kobolds. Kobolds acreditam que halflings, pequenos em estatura, são excelentes escravos e alvos para a fúria dos kobolds e pegadinhas. Quando os gnomos chegaram ao reino mortal, os kobolds os viram como vítimas perfeitas. Isso desencadeou ondas de retaliação e represália que ecoaram ao longo dos séculos e garantiram a inimizade permanente dos kobolds.
+Eles consideram tanto anões quanto elfos como rivais mortais. Os kobolds temem a força bruta dos meio-orcs e invejam os humanos pela posição dominante que ocupam no mundo. Acreditam que os meio-elfos combinam as melhores qualidades de seus progenitores, o que lhes parece fundamentalmente injusto. Enxergam os halflings, por sua baixa estatura, como excelentes escravos e alvos ideais para sua fúria e armadilhas maldosas. Quando os gnomos chegaram ao plano mortal, os kobolds os viram como vítimas perfeitas, desencadeando ondas de represálias e confrontos que ecoaram pelos séculos e geraram uma inimizade eterna entre os dois povos.
 ]],
 [race_ed_aln]=[[
-Kobolds se curvem prontamente à força superior, mas raramente deixam de tramar para obter vantagem sobre seus opressores. A maioria dos kobolds é lei e maligna, embora alguns, mais preocupados com o procedimento do que com sua própria vantagem pessoal, tornem-se lei e neutros.
+Os kobolds se curvam com facilidade diante de forças superiores, mas raramente deixam de conspirar para obter vantagens sobre seus opressores. A maioria é leal e má, embora alguns, mais apegados a regras e ritos do que ao benefício pessoal, tornem-se leais e neutros.
 
-Além dessas divindades, os kobolds, extremamente oportunistas, também às vezes adoram monstros próximos como forma de apaziguá-los ou ganhar seu favor.
+Além de suas divindades tradicionais, os kobolds, extremamente oportunistas, também costumam cultuar monstros locais como forma de apaziguá-los ou conquistar seus favores.
 ]],
 [race_ed_adv]=[[
-Kobolds raramente deixam suas tocas aconchegantes por vontade própria. A maioria daqueles que partem em aventuras são os últimos de sua tribo, e esses indivíduos frequentemente se estabelecem novamente assim que encontram outra comunidade de kobolds disposta a recebê-los.
+Os kobolds raramente deixam suas tocas confortáveis por vontade própria. A maioria dos que partem em aventuras é o último sobrevivente de sua tribo, e esses indivíduos costumam se assentar novamente assim que encontram outra comunidade kobold disposta a acolhê-los.
 
-Kobolds que não conseguem controlar, ou ao menos ocultar, suas naturezas rancorosas e maliciosas têm grande dificuldade em sobreviver no mundo maior.
+Os kobolds incapazes de conter, ou ao menos disfarçar, sua natureza vingativa e maldosa encontram imensas dificuldades para sobreviver no mundo exterior.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Draahzin, Eadoo, Ipmeerk, Jamada, Kib, Makroo, Olp, Yraalik, Zornesk.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Adriaak, Harkail, Neeral, Ozula, Poro, Saassraa, Tarka.
 ]],
 }
 
 
-s_liz_man	= "Lizardfolk"
-s_liz_man_c	= "Este humanoide reptiliano tem escamas verdes, um focinho curto e dentado, e uma cauda espessa semelhante a de um jacaré."
-s_liz_man_d	= [[Lizardfolk são uma raça antiga cujas origens se perderam no tempo. Neste mundo que evolui rapidamente, seres de sangue quente que se reproduzem mais rápido os tornam cada vez mais irrelevantes.
+s_liz_man	= "Povo-lagarto"
+s_liz_man_c	= "Este humanoide reptiliano tem escamas verdes, focinho curto repleto de dentes e uma cauda espessa como a de um jacaré."
+s_liz_man_d	= [[O povo-lagarto é uma raça ancestral cujas origens se perderam no tempo. Neste mundo em rápida transformação, os povos de sangue quente, que se reproduzem muito mais depressa, vêm tornando-os cada vez mais marginalizados.
 
-Ainda assim, os lizardfolk continuam a lutar. Eles são predadores orgulhosos e poderosos que estabelecem seus lares comunais em aldeias espalhadas, profundas em pântanos e brejos. Desinteressados em colonizar as terras secas e satisfeitos com as armas simples e rituais que os serviram bem por milênios, os lizardfolk são vistos por muitas outras raças como selvagens atrasados.
+Ainda assim, o povo-lagarto resiste. São predadores orgulhosos e poderosos que constroem seus lares comunitários em aldeias dispersas nas profundezas de pântanos e charcos. Sem interesse na colonização de terras secas e satisfeitos com as armas simples e rituais que lhes serviram bem por milênios, os membros do povo-lagarto são vistos por muitas outras raças como selvagens primitivos.
 
-Mas dentro de suas comunidades isoladas, os lizardfolk são na verdade um povo vibrante, cheio de tradição e de uma história oral que se estende a tempos anteriores ao caminhar ereto dos humanos.]]
-s_liz_man_fav_cls="Lizardfolk continuam a crescer durante toda a vida, e aqueles poucos raros capazes de transcender o processo de envelhecimento (como druidas de alto nível ou alquimistas) podem alcançar tamanho Grande por volta do seu 100º ano. Tanto o tamanho quanto o extenso conhecimento tribal desses indivíduos garantem-lhes posições de poder dentro da sociedade lizardfolk, que são considerados remanescentes reanimados do passado."
+Contudo, dentro de suas comunidades isoladas, o povo-lagarto é na verdade um povo vigoroso, repleto de tradições e com uma história oral que remonta a eras anteriores ao momento em que os humanos aprenderam a andar eretos.]]
+s_liz_man_fav_cls="Membros do povo-lagarto continuam crescendo ao longo de toda a vida, e os raros indivíduos capazes de superar o processo de envelhecimento (como druidas de nível alto ou alquimistas) podem alcançar o tamanho Grande por volta do seu centésimo ano de vida. Tanto o porte físico quanto o vasto conhecimento tribal desses indivíduos lhes garantem posições de poder na sociedade do povo-lagarto, sendo vistos como relíquias despertadas do passado."
 s_liz_man_traits=[[
-<b c=tg>+2 Str, +2 Con, <c=tr>-2 Int: </c></b>Lizardfolk são fortes e resistentes, mas muito supersticiosos e teimosos.
+<b c=tg>+2 For, +2 Con, <c=tr>-2 Int: </c></b>Membros do povo-lagarto são fortes e resistentes, mas extremamente supersticiosos e obstinados.
 
-<b>Dados de Vida Raciais: </b>Um lizardfolk começa com dois níveis de humanoide, que fornecem 2d8 Dados de Vida.
+<b>Dados de Vida raciais: </b>Um membro do povo-lagarto começa com dois níveis de humanoide, que fornecem 2d8 Dados de Vida.
 
-<b>Perícias Raciais: </b>Os níveis humanoides de um lizardfolk dão a ele pontos de perícia iguais a 5 x (2 + modificador de Int). Suas perícias de classe são Equilíbrio, Salto e Natação. Por causa de suas caudas, os lizardfolk têm um bônus racial de +4 em testes de Salto, Natação e Equilíbrio.
+<b>Perícias raciais: </b>Os níveis de humanoide do povo-lagarto concedem pontos de perícia iguais a 5 x (2 + modificador de Int). Suas perícias de classe são Equilíbrio, Salto e Natação. Graças à sua cauda, o povo-lagarto recebe um bônus racial de +4 em testes de Salto, Natação e Equilíbrio.
 
-<b>Talentos Raciais: </b>Os níveis humanoides de um lizardfolk dão a ele um talento.
+<b>Talentos raciais: </b>Os níveis de humanoide do povo-lagarto concedem um talento.
 
-<b>Proficiência em Armas e Armaduras: </b>Proficiência com armas simples e escudos.
+<b>Proficiência com armas e armaduras: </b>Proficiente com armas simples e escudos.
 
-<b>Armadura: </b>+5 bônus de armadura natural.
+<b>Armadura: </b>Bônus de +5 na armadura natural.
 
-<b>Armas Naturais: </b>2 garras (1d4) e mordida (1d4).{hlp_nwpn}
+<b>Armas naturais: </b>2 garras (1d4) e mordida (1d4).{hlp_nwpn}
 
-<b>Segurar a Respiração (Ex): </b>Um lizardfolk pode prender a respiração por um número de rodadas igual a quatro vezes seu valor de Constituição antes de correr o risco de se afogar.
+<b>Prender a respiração (Ext): </b>Um membro do povo-lagarto pode prender a respiração por um número de rodadas igual a quatro vezes o seu valor de Constituição antes de correr risco de se afogar.
 ]]
 s_liz_man_langs=[[
-<b>Línguas Automáticas: </b>Comum e Dracônico.
-<b>Línguas Bônus: </b>Aquano, Goblin, Gnoll e Orc.
+<b>Idiomas automáticos: </b>Comum e dracônico.
+<b>Idiomas adicionais: </b>Aquan, goblin, gnoll e orc.
 
-<c=twc>Lizardfolk geralmente falam apenas Dracônico, mas indivíduos relativamente inteligentes também falam Comum.</c>
+<c=twc>Membros do povo-lagarto geralmente falam apenas dracônico, mas indivíduos mais inteligentes também falam comum.</c>
 ]]
 s_liz_man_eds={
 [race_ed_dd1]=[[
-Lizardfolk são uma raça antiga cujas origens se perderam no tempo. Eles acreditam ser tão antigos quanto o próprio mundo, alegando ter surgido ao lado dos dinossauros. Essa crença criou uma cultura que se apega teimosamente à tradição e tecnologias antiquadas.
+O povo-lagarto é uma raça ancestral cujas origens se perderam no tempo. Eles acreditam ser tão antigos quanto o próprio mundo, afirmando ter surgido junto aos dinossauros. Essa crença forjou uma cultura que se apega obstinadamente às tradições e a tecnologias rudimentares.
 
-Ainda assim, os lizardfolk continuam, embora seus números diminuam à medida que se retiram para lugares selvagens e pantanosos, em vez de interagir com um mundo onde seres de sangue quente que se reproduzem mais rápido os tornam cada vez mais irrelevantes.
+Ainda assim, o povo-lagarto resiste, com suas populações diminuindo à medida que recuam para o interior dos pântanos selvagens em vez de interagir com um mundo onde os seres de sangue quente, de reprodução mais rápida, vêm tornando-os cada vez mais marginalizados.
 
-Lizardfolk são predadores reptilianos orgulhosos e poderosos que estabelecem seus lares comunais em aldeias espalhadas, profundas em pântanos e brejos. Desinteressados em colonizar as terras secas e satisfeitos com as armas simples e rituais que os serviram bem por milênios, os lizardfolk são vistos por muitas outras raças como selvagens atrasados.
+O povo-lagarto é composto por predadores reptilianos orgulhosos e poderosos, que constroem seus lares comunitários em aldeias dispersas nas profundezas de pântanos e charcos. Sem interesse na colonização de terras secas e satisfeitos com as armas simples e rituais que lhes serviram bem por milênios, são vistos por muitas outras raças como selvagens primitivos.
 
-Mas dentro de suas comunidades isoladas, os lizardfolk são na verdade um povo vibrante, cheio de tradição e de uma história oral que se estende a tempos anteriores ao caminhar ereto dos humanos.
+Contudo, dentro de suas comunidades isoladas, o povo-lagarto é na verdade um povo vigoroso, repleto de tradições e com uma história oral que remonta a eras anteriores ao momento em que os humanos aprenderam a andar eretos.
 ]],
 [race_ed_dd2]=[[
-A maioria dos lizardfolk constrói suas casas em acampamentos robustos e bem construídos em pântanos temperados. Embora os acampamentos possam parecer desprotegidos para forasteiros, os lizardfolk escolhem cuidadosamente habitar trechos defensáveis de rios ou brejos, especialmente locais com múltiplas entradas submersas, rotas de fuga ocultas e acesso seco para quem não sabe nadar. Esses acampamentos geralmente abrigam uma única tribo que subsiste do território imediato, complementando com expedições de caça mais distantes durante períodos de escassez.
+A maior parte do povo-lagarto constrói seus lares em acampamentos rústicos e bem estruturados em pântanos de clima temperado. Embora esses povoados possam parecer desprotegidos para quem vem de fora, o povo-lagarto escolhe a dedo trechos de rios e pântanos de fácil defesa, especialmente locais com várias entradas submersas, rotas de fuga ocultas e acessos secos para quem não sabe nadar. Esses acampamentos costumam abrigar uma única tribo que subsiste dos recursos locais, complementando a alimentação com expedições de caça mais distantes em épocas de escassez.
 
-Lizardfolk são mais ativos durante o dia, porque não têm visão noturna e seu sangue reptiliano os torna lentos no frio. A maioria dos lizardfolk caça e trabalha durante o dia e se retira para o calor e segurança de suas tocas de terra ao pôr do sol, enrolando-se com outros membros da tribo no calor compartilhado de grandes fogueiras de turfa.
+O povo-lagarto é mais ativo durante as horas do dia, pois não possui visão noturna e seu sangue reptiliano os deixa lentos no frio. A maioria caça e trabalha durante o dia, recolhendo-se ao calor e à segurança de suas tocas de terra ao pôr do sol para se aninhar com os companheiros de tribo ao redor do calor de grandes fogueiras de turfa.
 
-Lizardfolk nadam bem ao mover suas poderosas caudas. Embora estejam totalmente à vontade na água, respiram ar e retornam às suas habitações em montículos agrupados para se reproduzirem e dormirem.
+Os membros do povo-lagarto nadam com maestria impulsionando-se com golpes de suas caudas poderosas. Embora fiquem perfeitamente à vontade na água, respiram ar e retornam às suas cabanas sobre montículos para dormir e procriar.
 
-A grande maioria dos lizardfolk vive em ambientes pantanosos. Contudo, algumas comunidades vivem em outros ambientes por razões especiais. Esses lizardfolk alternativos perderam a capacidade de nadar e, em vez disso, tornaram-se hábeis em escalar.
+A grande maioria do povo-lagarto habita ambientes pantanosos. Existem, contudo, algumas comunidades que vivem em outros ecossistemas por razões específicas: esses povos perderam a capacidade aquática e, em contrapartida, tornaram-se exímios escaladores.
 ]],
 [race_ed_dd3]=[[
-Lizardfolk fêmeas produzem apenas um punhado de ovos ao longo de suas vidas. Esses ovos são delicados, e entre mudanças de habitat, escassez de alimento e predação, poucos chegam ao termo. Em tempos de fome extrema, uma ninhada pode até se tornar sustento para a tribo, em vez de ser permitida a eclodir e gerar mais bocas para alimentar.
+As fêmeas do povo-lagarto põem poucos ovos ao longo da vida. Esses ovos são frágeis e, entre mudanças no habitat, escassez de alimento e predadores, poucos chegam a eclodir. Em períodos de fome extrema, uma ninhada pode até servir de sustento para a tribo, em vez de gerar novas bocas para alimentar.
 
-Ovos viáveis requerem cuidados constantes. Como ocorre com muitos répteis, os jovens não eclodidos mudam de sexo em resposta a variações de temperatura. Frequentemente, uma tribo manipula deliberadamente esse fenômeno para garantir a paridade de gênero, o que é de grande importância quando a sobrevivência da próxima geração está em jogo. Em contraste com os delicados ovos dos quais eclodem, os jovens lizardfolk são extremamente resilientes, surgindo com um conjunto completo de dentes e garras.
+Ovos viáveis exigem cuidados constantes. Como ocorre com muitos répteis, o sexo dos filhotes é determinado pela variação de temperatura durante o choco. Com frequência, a tribo manipula intencionalmente esse fenômeno para garantir a paridade de gêneros, o que é vital quando a sobrevivência da geração seguinte está em risco. Em contraste com a fragilidade dos ovos, os filhotes do povo-lagarto são extremamente resistentes, já nascendo com a dentição completa e garras afiadas.
 
-Uma raça com um ciclo reprodutivo tão lento não pode arcar com as perdas de guerra. Lizardfolk às vezes se aliam a outras espécies reptilianas ou anfíbias, mas escolhem apenas aquelas cuja presença não sobrecarregue excessivamente os recursos de seu território. Um único dragão, um coven de naga ou um rebanho de dinossauros herbívoros podem coexistir confortavelmente com uma tribo lizardfolk estabelecida, mas compartilhar terras escassas com numerosos boggards ou grippli provavelmente levaria a conflitos.
+Uma raça com um ciclo reprodutivo tão lento não pode arcar com as perdas da guerra. O povo-lagarto às vezes forja alianças com outras espécies reptilianas ou anfíbias, mas aceita apenas aquelas cuja presença não sobrecarregue os recursos do território. Um dragão solitário, um conciliábulo de nágas ou uma manada de dinossauros herbívoros podem coexistir em harmonia com uma tribo estabelecida, mas dividir terras escassas com bandos numerosos de boggards ou gripplis certamente resultaria em guerra.
 ]],
 [race_ed_dd4]=[[
-A cada poucas gerações, nasce um herdeiro de lagarto em uma tribo de lagartos. Com o dobro da expectativa de vida de um lagarto típico e uma estatura grande e musculosa, um herdeiro normalmente ascende para se tornar o líder de sua tribo. Os lagartos demonstram devoção frequentemente inquestionável aos herdeiros, acreditando que são bênçãos dos espíritos e de natureza divina. De várias maneiras, as tribos os veem como monumentos vivos da grandeza perdida de seu povo, cantando canções de uma era em que todo lagarto era tão grande e impressionante quanto o herdeiro.
+A cada poucas gerações, um herdeiro lagarto nasce em uma tribo do povo-lagarto. Com o dobro da expectativa de vida de um membro comum e um porte físico imenso e musculoso, o herdeiro quase sempre se torna o líder de sua tribo. O povo-lagarto demonstra uma devoção profunda, e frequentemente inquestionável, a esses herdeiros, acreditando que são bênçãos dos espíritos e seres de natureza divina. Sob muitos aspectos, as tribos os enxergam como monumentos vivos da grandiosidade perdida de seu povo, entoando cantos sobre uma era em que todos os membros do povo-lagarto eram tão grandes e imponentes quanto o herdeiro.
 
-Um herdeiro de lagarto não é oficialmente reconhecido até seu 100º aniversário, embora muitos suspeitem que ele já o seja. Nesse ponto, a tribo realiza uma cerimônia na qual presenteia o recém-tituado herdeiro de lagarto com um tridente de guerra especial como marca de status. Esses tridentes antigos nunca são usados por lagartos comuns, e a maioria foi transmitida através da tribo por gerações, às vezes permanecendo intocados por centenas de anos até a nomeação de um novo herdeiro de lagarto.
+Um herdeiro lagarto não é reconhecido oficialmente até completar seu centésimo aniversário, embora muitos possam desconfiar de sua natureza antes disso. Nessa ocasião, a tribo realiza uma cerimônia solene na qual presenteia o recém-consagrado herdeiro lagarto com um tridente de guerra especial como insígnia de comando. Esses tridentes ancestrais jamais são empunhados por guerreiros comuns e a maioria foi passada de geração em geração, por vezes repousando intocada por séculos até a consagração de um novo herdeiro lagarto.
 
-Alguns herdeiros de lagarto tornam-se grandes protetores e vozes de sabedoria entre seu povo, levando a tribo a conquistas e estabilidade antes desconhecidas dentro de seu enclave oculto. Outros tentam construir alianças com outras tribos de lagartos ou até unir duas tribos em uma só. Contudo, uma tribo de lagartos sendo sistematicamente expulsada de seu território ancestral pode ver a chegada de um herdeiro de lagarto como um sinal de que a guerra é iminente, e pode ser incitada a pegar em armas de uma vez por todas contra os chamados invasores "civilizados".
+Alguns herdeiros lagartos se tornam grandes protetores e vozes de sabedoria entre seu povo, conduzindo a tribo a feitos inéditos e a uma estabilidade duradoura em seus enclaves ocultos. Outros tentam forjar alianças com tribos vizinhas ou até unir dois clãs em um só. Por outro lado, uma tribo que esteja sendo sistematicamente expulsa de suas terras ancestrais pode ver o nascimento de um herdeiro lagarto como o presságio de uma guerra iminente, sendo incentivada a pegar em armas de uma vez por todas contra os invasores ditos "civilizados".
 
-Há rumores de que, nas profundezas de algumas selvas ou pântanos, vivem tribos inteiras de herdeiros de lagarto que criam dinossauros como rebanho e que se tornaram uma raça verdadeira, mas tais histórias podem ser pouco mais que a imaginação hiperativa de exploradores e caçadores de tesouros.
+Há rumores de que, nas profundezas de certas selvas e pântanos, vivem tribos inteiras de herdeiros lagartos pastores de dinossauros que se consolidaram como uma raça à parte, mas tais relatos podem não passar de invenções de exploradores e caçadores de tesouros.
 
-Os herdeiros de lagarto têm, em média, 10 pés de altura e 500 libras, embora isso possa variar conforme a tribo e a idade. Ao contrário dos sacerdotes-reis de boggard, os herdeiros de lagarto nunca são gordos, mas sim espécimes extremamente musculosos com reflexos excelentes.
+Os herdeiros lagartos medem em média 3 m de altura e pesam cerca de 225 kg, embora isso varie conforme a tribo e a idade. Ao contrário dos reis-sacerdotes boggards, os herdeiros lagartos nunca são obesos, mas sim espécimes de musculatura maciça com reflexos excepcionais.
 ]],
 [race_ed_phy]=[[
-Os lagartos medem de 6 a 7 pés de altura e pesam de 200 a 250 libras. Seus músculos poderosos são cobertos por escamas verdes, cinzentas ou marrons. Algumas raças têm espinhos dorsais curtos ou franjinhas de cores vivas.
+Os membros do povo-lagarto medem de 1,80 m a 2,10 m de altura e pesam entre 90 e 115 kg. Seus corpos musculosos são recobertos por escamas verdes, cinzentas ou castanhas. Algumas linhagens apresentam espinhos dorsais curtos ou cristas de cores vivas.
 
-A cauda dos lagartos tem de 3 a 4 pés de comprimento e pode ser usada para equilíbrio e natação.
+A cauda do povo-lagarto tem de 90 cm a 1,20 m de comprimento, sendo usada para equilíbrio e natação.
 ]],
 [race_ed_btl]=[[
-Os lagartos lutam como indivíduos desorganizados. Preferem assaltos frontais e investidas em massa, às vezes tentando forçar os inimigos para a água, onde os lagartos têm vantagem.
+O povo-lagarto luta como combatentes individuais e pouco organizados. Eles preferem investidas frontais e ataques em massa, por vezes tentando empurrar os inimigos para a água, onde possuem clara vantagem.
 
-Se estiverem em menor número ou se seu território for invadido, armam armadilhas, planejam emboscadas e realizam incursões para atrapalhar os suprimentos inimigos. Tribos avançadas utilizam táticas mais sofisticadas e possuem armadilhas e emboscadas superiores.
+Se estiverem em menor número ou se o território for invadido, preparam laços, organizam emboscadas e realizam incursões para sabotar os suprimentos inimigos. Tribos mais avançadas empregam táticas mais sofisticadas, com armadilhas e emboscadas superiores.
 ]],
 [race_ed_soc]=[[
-Com exceção dos herdeiros de lagarto, a maioria dos lagartos vive entre 60 e 80 anos. Tanto machos quanto fêmeas continuam a crescer durante toda a vida, e aqueles raros que conseguem transcender o processo de envelhecimento (como druidas de alto nível ou alquimistas) podem alcançar tamanho Grande por volta do seu 100º ano. Tanto o tamanho quanto o extenso conhecimento tribal desses indivíduos garantem-les posições de poder dentro da sociedade dos lagartos, embora nunca alcancem a mesma reverência espiritual dos herdeiros de lagarto, que são considerados remanescentes reanimados do passado.
+Com exceção dos herdeiros lagartos, a maioria dos membros do povo-lagarto vive entre 60 e 80 anos. Tanto machos quanto fêmeas continuam crescendo por toda a vida, e os raros indivíduos capazes de transcender o envelhecimento (como druidas de nível alto ou alquimistas) podem atingir o tamanho Grande por volta do seu centésimo aniversário. O porte físico imponente e o vasto conhecimento tribal garantem a esses indivíduos posições de destaque na sociedade, embora jamais alcancem a mesma reverência espiritual dedicada aos herdeiros lagartos, considerados relíquias revividas do passado.
 
-Um lagarto idoso contribui para a vida tribal até o dia de sua morte. Poucas aldeias têm recursos para sustentar membros inativos, e os anciãos tornam-se professores, curandeiros ou cuidadores de berçário. Até mesmo os filhotes são colocados para trabalhar assim que adquirem a destreza manual necessária, trançando redes de pesca, preparando comida ou cuidando de seus irmãos mais novos. Como cada uma dessas tarefas é vital para a sobrevivência da tribo, os filhotes permanecem sob supervisão de pelo menos um adulto, mas ainda assim alcançam um nível de autonomia e responsabilidade que supera em muito o de humanos da mesma idade.
+Um ancião do povo-lagarto contribui com a vida tribal até o dia de sua morte. Poucas aldeias dispõem de recursos para sustentar membros inativos, e os mais velhos costumam se tornar professores, curandeiros ou cuidadores de ninhos. Até mesmo os filhotes são postos para trabalhar assim que adquirem destreza manual suficiente, tecendo redes de pesca, preparando comida ou vigiando os irmãos mais novos. Como cada uma dessas tarefas é vital para a sobrevivência da tribo, os filhotes permanecem sob a supervisão de ao menos um adulto, mas ainda assim conquistam um nível de autonomia e responsabilidade muito superior ao de humanos de idade similar.
 
-Embora os lagartos não sejam malignos, sua praticidade pode às vezes parecer abominável para outras raças, especialmente quando se manifesta em práticas como o canibalismo. Para um lagarto, carne é carne, e em tempos de escassez seria um insulto aos caídos em batalha deixá-los apodrecerem ao invés de usar sua carne para alimentar a tribo.
+Embora o povo-lagarto não seja mau, seu pragmatismo pode soar repulsivo para outras raças, especialmente quando se manifesta em práticas como o canibalismo. Para eles, carne é carne e, em tempos de escassez, seria uma ofensa aos mortos deixá-los apodrecer em vez de aproveitar seus corpos para alimentar a tribo.
 
-Esse pragmatismo inato também se manifesta nas relações sociais dos lagartos. Crime, politização e lutas internas são quase tão comuns nas populações de lagartos assentadas quanto nas de humanos, mas um forte senso de lei natural impede que essas sociedades mergulhem no caos. A justiça tribal é aplicada de forma rápida e justa, com a maioria das disputas resolvidas em combate não letal entre as partes envolvidas. Em alguns casos, essas disputas podem ser resolvidas por um duelo por procuração, com um ou ambos os lados patrocinando um campeão.
+Esse pragmatismo inato também se reflete nas relações internas da comunidade. Crimes, disputas políticas e intrigas são quase tão comuns nas aldeias do povo-lagarto quanto nos povoados humanos, mas um forte senso de ordem natural impede que essas sociedades descambem para a anarquia. A justiça tribal é aplicada de forma rápida e justa, com a maior parte das disputas sendo resolvida em combates não letais entre as partes envolvidas. Em certos casos, o conflito pode ser decidido por um duelo de campeões indicados pelos lados em disputa.
 ]],
 [race_ed_rel]=[[
-Os lagartos são extremamente insulares, negociando ou formando alianças apenas com grupos com os quais estabeleceram relações ao longo de um período prolongado. Mesmo que sua sociedade não fosse tão xenofóbica, o trabalho necessário para manter uma tribo segura e alimentada significa que os lagartos têm pouco tempo livre para fraternizar com forasteiros. Isso pode tornar os encontros breves e curtos, e os truques diplomáticos de um emissário não o levarão muito longe com um xamã que ainda precisa preparar comida, lançar magias de proteção sobre sua ninhada e tratar dos ferimentos de seus guerreiros. Aqueles que passam tempo significativo com os lagartos, porém, descobrem que as criaturas possuem uma rica tradição oral que transmite milhares de anos de conhecimento e sabedoria.
+O povo-lagarto é extremamente reservado, comerciando ou se aliando apenas com grupos com os quais já mantém contato há muito tempo. Mesmo que sua sociedade não fosse tão desconfiada de forasteiros, o esforço diário para manter a tribo protegida e alimentada deixa pouco tempo livre para confraternizações. Isso faz com que os encontros sejam breves e diretos, e os truques diplomáticos de um emissário pouco adiantarão diante de um xamã que ainda precisa preparar a comida, lançar magias de proteção sobre a ninhada e tratar os ferimentos de seus guerreiros. Aqueles que passam bastante tempo entre o povo-lagarto, contudo, descobrem que eles possuem uma rica tradição oral que preserva milênios de conhecimento e sabedoria.
 
-Os lagartos raramente permitem que forasteiros entrem em seus acampamentos, preferindo encontrá-los em sub-acampamentos ou em marcos naturais proeminentes. Os lagartos não impõem requisitos culturais ou religiosos a seus aliados ou parceiros comerciais, e esperam o mesmo tratamento em troca, embora possam fazer exigências ecológicas que causem atritos. Os humanoides frequentemente confundem tais exigências com superstição ou o animismo equivocado dos "selvagens", mas é raro que os lagartos atribuam qualquer significado religioso à própria terra. Em vez disso, qualquer marco que decidam proteger o fazem por preocupação em preservar o ambiente, já que até uma pequena mudança em seu habitat pode ter consequências mortais.
+O povo-lagarto raramente permite a entrada de forasteiros em suas aldeias principais, preferindo encontrá-los em acampamentos secundários ou em marcos naturais destacados. Eles não impõem exigências culturais ou religiosas aos seus aliados ou parceiros comerciais e esperam o mesmo respeito em troca, mas costumam fazer exigências ecológicas que podem gerar atritos. Os humanoides frequentemente confundem essas exigências com superstição ou com o animismo primitivo de "selvagens", mas é raro que o povo-lagarto atribua significado religioso à terra em si: qualquer marco natural que decidam proteger é defendido por genuína preocupação com o equilíbrio do ecossistema, pois mesmo uma pequena alteração no habitat pode trazer consequências fatais para a tribo.
 ]],
 [race_ed_aln]=[[
-Embora geralmente neutros, o comportamento distante dos lagartos, a rejeição firme dos "presentes" da civilização e a ferocidade lendária em combate fazem com que a maioria dos humanoides os veja negativamente.
+Embora sejam geralmente neutros, a postura arisca do povo-lagarto, sua recusa categórica em aceitar os "presentes" da civilização e sua lendária ferocidade em combate fazem com que sejam vistos com maus olhos pela maioria dos humanoides.
 
-Essas características têm boas razões, porém, já que sua taxa lenta de reprodução não compete com a dos humanoides de sangue quente, e as tribos que não defendem seus territórios de pântano até o último suspiro rapidamente se veem sobrepujadas pelas hordas mamíferas. Quanto à tendência de consumir os corpos de amigos e inimigos mortos, os lagartos práticos apontam rapidamente que a vida é dura no pântano, e nada deve ser desperdiçado.
+Esses traços, no entanto, têm boas razões de ser: sua baixa taxa de reprodução não é páreo para a dos humanoides de sangue quente, e as tribos que não defendem seus pântanos até o último suspiro logo se veem soterradas pelas hordas de mamíferos. Quanto ao hábito de consumir os corpos tanto de aliados quanto de inimigos caídos, os membros do povo-lagarto logo lembram que a vida no pântano é dura e que nada deve ser desperdiçado.
 ]],
 [race_ed_adv]=[[
 ]],
@@ -1371,78 +1371,78 @@ Essas características têm boas razões, porém, já que sua taxa lenta de repr
 s_liz_pc2="Herdeiro de Lagarto"
 s_liz_pc2_c="Este lagarto musculoso se ergue acima dos outros de sua espécie, um beemote primitivo adornado com designs elaborados."
 s_liz_pc2_var_n="Líder da Tribo"
-s_liz_pc2_var_d="Como monumentos vivos da grandeza perdida de seu povo, os herdeiros de lagarto têm todos os traços raciais dos lagartos, com as seguintes exceções:"
+s_liz_pc2_var_d="Como monumentos vivos da grandiosidade perdida de seu povo, os herdeiros lagartos possuem todos os traços raciais do povo-lagarto, com as seguintes exceções:"
 s_liz_pc2_traits=[[
-<b c=tg>+4 Str, +2 Dex, +4 Con, +2 Wis, +2 Cha, <c=tr>-2 Int: </c></b>Comparado aos lagartos típicos, os herdeiros de lagarto são mais fortes e resistentes, além de flexíveis e sábios, com qualidades de liderança.
+<b c=tg>+4 For, +2 Des, +4 Con, +2 Sab, +2 Car, <c=tr>-2 Int: </c></b>Em comparação aos membros comuns do povo-lagarto, os herdeiros lagartos são mais fortes e resistentes, além de ágeis, sábios e dotados de espírito de liderança.
 
-<b>Armadura: </b>+8 bônus de armadura natural.
+<b>Armadura: </b>Bônus de +8 na armadura natural.
 
-<b>Armas Naturais: </b>2 garras (1d6) e mordida (1d8).{hlp_nwpn}
+<b>Armas naturais: </b>2 garras (1d6) e mordida (1d8).{hlp_nwpn}
 
-<b>Sangue de Lagarto (Ex): </b>Um herdeiro de lagarto conta como um lagarto para todos os efeitos relacionados à raça.
+<b>Sangue do povo-lagarto (Ext): </b>O herdeiro lagarto é considerado um membro do povo-lagarto para todos os efeitos relacionados a raça.
 ]]
-s_liz_pc2_d=[[A cada poucas gerações, nasce um herdeiro de lagarto em uma tribo de lagartos. Com o dobro da expectativa de vida de um lagarto típico e uma estatura grande e musculosa, um herdeiro normalmente ascende para se tornar o líder de sua tribo.
+s_liz_pc2_d=[[A cada poucas gerações, um herdeiro lagarto nasce em uma tribo do povo-lagarto. Com o dobro da expectativa de vida de um indivíduo comum e um porte físico imenso e musculoso, o herdeiro quase sempre se torna o líder de sua tribo.
 
-Os lagartos demonstram devoção frequentemente inquestionável aos herdeiros, acreditando que são bênçãos dos espíritos e de natureza divina. De várias maneiras, as tribos os veem como monumentos vivos da grandeza perdida de seu povo, cantando canções de uma era em que todo lagarto era tão grande e impressionante quanto o herdeiro.
+O povo-lagarto demonstra uma devoção profunda, e frequentemente inquestionável, a esses herdeiros, acreditando que são bênçãos dos espíritos e seres de natureza divina. Sob muitos aspectos, as tribos os enxergam como monumentos vivos da grandiosidade perdida de seu povo, entoando cantos sobre uma era em que todos os membros do povo-lagarto eram tão grandes e imponentes quanto o herdeiro.
 
-Alguns herdeiros de lagarto tornam-se grandes protetores e vozes de sabedoria entre seu povo, levando a tribo a conquistas e estabilidade antes desconhecidas dentro de seu enclave oculto. Outros tentam construir alianças com outras tribos de lagartos ou até unir duas tribos em uma só.]]
+Alguns herdeiros lagartos se tornam grandes protetores e vozes de sabedoria entre seu povo, conduzindo a tribo a feitos inéditos e a uma estabilidade duradoura em seus enclaves ocultos. Outros tentam forjar alianças com tribos vizinhas ou até unir dois clãs em um só.]]
 
 
-s_stench="Fedor"
-s_stench_d=[[Quando um troglodita está irritado ou assustado, ele secreta um químico oleoso, semelhante a almíscar, que quase todas as formas de vida animal acham ofensivo.
+s_stench="Mau cheiro"
+s_stench_d=[[Quando um troglodita fica furioso ou assustado, ele secreta uma substância química oleosa e almiscarada que quase todas as formas de vida animal acham nauseante.
 
-Todas as criaturas vivas (exceto trogloditas) dentro de 30 pés de um troglodita devem ter sucesso em um teste de resistência CD 13 ou ficarão enjoados por 10 rodadas. O CD do teste é baseado em Constituição.
+Todas as criaturas vivas (exceto trogloditas) em um raio de 9 m de um troglodita devem ser bem-sucedidas em um teste de Fortitude (CD 13) ou ficarão enjoadas por 10 rodadas. A Classe de Dificuldade (CD) do teste de resistência é baseada em Constituição.
 
-Criaturas que passam no teste não podem ser afetadas pelo mesmo fedor do troglodita por 24 horas.
+Criaturas que passarem no teste de resistência não podem ser afetadas pelo mau cheiro do mesmo troglodita durante 24 horas.
 
-Uma magia de veneno retardado ou neutralizar veneno remove o efeito da criatura enjoada.
+A magia retardar envenenamento ou neutralizar veneno remove o efeito da criatura enjoada.
 
-Criaturas com imunidade a veneno não são afetadas, e criaturas resistentes a veneno recebem seu bônus normal em seus testes de resistência.]]
+Criaturas com imunidade a veneno não são afetadas, e criaturas com resistência a veneno recebem seus bônus normais nos testes de resistência.]]
 
 s_trog="Troglodita"
-s_trog_c="A pele escamosa deste humanoide é cinza opaco. Sua estrutura se assemelha à de um lagarto de caverna, com cauda longa e cristas na cabeça e nas costas."
-s_trog_fav_cls="A religião é forte entre as tribos de trogloditas, e seus xamãs e sacerdotes são universalmente os membros mais respeitados de um clã."
+s_trog_c="O couro escamoso deste humanoide é cinza-opaco. Seu corpo lembra o de um lagarto das cavernas, com uma longa cauda e cristas na cabeça e no dorso."
+s_trog_fav_cls="A religião tem forte presença entre as tribos de trogloditas, e seus xamãs e sacerdotes são universalmente os membros mais respeitados do clã."
 s_trog_traits=[[
-<b c=tg>+4 Con, <c=tr>-2 Dex, -2 Int: </c></b>Trogloditas são muito resistentes, mas desajeitados, primitivos e selvagens.
+<b c=tg>+4 Con, <c=tr>-2 Des, -2 Int: </c></b>Trogloditas são extremamente resistentes, mas desajeitados, primitivos e selvagens.
 
-<b>Dados de Vida Raciais: </b>Um troglodita começa com dois níveis de humanoide, que fornecem 2d8 Dados de Vida.
+<b>Dados de Vida raciais: </b>Um troglodita começa com dois níveis de humanoide, que fornecem 2d8 Dados de Vida.
 
-<b>Perícias Raciais: </b>Os níveis de humanoide de um troglodita dão a ele pontos de perícia iguais a 5 × (2 + modificador de Inteligência). Suas perícias de classe são Esconder e Ouvir. A pele de um troglodita muda de cor um pouco, permitindo que ele se misture ao ambiente como um camaleão e concedendo um bônus racial de +4 em testes de Esconder (+8 em ambientes rochosos ou subterrâneos).
+<b>Perícias raciais: </b>Os níveis de humanoide do troglodita concedem pontos de perícia iguais a 5 x (2 + modificador de Int). Suas perícias de classe são Esconder-se e Ouvir. A pele do troglodita muda ligeiramente de cor, permitindo-lhe camuflar-se no ambiente como um camaleão e concedendo um bônus racial de +4 em testes de Esconder-se (+8 em ambientes rochosos ou subterrâneos).
 
-<b>Talentos Raciais: </b>Os níveis de humanoide de um troglodita dão a ele um talento. Um troglodita recebe Ataque Múltiplo como talento bônus.
+<b>Talentos raciais: </b>Os níveis de humanoide do troglodita concedem um talento. O troglodita recebe Ataques Múltiplos como talento adicional.
 
-<b>Armadura: </b>+6 de bônus de armadura natural.
+<b>Armadura: </b>Bônus de +6 na armadura natural.
 
-<b>Armas Naturais: </b>2 garras (1d4) e mordida (1d4).
+<b>Armas naturais: </b>2 garras (1d4) e mordida (1d4).
 
-<b>Proficiência em Armas: </b>Proficiente com armas simples.
+<b>Proficiência com armas: </b>Proficiente com armas simples.
 
-<b>Ataques Especiais: </b><t=@pwr_stench c=fc_b>Fedor</t>.
+<b>Ataques especiais: </b><t=@pwr_stench c=fc_b>Mau cheiro</t>.
 ]]
 s_trog_langs=[[
-<b>Línguas Automáticas: </b>Draconic.
-<b>Línguas Bônus: </b>Comum, Gigante, Goblin e Orc.
+<b>Idiomas automáticos: </b>Dracônico.
+<b>Idiomas adicionais: </b>Comum, gigante, goblin e orc.
 
-<c=twc>Trogloditas falam Dracônico.</c>
+<c=twc>Trogloditas falam dracônico.</c>
 ]]
 s_trog_d=[[
-O troglodita é um habitante de caverna feroz e selvagem. Eles estão entre os habitantes mais numerosos das partes superiores das intermináveis cavernas do submundo, igualmente à vontade saqueando os assentamentos daqueles que habitam acima ou abaixo do solo, porém, apesar da fecundidade e expansão de sua raça, como um todo eles representam apenas uma ameaça menor.
+O troglodita é um habitante das cavernas feroz e selvagem. Eles estão entre os habitantes mais numerosos dos trechos superiores das infindáveis cavernas do subterrâneo, igualmente à vontade saqueando povoados na superfície ou abaixo do solo; contudo, apesar de sua proliferação e expansão, como um todo representam apenas uma ameaça menor.
 
-O troglodita é uma das raças inteligentes mais antigas. No alvorecer dos tempos, a civilização troglodita estava gerações à frente das outras raças humanoides - enquanto essas raças se escondiam em cavernas e adoravam o fogo, os trogloditas erguiam vastas cidades de zigurates de pedra e canais sinuosos. Mas à medida que as outras raças evoluíram e se tornaram cada vez mais civilizadas, elas superaram seus antigos opressores trogloditas. Agora são os trogloditas que se escondem nas cavernas e vivem a vida de um selvagem feroz.
+O troglodita pertence a uma das raças inteligentes mais antigas do mundo. Na aurora dos tempos, a civilização dos trogloditas estava eras à frente de outros povos humanoides: enquanto as outras raças se escondiam em cavernas e veneravam o fogo, os trogloditas erguiam vastas cidades de zigurates de pedra e canais serpenteantes. No entanto, à medida que as outras raças evoluíram e se tornaram cada vez mais civilizadas, superaram seus antigos opressores trogloditas. Hoje, são os trogloditas que se escondem em cavernas e levam uma vida selvagem e primitiva.
 
-A religião é forte entre as tribos de trogloditas, e seus xamãs e sacerdotes são universalmente os membros mais respeitados de um clã.
+A religião tem forte presença entre as tribos de trogloditas, e seus xamãs e sacerdotes são universalmente os membros mais respeitados do clã.
 ]]
 s_trog_eds={
 [race_ed_dd1]=[[
-O troglodita é um habitante de caverna feroz e selvagem. Eles estão entre os habitantes mais numerosos das partes superiores das intermináveis cavernas do submundo, igualmente à vontade saqueando os assentamentos daqueles que habitam acima ou abaixo do solo, porém, apesar da fecundidade e expansão de sua raça, como um todo eles representam apenas uma ameaça menor.
+O troglodita é um habitante das cavernas feroz e selvagem. Eles estão entre os habitantes mais numerosos dos trechos superiores das infindáveis cavernas do subterrâneo, igualmente à vontade saqueando povoados na superfície ou abaixo do solo; contudo, apesar de sua proliferação e expansão, como um todo representam apenas uma ameaça menor.
 
-Às vezes, grandes líderes podem reunir legiões de trogloditas sob seu comando para criar exércitos vastos e mortais, mas deixadas à própria vontade, as tribos de trogloditas se contentam em manter umas às outras sob controle com inúmeras disputas, incursões canibais e amargas guerras civis.
+Por vezes, grandes líderes conseguem reunir legiões de trogloditas sob seu comando para criar exércitos vastos e mortais; mas, deixadas por conta própria, as tribos de trogloditas contentam-se em se aniquilar mutuamente em disputas sem fim, saques canibais e guerras civis sangrentas.
 
-O troglodita é uma das raças inteligentes mais antigas, e ruínas encontradas em algumas cavernas remotas testemunham que seu império já foi um dos maiores do mundo.
+O troglodita é uma das raças inteligentes mais antigas, e as ruínas encontradas em certas cavernas remotas comprovam que seu império já foi um dos maiores do mundo.
 
-No alvorecer dos tempos, a civilização troglodita estava gerações à frente das outras raças humanoides - enquanto essas raças se escondiam em cavernas e adoravam o fogo, os trogloditas erguiam vastas cidades de zigurates de pedra e canais sinuosos, mantinham outras raças como escravas e adoravam deuses e demônios antigos e inumanos.
+Na aurora dos tempos, a civilização dos trogloditas estava eras à frente de outros povos humanoides: enquanto as outras raças se escondiam em cavernas e veneravam o fogo, os trogloditas erguiam vastas cidades de zigurates de pedra e canais serpenteantes, escravizavam outros povos e cultuavam deuses e demônios ancestrais e desumanos.
 
-Mas à medida que as outras raças evoluíram e se tornaram cada vez mais civilizadas, elas superaram seus antigos opressores trogloditas. Hoje, os papéis se inverteram - agora são os trogloditas que se escondem nas cavernas e vivem a vida de um selvagem feroz.
+No entanto, à medida que as outras raças evoluíram e se tornaram cada vez mais civilizadas, superaram seus antigos opressores trogloditas. Hoje, os papéis se inverteram: agora é o troglodita que se esconde em cavernas e leva a vida de um selvagem primitivo.
 ]],
 [race_ed_dd2]=[[
 ]],
@@ -1451,23 +1451,23 @@ Mas à medida que as outras raças evoluíram e se tornaram cada vez mais civili
 [race_ed_dd4]=[[
 ]],
 [race_ed_phy]=[[
-Um troglodita tem cerca de 5 pés de altura e pesa cerca de 150 libras. Trogloditas falam Dracônico.
+Um troglodita mede cerca de 1,50 m de altura e pesa em torno de 68 kg. Os trogloditas falam dracônico.
 ]],
 [race_ed_btl]=[[
-Metade de um grupo de trogloditas está armada apenas com garras e dentes; o resto carrega uma ou duas javelinas e clavas.
+Metade de um bando de trogloditas luta armada apenas com garras e dentes; o restante empunha uma ou duas azagaias e clavas.
 
-Eles normalmente se ocultam, lançam uma salva de javelinas, então se aproximam para atacar. Se a batalha virar contra eles, recuam e tentam se esconder.
+Eles costumam se esconder, disparar uma salva de azagaias e depois avançar para o combate corpo a corpo. Se a batalha se voltar contra eles, recuam e tentam se ocultar.
 ]],
 [race_ed_soc]=[[
 ]],
 [race_ed_rel]=[[
 ]],
 [race_ed_aln]=[[
-A religião é forte entre as tribos de trogloditas, e seus xamãs e sacerdotes são universalmente os membros mais respeitados de um clã. Um chefe troglodita nem sempre é um clérigo ou druida, mas aqueles que não possuem poder divino são geralmente meros porta-vozes e senhores marionetes que respondem ao chamado do vidente ou xamã local.
+A religião tem forte presença entre as tribos de trogloditas, e seus xamãs e sacerdotes são universalmente os membros mais respeitados do clã. O chefe tribal troglodita nem sempre é um clérigo ou druida, mas aqueles desprovidos de poder divino costumam ser meros fantoches que acatam qualquer ordem do vidente ou xamã local.
 
-Trogloditas geralmente adoram um dos inúmeros senhores demônios, particularmente aqueles de forma reptiliana ou primitiva ou cujos domínios Abissais mais se assemelham às cavernas emaranhadas que os trogloditas preferem.
+Os trogloditas geralmente veneram um dos incontáveis lordes demônios, em especial aqueles de forma reptiliana ou primitiva, ou cujos domínios abissais mais se assemelhem às cavernas labirínticas onde os trogloditas habitam.
 
-Druidas trogloditas são geralmente neutro-malignos se vivem com sua própria espécie (e são universalmente temidos e respeitados por seu comando sinistro sobre as bestas).
+Druidas trogloditas que vivem entre seus semelhantes costumam ser neutros e maus (sendo universalmente temidos e respeitados pelo domínio sobrenatural que exercem sobre as feras).
 ]],
 [race_ed_adv]=[[
 ]],
@@ -1477,75 +1477,75 @@ Druidas trogloditas são geralmente neutro-malignos se vivem com sua própria es
 
 
 s_gnoll		= "Gnoll"
-s_gnoll_c	= "Corcunda e feroz, este humanoide peludo, de cabeça de hiena, é um pouco mais alto que o humano médio."
-s_gnoll_d	= [[Gnolls são humanoides malignos, de cabeça de hiena, que vagueiam em tribos soltas.
+s_gnoll_c	= "Curvado e feroz, este humanoide peludo com cabeça de hiena é levemente mais alto que a média humana."
+s_gnoll_d	= [[Os gnolls são humanoides malignos com cabeça de hiena que vagam em tribos dispersas.
 
-Gnolls se assemelham a hienas em mais do que a mera aparência; eles demonstram uma afinidade marcante com os animais carniceiros, a ponto de mantê-los como animais de estimação, e refletem muitos comportamentos das criaturas menores.
+Eles se assemelham a hienas em mais do que apenas a aparência: demonstram uma notável afinidade com esses animais carniceiros, chegando a criá-los como bichos de estimação e reproduzindo muitos de seus comportamentos.
 
-Gnolls são carnívoros noturnos, preferindo criaturas inteligentes como alimento porque elas gritam mais.]]
-s_gnoll_fav_cls="Líderes gnoll são tipicamente patrulheiros, embora clérigos também sejam muito respeitados. A maioria dos gnolls acha a magia arcana difícil de dominar, e, como resultado, é relativamente raro ver um gnoll bardo, feiticeiro ou mago."
+Os gnolls são carnívoros noturnos que preferem criaturas inteligentes como alimento, pois elas gritam mais ao serem devoradas.]]
+s_gnoll_fav_cls="Os líderes gnolls costumam ser patrulheiros, embora clérigos também sejam muito respeitados. A maioria dos gnolls acha a magia arcana difícil de dominar e, por isso, é relativamente raro ver um gnoll bardo, feiticeiro ou mago."
 s_gnoll_traits=[[
-<b c=tg>+4 Str, +2 Con, <c=tr>-2 Int, -2 Cha: </c></b>Gnolls são fortes e resistentes, mas de pouca inteligência e sua aparência de hiena repulsa a maioria das raças.
+<b c=tg>+4 For, +2 Con, <c=tr>-2 Int, -2 Car: </c></b>Gnolls são fortes e resistentes, mas lentos de raciocínio, e sua aparência de hiena repugna a maioria das raças.
 
-<b>Dados de Vida Raciais: </b>Um gnoll começa com dois níveis de humanoide, que fornecem 2d8 Dados de Vida.
+<b>Dados de Vida raciais: </b>Um gnoll começa com dois níveis de humanoide, que fornecem 2d8 Dados de Vida.
 
-<b>Perícias Raciais: </b>Os níveis de humanoide de um gnoll dão a ele pontos de perícia iguais a 5 × (2 + modificador de Inteligência). Suas perícias de classe são Ouvir e Percepção.
+<b>Perícias raciais: </b>Os níveis de humanoide do gnoll concedem pontos de perícia iguais a 5 x (2 + modificador de Int). Suas perícias de classe são Ouvir e Observar.
 
-<b>Talentos Raciais: </b>Os níveis de humanoide de um gnoll dão a ele um talento.
+<b>Talentos raciais: </b>Os níveis de humanoide do gnoll concedem um talento.
 
-<b>Proficiência em Armas e Armaduras: </b>Proficiente com armas simples, armadura leve e escudos.
+<b>Proficiência com armas e armaduras: </b>Proficiente com armas simples, armaduras leves e escudos.
 
-<b>Armadura: </b>+1 de bônus de armadura natural.
+<b>Armadura: </b>Bônus de +1 na armadura natural.
 ]]
 s_gnoll_langs=[[
-<b>Línguas Automáticas: </b>Gnoll.
-<b>Línguas Bônus: </b>Comum, Dracônico, Élfico, Goblin, Orc.
+<b>Idiomas automáticos: </b>Gnoll.
+<b>Idiomas adicionais: </b>Comum, dracônico, élfico, goblin e orc.
 
-<c=twc>Gnolls geralmente falam apenas Gnoll, mas indivíduos relativamente inteligentes também falam Comum.</c>
+<c=twc>Gnolls geralmente falam apenas gnoll, mas indivíduos mais inteligentes também falam comum.</c>
 ]]
 s_gnoll_eds={
 [race_ed_dd1]=[[
-Gnolls são uma raça de humanoides corpulentos que se assemelham a hienas em mais do que a mera aparência; eles demonstram uma afinidade marcante com os animais carniceiros, a ponto de mantê-los como animais de estimação, e refletem muitos comportamentos das criaturas menores.
+Os gnolls são humanoides corpulentos que se assemelham a hienas em mais do que apenas a aparência: demonstram uma notável afinidade com esses animais carniceiros, a ponto de criá-los como animais de estimação e reproduzir muitos de seus comportamentos.
 
-Gnolls são caçadores capazes, mas preferem muito mais apanhar ou roubar uma presa do que ir atrás de uma presa. Essa preguiça os leva a adquirir escravos de qualquer tipo disponível, que forçam a cavar tocas, reunir suprimentos e água, e até caçar para seus mestres gnoll.
+Os gnolls são caçadores competentes, mas ficam muito mais satisfeitos em se alimentar de carniça ou roubar a presa alheia do que em sair para rastrear a própria caça. Essa indolência os leva a capturar escravos de qualquer raça disponível, forçando-os a escavar tocas, coletar água e provisões, e até caçar para seus mestres gnolls.
 ]],
 [race_ed_dd2]=[[
-Gnolls adoram combate, mas apenas quando têm a óbvia vantagem numérica. Em outras situações, preferem evitar o combate, exceto como meio de obter uma caça de outro caçador, ou como uma emboscada inteligente para derrubar uma grande refeição. Esses homens-hiena não veem valor na coragem ou no valor, preferindo fugir assim que fica claro que a vitória não é possível, observando que é melhor correr com o rabo enrolado do que perder o rabo completamente.
+Os gnolls apreciam o combate, mas apenas quando têm evidente superioridade numérica. Em outras situações, preferem evitar a luta, a menos que seja para tomar a presa de outro caçador ou em uma emboscada bem planejada para abater uma refeição farta. Esses homens-hiena não veem valor algum em coragem ou bravura, preferindo fugir assim que percebem que a vitória é improvável, lembrando que é melhor correr com o rabo entre as pernas do que perder o rabo por inteiro.
 
-Durante o combate, gnolls usam uma estranha mistura de táticas de matilha e confrontos individuais. Se um gnoll sente que está vencendo, tenta derrubar um ser mais fraco ao invés de ajudar seus companheiros. Se os gnolls estão em dificuldade, eles se unem contra um líder poderoso e tentam derrubar aquela criatura, na esperança de forçar seus aliados a fugir.
+Em combate, os gnolls utilizam uma mistura curiosa de táticas de matilha e confrontos individuais. Se um gnoll sente que está vencendo, tenta abater um inimigo mais fraco em vez de ajudar seus companheiros. Se estiverem em desvantagem, unem-se todos contra o líder adversário mais poderoso para tentar derrubá-lo, na esperança de fazer os aliados dele debandarem.
 
-Líderes gnoll são tipicamente rangers, embora clérigos também sejam altamente respeitados. A maioria dos gnolls acha a magia arcana difícil de dominar, e como resultado é relativamente raro ver um gnoll bardo, feiticeiro ou mago.
+Os líderes gnolls costumam ser patrulheiros, embora clérigos também sejam muito respeitados. A maioria dos gnolls acha a magia arcana difícil de dominar e, por isso, é relativamente raro ver um gnoll bardo, feiticeiro ou mago.
 ]],
 [race_ed_phy]=[[
-Manadas de gnoll são matriarcais porque as fêmeas tendem a ser maiores, mais agressivas e mais astutas que os machos. Deixando o tamanho de lado, há poucas diferenças físicas na aparência de gnolls machos e fêmeas.
+As matilhas de gnolls são matriarcais porque as fêmeas tendem a ser maiores, mais agressivas e mais astutas que os machos. Tamanho à parte, há poucas diferenças físicas entre gnolls machos e fêmeas.
 
-Em média, um gnoll macho tem cerca de 7 pés de altura, enquanto a gnoll fêmea média chega a aproximadamente 7 ½ pés e pesa 300 libras, embora gnolls de ambos os gêneros pareçam mais baixos devido à postura curvada.
+Em média, um gnoll macho mede cerca de 2,10 m de altura, enquanto a fêmea média mede perto de 2,30 m e pesa em torno de 135 kg, embora os gnolls de ambos os sexos pareçam mais baixos devido à sua postura curvada.
 
-A maioria dos gnolls tem pelagem amarela suja ou marrom avermelhada.
+A maioria dos gnolls possui pelagem amarela-suja ou castanho-avermelhada.
 ]],
 [race_ed_btl]=[[
-Gnolls gostam de atacar quando têm a vantagem numérica, usando táticas de hordas e sua força física para sobrepujar e derrubar seus oponentes.
+Os gnolls gostam de atacar quando possuem superioridade numérica, usando táticas de horda e força física para atropelar e derrubar seus oponentes.
 
-Eles demonstram pouca disciplina ao lutar, a menos que tenham um líder forte; nesses momentos, podem manter fileiras e lutar como uma unidade.
+Eles demonstram pouca disciplina em combate, a menos que tenham um líder forte; sob bom comando, conseguem manter a formação e lutar como uma unidade coesa.
 
-Embora normalmente não preparem armadilhas, utilizam emboscadas e tentam atacar de uma posição flanqueadora.
+Embora não costumem preparar armadilhas, recorrem a emboscadas e sempre tentam atacar em posições de flanqueamento.
 
-Devido aos seus escudos, gnolls têm certa dificuldade em se esconder, o que significa que sempre tomam cuidado especial para buscar condições favoráveis ao montar emboscadas (como escuridão, cobertura ou outro tipo de terreno vantajoso).
+Por causa de seus escudos, os gnolls têm certa dificuldade para se esconder, o que faz com que tenham cuidado especial ao buscar condições favoráveis para emboscadas (como escuridão, cobertura ou outro terreno vantajoso).
 ]],
 [race_ed_soc]=[[
-A manada de gnoll é uma estrutura em múltiplas camadas baseada na competição por dominação, com um alfa - tipicamente a fêmea gnoll maior e mais poderosa - no topo. Raramente, um grupo de manadas pode se mesclar em uma hierarquia ainda mais complexa e em constante mudança para criar uma tribo ou horda. Isso ocorre apenas quando são liderados por um líder extremamente poderoso, seja um gnoll alfa ou um forasteiro intimidador que consegue entender e manipular as areias sempre mutáveis da dominação gnoll.
+A matilha gnoll é uma estrutura estratificada baseada na disputa por dominância, com um alfa no topo, quase sempre a fêmea maior e mais poderosa. Raramente, um conjunto de matilhas pode se unir em uma hierarquia ainda mais complexa e instável para formar uma tribo ou horda. Isso ocorre apenas quando são liderados por alguém extremamente poderoso, seja um gnoll alfa ou um déspota estrangeiro capaz de compreender e manipular as dinâmicas de poder dos gnolls.
 
-Gnolls respeitam o poder e a crueldade necessária para exercê-lo com sucesso mais do que nascimento ou posição. Um gnoll detém poder sobre uma manada porque ele ou ela é temido e reverenciado, e somente enquanto permanecer assim. Por isso, quando o líder de uma manada morre, fica enfermo ou perde prestígio, a autoridade passa a outro após uma breve e sangrenta disputa por poder entre quaisquer gnolls sedentos por poder e capazes de afirmar dominação. Essas disputas por ascensão frequentemente fragmentam a manada, pois os alfas falhados e seus apoiadores são expulsos da manada. Isso pode gerar rivalidades poderosas entre manadas fragmentadas, mas frequentemente os gnolls ejetados deixam seu passado para trás e buscam a caça em novas terras, tentando construir uma nova base de poder através de maior reprodução e caçadas devastadoras por novas presas.
+Os gnolls respeitam o poder e a crueldade implacável para exercê-lo muito mais do que linhagens ou títulos. Um gnoll mantém o controle sobre a matilha porque é temido e reverenciado, e apenas enquanto permanecer assim. Por isso, quando o líder morre, adoece ou é desmoralizado, a liderança muda de mãos após uma disputa breve e sangrenta entre todos os pretendentes sedentos por poder. Essas disputas frequentemente dividem a matilha, já que os derrotados e seus apoiadores são expulsos do bando. Isso pode gerar rivalidades intensas entre matilhas dissidentes, mas os gnolls expulsos costumam deixar o passado para trás e buscar novas terras de caça, tentando erguer uma nova base de poder através da reprodução desenfreada e de saques implacáveis.
 ]],
 [race_ed_rel]=[[
-Criaturas que não sejam hienas ou outros gnolls são ou carne ou escravos, dependendo do temperamento da tribo. Até um companheiro morto ou caído é uma refeição fresca para um gnoll, que pode honrar um membro distinto da tribo com uma breve oração, ou cozinhar minuciosamente aquele que morreu de uma doença debilitante, mas de outra forma vê um gnoll morto como pouco diferente de qualquer outra criatura. Os gnolls mais "civilizados" não comem seus prisioneiros, mas os mantêm como escravos, seja para defender ou melhorar sua toca ou para negociar com outras tribos ou bandos de escravizadores.
+Qualquer criatura que não seja uma hiena ou outro gnoll é vista como carne ou escravo, a depender da índole da tribo. Até mesmo um companheiro morto é uma refeição fresca para um gnoll, que pode homenagear um membro ilustre com uma breve prece ou cozinhar bem aquele que morreu de alguma doença debilitante, mas que, fora isso, vê um gnoll morto como pouca coisa diferente de qualquer outro animal. Os gnolls mais "civilizados" não devoram seus prisioneiros; em vez disso, mantêm-nos como escravos para defender ou expandir o covil, ou para negociá-los com outras tribos e caravanas de escravagistas.
 
-Mesmo quando uma manada de gnoll serve a um mestre poderoso de fora da manada, o faz apenas pensando em sua própria sobrevivência, e abandona rapidamente esse mestre se a continuação do serviço for suicida. Outras raças podem desprezar os gnolls como egoístas, preguiçosos e, em última análise, destrutivos, mas os gnolls apenas gargalham diante de tais julgamentos. Para os gnolls, a sobrevivência é a única moralidade, e comer os inimigos é a demonstração suprema de poder. Qualquer criatura que não faça parte da manada não passa de carne em movimento.
+Mesmo quando serve a um mestre poderoso de fora da matilha, o bando gnoll o faz visando apenas à própria sobrevivência, abandonando o senhor rapidamente se a lealdade contínua se mostrar suicida. Outras raças podem enxergar os gnolls como egoístas, indolentes e destrutivos, mas os gnolls apenas gargalham de tais julgamentos. Para eles, a sobrevivência é a única moral válida, e devorar os próprios inimigos é a demonstração máxima de poder. Qualquer criatura fora da matilha nada mais é do que carne ambulante.
 ]],
 [race_ed_aln]=[[
-Gnolls são estritamente carnívoros, chegando ao ponto de recorrer ao canibalismo em tempos de grande necessidade, durante rituais religiosos ou para demonstrar sua dominação após derrotar um rival. A maior parte de sua carne, porém, provém da caça.
+Os gnolls são estritamente carnívoros, chegando ao canibalismo em momentos de grande escassez, durante rituais religiosos ou para demonstrar dominância após derrotar um rival. A maior parte de seu alimento, no entanto, provém da caça.
 
-Quase qualquer tipo de carne pode fornecer sustento, mas eles têm forte preferência pela carne de criaturas sencientes. Essa preferência é tanto prática (já que criaturas sencientes são grande ameaça à estabilidade e sobrevivência da manada) quanto ligada à superstição gnoll comum de que consumir uma criatura permite absorver seu poder.
+Quase qualquer tipo de carne serve de sustento, mas possuem forte preferência pela carne de criaturas inteligentes. Essa predileção é tanto prática (já que seres inteligentes representam maior ameaça à estabilidade e sobrevivência da matilha) quanto ligada à superstição comum entre os gnolls de que devorar uma criatura permite absorver seu poder.
 ]],
 [race_ed_adv]=[[
 ]],
@@ -1554,81 +1554,81 @@ Quase qualquer tipo de carne pode fornecer sustento, mas eles têm forte prefer�
 }
 
 
-s_catfolk		= "Catfolk"
-s_catfolk_c		= "Este humanoide ágil, semelhante a um gato, tem uma cauda longa e orelhas pontiagudas. Seus olhos felinos brilham com curiosidade e travessura."
+s_catfolk		= "Povo-gato"
+s_catfolk_c		= "Esta humanoide felina e esguia possui uma cauda longa e orelhas pontiagudas. Seus olhos felinos brilham com curiosidade e travessura."
 s_catfolk_d		= [[
-Uma raça de exploradores graciosos, os catfolk são tanto clânicos quanto curiosos por natureza. Tendem a se dar bem com raças que os tratam bem e respeitam seus limites. Eles amam a exploração, tanto física quanto intelectual, e tendem a ser aventureiros naturais.
+Um povo de exploradores graciosos, os membros do Povo-gato são gregários e curiosos por natureza. Eles costumam se dar bem com raças que os tratam com respeito e respeitam seus limites. Amam a exploração, tanto física quanto intelectual, e tendem a ser aventureiros natos.
 
-O espírito de exploração leva muitos deles a vagar pelas terras humanas, buscando fama e aventura. Mais de um catfolk tornou-se um companheiro de confiança de uma companhia de aventureiros composta por humanos, elfos, anões e halflings.
+O espírito desbravador leva muitos deles a vagar por terras humanas em busca de fama e aventura. Não é raro ver um membro do Povo-gato como companheiro de confiança em companhias de aventureiros formadas por humanos, elfos, anões e halflings.
 ]]
 s_catfolk_eds={
 [race_ed_dd1]=[[
-Catfolk são uma raça de exploradores naturais que raramente se cansam de abrir trilhas, mas essa exploração não se limita apenas à busca de novos horizontes em terras distantes. Muitos catfolk veem o crescimento e desenvolvimento pessoal como caminhos igualmente válidos de exploração.
+O Povo-gato é composto por exploradores natos que raramente se cansam de desbravar novos caminhos, e essa busca não se limita a descobrir novos horizontes em terras distantes. Muitos membros do Povo-gato consideram o aprimoramento pessoal e o autoconhecimento jornadas de exploração igualmente válidas.
 
-Embora a maioria dos catfolk seja ágil, capaz e frequentemente ativa, há também uma forte tendência em alguns catfolk a se envolver em contemplação silenciosa e estudo. Esses indivíduos se interessam em encontrar novas soluções para problemas antigos e questionar até as certezas filosóficas mais firmes da época. Eles são curiosos por natureza, e a cultura catfolk nunca desencoraja a inquisitividade, mas sim a fomenta e incentiva.
+Embora a maioria seja ágil, capaz e muito ativa, há também uma forte inclinação entre alguns indivíduos para a contemplação serena e os estudos. Tais membros buscam novas soluções para problemas ancestrais e questionam até as certezas filosóficas mais consagradas de seu tempo. São curiosos por natureza, e a cultura do Povo-gato jamais reprime a curiosidade, fazendo questão de incentivá-la.
 
-Muitos são vistos como excêntricos extrovertidos por membros de outras raças, mas dentro das tribos catfolk não há vergonha associada a pequenas peculiaridades, excentricidades ou imprudência.
+Muitos são vistos como extrovertidos excêntricos por membros de outras raças, mas, dentro de suas tribos, não há qualquer vergonha ligada a pequenas manias, esquisitices ou impulsividades.
 
-Todos, exceto os mais introspectivos, gostam de ser o centro das atenções, mas não às custas de sua tribo, seja a que nasceram ou a tribo que escolhem através dos laços de amizade com outras criaturas. Catfolk tendem a ser generosos e leais à sua família e amigos.
+Com exceção dos mais introspectivos, quase todos adoram ser o centro das atenções, mas nunca às custas da harmonia tribal, seja da tribo onde nasceram ou daquela que escolheram forjar pelos laços de amizade com outras criaturas. Os membros do Povo-gato costumam ser generosos e extremamente leais a seus familiares e amigos.
 ]],
 [race_ed_dd2]=[[
-A maioria dos catfolk são caçadores-coletores tribais que vivem em harmonia com a natureza, embora algumas tribos tenham se adaptado bem aos ambientes urbanos.
+A maior parte do Povo-gato vive em tribos de caçadores-coletores em harmonia com a natureza, embora algumas comunidades tenham se adaptado muito bem aos centros urbanos.
 
-Como cultura, os catfolk são leais, generosos e amáveis. Gostam de pertencer e estar em harmonia com um grupo cujos membros trabalham juntos para atender suas necessidades e desejos.
+Como cultura, são leais, generosos e afáveis. Gostam de pertencer a um grupo unido, onde todos trabalham em conjunto para suprir as necessidades e aspirações coletivas.
 
-Catfolk tribais preferem que os membros mais capazes da sociedade liderem, portanto cada tribo tem um conselho de subchefes elevados. O chefe de uma tribo costuma ser o membro mais competente (e magicamente talentoso) dessa tribo.
+Nas tribos, preferem que os membros mais capacitados assumam a liderança; por isso, cada clã conta com um conselho de sublídieres eminentes. O líder tribal costuma ser o indivíduo mais competente (e com maior talento mágico) da comunidade.
 
-O crescimento pessoal faz parte da cultura catfolk, assim como a expressão como meio de exploração pessoal. Catfolk têm poucos tabus e frequentemente exibem excentricidades inofensivas porém estranhas.
+O aprimoramento pessoal é parte fundamental da cultura do povo-gato, assim como a liberdade de expressão como via de autodescoberta. Eles têm poucos tabus e frequentemente exibem excentricidades inofensivas, porém curiosas.
 
-Indivíduos cultivam uma ampla gama de interesses e auto-expressão, assumindo riscos que outros poderiam rotular como imprudentes. A maioria dos catfolk individuais gosta de ser o centro das atenções, mas não à custa da coesão do grupo.
+Cada indivíduo cultiva diversos interesses e formas de expressão artística, assumindo riscos que outros povos poderiam julgar imprudentes. A maioria adora ser o centro das atenções, mas nunca à custa da coesão do grupo.
 ]],
 [race_ed_phy]=[[
-Em geral, os felinos são ágeis e esguios, ficando entre anões e humanos em estatura.
+Em geral, os membros do Povo-gato são ágeis e esguios, com estatura intermediária entre a de anões e humanos.
 
-Embora claramente humanoides, eles possuem muitas características felinas, incluindo um pelo macio e fino, pupilas em fenda e um rabo elegante e esguio.
+Embora claramente humanoides, possuem diversos traços felinos, incluindo uma pelagem macia e fina, pupilas em fenda e uma cauda elegante e delgada.
 
-Suas orelhas são pontiagudas, mas ao contrário das dos elfos, são mais arredondadas e semelhantes a de gato. Bigodes felinos não são incomuns, mas não são universais, e a cor do pelo e dos olhos varia muito.
+Suas orelhas são pontiagudas, mas, ao contrário das orelhas élficas, são mais arredondadas e felinas. Bigodes felinos são comuns, embora não universais, e a cor dos olhos e da pelagem varia bastante.
 
-Eles manipulam objetos tão facilmente quanto qualquer outro humanoide, mas seus dedos terminam em pequenas garras afiadas e retráteis. Essas garras normalmente não são fortes o bastante para serem usadas como armas, mas alguns membros da espécie - seja por peculiaridade de nascimento ou por anos de treinamento - podem usá-las com efeito mortal.
+Eles manuseiam objetos com a mesma facilidade que qualquer outro humanoide, mas seus dedos terminam em garras pequenas, afiadas e retráteis. Essas garras geralmente não são fortes o bastante para servirem como armas, mas alguns indivíduos, que por herança de nascença ou por anos de treinamento, conseguem utilizá-las com letalidade impressionante.
 ]],
 [race_ed_btl]=[[
-Os felinos tendem a saltar impulsivamente para o combate. Se o combate virar contra eles, não hesitam em fugir.
+Os membros do Povo-gato tendem a se lançar impulsivamente no combate. Se a luta se voltar contra eles, não hesitam em saltar e escapar com agilidade.
 ]],
 [race_ed_soc]=[[
-Embora a autoexpressão seja um aspecto importante da cultura felina, ela é mitigada por um forte senso de comunidade e esforço coletivo. Na natureza, os felinos são um povo tribal caçador-coletor. A busca por poder pessoal nunca vem antes da saúde e bem-estar da tribo. Mais de uma raça subestimou esse povo aparentemente gentil apenas para descobrir, muito tarde, que sua coesão também lhes confere grande força.
+Embora a autoexpressão seja um aspecto essencial da cultura do Povo-gato, ela é equilibrada por um profundo senso comunitário e esforço coletivo. Nos ermos, vivem como povos tribais de caçadores e coletores. A busca pelo poder pessoal nunca se sobrepõe à saúde e ao bem-estar da tribo. Mais de um povo já subestimou essa gente aparentemente dócil, descobrindo tarde demais que sua união lhes confere uma força extraordinária.
 
-Os felinos preferem ser liderados pelos membros mais competentes, geralmente um conselho de sub-chefes escolhido por seus pares, seja por consenso ou eleição. Os sub-chefes então escolhem um chefe para liderar em tempos de perigo e mediar disputas entre os sub-chefes. O chefe é o membro mais capaz da tribo e costuma ser talentoso em magia.
+Eles preferem ser liderados pelos membros mais capacitados, geralmente organizados em um conselho de subchefes escolhidos pelos próprios companheiros, seja por consenso ou eleição. Esses subchefes elegem então um líder supremo para comandar em tempos de crise e mediar disputas internas. O chefe tribal é sempre o membro mais competente da comunidade, muitas vezes dotado de grandes talentos mágicos.
 
-Os felinos que se estabelecem em áreas mais urbanas e civilizadas ainda mantêm uma estrutura tribal semelhante, mas frequentemente consideram amigos fora da tribo, até mesmo de outras raças, como parte de sua tribo ampliada.
+Aqueles que se estabelecem em áreas urbanas e civilizadas preservam uma estrutura comunitária semelhante, mas costumam incluir amigos de fora da tribo, inclusive de outras raças, como membros de sua família estendida.
 
-Dentro de grupos de aventura, os felinos que não se consideram a escolha óbvia para chefe frequentemente deferem à pessoa que mais se assemelha ao ideal cultural de chefe.
+Em grupos de aventureiros, os membros do Povo-gato que não se consideram a escolha óbvia para a liderança costumam acatar as decisões de quem mais se aproxime do seu ideal comunitário de líder.
 ]],
 [race_ed_rel]=[[
-Adaptáveis e curiosos, os felinos se dão bem com quase qualquer raça que ofereça boa vontade recíproca. Eles se adaptam facilmente a halflings, humanos e, especialmente, elfos.
+Adaptáveis e curiosos, os membros do Povo-gato convivem bem com quase qualquer raça que retribua sua boa vontade. Eles se adaptam facilmente a halflings, humanos e, em especial, aos elfos.
 
-Felinos e elfos compartilham uma natureza apaixonada, bem como amor por música, dança e narração de histórias; comunidades élficas frequentemente orientam gentilmente as tribos felinas, embora esses elfos tomem cuidado para não agir de forma paternalista com seus amigos felinos.
+O Povo-gato e os elfos compartilham uma índole apaixonada, bem como o amor pela música, pela dança e pela contação de histórias; comunidades élficas frequentemente orientam as tribos felinas com gentileza, tendo o cuidado de não agir de forma arrogante ou condescendente com seus amigos de quatro patas.
 
-Gnômios são companheiros naturais dos felinos, pois eles apreciam as qualidades estranhas e obsessivas dos gnômios. Felinos são tolerantes com kobolds, desde que os seres reptilianos respeitem seus limites. Felinos frequentemente veem goblins e ratfolk como vermes, pois desprezam as tendências de enxameamento e perniciosas dessas raças.
+Os gnomos são companheiros naturais para o Povo-gato, que acha fascinantes as manias estranhas e obsessivas dos pequenos. Eles toleram os kobolds desde que esses seres reptilianos respeitem seus territórios. Por outro lado, costumam enxergar goblins e homens-ratos como pragas, desprezando a tendência dessas raças de proliferar e agir com malícia.
 
-A natureza selvagem dos orcs causa tanto perplexidade quanto repulsa entre os felinos, pois eles não compreendem a selvageria dos orcs e sua propensão à autodestruição. Meio-orcs, por outro lado, intrigam os felinos, especialmente aqueles meio-orcs que buscam superar a natureza nociva e odiosa de seus parentes selvagens.
+A natureza selvagem dos orcs desperta tanta perplexidade quanto repulsa no Povo-gato, que não compreende a barbárie e a autodestruição orc. Os meio-orcs, por sua vez, despertam a curiosidade dos felinos, em especial aqueles que lutam para superar a índole destrutiva e rancorosa de sua linhagem selvagem.
 ]],
 [race_ed_aln]=[[
-Com a comunidade e a cooperação altruísta no centro de sua cultura, além de uma curiosidade bem-intencionada e disposição para adaptar-se aos costumes de muitas outras raças, a maioria dos felinos tende a alinhamentos bons.
+Com a comunidade e a cooperação desinteressada no centro de sua cultura, além de uma curiosidade amigável e facilidade para se adaptar aos costumes alheios, a maioria dos membros do Povo-gato tende para tendências bondosas.
 
-A grande maioria dos felinos também é caótica, pois a sabedoria não é sua virtude mais forte; no entanto, há exceções com justificativa.
+A grande maioria é também caótica, já que a prudência não é sua maior virtude; ainda assim, há exceções justificáveis.
 ]],
 [race_ed_adv]=[[
-Nascidos naturalmente como rastreadores, o aspecto caçador-coletor de suas tribos leva muitos felinos a ocupações como guardas florestais por padrão, mas tais papéis nem sempre atendem ao seu amor pelas artes performáticas, seja canto, dança ou narração de histórias.
+Rastreadores natos, a vivência como caçadores-coletores em suas tribos conduz naturalmente muitos membros do Povo-gato a se tornarem patrulheiros, embora essa vocação nem sempre satisfaça seu amor pelas artes performáticas, seja a música, a dança ou a contação de histórias.
 
-Lendas felinas também falam de uma rica tradição de grandes heróis feiticeiros. Os felinos que internalizam seu desejo de vagar frequentemente tornam-se magos e monges.
+As lendas do Povo-gato também narram uma rica tradição de grandes heróis feiticeiros. Aqueles que canalizam a ânsia de viajar para o estudo interior frequentemente se tornam magos e monges.
 
-Felinos entendem que a exploração e o autoconhecimento podem levar a muitos caminhos, e aceitam quase todas as profissões e estilos de vida.
+Eles compreendem que a exploração e o autoconhecimento podem trilhar inúmeros caminhos, acolhendo com naturalidade quase todas as profissões e estilos de vida.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Carruth, Drewan, Ferus, Gerran, Nyktan, Rouqar, Zithembe.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Alyara, Duline, Hoya, Jilyana, Milah, Miniri, Siphelele, Tiyeri.
 ]],
 }
@@ -1638,104 +1638,104 @@ Alyara, Duline, Hoya, Jilyana, Milah, Miniri, Siphelele, Tiyeri.
 
 
 s_ogre="Ogro"
-s_ogre_c="Os olhos pequenos e brilhantes deste gigante desengonçado são desprovidos de sagacidade ou bondade, e seu rosto inchado apresenta uma boca larga com dentes desalinhados."
-s_ogre_fav_cls="Sua inclinação inerente ao caos combina com seu tamanho e força, tornando os ogros bárbaros naturais. De fato, seus líderes são quase sempre bárbaros de nível baixo a médio, brutamontes monstruosos cuja fúria em batalha é realmente temível. Um ogro bárbaro enfurecido é uma inspiração para outros ogros.\n\nUm pouco mais inteligente que seus companheiros brutais, um ogro bárbaro tem ligeiramente mais probabilidade de entrar em um combate justo, mas geralmente prefere as táticas brutais comuns a toda a sua espécie."
+s_ogre_c="Os olhos miúdos deste gigante desengonçado são desprovidos de inteligência ou bondade, e seu rosto inchado exibe uma boca larga com dentes tortos e desalinhados."
+s_ogre_fav_cls="Sua inclinação inata ao caos combina-se ao porte e à força descomunais para fazer dos ogros bárbaros naturais. De fato, seus líderes são quase sempre bárbaros de nível baixo a médio, brutamontes terríveis cuja fúria em combate é verdadeiramente aterrorizante. Um bárbaro ogro em fúria serve de inspiração para os outros ogros.\n\nSutilmente mais inteligente que seus semelhantes primitivos, o bárbaro ogro tem um pouco mais de disposição para aceitar uma luta justa, mas no geral prefere as táticas brutais comuns a toda a sua espécie."
 s_ogre_traits=[[
-<b c=tg>+10 Str, +4 Con, <c=tr>-2 Dex, -4 Int, -4 Cha: </c></b>Os ogros são extremamente fortes e resistentes, mas também desajeitados e tolos, rudes e selvagens, com um odor insuportável.
+<b c=tg>+10 For, +4 Con, <c=tr>-2 Des, -4 Int, -4 Car: </c></b>Ogros são incrivelmente fortes e resistentes, mas também desajeitados, tolos, rudes, selvagens e exalam um fedor insuportável.
 
-<b>Dados de Vida Raciais: </b>Um ogro começa com quatro níveis de gigante, que fornecem 4d8 Dados de Vida.
+<b>Dados de Vida raciais: </b>Um ogro começa com quatro níveis de gigante, que fornecem 4d8 Dados de Vida.
 
-<b>Perícias Raciais: </b>Os níveis de gigante de um ogro concedem pontos de perícia iguais a 7 × (2 + modificador de Inteligência). Suas perícias de classe são Escalar, Ouvir e Perceber.
+<b>Perícias raciais: </b>Os níveis de gigante do ogro concedem pontos de perícia iguais a 7 x (2 + modificador de Int). Suas perícias de classe são Escalar, Ouvir e Observar.
 
-<b>Talentos Raciais: </b>Os níveis de gigante de um ogro concedem a ele dois talentos.
+<b>Talentos raciais: </b>Os níveis de gigante do ogro concedem dois talentos.
 
-<b>Proficiência em Armas e Armaduras: </b>É proficiente com armas simples e marciais, armaduras leves e médias, e escudos.
+<b>Proficiência com armas e armaduras: </b>Proficiente com armas simples e marciais, armaduras leves e médias e escudos.
 
-<b>Armadura: </b>+5 de bônus de armadura natural.
+<b>Armadura: </b>Bônus de +5 na armadura natural.
 ]]
 s_ogre_langs=[[
-<b>Línguas Automáticas: </b>Comum e Gigante.
-<b>Línguas Bônus: </b>Anão, Orc, Goblin e Terrano.
+<b>Idiomas automáticos: </b>Comum e gigante.
+<b>Idiomas adicionais: </b>Anão, orc, goblin e terran.
 
-<c=twc>Os ogros falam Gigante, e aqueles espécimes que possuem pontuações de Inteligência de pelo menos 10 também falam Comum.</c>
+<c=twc>Ogros falam gigante, e espécimes com valor de Inteligência de pelo menos 10 também falam comum.</c>
 ]]
 s_ogre_d=[[
-Poucos aventureiros estão preparados para os odores fétidos, a estupidez desajeitada e a depravação bárbara que caracterizam um encontro com ogros. Um ogro causa uma impressão dramática com seu tamanho intimidador; com 9 a 10 pés de altura, os ogros se erguem sobre a maioria dos humanoides, e seus braços e pernas horrivelmente grossos sobressaem com músculos massivos e deformados.
+Poucos aventureiros estão preparados para os odores fétidos, a estupidez grosseira e a depravação bárbara que marcam um encontro com ogros. Um ogro causa uma primeira impressão estarrecedora por seu porte intimidante: com 2,70 m a 3 m de altura, os ogros erguem-se muito acima da maioria dos humanoides, e seus braços e pernas grotescamente grossos ostentam músculos maciços e disformes.
 
-Os ogros são bestas retorcidas que sofrem defeitos físicos e mutações a uma taxa dramaticamente maior que qualquer outra raça, devido ao seu hábito de endogamia como método de consolidar laços familiares.
+Os ogros são feras degeneradas que sofrem de deformidades físicas e mutações em uma taxa drasticamente superior à de qualquer outra raça, fruto do costume do incesto para estreitar laços familiares.
 
-Os ogros são os mais rústicos e numerosos dos gigantes, mas gerações de endogamia desenfreada e cruzamento os transformaram em uma zombaria da gigantesca espécie. Além disso, os ogros têm a maior distribuição, sendo encontrados em quase todo tipo de terreno.
+São os mais rústicos e numerosos entre os gigantes, mas gerações de consanguinidade desenfreada e cruzamentos degradantes os transformaram em uma zombaria entre a estirpe dos gigantes. Além disso, são os gigantes de maior dispersão geográfica, sendo encontrados em quase todo tipo de terreno.
 ]]
 s_ogre_eds={
 [race_ed_dd1]=[[
-Poucos aventureiros estão preparados para os odores fétidos, a estupidez desajeitada e a depravação bárbara que caracterizam um encontro com ogros. Um ogro causa uma impressão dramática inicial com seu tamanho intimidador; com 9 a 10 pés de altura, os ogros se erguem sobre a maioria dos humanoides, e seus braços e pernas horrivelmente grossos sobressaem com músculos massivos e deformados.
+Poucos aventureiros estão preparados para os odores fétidos, a estupidez grosseira e a depravação bárbara que marcam um encontro com ogros. Um ogro causa uma primeira impressão estarrecedora por seu porte intimidante: com 2,70 m a 3 m de altura, os ogros erguem-se muito acima da maioria dos humanoides, e seus braços e pernas grotescamente grossos ostentam músculos maciços e disformes.
 
-Os ogros são os mais rústicos e numerosos dos gigantes, mas gerações de incesto desenfreado e cruzamento criaram neles uma zombaria da raça gigante. Como tal, as outras raças gigantes detestam os ogros e tratam esses primos mais fracos com desprezo sarcástico. Mas, com suas famílias insulares e tendências sociopáticas, os ogros pouco se importam com essas opiniões, e um clã de ogros tem a mesma probabilidade de predar um gigante solitário como qualquer outra criatura.
+Os ogros são os mais rústicos e numerosos entre os gigantes, mas gerações de consanguinidade desenfreada e cruzamentos degradantes os transformaram em uma zombaria entre a estirpe dos gigantes. Por isso, as outras raças de gigantes detestam os ogros e tratam esses primos mais fracos com desprezo escrachado. Contudo, com suas famílias isoladas e índole sociopata, os ogros pouco se importam com a opinião alheia, e um clã de ogros tem tanta probabilidade de caçar um gigante solitário quanto qualquer outra presa.
 
-Os ogros são bestas retorcidas que sofrem defeitos físicos e mutações a uma taxa dramaticamente maior que qualquer outra raça, devido ao hábito de incesto como método de consolidar laços familiares. Os defeitos resultantes não incomodam os ogros, que veem suas deformidades como a marca do deus sombrio que adoram. Essa mesma superstição leva os ogros a desprezar criaturas belas; quando têm oportunidade, eles se esforçam para mutilar e torturar as mais atraentes de suas vítimas.
+Os ogros são feras degeneradas que sofrem de deformidades físicas e mutações em uma taxa drasticamente superior à de qualquer outra raça, fruto do costume do incesto para estreitar laços familiares. As anomalias resultantes não incomodam os ogros, que enxergam suas deformidades como a marca de qualquer divindade sombria que venerem. Essa mesma superstição os leva a desprezar criaturas belas: sempre que surge a oportunidade, eles fazem questão de mutilar e torturar suas vítimas mais atraentes.
 
-Além de serem os mais numerosos entre os gigantes, os ogros têm a maior amplitude geográfica, sendo encontrados em quase todo tipo de terreno. Existem ogros de pele marrom vagando por regiões desérticas; bestas de pele pálida e peludas que percorrem as terras árticas; e inúmeros clãs habitando florestas, pântanos e vastas planícies abertas.
+Além de serem os mais numerosos entre os gigantes, os ogros são os de maior dispersão geográfica, sendo encontrados em quase todo tipo de terreno. Há ogros de pele escura vagando por regiões desérticas, feras pálidas e peludas percorrendo terras árticas e inúmeros clãs habitando florestas, pântanos e vastas planícies abertas.
 ]],
 [race_ed_dd2]=[[
-Além de serem os mais numerosos entre os gigantes, os ogros têm a maior amplitude geográfica, sendo encontrados em quase todo tipo de terreno. Existem ogros de pele marrom vagando por regiões desérticas; bestas de pele pálida e peludas que percorrem as terras árticas; e inúmeros clãs habitando florestas, pântanos e vastas planícies abertas.
+Além de serem os mais numerosos entre os gigantes, os ogros são os de maior dispersão geográfica, sendo encontrados em quase todo tipo de terreno. Há ogros de pele escura vagando por regiões desérticas, feras pálidas e peludas percorrendo terras árticas e inúmeros clãs habitando florestas, pântanos e vastas planícies abertas.
 
-A seguir estão dois dos tipos mais especiais de ogros.
+A seguir estão dois dos tipos mais distintos de ogros.
 
 <b>Merrow</b>
-Esses primos do ogro possuem o subtipo aquático. Eles habitam lagos e rios de água doce. São encontrados apenas em ambientes aquáticos.
+Esses primos do ogro possuem o subtipo aquático. Eles habitam lagos e rios de água doce, sendo encontrados exclusivamente em ambientes aquáticos.
 
-Em vez da típica grande maça do ogro, preferem usar lanças longas em combate corpo a corpo.
+Em vez da clava grande típica dos ogros comuns, preferem empunhar lanças longas no combate corpo a corpo.
 
-<b>Ogre Mage</b>
-O mago ogro é uma variedade mais inteligente e perigosa de seu primo mundano. Magos ogros confiam em suas habilidades semelhantes a magias, recorrendo ao combate físico apenas quando necessário. Quando confrontados com forças evidentemente superiores, preferem recuar usando forma gasosa ao invés de lutar uma batalha perdida.
+<b>Ogro mago</b>
+O ogro mago é uma variante muito mais inteligente e perigosa de seu primo comum. Os ogros magos dependem de suas habilidades similares a magia, recorrendo ao combate físico apenas quando necessário. Diante de forças evidentemente superiores, preferem recuar usando a magia forma gasosa a lutar uma batalha perdida.
 
-Um mago ogro mede cerca de 10 pés de altura e pesa até 700 libras. Sua pele varia de verde claro a azul claro, e seu cabelo é preto ou marrom muito escuro. Magos ogros preferem roupas soltas e confortáveis e armaduras leves.
+Um ogro mago mede cerca de 3 m de altura e pesa até 315 kg. Sua pele varia do verde-claro ao azul-claro, e seus cabelos são pretos ou castanho-muito-escuro. Os ogros magos preferem vestes amplas e confortáveis e armaduras leves.
 
-Magos ogros falam Gigante e Comum.
+Os ogros magos falam gigante e comum.
 ]],
 [race_ed_dd3]=[[
-Contam histórias de ogros - histórias horrendas de brutalidade e selvageria, canibalismo e tortura. De estupro e desmembramento, necrofilia, incesto, mutilação e de todas as formas de assassinato horrível. Aqueles que não encontraram ogros conhecem as histórias como avisos. Aqueles que sobreviveram a tais encontros sabem que esses contos são brandos comparados à verdade.
+Contam-se histórias terríveis sobre os ogros: relatos hediondos de brutalidade e selvageria, canibalismo e tortura. De desmembramentos, necrofilia, incesto, mutilações e toda sorte de assassinatos pavorosos. Aqueles que nunca toparam com um ogro conhecem essas histórias como avisos; aqueles que sobreviveram a tais encontros sabem que essas lendas são brandas se comparadas à realidade.
 
-Um ogro se deleita com a miséria dos outros. Quando raças menores não estão disponíveis para esmagar entre punhos carnudos ou profanar em luxúrias sangrentas de violência, eles se voltam uns aos outros para entretenimento. Nada é tabu na sociedade dos ogros. Poder-se-ia pensar que, deixados à própria sorte, uma tribo de ogros se despedaçaria rapidamente, com apenas os mais fortes sobrevivendo no final - mas se há uma coisa que os ogros respeitam, é a família.
+O ogro se deleita com o sofrimento alheio. Quando não há raças menores por perto para esmagar entre seus punhos pesados ou violar em arroubos sanguinolentos de violência, voltam-se uns contra os outros por puro entretenimento. Nada é tabu na sociedade dos ogros. Poder-se-ia pensar que, deixada por conta própria, uma tribo de ogros logo se destruiria por completo, restando apenas o mais forte no final. Contudo, se há algo que os ogros respeitam, é a família.
 
-As tribos de ogro são conhecidas como famílias, e muitas de suas deformidades e feições horríveis surgem da prática comum de incesto. O líder de uma tribo costuma ser o pai da tribo, embora em alguns casos uma ogressa particularmente violenta ou dominadora reivindique o título de mãe. As tribos de ogro brigam entre si, traço que felizmente as mantém ocupadas e voltadas umas contra as outras ao invés de contra raças vizinhas. Contudo, repetidamente, um patriarca particularmente violento e temido surge entre os ogros, capaz de reunir múltiplas famílias sob seu comando.
+As tribos de ogros são conhecidas como famílias, e muitas de suas deformidades e feições grotescas nascem da prática constante do incesto. O líder do clã costuma ser o pai da tribo, embora, em certos casos, uma ogra especialmente violenta ou tirânica assuma o título de mãe. As tribos de ogros vivem em conflito interno constante, um traço que felizmente as mantém ocupadas lutando entre si em vez de atacar as raças vizinhas. Ainda assim, de tempos em tempos, surge um patriarca excepcionalmente violento e temido, capaz de reunir várias famílias sob seu comando.
 
-Regiões habitadas por ogros são lugares lúgubres e feios, pois esses gigantes vivem na miséria e pouco veem necessidade de viver em harmonia com o ambiente. A fronteira entre a civilização e o território dos ogros é um reino desesperado de excluídos e desespero, pois aqui habitam os ogrekin, a prole deformada e resultado de frequentes incursões ogres contra as terras dos povos menores.
+As regiões habitadas por ogros são lugares desolados e repugnantes, pois esses gigantes vivem na imundície e não veem sentido algum em conviver em harmonia com o ambiente. A fronteira entre a civilização e os domínios dos ogros é uma terra desolada de párias e desespero, pois é ali que habitam as crias de ogro, os bastardos deformados resultantes das constantes incursões dos gigantes sobre as terras dos povos menores.
 
-Os jogos de ogro são violentos e cruéis, e as vítimas que usam para entretenimento têm sorte se morrem no primeiro dia. O humor cruel dos ogros é a única forma que suas mentes grosseiras mostram algum lampejo de criatividade, e as ferramentas e métodos de tortura que os ogros criam são sempre pesadelos.
+Os jogos dos ogros são violentos e cruéis, e as vítimas usadas como brinquedo têm sorte se morrerem logo no primeiro dia. Seu senso de humor sádico é a única forma pela qual suas mentes rústicas demonstram alguma fagulha de criatividade, e os métodos e instrumentos de tortura que inventam são sempre apavorantes.
 
-A grande força e falta de imaginação de um ogro o tornam particularmente adequado para trabalhos pesados, como mineração, forja e limpeza de terras, e gigantes mais poderosos (particularmente gigantes das colinas e gigantes de pedra) frequentemente subjugam famílias de ogros para servi-los nesses aspectos.
+A imensa força física e a total falta de imaginação de um ogro o tornam ideal para trabalhos pesados, como mineração, forja e desmatamento; por isso, gigantes mais poderosos (sobretudo gigantes da colina e gigantes da pedra) frequentemente escravizam famílias de ogros para servi-los nessas funções.
 ]],
 [race_ed_dd4]=[[
-Os ogros caçam seja exaurindo as criaturas até a exaustão ou formando um grande círculo e empurrando a presa para o centro para ser abatida. Um pequeno grupo de caça de ogro pode seguir um rebanho de cervos por dias, abatendo os retardatários e armazenando-os para consumo futuro.
+Os ogros caçam correndo atrás das presas até a exaustão ou formando um grande cerco para encurralá-las no centro e abatê-las. Um pequeno grupo de caça pode seguir uma manada de cervos por dias, abatendo os desgarrados e guardando a carne para consumo posterior.
 
-Os ogros usam variações dessas técnicas para caçar humanos e outras presas inteligentes. A caçada real pode proporcionar mais prazer aos ogros do que o abate eventual, pois eles se deleitam com o medo e a desesperança de sua presa. Isso tem o efeito colateral infeliz de tornar muitas de suas caçadas extravagantemente desperdiçadoras.
+Eles utilizam variações dessas mesmas técnicas para caçar humanos e outras presas inteligentes. A perseguição em si costuma dar mais prazer aos ogros do que o próprio abate, pois eles se deleitam com o pavor e o desespero de suas vítimas. Isso traz o efeito colateral de tornar muitas de suas caçadas incrivelmente predatórias e esbanjadoras.
 
-Os ogros também encontram gratificação na tortura pura, mas sua habilidade é limitada pela impaciência e por uma compreensão pobre dos limites da fisiologia humanoide. As sessões de tortura desses brutamontes geralmente terminam muito rapidamente, na perspectiva dos ogros - mas como um fim precoce acelera a hora da refeição, a maioria dos ogros não se arrepende.
+Os ogros também sentem imenso prazer na tortura pura e simples, mas sua habilidade é limitada pela impaciência e pela ignorância quanto aos limites da fisiologia humanoide. As sessões de tortura desses brutamontes desajeitados costumam terminar rápido demais para o gosto deles mas, como a morte precoce da vítima adianta a hora da refeição, a maioria dos ogros não se lamenta por isso.
 ]],
 [race_ed_phy]=[[
-Ogros adultos medem de 9 a 10 pés de altura e pesam de 600 a 650 libras, dominando a maioria dos humanoides, e seus braços e pernas horrivelmente grossos sobressaem com músculos massivos e deformados.
+Ogros adultos medem de 2,70 m a 3 m de altura e pesam entre 270 e 300 kg, agigantando-se sobre a maioria dos humanoides, com braços e pernas espessos repletos de músculos maciços e disformes.
 
-Sua cor de pele varia de amarelo opaco a marrom opaco. Suas vestes consistem de peles e couros mal curados, que aumentam seu odor naturalmente repulsivo.
+A cor de sua pele varia do amarelo-opaco ao castanho-escuro. Suas vestimentas são feitas de peles e couros mal curtidos, o que acentua seu odor naturalmente repulsivo.
 
-Os ogros são bestas retorcidas que sofrem defeitos físicos e mutações a uma taxa dramaticamente maior que qualquer outra raça.
+Os ogros são criaturas degeneradas que sofrem de deformidades físicas e mutações em uma proporção drasticamente maior do que qualquer outra raça.
 ]],
 [race_ed_btl]=[[
-Os ogros preferem probabilidades esmagadoras, ataques furtivos e emboscadas ao invés de uma luta justa.
+Os ogros preferem vantagem numérica esmagadora, ataques furtivos e emboscadas a uma luta justa.
 
-Eles são inteligentes o suficiente para disparar armas à distância primeiro para enfraquecer seus inimigos antes de fechar, mas gangues e bandos de ogros lutam como indivíduos desorganizados.
+Eles têm inteligência suficiente para disparar armas à distância primeiro, enfraquecendo os inimigos antes de avançar, mas os bandos de ogros combatem como indivíduos desorganizados.
 ]],
 [race_ed_soc]=[[
-Os ogros normalmente formam grupos familiares consistindo de meia dúzia a uma dúzia de adultos e juvenis, liderados exclusivamente por um patriarca ou matriarca poderoso conhecido como o \"chefe\". Famílias maiores já foram observadas, mas os ogros são tão destrutivos que poucas áreas podem sustentar um clã com mais de uma dúzia de membros, e esses grupos geralmente se desfazem por fome e lutas internas. O poder do chefe é absoluto dentro do clã de ogros, e a única lei é a que ele impõe. Membros favorecidos recebem as melhores porções nas refeições e o melhor leito, enquanto aqueles que caíram em desgraça passam fome e são alvo de severos espancamentos e abusos repetidos. Apesar disso, os clãs de ogros são bastante coesos.
+Os ogros costumam se organizar em grupos familiares de seis a doze adultos e jovens, liderados com mão de ferro por um patriarca ou matriarca poderoso conhecido como o "chefe". Famílias maiores chegam a existir, mas os ogros são tão destrutivos que poucas regiões conseguem sustentar um bando com mais de uma dúzia de indivíduos, e esses grupos geralmente se desfazem devido à fome e às brigas internas. O poder do chefe é absoluto dentro do clã, e a única lei é aquela imposta por ele. Os membros favoritos recebem os melhores pedaços de carne e as melhores acomodações, enquanto os caídos em desgraça passam fome e são alvos constantes de surras severas e abusos. Apesar disso, os clãs de ogros são relativamente unidos.
 
-Comida e sobrevivência são problemas contínuos para as famílias de ogros. Esses brutamontes gigantes requerem enormes quantidades de carne para sobreviver, mas têm pouca paciência para tarefas mundanas como agricultura ou criação de animais, então abastecem suas despensas saqueando, roubando e matando. Os ogros não dependem totalmente do assassinato; alguns também atuam como caçadores e armadilheiros. Em tempos de escassez, os ogros não têm reservas contra o canibalismo. Os doentes ou infirmes não sobrevivem muito tempo durante a fome, e qualquer rival percebido pode ser silenciosamente morto para encher o caldeirão e eliminar a dissensão. Até mesmo um membro da família saudável e em boa posição pode acabar no prato de jantar se o chefe ficar faminto por muito tempo.
+A alimentação e a sobrevivência são desafios constantes para as famílias de ogros. Esses brutamontes descomunais precisam de quantidades prodigiosas de carne para sobreviver, mas têm pouca paciência para afazeres mundanos como agricultura ou pecuária; por isso, enchem suas despensas por meio de saques, roubos e assassinatos. Os ogros não dependem exclusivamente da pilhagem: alguns também atuam como caçadores e tropeiros. Em períodos de escassez, não têm qualquer escrúpulo quanto ao canibalismo: os doentes ou fracos não duram muito durante a fome, e qualquer suposto rival pode ser morto discretamente para encher o caldeirão e sufocar rebeliões. Até mesmo um parente saudável e estimado pode ir parar no prato se o chefe passar fome por tempo demais.
 ]],
 [race_ed_rel]=[[
-Ogres veem criaturas menores como presas e só estendem a mão se sentirem que não venceriam em uma luta ou se puderem ser convencidos de que há uma recompensa maior ao negociar. Aventureiros contam histórias de enganar ogres para que os liberem com promessas de tesouros secretos, e alguns humanos audaciosos tiveram sorte ao se aliar a ogres. Eventualmente, porém, a maioria dos aspirantes a manipuladores descobre que o apetite do ogre supera qualquer pensamento de camaradagem ou recompensa futura.
+Os ogros veem criaturas menores como presas e só contêm seus ataques se acharem que não venceriam a luta ou se forem convencidos de que há uma recompensa maior em negociar. Aventureiros contam histórias sobre enganar ogros para conseguir a liberdade com promessas de tesouros secretos, e alguns humanos audaciosos até tiveram sorte ao se aliar a eles. Com o tempo, contudo, a maioria dos conspiradores descobre que a fome do ogro sempre fala mais alto que qualquer camaradagem ou promessa futura.
 
-Mesmo as famílias de ogres mais tolas aprendem cautela quando estão próximas a grandes assentamentos humanos. Ogres sabem que humanos se unem quando ameaçados, por isso os clãs geralmente atacam as bordas da sociedade, concentrando ataques em pequenas aldeias, caravanas mal armadas ou fazendas isoladas. Eles tendem a evitar terras élficas, pois elfos matam qualquer ogre que ouse entrar em suas florestas, e ogres têm pouco interesse em escavar anões de suas fortalezas. Ogres veem humanoides menores como gnomos e halflings como as criaturas mais saborosas e frequentemente perseguem essas presas diminutas com fascínio, mas nunca lhes ocorre que tais criaturas diminutas podem ser mais astutas que eles. Há muitos contos de halflings e gnomos derrotando os grandes e tolos gigantes através de astúcia.
+Até as famílias mais tolas de ogros aprendem a ser cautelosas perto de povoados humanos populosos. Eles sabem que os humanos se unem quando ameaçados; por isso, os clãs costumam atacar as margens da sociedade, concentrando investidas em pequenas aldeias, caravanas mal armadas ou fazendas isoladas. Costumam evitar terras élficas, já que os elfos abatem qualquer ogro que ouse pisar em suas florestas, e têm pouco interesse em desenterrar anões de suas fortalezas de pedra. Os ogros consideram humanoides pequenos, como gnomos e halflings, as criaturas mais saborosas entre os povos bípedes e costumam persegui-los com fascínio insaciável, sem nunca lhes ocorrer que criaturas tão pequenas possam ser mais espertas do que eles. Há inúmeros relatos de halflings e gnomos que derrotaram esses gigantes tolos usando apenas a astúcia.
 
-Ogres já foram incorporados a grandes exércitos em ocasiões passadas, mas geralmente apenas quando outra criatura os recrutou com promessas de comida e os mantém em linha com punições severas. Sob a bandeira de um poderoso gigante (ou até mesmo de um general humano), um regimento bem equipado de ogres forma uma horda devastadora. A força e a temeridade simplória dos ogres os tornam excelentes tropas de choque. Ainda assim, esses comandantes aprendem rapidamente a não enviar esses gigantes brutais e impulsivos contra cidades que desejam capturar com dano mínimo às estruturas e residentes.
+Os ogros já foram integrados a grandes exércitos no passado, mas geralmente apenas quando alistados por outros seres com promessas de comida e mantidos sob rédeas curtas com castigos severos. Sob a bandeira de um general gigante (ou até humano) poderoso, um regimento de ogros bem equipado forma uma vanguarda devastadora: sua força bruta e coragem inconsequente fazem deles excelentes tropas de choque. Ainda assim, esses comandantes logo aprendem a não enviar gigantes tão impulsivos contra cidades que desejem conquistar com o mínimo de destruição.
 ]],
 [race_ed_aln]=[[
 ]],
@@ -1747,107 +1747,107 @@ Ogres já foram incorporados a grandes exércitos em ocasiões passadas, mas ger
 
 
 s_troll="Troll"
-s_troll_c="Esta criatura alta tem pele áspera e verde. Suas mãos terminam em garras, e seu rosto bestial tem um sobbite horrível e com presas."
-s_troll_fav_cls="Alguns trolls, mais astutos que a maioria, não se contentam apenas em comer seres civilizados, mas treinam para caçá-los incansavelmente. Esses caçadores de troll são rangers temíveis que se concentram em matar e devorar presas humanoides.\n\nUm caçador de troll faz pleno uso de sua habilidade de cheiro para rastrear seus inimigos preferidos e geralmente prefere caçar na escuridão. O caçador de troll usa seu repertório limitado de magias para proteger-se de formas de energia prejudiciais e para imobilizar inimigos."
+s_troll_c="Esta criatura alta possui um couro verde e áspero. Suas mãos terminam em garras e seu rosto bestial exibe um prognatismo horrendo repleto de presas."
+s_troll_fav_cls="Alguns trolls, mais astutos que a maioria, não se contentam em apenas devorar seres civilizados, treinando para caçá-los implacavelmente. Esses caçadores trolls são patrulheiros temíveis que se dedicam a abater e devorar presas humanoides.\n\nO caçador troll faz pleno uso de sua habilidade de faro para rastrear seus inimigos prediletos e geralmente prefere caçar na escuridão. Ele utiliza seu repertório limitado de magias para se proteger contra energias destrutivas e imobilizar seus adversários."
 s_troll_traits=[[
-<b c=tg>+12 Str, +4 Dex, +12 Con, <c=tr>-4 Int, -2 Wis, -4 Cha: </c></b>Trolls são fortes, resistentes e ágeis, mas burros, lentos e feios.
+<b c=tg>+12 For, +4 Des, +12 Con, <c=tr>-4 Int, -2 Sab, -4 Car: </c></b>Trolls são fortes, resistentes e ágeis, mas estúpidos, lentos de raciocínio e horrendos.
 
-<b>Dados de Vida Raciais: </b>Um troll começa com seis níveis de gigante, que fornecem 6d8 Dados de Vida.
+<b>Dados de Vida raciais: </b>Um troll começa com seis níveis de gigante, que fornecem 6d8 Dados de Vida.
 
-<b>Perícias Raciais: </b>Os níveis de gigante de um troll dão a ele pontos de perícia iguais a 9 x (2 + modificador de Int). Suas perícias de classe são Ouvir e Perceber.
+<b>Perícias raciais: </b>Os níveis de gigante do troll concedem pontos de perícia iguais a 9 x (2 + modificador de Int). Suas perícias de classe são Ouvir e Observar.
 
-<b>Talentos Raciais: </b>Os níveis de gigante de um troll dão a ele três talentos.
+<b>Talentos raciais: </b>Os níveis de gigante do troll concedem três talentos.
 
-<b>Armadura: </b>+1 bônus de armadura natural.
+<b>Armadura: </b>Bônus de +1 na armadura natural.
 
-<b>Armas Naturais: </b>2 garras (1d6) e mordida (1d6).{hlp_nwpn}
+<b>Armas naturais: </b>2 garras (1d6) e mordida (1d6).{hlp_nwpn}
 
-<b>Qualidades Especiais: </b><t=@pwr_rend c=fc_b>Rasgo</t>, <t=$s_hp_reg_nd c=fc_b>Regeneração 5</t>, <t=@pwr_scent c=fc_b>Cheiro</t>.
+<b>Qualidades especiais: </b><t=@pwr_rend c=fc_b>Rasgar</t>, <t=$s_hp_reg_nd c=fc_b>Regeneração 5</t>, <t=@pwr_scent c=fc_b>Faro</t>.
 ]]
 s_troll_langs=[[
-<b>Línguas Automáticas: </b>Gigante.
-<b>Línguas Bônus: </b>Comum e Orc.
+<b>Idiomas automáticos: </b>Gigante.
+<b>Idiomas adicionais: </b>Comum e orc.
 
-<c=twc>Trolls falam Gigante.</c>
+<c=twc>Trolls falam a língua do Gigante.</c>
 ]]
 s_troll_d=[[
-Trolls possuem garras incrivelmente afiadas e poderes regenerativos impressionantes, permitindo que se recuperem de quase qualquer ferimento. Eles são encurvados, fantasmagoricamente feios e surpreendentemente fortes - combinados com suas garras, sua força permite que literalmente rasguem carne para saciar seus apetites vorazes.
+Os trolls possuem garras incrivelmente afiadas e uma espantosa capacidade de regeneração, permitindo que se recuperem de quase qualquer ferimento. São curvados, incrivelmente feios e assombrosamente fortes, aliada às suas garras, sua força lhes permite literalmente rasgar a carne para saciar seu apetite insaciável.
 
-O apetite de um troll e seus poderes regenerativos fazem dele um combatente destemido, sempre pronto para avançar contra a criatura viva mais próxima e atacar com toda a sua fúria. Só o fogo (ou ácido) parece fazer um troll hesitar, mas mesmo essa ameaça mortal não é suficiente para deter o avanço de um troll.
+O apetite voraz do troll e seus poderes regenerativos fazem dele um combatente destemido, sempre pronto a investir de cabeça contra a criatura viva mais próxima e atacar com toda a sua fúria. Apenas o fogo (ou ácido) parece fazer um troll hesitar, mas mesmo essa ameaça mortal raramente é suficiente para deter seu avanço.
 
-Todos os trolls passam a maior parte do tempo caçando comida, pois precisam consumir grandes quantidades a cada dia ou enfrentar a fome.
+Todos os trolls passam a maior parte do tempo caçando comida, pois precisam consumir quantidades prodigiosas todos os dias para não morrer de fome.
 ]]
 s_troll_eds={
 [race_ed_dd1]=[[
-Trolls possuem garras incrivelmente afiadas e poderes regenerativos impressionantes, permitindo que se recuperem de quase qualquer ferimento. Eles são encurvados, fantasmagoricamente feios e surpreendentemente fortes - combinados com suas garras, sua força permite que literalmente rasguem carne para saciar seus apetites vorazes.
+Os trolls possuem garras incrivelmente afiadas e uma espantosa capacidade de regeneração, permitindo que se recuperem de quase qualquer ferimento. São curvados, incrivelmente feios e assombrosamente fortes, aliada às suas garras, sua força lhes permite literalmente rasgar a carne para saciar seu apetite insaciável.
 
-O apetite de um troll e seus poderes regenerativos fazem dele um combatente destemido, sempre pronto para avançar contra a criatura viva mais próxima e atacar com toda a sua fúria. Só o fogo e o ácido parecem fazer um troll hesitar, mas mesmo essa ameaça mortal não é suficiente para deter o avanço de um troll. Quem costuma lutar contra trolls sabe que deve localizar e queimar todos os pedaços após a batalha, pois até o menor fragmento de carne pode regenerar um troll de tamanho completo com tempo suficiente. Felizmente, apenas a maior parte de um troll regenera dessa forma.
+O apetite voraz do troll e seus poderes regenerativos fazem dele um combatente destemido, sempre pronto a investir de cabeça contra a criatura viva mais próxima e atacar com toda a sua fúria. Apenas fogo e ácido parecem fazer um troll hesitar, mas mesmo essa ameaça mortal raramente é suficiente para deter seu avanço. Aqueles que costumam enfrentar trolls sabem que é preciso recolher e queimar cada pedaço após a luta, pois até o menor retalho de carne pode regenerar um troll inteiro com o tempo. Felizmente, apenas o maior pedaço do corpo se regenera dessa forma.
 
-Todos os trolls passam a maior parte do tempo caçando comida, pois precisam consumir grandes quantidades a cada dia ou enfrentar a fome. Por causa dessa necessidade, a maioria dos trolls reivindica grandes territórios como seus, e lutas entre rivais são bastante comuns. Embora geralmente não sejam letais, os trolls conhecem as fraquezas uns dos outros e usarão esse conhecimento para matar da própria espécie se a comida for escassa.
+Todos os trolls passam a maior parte do tempo caçando comida, pois precisam consumir quantidades prodigiosas todos os dias para não morrer de fome. Por conta dessa necessidade, a maioria demarca vastos territórios, e as brigas entre rivais são bastante comuns. Embora esses confrontos costumem ser não letais, os trolls conhecem as fraquezas de sua espécie e usam esse conhecimento para matar seus semelhantes se a comida for escassa.
 
-Apesar de sua crueldade em combate, trolls são surpreendentemente ternos e gentis com seus filhotes. Trolls fêmeas trabalham em grupo, passando muito tempo ensinando os jovens a caçar e a se defender antes de enviá-los para encontrar seus próprios territórios. Um troll macho tende a viver solitariamente, associando-se a uma fêmea apenas por um breve período para acasalar.
+Apesar da crueldade em combate, os trolls são surpreendentemente afetuosos com seus filhotes. As fêmeas cooperam em grupo, dedicando muito tempo para ensinar os jovens a caçar e se virar sozinhos antes de enviá-los para desbravar seus próprios territórios. Já o macho tende a levar uma existência solitária, juntando-se a uma fêmea apenas brevemente para acasalar.
 ]],
 [race_ed_dd2]=[[
-Se as lendas populares forem verdadeiras, trolls são brutamontes solitários que esvaziam as terras selvagens de presas, depois devastam aldeias fronteiriças e fazendas distantes, comendo tanto o gado quanto os defensores, e partem somente quando a comida acaba ou os defensores os expulsam com fogo.
+Se acreditarmos nos contos populares, os trolls não passam de brutos solitários que dizimam as presas dos ermos para depois devastar aldeias fronteiriças e fazendas isoladas, devorando tanto o gado quanto os defensores e partindo apenas quando a comida acaba ou quando são afugentados pelo fogo.
 
-Mas patrulheiros, druidas e outros aventureiros experientes sabem que esses trolls isolados não são a história completa. Nas profundezas da natureza, trolls vivem em famílias itinerantes lideradas por fêmeas pragmaticamente cruéis, caçando florestas e pântanos em padrões cuidadosamente geridos para não esgotar a abundância da terra.
+No entanto, patrulheiros, druidas e aventureiros experientes sabem que esses trolls isolados não contam a história inteira. Nas profundezas dos ermos, os trolls vivem em clãs nômades liderados por fêmeas implacavelmente pragmáticas, caçando em florestas e pântanos de forma calculada para não esgotar os recursos da terra.
 
-Embora seja verdade que trolls são geralmente perigosos, egoístas e monstros malignos, sua cultura e sociedade são um emaranhado estranho e complicado de contradições. Trolls cuidam de seus filhotes e matam ou exilam violentamente qualquer um que ameace a sobrevivência da tribo. Os exilados tendem a se tornar ainda mais perigosos tanto para a unidade tribal quanto para criaturas fora da tribo, pois se tornam mais ousados e vorazes, tratando qualquer criatura como presa, inclusive outros trolls. Quando esses exilados chegam a áreas mais povoadas, seus feitos destrutivos dão origem aos contos comumente contados sobre trolls.
+Embora seja verdade que os trolls sejam geralmente monstros perigosos, egoístas e perversos, sua cultura e sociedade formam um emaranhado complexo e contraditório. Eles cuidam com zelo de seus filhotes e matam ou exilam sem piedade qualquer um que ameace a sobrevivência da tribo. Os exilados tendem a se tornar ainda mais perigosos tanto para seu antigo clã quanto para o mundo exterior, ficando mais ousados e famintos e tratando qualquer criatura como presa, inclusive outros trolls. Quando esses proscritos alcançam áreas habitadas, suas façanhas destrutivas dão origem às lendas costumeiramente contadas sobre os trolls.
 
-Trolls que trabalham juntos são mais cautelosos e propensos a evitar a civilização, mas ainda podem ser uma tempestade organizada de carnificina em caçadas e incursões unificadas. E quando muitas tribos se unem sob um monarca troll, o chão treme com os passos trovejantes dos trolls e cada fragmento de material comestível é rasgado e engolido para encher suas barrigas. Felizmente, tais reuniões de trolls são raras e frequentemente se consomem por lutas internas, pelo fim da ameaça que os uniu ou por caça excessiva.
+Trolls que cooperam entre si são mais cautelosos e propensos a evitar a civilização, mas ainda assim podem se tornar uma tempestade devastadora de carnificina em caçadas e saques coordenados. E quando várias tribos se unem sob o comando de um soberano troll, o chão estremece sob seus passos pesados e cada pedaço de alimento é devorado para saciar suas barrigas. Felizmente, essas grandes reuniões são raras e costumam se dissolver rapidamente por brigas internas, pelo fim da ameaça que os uniu ou pelo esgotamento da caça local.
 ]],
 [race_ed_dd3]=[[
-Além das espécies comuns, existem alguns tipos especiais de trolls. Várias variantes de trolls também possuem adaptações a diferentes ambientes (como terras geladas, cavernas profundas e oceanos). Trolls de tipos diferentes tipicamente não sentem nenhuma afinidade próxima uns com os outros.
+Além da espécie comum, existem alguns tipos especiais de trolls. Diversas variantes possuem adaptações a ambientes específicos (como terras gélidas, cavernas profundas e oceanos). Trolls de tipos diferentes geralmente não sentem qualquer afinidade entre si.
 
-<b>Troll Hunter</b>
-Alguns trolls, mais astutos que a maioria, não se contentam apenas em comer seres civilizados, mas treinam para caçá-los implacavelmente. Esses caçadores de trolls são temíveis guardas-florestas que se concentram em matar e devorar presas humanoides.
+<b>Caçador troll</b>
+Alguns trolls, mais astutos que a maioria, não se contentam em apenas devorar seres civilizados, treinando para caçá-los implacavelmente. Esses caçadores trolls são patrulheiros temíveis que se dedicam a abater e devorar presas humanoides.
 
-Um caçador de trolls faz uso total de sua habilidade de cheiro para rastrear seus inimigos preferidos e geralmente prefere caçar na escuridão. O caçador de trolls usa seu repertório limitado de magias para se proteger de formas de energia nocivas e para imobilizar inimigos.
+O caçador troll faz pleno uso de sua habilidade de faro para rastrear seus inimigos prediletos e geralmente prefere caçar na escuridão. Ele utiliza seu repertório limitado de magias para se proteger contra energias destrutivas e imobilizar seus adversários.
 
 <b>Scrag</b>
-Esses primos dos trolls têm o subtipo aquático. Scrags têm velocidade terrestre base de 20 pés e velocidade de nado de 40 pés, e são encontrados apenas em ambientes aquáticos frios.
+Esses primos do troll possuem o subtipo aquático. Os scrags têm deslocamento terrestre de 6 m e deslocamento de natação de 12 m, sendo encontrados apenas em ambientes aquáticos de águas frias.
 
-A habilidade de regeneração de um scrag só funciona se estiver maiormente imerso em água.
+A habilidade de regeneração do scrag funciona apenas enquanto ele estiver com a maior parte do corpo submersa na água.
 
-Scrags são menos bestiais em aparência que seus primos terrestres, embora não menos violentos.
+Os scrags têm aparência menos bestial que seus primos terrestres, embora não sejam menos violentos.
 ]],
 [race_ed_dd4]=[[
-A maior motivação de um troll é sua fome constante e roedora. Um troll adulto precisa comer o equivalente a um porco grande todos os dias apenas para alimentar seu metabolismo exigente. Esse consumo constante alimenta a habilidade que diferencia os trolls de outros gigantes: a regeneração sem esforço de tecido danificado. Um troll pode reatar seus membros amputados ou crescer novos em minutos, e até um troll despedaçado pode se restaurar, dado tempo suficiente.
+A maior motivação de um troll é sua fome constante e terrível. Um troll adulto precisa comer o equivalente a um porco grande todos os dias apenas para alimentar seu metabolismo exigente. Esse consumo constante abastece a habilidade que diferencia os trolls de outros gigantes: a regeneração espontânea de tecidos danificados. Um troll pode recolocar membros decepados ou regenerar novos membros em questão de minutos, e até mesmo um troll despedaçado consegue se recompor por completo, se tiver tempo suficiente.
 
-Como, sob circunstâncias normais, trolls não podem morrer de ferimentos, eles são destemidos em batalha e não temem a morte, atacando agressivamente sem temer perda de vida ou membro. Eles se lançam ao combate sem hesitar, agitando-se violentamente contra o oponente mais próximo.
+Como em circunstâncias normais os trolls não podem morrer por ferimentos físicos, são destemidos em batalha e não têm medo da morte, atacando agressivamente sem temer a perda de membros ou da própria vida. Eles se lançam ao combate sem hesitar, golpeando freneticamente o oponente mais próximo.
 
-Trolls sabem bem das poucas maneiras pelas quais podem ser mortos, mas mesmo quando confrontados com a possibilidade de morte, têm dificuldade em compreender que isso realmente pode acontecer com eles. Mesmo ao enfrentar fogo, eles tentam contornar as chamas e atacar.
+Os trolls conhecem bem as poucas formas pelas quais podem ser mortos, mas, mesmo diante da possibilidade real de morte, têm dificuldade em assimilar que isso possa acontecer com eles. Mesmo confrontados com fogo, tentam contornar as chamas para atacar.
 
-É extremamente difícil matar um troll enquanto sua regeneração está em efeito, mas há várias maneiras de impedir temporariamente a regeneração tempo suficiente para que o troll morra, ou matá-lo por meios diferentes de dano físico direto. Um troll que não se alimenta o suficiente ao longo de alguns dias perde sua regeneração e se torna vulnerável, embora uma única refeição adequada o devolva ao estado de combate, e a própria fome é uma causa comum de morte para trolls. Afogar um troll também é eficaz. As duas maneiras mais comuns de negar a regeneração de um troll, porém, são fogo e ácido, ambos criam feridas horríveis que danificam a carne além do poder de regeneração para reparar. Queimar os tocos e o cadáver de um troll inconsciente é a melhor forma de matar permanentemente a criatura.
+É extremamente difícil matar um troll enquanto sua regeneração estiver ativa, mas há várias maneiras de interrompê-la temporariamente por tempo suficiente para que ele morra, ou de matá-lo por meios que não envolvam dano físico direto. Um troll privado de alimento por alguns dias perde sua regeneração e se torna vulnerável, embora uma única refeição substancial restaure seu vigor, sendo a inanição uma causa comum de morte entre eles. Afogar um troll também é eficaz. As duas formas mais comuns de anular sua regeneração, contudo, são o fogo e o ácido, que causam ferimentos terríveis na carne além da capacidade regenerativa do monstro. Queimar os cotos e o corpo de um troll inconsciente é a forma mais segura de eliminá-lo definitivamente.
 ]],
 [race_ed_phy]=[[
-Trolls caminham eretos, mas curvados para frente com ombros caídos, perpetuamente à beira de andar de mãos. Seu passo é irregular, e quando correm, seus braços balançam e arrastam no chão. Apesar de toda essa aparente desajeitabilidade, trolls são muito ágeis.
+Os trolls andam eretos, mas curvados para a frente com ombros caídos, quase apoiando os nós dos dedos no chão. Seu andar é irregular e, quando correm, seus braços balançam e se arrastam pelo solo. Apesar de todo esse desajeitamento aparente, os trolls são muito ágeis.
 
-Um troll adulto típico tem 9 pés de altura e pesa 500 libras, sua postura curvada costuma fazê-los parecer menores. Fêmeas são ligeiramente maiores que machos. A pele elástica de um troll é verde musgo, verde e cinza manchado, ou cinza pútrido. O pelo emaranhado é geralmente preto esverdeado ou cinza ferro, com grandes presas que sobressaem de suas mandíbulas inferiores, e olhos pretos como tinta.
+Um troll adulto típico mede cerca de 2,70 m de altura e pesa em torno de 225 kg, embora a postura curvada muitas vezes o faça parecer mais baixo. As fêmeas são ligeiramente maiores que os machos. O couro borrachudo do troll é verde-musgo, verde-acinzentado manchado ou cinza-pútrido. Seus cabelos emaranhados costumam ser preto-esverdeados ou cinza-chumbo, com grandes presas saindo da mandíbula inferior e olhos pretos como piche.
 ]],
 [race_ed_btl]=[[
-O apetite de um troll e seus poderes regenerativos fazem dele um combatente destemido, sempre pronto para avançar de cabeça contra a criatura viva mais próxima e atacar com toda a sua fúria. Só o fogo (ou ácido) parece fazer um troll hesitar, mas mesmo essa ameaça mortal não é suficiente para parar o avanço de um troll.
+O apetite voraz do troll e seus poderes regenerativos fazem dele um combatente destemido, sempre pronto a investir de cabeça contra a criatura viva mais próxima e atacar com toda a sua fúria. Apenas o fogo (ou ácido) parece fazer um troll hesitar, mas mesmo essa ameaça mortal raramente é suficiente para deter seu avanço.
 
-Trolls não temem a morte: eles se lançam ao combate sem hesitar, agitando-se violentamente contra o oponente mais próximo. Mesmo ao enfrentar fogo, eles tentam contornar as chamas e atacar.
+Os trolls não têm medo da morte: eles se lançam ao combate sem hesitar, golpeando freneticamente o oponente mais próximo. Mesmo quando confrontados pelo fogo, tentam contornar as chamas para atacar.
 ]],
 [race_ed_soc]=[[
-Trolls machos geralmente são solitários; trolls fêmeas são muito mais sociais, formando grupos nômades de dois a quatro indivíduos mais filhotes. Trolls fêmeas são significativamente maiores que os machos e ligeiramente mais inteligentes.
+Os machos trolls costumam ser solitários; as fêmeas são muito mais sociáveis, reunindo-se em bandos nômades de duas a quatro adultas acompanhadas de filhotes. As fêmeas são visivelmente maiores que os machos e ligeiramente mais inteligentes.
 
-Trolls fêmeas são altamente protetoras de seus filhotes e expulsam quaisquer trolls machos que permaneçam além do bem-vindo, bem como quaisquer outras criaturas que possam representar uma ameaça. Entretanto, trolls fêmeas fecham os olhos para as lutas violentas entre trolls jovens, vendo-as como parte necessária para endurecê-los para a vida adulta.
+Elas são extremamente protetoras com suas crias e enxotam qualquer macho que se demore além da conta, bem como qualquer outra criatura que represente perigo. Contudo, as fêmeas fecham os olhos para as brigas violentas entre os filhotes, enxergando isso como uma etapa necessária para fortalecê-los para a vida adulta.
 
-Às vezes, uma troll fêmea mais velha que dominou as artes mágicas se juntará temporariamente a um grupo para observar e testar as jovens fêmeas quanto à aptidão mágica, frequentemente permanecendo com o grupo até que um juvenil promissor atinja a maturidade, protegendo-a das piores lutas se suas forças não estiverem nessa direção. Quando o juvenil estiver maduro o suficiente para deixar o grupo, ele é treinado nos caminhos da magia.
+Por vezes, uma fêmea anciã que dominou as artes mágicas junta-se temporariamente a um bando para observar e avaliar a aptidão mágica das jovens fêmeas, permanecendo com o grupo até que uma jovem promissora atinja a maturidade e protegendo-a das brigas mais duras caso sua força não resida no combate físico. Quando a jovem atinge idade suficiente para deixar o bando, é iniciada nos caminhos da magia.
 
-Ao contrário das fêmeas, a maioria dos trolls machos passa grande parte de suas vidas sozinha. Na maturidade eles ou partem por conta própria ou são expulsos pelas fêmeas adultas. Um macho solitário geralmente encontra um grande território que usa como zona de caça, construindo uma toca no centro e expulsando quaisquer outros trolls ou monstros. Machos geralmente deixam seu território apenas para acasalar, e frequentemente cortejam tentando superar outros pretendentes em combate.
+Ao contrário das fêmeas, a maioria dos machos passa quase toda a vida sozinha. Ao atingirem a maturidade, partem por conta própria ou são expulsos pelas fêmeas adultas. O macho solitário costuma reivindicar um vasto território de caça, estabelecendo seu covil no centro e afugentando outros trolls e monstros. Os machos deixam seu território quase que exclusivamente para acasalar, frequentemente cortejando as fêmeas ao derrotar outros pretendentes em combate.
 ]],
 [race_ed_rel]=[[
-Trolls geralmente vivem em regiões selvagens com florestas densas ou terreno rochoso, onde é mais fácil surpreender suas presas. Eles tentam manter distância entre si e outros predadores maiores e criaturas inteligentes.
+Os trolls geralmente habitam regiões selvagens de florestas densas ou terrenos rochosos, onde é mais fácil surpreender suas presas. Eles procuram manter distância de outros grandes predadores e de criaturas inteligentes.
 
-Druidas trolls, conhecidos como fúrias troll, cuidam da saúde de toda a região e são sempre os primeiros a perceber perigos emergentes de ogros invasores, humanos ou outras forças externas.
+As druidas trolls, conhecidas como fúrias trolls, zelam pelo equilíbrio de regiões inteiras e são sempre as primeiras a pressentir ameaças vindas do avanço de ogros, humanos ou outras forças externas.
 ]],
 [race_ed_aln]=[[
-Trolls têm crenças religiosas simples; geralmente reverenciam um senhor demônio das tempestades e desastres naturais.
+Os trolls possuem crenças religiosas primitivas; geralmente veneram um lorde demônio das tempestades e dos desastres naturais.
 
-Sacerdotes desta fé usam ácido e fogo para queimar e mutilar intencionalmente a si mesmos, deixando-os com cicatrizes horríveis e desfigurantes.
+Os sacerdotes dessa fé utilizam ácido e fogo para se queimar e se mutilar deliberadamente, cobrindo o corpo com cicatrizes hediondas e desfigurantes.
 ]],
 [race_ed_adv]=[[
 ]],
@@ -1856,73 +1856,73 @@ Sacerdotes desta fé usam ácido e fogo para queimar e mutilar intencionalmente 
 }
 
 
-s_rock_throw="Arremesso de Pedras"
-s_rock_throw_d=[[Gigantes adultos são arremessadores de pedras habilidosos e recebem um bônus racial de +1 nas rolagens de ataque ao arremessar pedras.
+s_rock_throw="Arremesso de rochas"
+s_rock_throw_d=[[Gigantes adultos são exímios arremessadores de rochas e recebem um bônus racial de +1 em jogadas de ataque ao arremessar rochas.
 
-Um gigante de tamanho pelo menos Grande pode arremessar pedras que pesam de 40 a 50 libras cada (objetos Pequenos) até cinco incrementos de alcance. O tamanho do incremento de alcance varia conforme a variedade do gigante. Um gigante Enorme pode arremessar pedras de 60 a 80 libras (objetos Médios).
+Um gigante de pelo menos tamanho Grande pode arremessar rochas pesando de 18 a 22 kg cada (objetos Pequenos) em até cinco incrementos de distância. O valor do incremento de distância varia conforme o tipo de gigante. Um gigante Enorme pode arremessar rochas de 27 a 36 kg (objetos Médios).
 
-O incremento de alcance é de 120 pés para as pedras arremessadas por um gigante das colinas.
+O incremento de distância é de 36 m para rochas arremessadas por um gigante da colina.
 
-O incremento de alcance é de 180 pés para as pedras arremessadas por um gigante de pedra. Ele usa ambas as mãos ao arremessar uma pedra.]]
+O incremento de distância é de 54 m para rochas arremessadas por um gigante da pedra, que utiliza ambas as mãos no arremesso.]]
 
-s_rock_catch="Captura de Pedras"
-s_rock_catch_d=[[Um gigante de tamanho pelo menos Grande pode capturar pedras Pequenas, Médias ou Grandes (ou projéteis de forma semelhante).
+s_rock_catch="Apanhar rochas"
+s_rock_catch_d=[[Um gigante de pelo menos tamanho Grande pode apanhar rochas Pequenas, Médias ou Grandes (ou projéteis de formato similar).
 
-Uma vez por rodada, um gigante que normalmente seria atingido por uma pedra pode fazer um teste de resistência (Reflexo) para capturá-la como ação livre. O CD é 15 para uma pedra Pequena, 20 para uma Média e 25 para uma Grande. Se o projétil conceder um bônus mágico nas rolagens de ataque, o CD aumenta por esse valor.
+Uma vez por rodada, um gigante que normalmente seria atingido por uma rocha pode realizar um teste de Reflexos para apanhá-la como uma ação livre. A Classe de Dificuldade (CD) é 15 para uma rocha Pequena, 20 para uma Média e 25 para uma Grande. Se o projétil conceder um bônus mágico nas jogadas de ataque, a CD aumenta no mesmo valor.
 
-O gigante deve estar pronto e ciente do ataque para fazer a tentativa de captura da pedra.
+O gigante deve estar preparado e ciente do ataque para tentar apanhar a rocha.
 
-Um gigante de pedra ganha um bônus racial de +4 em seu teste de Reflexo ao tentar capturar uma pedra arremessada.]]
+O gigante da pedra recebe um bônus racial de +4 em seu teste de Reflexos ao tentar apanhar uma rocha arremessada.]]
 
 
 s_giant="Gigante"
-s_giant_d=[[Gigantes adoram combate corpo a corpo. Eles preferem armas massivas de duas mãos e as manejam com habilidade impressionante.
+s_giant_d=[[Os gigantes adoram o combate corpo a corpo. Eles preferem armas pesadas de duas mãos e as empunham com impressionante perícia.
 
-Eles têm astúcia suficiente para enfraquecer um inimigo com ataques à distância primeiro, se puderem. A arma à distância favorita de um gigante é uma grande pedra.
+Eles possuem astúcia suficiente para enfraquecer o inimigo com ataques à distância primeiro, se puderem. A arma de ataque à distância favorita de um gigante é uma pedra grande.
 
-Todos os gigantes falam Gigante. Aqueles com pontuação de Inteligência 10 ou superior também falam Comum.]]
+Todos os gigantes falam gigante. Aqueles com valor de Inteligência igual ou superior a 10 também falam comum.]]
 
 
-s_gnt_h="Gigante das Colinas"
-s_gnt_h_c="Este gigante curvado exala poder e uma raiva crua e estúpida, suas roupas de peles imundas revelam um estilo de vida bruto e rústico."
-s_gnt_h_fav_cls="Brutos imprudentes de força incrível, mas pouca sagacidade, personagens de gigante das colinas são bem adequados à classe bárbaro."
+s_gnt_h="Gigante da colina"
+s_gnt_h_c="Este gigante corcunda exala poder e uma fúria tola e primitiva, com roupas imundas de pele que denunciam um estilo de vida rústico e selvagem."
+s_gnt_h_fav_cls="Brutamontes inconsequentes de força descomunal e pouco intelecto, os gigantes da colina são ideais para a classe bárbaro."
 s_gnt_h_traits=[[
-<b c=tg>+14 Str, +8 Con, <c=tr>-2 Dex, -4 Int, -4 Cha: </c></b>Gigantes das colinas têm força bruta incrível, mas são muito rústicos e estúpidos.
+<b c=tg>+14 For, +8 Con, <c=tr>-2 Des, -4 Int, -4 Car: </c></b>Gigantes da colina possuem uma força bruta descomunal, mas são extremamente rudes e tolos.
 
-<b>Dados de Vida Raciais: </b>Um gigante das colinas começa com doze níveis de gigante, que fornecem 12d8 Dados de Vida.
+<b>Dados de Vida raciais: </b>Um gigante da colina começa com doze níveis de gigante, que fornecem 12d8 Dados de Vida.
 
-<b>Perícias Raciais: </b>Os níveis de gigante de um gigante das colinas dão a ele pontos de perícia iguais a 15 x (2 + modificador de Int). Suas perícias de classe são Escalar, Saltar, Ouvir e Perceber.
+<b>Perícias raciais: </b>Os níveis de gigante do gigante da colina concedem pontos de perícia iguais a 15 x (2 + modificador de Int). Suas perícias de classe são Escalar, Salto, Ouvir e Observar.
 
-<b>Talentos Raciais: </b>Os níveis de gigante de um gigante das colinas dão a ele cinco talentos.
+<b>Talentos raciais: </b>Os níveis de gigante do gigante da colina concedem cinco talentos.
 
-<b>Armadura: </b>+9 bônus de armadura natural.
+<b>Armadura: </b>Bônus de +9 na armadura natural.
 
-<b>Proficiência em Armas e Armaduras: </b>Proficiente com armas simples, armas marciais (martelos, maças), armaduras leves e médias, e escudos.
+<b>Proficiência com armas e armaduras: </b>Proficiente com armas simples, armas marciais (martelos, maças), armaduras leves e médias e escudos.
 
-<b>Qualidades Especiais: </b><t=@pwr_rock_throw c=fc_b>Arremesso de Pedras</t>, <t=@pwr_rock_catch c=fc_b>Captura de Pedras</t>.
+<b>Qualidades especiais: </b><t=@pwr_rock_throw c=fc_b>Arremesso de rochas</t>, <t=@pwr_rock_catch c=fc_b>Apanhar rochas</t>.
 ]]
 s_gnt_h_langs=[[
-<b>Línguas Automáticas: </b>Gigante.
-<b>Línguas Bônus: </b>Comum, Dracônico, Élfico, Goblin e Orc.
+<b>Idiomas automáticos: </b>Gigante.
+<b>Idiomas adicionais: </b>Comum, dracônico, élfico, goblin e orc.
 
-<c=twc>Gigantes das colinas falam Gigante.</c>
+<c=twc>Gigantes da colina falam gigante.</c>
 ]]
 s_gnt_h_d=[[
-Gigantes das colinas são os mais nômades de todas as espécies de gigantes humanoides, preferindo viajar de um assentamento ao outro para saquear e pilhar.
+Os gigantes da colina são os mais nômades entre as espécies humanoides de gigantes, preferindo viajar de um povoado a outro para saquear e pilhar.
 
-Gigantes das colinas são criaturas incrivelmente egoístas. São conhecidos por empurrar uns aos outros contra inimigos aterrorizantes e não hesitam em sacrificar um companheiro de clã para salvar a própria pele.
+Eles são criaturas incrivelmente egoístas: são conhecidos por empurrar uns aos outros na direção de adversários temíveis e não hesitam em sacrificar companheiros de clã para salvar a própria pele.
 
-Gigantes das colinas solitários, não malignos, são muito raros, mas às vezes podem ser encontrados em outras sociedades humanoides. Esses gigantes das colinas "civilizados" podem encontrar seu lugar na sociedade e muitos conseguiram viver vidas pacíficas e sem incidentes.
+Gigantes da colina solitários e não malignos são muito raros, mas podem ser encontrados em outras sociedades humanoides. Esses gigantes "civilizados" conseguem encontrar seu lugar no mundo e muitos levam vidas pacatas e tranquilas.
 ]]
 s_gnt_h_eds={
 [race_ed_dd1]=[[
-Gigantes das colinas são os mais nômades de todas as espécies de gigantes humanoides, preferindo viajar de um assentamento ao outro para saquear e pilhar.
+Os gigantes da colina são os mais nômades entre as espécies humanoides de gigantes, preferindo viajar de um povoado a outro para saquear e pilhar.
 
-Bandos errantes de gigantes das colinas são comuns em colinas temperadas, e sua agressão constante os torna um dos perigos mais temidos neste clima.
+Bandos errantes de gigantes da colina são comuns em colinas temperadas, e sua agressividade constante faz deles um dos perigos mais temidos nessas regiões.
 
-Embora prefiram climas temperados, eles viajarão longe de seu ambiente preferido enquanto o saque for abundante e bem-sucedido.
+Embora prefiram climas temperados, viajam para longe de seu ambiente habitual desde que os saques sejam fartos e bem-sucedidos.
 
-Eles são, como um todo, criaturas incrivelmente egoístas e raramente entram em batalhas que não sabem que vão vencer. Gigantes das colinas são conhecidos por empurrar uns aos outros contra inimigos aterrorizantes e não hesitam em sacrificar um companheiro de clã para salvar a própria pele.
+São criaturas incrivelmente egoístas e raramente entram em batalhas sem ter a certeza de que vencerão. Os gigantes da colina são conhecidos por empurrar uns aos outros na direção de inimigos aterrorizantes e não hesitam em sacrificar companheiros de clã para salvar a própria pele.
 ]],
 [race_ed_dd2]=[[
 ]],
@@ -1931,70 +1931,70 @@ Eles são, como um todo, criaturas incrivelmente egoístas e raramente entram em
 [race_ed_dd4]=[[
 ]],
 [race_ed_phy]=[[
-A cor da pele dos gigantes das colinas varia de bronzeado claro a marrom avermelhado profundo. Seu cabelo é castanho ou preto, com olhos da mesma cor.
+O tom de pele dos gigantes da colina varia do bronzeado-claro ao castanho-avermelhado escuro. Seus cabelos são castanhos ou pretos, com olhos da mesma cor.
 
-Gigantes das colinas vestem camadas de peles grosseiramente preparadas com o pelo deixado. Eles raramente lavam ou consertam suas vestes, preferindo simplesmente acrescentar mais peles à medida que as antigas se desgastam.
+Os gigantes da colina vestem camadas de couros mal curtidos com os pelos preservados. Raramente lavam ou remendam suas roupas, preferindo simplesmente adicionar mais peles por cima conforme as antigas se desgastam.
 
-Adultos têm cerca de 10 pés e meio de altura e pesam cerca de 1.100 libras. Gigantes das colinas podem viver até 200 anos.
+Os adultos medem cerca de 3,15 m de altura e pesam em torno de 500 kg. Podem viver até os 200 anos de idade.
 ]],
 [race_ed_btl]=[[
-Gigantes das colinas preferem lutar de altas formações rochosas, onde podem atirar pedras e rochas nos oponentes enquanto limitam o risco para si mesmos.
+Os gigantes da colina preferem lutar a partir de afloramentos rochosos elevados, onde podem alvejar os oponentes com pedras e rochas enquanto minimizam os próprios riscos.
 
-Gigantes das colinas adoram fazer ataques de sobrecarga contra criaturas menores quando entram na batalha. Depois, permanecem firmes e balançam seus enormes maços.
+Eles adoram realizar ataques de atropelar contra criaturas menores assim que entram em combate. Em seguida, mantêm a posição e golpeiam com vigor usando suas clavas maciças.
 ]],
 [race_ed_soc]=[[
 ]],
 [race_ed_rel]=[[
-Gigantes das colinas solitários, não malignos, são muito raros, mas às vezes podem ser encontrados em outras sociedades humanoides, embora quase nunca sejam aceitos em cidades centrais ou grandes centros populacionais.
+Gigantes da colina solitários e não malignos são muito raros, mas podem ser encontrados em outras sociedades humanoides, embora quase nunca sejam aceitos nos grandes centros urbanos.
 
-Eles se dão melhor como trabalhadores e soldados em cidades fronteiriças afastadas, e frequentemente servem como diplomatas rudimentares para negociar com bandos de gigantes das colinas saqueadores.
+Eles se saem melhor como trabalhadores braçais e soldados em cidades fronteiriças distantes, frequentemente servindo como mediadores rudimentares para negociar com bandos saqueadores de gigantes da colina.
 
-Infelizmente, gigantes das colinas que abandonam seu estilo de vida racial em favor da civilização são ridicularizados e frequentemente mortos à vista por seus irmãos nômades.
+Infelizmente, os gigantes da colina que abandonam o estilo de vida tribal pela civilização são ridicularizados e quase sempre mortos à primeira vista por seus irmãos nômades.
 
-Ainda assim, esses gigantes das colinas "civilizados" podem encontrar seu lugar na sociedade e muitos conseguiram viver vidas pacíficas e sem incidentes.
+Ainda assim, esses gigantes "civilizados" conseguem encontrar seu espaço na sociedade, e muitos chegam a levar vidas pacíficas e serenas.
 ]],
 [race_ed_aln]=[[
 ]],
 [race_ed_adv]=[[
-Brutos imprudentes de força incrível, mas pouca sagacidade, personagens gigantes das colinas nunca são realmente aceitos na sociedade. Ainda assim, eles se dão bem nas bordas e fronteiras, forjando uma existência forte e lucrativa.
+Brutamontes inconsequentes de força descomunal e pouco intelecto, personagens gigantes da colina nunca são plenamente integrados à sociedade. Ainda assim, sobrevivem bem em suas margens e fronteiras, construindo uma existência sólida e proveitosa.
 
-Apesar de sua aparência robusta e grande tamanho, sua forma basicamente humanoide facilita a relação com pessoas mais civilizadas.
+Apesar da aparência robusta e do porte colossal, sua constituição essencialmente humanoide facilita a convivência com povos mais civilizados.
 ]],
 [race_ed_nam]=[[
 ]],
 }
 
 
-s_gnt_s="Gigante de Pedra"
-s_gnt_s_c="Este gigante tem traços esculpidos e musculosos e uma cabeça plana, inclinada para frente, parecendo quase como se fosse esculpido em pedra."
-s_gnt_s_fav_cls="Solitários fortes e silenciosos, personagens gigantes de pedra são bem adequados à classe bárbaro."
+s_gnt_s="Gigante da pedra"
+s_gnt_s_c="Este gigante tem feições musculosas e esculpidas, com uma cabeça achatada e inclinada para a frente, parecendo quase feito de pedra bruta."
+s_gnt_s_fav_cls="Solitários, fortes e silenciosos, os personagens gigantes da pedra adaptam-se perfeitamente à classe bárbaro."
 s_gnt_s_traits=[[
-<b c=tg>+16 Str, +4 Dex, +8 Con, +2 Wis: </b>Gigantes de pedra são extremamente fortes e resistentes, mas também flexíveis e suficientemente sábios.
+<b c=tg>+16 For, +4 Des, +8 Con, +2 Sab: </b>Gigantes da pedra são extremamente fortes e resistentes, além de flexíveis e bastante sábios.
 
-<b>Dados de Vida Raciais: </b>Um gigante de pedra começa com quatorze níveis de gigante, que fornecem 14d8 Dados de Vida.
+<b>Dados de Vida raciais: </b>Um gigante da pedra começa com quatorze níveis de gigante, que fornecem 14d8 Dados de Vida.
 
-<b>Perícias Raciais: </b>Os níveis de gigante de um gigante de pedra dão a ele pontos de perícia iguais a 17 x (2 + modificador de Int). Suas perícias de classe são Escalar, Esconder, Ouvir e Perceber. Um gigante de pedra tem +8 bônus racial em testes de Esconder em terreno rochoso.
+<b>Perícias raciais: </b>Os níveis de gigante do gigante da pedra concedem pontos de perícia iguais a 17 x (2 + modificador de Int). Suas perícias de classe são Escalar, Esconder-se, Ouvir e Observar. Um gigante da pedra possui um bônus racial de +8 em testes de Esconder-se em terreno rochoso.
 
-<b>Talentos Raciais: </b>Os níveis de gigante de um gigante de pedra dão a ele cinco talentos.
+<b>Talentos raciais: </b>Os níveis de gigante do gigante da pedra concedem cinco talentos.
 
-<b>Armadura: </b>+11 bônus de armadura natural.
+<b>Armadura: </b>Bônus de +11 na armadura natural.
 
-<b>Proficiência em Armas e Armaduras: </b>Proficiente com armas simples, grande maço, armaduras leves e médias, e escudos.
+<b>Proficiência com armas e armaduras: </b>Proficiente com armas simples, clava grande, armaduras leves e médias e escudos.
 
-<b>Qualidades Especiais: </b><t=@pwr_rock_throw c=fc_b>Arremesso de Pedras</t>, <t=@pwr_rock_catch c=fc_b>Captura de Pedras</t>.
+<b>Qualidades especiais: </b><t=@pwr_rock_throw c=fc_b>Arremesso de rochas</t>, <t=@pwr_rock_catch c=fc_b>Apanhar rochas</t>.
 ]]
 s_gnt_s_langs=[[
-<b>Línguas Automáticas: </b>Gigante.
-<b>Línguas Bônus: </b>Comum, Dracônico, Élfico, Goblin e Orc.
+<b>Idiomas automáticos: </b>Gigante.
+<b>Idiomas adicionais: </b>Comum, dracônico, élfico, goblin e orc.
 
-<c=twc>Gigantes de pedra falam Gigante.</c>
+<c=twc>Gigantes da pedra falam gigante.</c>
 ]]
 s_gnt_s_d=[[
-Solitários fortes e silenciosos, gigantes de pedra são uma visão rara nas terras humanas. Gigantes de pedra preferem viver em enormes cavernas em picos rochosos de alta altitude. Eles raramente vivem a mais de alguns dias de viagem de outras bandos de gigantes de pedra, e até criam rebanhos compartilhados de cabras e outros animais entre as tribos.
+Solitários fortes e silenciosos, os gigantes da pedra são uma visão rara em terras humanas. Eles preferem habitar cavernas colossais em picos rochosos de grande altitude. Raramente vivem a mais de alguns dias de viagem de outros bandos de sua espécie, chegando a criar rebanhos comunitários de cabras e outros animais compartilhados entre tribos.
 
-Gigantes de pedra mais velhos tendem a se afastar da tribo por um período significativo nos últimos anos, vivendo em reclusão ou tentando se integrar a outras civilizações humanoides. Após décadas desse exílio autoimposto, aqueles que retornam o fazem como anciãos gigantes de pedra.
+Os gigantes da pedra mais velhos tendem a se afastar da tribo por um longo período em seus anos finais, vivendo em reclusão em algum ermo ou tentando se integrar a outras civilizações humanoides. Após décadas desse exílio voluntário, os que retornam o fazem como anciãos gigantes da pedra.
 
-Gigantes de pedra preferem vestes de couro grosso, tingidas em tons de marrom e cinza para combinar com a pedra ao redor. Adultos têm cerca de 12 pés de altura, pesam cerca de 1.500 libras e podem viver até 800 anos.
+Eles preferem vestimentas de couro espesso, tingidas em tons de marrom e cinza para se camuflar entre as rochas ao redor. Os adultos medem cerca de 3,60 m de altura, pesam em torno de 680 kg e podem viver até os 800 anos de idade.
 ]]
 s_gnt_s_eds={
 [race_ed_dd1]=[[
@@ -2008,9 +2008,9 @@ s_gnt_s_eds={
 [race_ed_phy]=[[
 ]],
 [race_ed_btl]=[[
-Gigantes de pedra lutam à distância sempre que possível, mas se não puderem evitar o combate corpo a corpo, usam enormes maços esculpidos em pedra.
+Os gigantes da pedra lutam à distância sempre que possível, mas, se o combate corpo a corpo for inevitável, empunham clavas colossais esculpidas em pedra.
 
-Uma tática favorita dos gigantes de pedra é ficar quase imóvel, misturando-se ao fundo, e então avançar para arremessar pedras e surpreender seus inimigos.
+Uma tática favorita dos gigantes da pedra é permanecer quase imóveis, camuflando-se no ambiente, para então avançar arremessando rochas e pegando os inimigos de surpresa.
 ]],
 [race_ed_soc]=[[
 ]],
@@ -2025,22 +2025,22 @@ Uma tática favorita dos gigantes de pedra é ficar quase imóvel, misturando-se
 }
 
 
-s_gnt_se="Ancião Gigante de Pedra"
-s_gnt_se_var_n="Gigante de Pedra Retornado"
-s_gnt_se_var_d="À medida que os gigantes de pedra desenvolvem habilidades especiais, os anciãos gigantes de pedra possuem todos os traços raciais dos gigantes de pedra, com as seguintes exceções:"
-s_gnt_se_fav_cls="Anciãos gigantes de pedra possuem habilidades especiais e escores de carisma mais altos, sendo muito adequados para a classe feiticeiro."
+s_gnt_se="Ancião gigante da pedra"
+s_gnt_se_var_n="Gigante da pedra renascido"
+s_gnt_se_var_d="Por terem desenvolvido habilidades especiais, os anciãos gigantes da pedra possuem todos os traços raciais dos gigantes da pedra, com as seguintes exceções:"
+s_gnt_se_fav_cls="Os anciãos gigantes da pedra possuem habilidades especiais e maior valor de Carisma, sendo muito adequados para a classe feiticeiro."
 s_gnt_se_traits=[[
-<b c=tg>+16 Str, +4 Dex, +8 Con, +2 Wis, +6 Cha: </b>Comparado a gigantes de pedra comuns, anciãos gigantes de pedra têm mais talentos arcanos.
+<b c=tg>+16 For, +4 Des, +8 Con, +2 Sab, +6 Car: </b>Em comparação aos gigantes da pedra comuns, os anciãos possuem maior aptidão arcana.
 
-<b>Habilidades Semelhantes a Magia: </b>Pode lançar <t=@pwr_sp_xxx c=fc_b>forma de pedra</t>, <t=@pwr_sp_xxx c=fc_b>contar pedra</t>, <t=@pwr_sp_xxx c=fc_b>transmutar pedra em lama ou transmutar lama em pedra</t> uma vez por dia cada. A CD de resistência baseia-se no Carisma. O nível de conjurador é igual ao nível do personagem.{hr_splk}
+<b>Habilidades similares a magia: </b>Pode conjurar <t=@pwr_sp_xxx c=fc_b>moldar rocha</t>, <t=@pwr_sp_xxx c=fc_b>falar com pedras</t> e <t=@pwr_sp_xxx c=fc_b>transmutar rocha em lama ou transmutar lama em rocha</t> uma vez ao dia cada. A Classe de Dificuldade (CD) do teste de resistência é baseada em Carisma. O nível de conjurador é igual ao nível do personagem.{hr_splk}
 ]]
-s_gnt_se_hr_splk="forma de pedra, contar pedra e ou transmutar pedra em lama ou transmutar lama em pedra."
+s_gnt_se_hr_splk="moldar rocha, falar com pedras e transmutar rocha em lama ou transmutar lama em rocha."
 s_gnt_se_d=[[
-Gigantes de pedra mais velhos tendem a se afastar da tribo por um período significativo em seus últimos anos, seja vivendo em reclusão em algum lugar ou tentando se integrar a outras civilizações humanoides.
+Os gigantes da pedra mais velhos tendem a se afastar da tribo por um longo período em seus anos finais, vivendo em reclusão em algum ermo ou tentando se integrar a outras civilizações humanoides.
 
-Após décadas desse exílio autoimposto, aqueles que retornam o fazem como anciões gigantes de pedra.
+Após décadas desse exílio voluntário, os que retornam o fazem como anciãos gigantes da pedra.
 
-Esses anciões gigantes de pedra desenvolvem habilidades especiais relacionadas ao seu ambiente, e podem usar essas habilidades como feiticeiros.
+Esses anciãos desenvolvem habilidades especiais ligadas ao seu ambiente, podendo utilizá-las como feiticeiros.
 ]]
 
 
@@ -2048,91 +2048,91 @@ Esses anciões gigantes de pedra desenvolvem habilidades especiais relacionadas 
 
 
 s_sprite	= "Sprite"
-s_sprite_c	= "Esta criatura ágil e diminuta parece um humanoide com asas etéreas semelhantes a mariposas e orelhas longas e finas."
-s_sprite_d	= [[Sprites são fadas reclusas. Elas se esforçam para combater o mal e a feiura e proteger suas terras natais. Sprites se reúnem em grupos nas profundezas de áreas florestais, alinhadas à causa de defender a natureza. Tribos inteiras de sprites consideram-se protetoras de certa pessoa, lugar ou criatura importante em suas terras, mesmo que o ser não queira ou precise de proteção.
+s_sprite_c	= "Esta criatura diminuta e esguia parece um pequeno humanoide com asas delicadas de mariposa e orelhas longas e finas."
+s_sprite_d	= [[Sprites são criaturas feéricas reclusas. Elas não medem esforços para combater o mal e a feiura e para proteger suas terras natais. As sprites se reúnem em bandos nas profundezas das florestas, unidas pela causa de defender a natureza. Tribos inteiras de sprites se autodenominam protetoras de uma pessoa, local ou criatura importante em seus domínios, mesmo que tal criatura nem queira ou precise de proteção.
 
-O corpo de um sprite é naturalmente luminoso, embora o sprite possa variar a cor e a intensidade de seu corpo como desejar. Pouco depois da morte, o corpo de um sprite simplesmente se dissolve em um vapor cintilante. Sprites estão entre as menores fadas, medindo pouco mais de 9 polegadas de altura e raramente pesando mais que 1 ou 2 libras.
+O corpo de uma sprite é naturalmente luminoso, embora ela possa alterar a cor e a intensidade do brilho como desejar. Pouco após a morte, seu corpo simplesmente se dissolve em um vapor cintilante. As sprites estão entre as menores criaturas feéricas, medindo pouco mais de 22 cm de altura e raramente pesando mais de 1 kg.
 
-Sprites combatem seus oponentes com habilidades semelhantes a magias e armamentos diminutos. Elas preferem emboscadas e outras artimanhas ao confronto direto.]]
+Elas enfrentam seus oponentes com habilidades similares a magia e armas em miniatura, preferindo emboscadas e outros ardis ao confronto direto.]]
 
-s_sprite_e	= [[Sprites são mais primitivas em muitos aspectos que a maioria das fadas. Elas apreciam a companhia umas das outras, mas tendem a desconfiar de outras fadas e presumem que quaisquer humanoides e quaisquer outras criaturas que não tenham sido expressamente escolhidas para proteger pretendem lhes fazer mal. Até os animais são geralmente considerados perigosos. Grande parte disso se deve ao tamanho diminuto das sprites, que as torna alvos populares para predadores. Como resultado, a reação inicial de uma sprite ao perigo costuma ser fugir - ela usa suas habilidades semelhantes a magias para atrasar ou distrair os perseguidores, e conta com sua velocidade no voo e seu tamanho para escapar ao final.
+s_sprite_e	= [[As sprites são, em muitos aspectos, mais primitivas que a maioria das fadas. Elas apreciam a companhia de sua própria espécie, mas tendem a desconfiar de outros seres feéricos e presumem que qualquer humanoide ou criatura que não tenham escolhido expressamente proteger queira lhes fazer mal. Até mesmo animais costumam ser vistos como perigosos. Muito disso se deve ao seu tamanho minúsculo, que as torna presas fáceis para predadores. Por isso, a primeira reação de uma sprite diante do perigo costuma ser fugir: ela usa suas habilidades similares a magia para atrasar ou distrair os perseguidores, confiando em sua velocidade de voo e pequeno porte para escapar no final.
 
-Embora as sprites sejam relativamente incultas e selvagens por natureza, elas têm uma curiosidade saudável por tudo que é mágico. Elas são particularmente atraídas por locais de grande, porém latente, poder mágico, como as ruínas de templos antigos. Essa curiosidade as torna incomumente receptivas a papéis de familiares também. Um conjurador caótico neutro de 5º nível com o talento Familiar Aprimorado pode ganhar uma sprite como familiar.]]
-
-
-s_nymph		= "Nymph"
-s_nymph_c	= "Uma figura delicada surge da água, suas orelhas longas afinando em pontas acima da cabeça, sua beleza dolorosa em sua perfeição."
-s_nymph_d	= [[Ninfas não são apenas a personificação da beleza natural, mas também as guardiãs do mundo selvagem e secreto. Elas possuem uma beleza irresistível, a ponto de um simples olhar sobre elas poder deixar quem as vê imediatamente cego.
-
-Uma ninfa tem aproximadamente a altura e o peso de uma elfa. Ninfas falam Silvano e Comum.
-
-Muitos perderam a vida na busca vã da beleza da ninfa, e ainda mais sucumbiram à loucura e obsessão que sua graça provoca em mentes e corpos despreparados para sua companhia.
-
-No entanto, a própria ninfa não é uma criatura cruel - guardiã dos lugares mais puros e belos da natureza, ela trata com bondade aqueles que a respeitam e seu lar, e pode até favorecer alguém que lhe agrade com presentes mágicos.
-
-Mas aqueles que buscam abusar ou ferir ela ou seu lar rapidamente descobrem que, por trás de sua beleza, há uma protetora feroz mais que capaz de defender sua carga.]]
+Embora sejam relativamente rústicas e ariscas, as sprites possuem uma intensa curiosidade por tudo que seja de natureza mágica. Sentem-se especialmente atraídas por locais de grande poder místico latente, como ruínas de templos ancestrais. Essa curiosidade também as torna extraordinariamente receptivas ao papel de familiares: um conjurador caótico e neutro de nível 5 que possua o talento Familiar Aprimorado pode obter uma sprite como familiar.]]
 
 
-s_pipes="Pipes"
-s_pipes_d=[[Satírios podem tocar uma variedade de melodias mágicas em suas flautas de pan.
+s_nymph		= "Ninfa"
+s_nymph_c	= "Uma figura delicada ergue-se da água, com orelhas longas afinando em pontas sobre a cabeça e uma beleza dolorosa em sua perfeição."
+s_nymph_d	= [[As ninfas não são apenas a personificação da beleza natural, mas também as guardiãs dos recantos selvagens e secretos do mundo. Elas possuem uma beleza irresistível, a ponto de um simples olhar em sua direção poder cegar instantaneamente quem as contempla.
 
-Quando elas tocam, todas as criaturas dentro de um raio de 60 pés (exceto satírios) devem obter sucesso em um teste de resistência de Vontade CD 13 ou ser afetadas por encanto de pessoa, sono ou medo (nível de conjurador 10º; o satírio escolhe a melodia e seu efeito).
+Uma ninfa tem altura e peso semelhantes aos de uma elfa. As ninfas falam silvestre e comum.
 
-O CD do teste é baseado em Carisma. Uma criatura que obtiver sucesso contra qualquer efeito das flautas não pode ser afetada pelo mesmo conjunto de flautas por 24 horas.
+Muitos perderam a vida em buscas vãs pela beleza de uma ninfa, e muitos outros sucumbiram à loucura e à obsessão que sua graça provoca em mentes e corpos despreparados para sua companhia.
 
-Normalmente, apenas um satírio em um grupo carrega flautas. Nas mãos de outros seres, essas flautas não têm poderes especiais.]]
+Ainda assim, a ninfa não é uma criatura cruel: como guardiã dos santuários mais puros e belos da natureza, ela trata com gentileza aqueles que respeitam sua presença e seu lar, podendo até agraciar com dádivas mágicas alguém que conquiste sua simpatia.
 
-s_satyr="Satyr"
-s_satyr_c="Este homem bonito e sorridente tem pernas peludas de cabra e um par de chifres de carneiro curvos que se estendem de suas têmporas."
-s_satyr_fav_cls="Satírios adoram música e têm talento musical. Com a ajuda de suas flautas homônimas, um satírio é capaz de tecer uma grande variedade de magias melódicas projetadas para encantar outros."
+Por outro lado, aqueles que tentam explorá-la ou profanar seu refúgio logo descobrem que, por trás de sua beleza, há uma protetora feroz, mais do que capaz de defender seu domínio.]]
+
+
+s_pipes="Flauta de pã"
+s_pipes_d=[[Os sátiros podem tocar diversas melodias mágicas em suas flautas de pã.
+
+Quando a flauta é tocada, todas as criaturas em um raio de 18 m (exceto sátiros) devem ser bem-sucedidas em um teste de Vontade (CD 13) ou serão afetadas por enfeitiçar pessoa, sono ou medo (nível de conjurador 10; o sátiro escolhe a melodia e seu efeito).
+
+A Classe de Dificuldade (CD) do teste de resistência é baseada em Carisma. Uma criatura bem-sucedida no teste contra qualquer efeito da flauta não pode ser afetada pelo mesmo instrumento durante 24 horas.
+
+Geralmente, apenas um sátiro no bando carrega a flauta. Nas mãos de outros seres, essas flautas não possuem poderes especiais.]]
+
+s_satyr="Sátiro"
+s_satyr_c="Este homem atraente e sorridente possui pernas peludas de bode e um par de chifres recurvados de carneiro despontando das têmporas."
+s_satyr_fav_cls="Sátiros adoram música e possuem grande talento musical. Com a ajuda de sua célebre flauta de pã, o sátiro é capaz de tecer uma grande variedade de melodias mágicas feitas para encantar os outros."
 s_satyr_traits=[[
-<b c=tg>+2 Destreza, +2 Constituição, +2 Inteligência, +2 Sabedoria, +2 Carisma: </b>Embora não sejam muito fortes, os satírios são naturalmente graciosos e ágeis, com sentidos aguçados, e se saem bem em todos os aspectos.
+<b c=tg>+2 Des, +2 Con, +2 Int, +2 Sab, +2 Car: </b>Embora não sejam muito fortes, os sátiros são naturalmente graciosos e ágeis, com sentidos aguçados e excelente desenvoltura geral.
 
-<b>Dados de Vida Raciais: </b>Um satírio começa com cinco níveis de fey, que fornecem 5d8 Dados de Vida.
+<b>Dados de Vida raciais: </b>Um sátiro começa com cinco níveis de criatura feérica, que fornecem 5d8 Dados de Vida.
 
-<b>Perícias Raciais: </b>Os níveis de fey de um satírio lhe dão pontos de perícia iguais a 8 x (2 + modificador de Inteligência). Suas perícias de classe são Enganação, Esconder, Conhecimento (natureza), Ouvir, Movimentar Silenciosamente, Atuar e Percepção. Satírios têm um bônus racial de +4 em testes de Esconder, Ouvir, Movimentar Silenciosamente, Atuar e Percepção.
+<b>Perícias raciais: </b>Os níveis de criatura feérica do sátiro concedem pontos de perícia iguais a 8 x (2 + modificador de Int). Suas perícias de classe são Blefar, Esconder-se, Conhecimento (natureza), Ouvir, Mover-se em Silêncio, Atuação e Observar. Os sátiros possuem um bônus racial de +4 em testes de Esconder-se, Ouvir, Mover-se em Silêncio, Atuação e Observar.
 
-<b>Talentos Raciais: </b>Os níveis de fey de um satírio lhe dão dois talentos. Um satírio recebe Alerta como talento bônus.
+<b>Talentos raciais: </b>Os níveis de criatura feérica do sátiro concedem dois talentos. O sátiro recebe Prontidão como talento adicional.
 
-<b>Armadura: </b>Bônus de +4 de armadura natural.
+<b>Armadura: </b>Bônus de +4 na armadura natural.
 
-<b>Armas Naturais: </b>Cabeçada (1d6).{hlp_nwpn}
+<b>Armas naturais: </b>Cabeçada (1d6).{hlp_nwpn}
 
-<b>Proficiência em Armas: </b>Proficiência com armas simples e arcos curtos.
+<b>Proficiência com armas: </b>Proficiente com armas simples e arcos curtos.
 
-<b>Qualidades Especiais: </b><t=@pwr_satyr c=fc_b>Flautas</t>, <t=@pwr_satyr c=fc_b>Redução de Dano 5/ferro frio</t>.
+<b>Qualidades especiais: </b><t=@pwr_satyr c=fc_b>Flauta de pã</t>, <t=@pwr_satyr c=fc_b>Redução de dano 5/ferro frio</t>.
 ]]
 s_satyr_langs=[[
-<b>Línguas Automáticas: </b>Silvano.
-<b>Línguas Bônus: </b>Comum, Élfico e Gnômico.
+<b>Idiomas automáticos: </b>Silvestre.
+<b>Idiomas adicionais: </b>Comum, élfico e gnômico.
 
-<c=twc>Satírios falam Silvano, e a maioria também fala Comum.</c>
+<c=twc>Sátiros falam silvestre, e a maioria também fala comum.</c>
 ]]
 s_satyr_m=[[
-Satírios, conhecidos em algumas regiões como faunos, são criaturas devassas e hedonistas das partes mais profundas e primordiais das florestas. Eles adoram vinho, música e prazeres carnais, e são renomados como libertinos e faladores suaves, cortejando donzelas e pastores desavisados.
+Os sátiros, conhecidos em algumas regiões como faunos, são criaturas devassas e hedonistas que habitam as partes mais profundas e primitivas das florestas. Eles adoram vinho, música e prazeres carnais, sendo famosos como galanteadores e oradores sedutores que cortejam donzelas incautas e pastores.
 
-Satírios frequentemente atuam como guardiões das criaturas em seus lares florestais. Com a ajuda de suas flautas homônimas, um satírio é capaz de tecer uma grande variedade de magias melódicas projetadas para encantar outros.
+Os sátiros costumam atuar como guardiões dos animais em suas florestas. Com a ajuda de sua célebre flauta de pã, o sátiro é capaz de tecer uma grande variedade de melodias mágicas feitas para encantar os outros.
 
-O cabelo de um satírio é vermelho ou castanho-cereja, enquanto seus cascos e chifres são pretos como carvão. Um satírio tem aproximadamente a mesma altura e peso de um meio-elfo.
+Os cabelos de um sátiro são ruivos ou castanho-avermelhados, enquanto seus cascos e chifres são pretos como azeviche. O sátiro tem altura e peso semelhantes aos de um meio-elfo.
 
-Satírios falam Silvano, e a maioria também fala Comum.
+Os sátiros falam silvestre, e a maioria também fala comum.
 ]]
 s_satyr_d=[[
-Satírios, conhecidos em algumas regiões como faunos, são criaturas devassas e hedonistas das partes mais profundas e primordiais das florestas. Eles adoram vinho, música e prazeres carnais, e são renomados como libertinos e faladores suaves, cortejando donzelas e pastores desavisados.
+Os sátiros, conhecidos em algumas regiões como faunos, são criaturas devassas e hedonistas que habitam as partes mais profundas e primitivas das florestas. Eles adoram vinho, música e prazeres carnais, sendo famosos como galanteadores e oradores sedutores que cortejam donzelas incautas e pastores.
 
-Embora seus corpos sejam quase sempre os de homens atraentes e bem constituídos, grande parte do talento dos satírios para a sedução reside em seu talento para a música. Com a ajuda de suas flautas homônimas, um satírio é capaz de tecer uma grande variedade de magias melódicas projetadas para encantar outros.
+Embora seus corpos sejam quase sempre os de homens belos e bem constituídos, grande parte do talento de sedução dos sátiros reside em sua afinidade com a música. Com a ajuda de sua célebre flauta de pã, o sátiro é capaz de tecer uma grande variedade de melodias mágicas feitas para encantar os outros.
 
-Além de suas constantes brincadeiras, satírios frequentemente atuam como guardiões das criaturas em seus lares florestais.
+Além de suas festas e folias incessantes, os sátiros frequentemente atuam como guardiões dos animais em suas florestas.
 ]]
 s_satyr_eds={
 [race_ed_dd1]=[[
-Sátiros, conhecidos em algumas regiões como faunos, são criaturas devassas e hedonistas das partes mais profundas e primordiais das florestas. Eles adoram vinho, música e prazeres carnais, e são renomados como libertinos e faladores suaves, cortejando donzelas desavisadas e meninos pastores e deixando um rastro de explicações constrangedoras e gravidezes não planejadas em seu caminho.
+Os sátiros, conhecidos em certas regiões como faunos, são criaturas devassas e hedonistas que habitam as partes mais profundas e primitivas das florestas. Eles adoram vinho, música e prazeres carnais, sendo afamados conquistadores e sedutores que cortejam donzelas incautas e jovens pastores, deixando um rastro de explicações constrangedoras e gravidezes inesperadas por onde passam.
 
-Crianças nascidas desses encontros são sempre sátiros de sangue puro, e geralmente são levadas pelos seus parentes tumultuosos logo após o nascimento. Enquanto os sátiros tendem a valorizar sua própria diversão muito acima dos direitos dos outros, eles não nutrem mágoa contra aqueles que seduzem.
+Os filhos nascidos dessas uniões são sempre sátiros puros e costumam ser levados por seus parentes foliões pouco após o nascimento. Embora os sátiros valorizem a própria diversão muito acima dos direitos alheios, não guardam maldade contra aqueles que seduzem.
 
-Embora seus corpos sejam quase sempre os de homens atraentes e bem constituídos, grande parte do talento dos sátiros para a sedução reside em seu talento para a música. Com a ajuda de suas flautas epônimas, um sátiro é capaz de tecer uma grande variedade de magias melódicas projetadas para encantar outros e alinhá-los com seus desejos caprichosos.
+Embora tenham corpos de homens atraentes e vigorosos, grande parte do dom sedutor dos sátiros reside em seu talento musical. Com o auxílio de sua célebre flauta de pã, o sátiro é capaz de tecer uma ampla variedade de melodias mágicas concebidas para encantar os outros e alinhá-los aos seus desejos caprichosos.
 
-Além de suas constantes folias, os sátiros frequentemente atuam como guardiões das criaturas em seus lares florestais, e qualquer um que consiga transformar a luxúria do sátiro em ira provavelmente se encontrará enfrentando animais perigosos que cercam o fauno.
+Além de suas eternas folias, os sátiros atuam frequentemente como guardiões das criaturas de suas matas, e qualquer um que consiga transformar a luxúria de um fauno em fúria logo se verá cercado por animais perigosos prontos para defendê-lo.
 ]],
 [race_ed_dd2]=[[
 ]],
@@ -2141,14 +2141,14 @@ Além de suas constantes folias, os sátiros frequentemente atuam como guardiõe
 [race_ed_dd4]=[[
 ]],
 [race_ed_phy]=[[
-O corpo de um sátiro é quase sempre o de um homem atraente e bem constituído, com cabelos vermelhos ou castanho-cereja, enquanto seus cascos e chifres são pretos como carvão.
+O corpo de um sátiro é quase sempre o de um homem atraente e bem-constituído, com cabelos ruivos ou castanho-acobreados e cascos e chifres pretos como azeviche.
 
-Um sátiro tem aproximadamente a mesma altura e peso de um meio-elfo.
+O sátiro tem altura e peso semelhantes aos de um meio-elfo.
 ]],
 [race_ed_btl]=[[
-Os sentidos aguçados de um sátiro tornam quase impossível surpreendê-lo na natureza. Por outro lado, com sua graça e agilidade naturais, os sátiros podem se aproximar sorrateiramente de viajantes que não observam cuidadosamente a selva ao redor.
+Os sentidos aguçados do sátiro tornam quase impossível surpreendê-lo nos ermos. Por outro lado, graças à sua graça e agilidade naturais, os sátiros conseguem se aproximar furtivamente de viajantes desatentos.
 
-Uma vez engajado em combate, um sátiro desarmado ataca com um poderoso cabeçada. Um sátiro que espera problemas provavelmente estará armado com um arco e uma adaga e costuma disparar flechas de um esconderijo, enfraquecendo o inimigo antes de se aproximar.
+Ao entrar em combate desarmado, o sátiro ataca com uma cabeçada potente. Quando espera problemas, costuma se armar com um arco e uma adaga, disparando flechas de posições ocultas para enfraquecer o inimigo antes do combate corpo a corpo.
 ]],
 [race_ed_soc]=[[
 ]],
@@ -2166,77 +2166,77 @@ Uma vez engajado em combate, um sátiro desarmado ataca com um poderoso cabeçad
 -- 人形怪物	Monstrous Humanoid
 
 
-s_powerful_charge		="Carga Poderosa"
-s_powerful_charge_d		=[[Um minotauro tipicamente inicia uma batalha carregando contra um oponente, abaixando a cabeça para colocar seus poderosos chifres em ação.
+s_powerful_charge		="Investida poderosa"
+s_powerful_charge_d		=[[O minotauro normalmente inicia a batalha investindo contra um oponente, abaixando a cabeça para golpear com seus chifres poderosos.
 
-Adicione dano de gore dobrado ao primeiro carregamento de cada batalha.]]
+Adiciona o dobro do dano de chifrada à primeira investida de cada combate.]]
 
-s_natural_cunning		="Astúcia Natural"
-s_natural_cunning_d		=[[Embora os minotauros não sejam especialmente inteligentes, eles possuem astúcia inata e capacidade lógica.
+s_natural_cunning		="Astúcia natural"
+s_natural_cunning_d		=[[Embora os minotauros não sejam especialmente inteligentes, possuem uma astúcia inata e grande raciocínio lógico.
 
-Isso lhes confere imunidade a magias de labirinto, impede que se percam e permite que rastreiem inimigos.
+Isso concede imunidade à magia Labirinto, impedindo que se percam e permitindo rastrear inimigos.
 
-Além disso, nunca são pegos desprevenidos.]]
+Além disso, eles nunca ficam desprevenidos.]]
 
 s_minotaur="Minotauro"
-s_minotaur_c="Com o corpo de um homem poderosamente construído e a cabeça de um touro rosnante, esta criatura bate os cascos como se se preparasse para carregar."
+s_minotaur_c="Com o corpo de um homem musculoso e a cabeça de um touro furioso, esta criatura bate os cascos no chão como se preparasse uma investida."
 s_minotaur_fav_cls=""
 s_minotaur_traits=[[
-<b c=tg>+8 For, +4 Con, <c=tr>-4 Int, -2 Cha: </c></b>Minotauros são muito fortes e resistentes, mas nascem de maldições, têm uma mente retorcida e são extremamente vingativos.
+<b c=tg>+8 For, +4 Con, <c=tr>-4 Int, -2 Car: </c></b>Minotauros são muito fortes e resistentes, mas nascem de maldições, têm mentes perturbadas e são extremamente vingativos.
 
-<b>Dados de Vida Raciais: </b>Um minotauro começa com seis níveis de humanoide monstruoso, que fornecem 6d8 Dados de Vida.
+<b>Dados de Vida raciais: </b>Um minotauro começa com seis níveis de Humanoide Terrível, que fornecem 6d8 Dados de Vida.
 
-<b>Perícias Raciais: </b>Os níveis de humanoide monstruoso de um minotauro dão a ele pontos de perícia iguais a 9 x (2 + modificador de Int). Suas perícias de classe são Intimidar, Saltar, Ouvir, Procurar e Observar. Minotauros têm um bônus racial de +4 em testes de Procurar, Observar e Ouvir.
+<b>Perícias raciais: </b>Os níveis de Humanoide Terrível do minotauro concedem pontos de perícia iguais a 9 x (2 + modificador de Int). Suas perícias de classe são Intimidação, Salto, Ouvir, Procurar e Observar. Os minotauros possuem um bônus racial de +4 em testes de Procurar, Observar e Ouvir.
 
-<b>Talentos Raciais: </b>Os níveis de humanoide monstruoso de um minotauro dão a ele três talentos.
+<b>Talentos raciais: </b>Os níveis de Humanoide Terrível do minotauro concedem três talentos.
 
-<b>Armadura: </b>+5 bônus de armadura natural.
+<b>Armadura: </b>Bônus de +5 na armadura natural.
 
-<b>Armas Naturais: </b>Gore (1d8).{hlp_nwpn}
+<b>Armas naturais: </b>Chifrada (1d8).{hlp_nwpn}
 
-<b>Proficiência em Armas: </b>Proficiente com a greataxe e todas as armas simples.
+<b>Proficiência com armas: </b>Proficiente com machado grande e todas as armas simples.
 
-<b>Qualidades Especiais: </b><t=@pwr_powerful_charge c=fc_b>Carga Poderosa</t>, <t=@pwr_natural_cunning c=fc_b>Astúcia Natural</t>, <t=@pwr_scent c=fc_b>Olfato</t>.
+<b>Qualidades especiais: </b><t=@pwr_powerful_charge c=fc_b>Investida poderosa</t>, <t=@pwr_natural_cunning c=fc_b>Astúcia natural</t>, <t=@pwr_scent c=fc_b>Faro</t>.
 ]]
 s_minotaur_langs=[[
-<b>Línguas Automáticas: </b>Comum e Gigante.
-<b>Línguas Bônus: </b>Orc, Goblin e Terrano.
+<b>Idiomas automáticos: </b>Comum e gigante.
+<b>Idiomas adicionais: </b>Orc, goblin e terran.
 
-<c=twc>Minotauros falam Gigante.</c>
+<c=twc>Minotauros falam o idioma do Gigante.</c>
 ]]
 s_minotaur_d=[[
-Com o corpo de um homem poderosamente construído e a cabeça de um touro, um minotauro tem mais de 2,1 metros de altura e pesa cerca de 317 quilos.
+Com o corpo de um homem musculoso e a cabeça de um touro, o minotauro mede mais de 2,10 m de altura e pesa em torno de 315 kg.
 
-Nada guarda rancor como um minotauro. Muitas culturas têm lendas sobre como os primeiros minotauros foram criados por deuses vingativos ou ofendidos que puniram os humanos torcendo suas formas, roubando-les a inteligência e a beleza, e dando-les cabeças de touro.
+Ninguém guarda tanto rancor quanto um minotauro. Muitas culturas contam lendas de como os primeiros minotauros foram criados por deuses vingativos que puniram humanos deformando seus corpos, roubando sua inteligência e beleza e dando-lhes cabeças de touro.
 
-No entanto, a maioria dos minotauros modernos despreza essas lendas e acredita que não são zombarias divinas, mas sim paradigmas divinos criados por um senhor demônio potente e cruel chamado Baphomet.
+No entanto, a maioria dos minotauros modernos despreza essas lendas, acreditando que não são aberrações divinas, mas sim modelos perfeitos criados por um cruel e poderoso lorde demônio chamado Baphomet.
 ]]
 s_minotaur_eds={
 [race_ed_dd1]=[[
-Nada guarda rancor como um minotauro. Desprezado pelas raças civilizadas há séculos e nascido de uma maldição divina, os minotauros caçam, matam e devoram humanoides menores em retaliação a ofensas reais ou imaginárias desde que alguém se lembra.
+Ninguém guarda tanto rancor quanto um minotauro. Desprezados pelas raças civilizadas há séculos e nascidos de uma maldição divina, os minotauros caçam, matam e devoram humanoides menores em retaliação a ofensas reais ou imaginárias desde tempos imemoriais.
 
-Muitas culturas têm lendas sobre como os primeiros minotauros foram criados por deuses vingativos ou ofendidos que puniram os humanos torcendo suas formas, roubando-les a inteligência e a beleza, e dando-les cabeças de touro. Contudo, a maioria dos minotauros modernos despreza essas lendas e acredita que não são zombarias divinas, mas sim paradigmas divinos criados por um senhor demônio potente e cruel chamado Baphomet.
+Muitas culturas contam lendas de como os primeiros minotauros foram criados por deuses vingativos que puniram humanos deformando seus corpos, roubando sua inteligência e beleza e dando-lhes cabeças de touro. No entanto, a maioria dos minotauros modernos despreza essas lendas, acreditando que não são aberrações divinas, mas sim modelos perfeitos criados por um cruel e poderoso lorde demônio chamado Baphomet.
 ]],
 [race_ed_dd2]=[[
-A caverna tradicional do minotauro é um labirinto, seja um labirinto legítimo construído para confundir, um acidental como o sistema de esgoto de uma cidade, ou um naturalmente formado como um emaranhado de cavernas e outras passagens subterrâneas.
+O covil tradicional de um minotauro é um labirinto, seja uma estrutura construída para desorientar e confundir, um emaranhado acidental como os esgotos de uma cidade ou uma formação natural como um complexo de cavernas e passagens subterrâneas.
 
-Usando sua astúcia inata, os minotauros utilizam seus labirintos para irritar inimigos desavisados que os procuram ou que simplesmente tropeçam nas cavernas e se perdem, caçando lentamente os intrusos enquanto tentam em vão encontrar uma saída. Só quando o desespero realmente se instala o minotauro avança para atacar suas vítimas perdidas.
+Valendo-se de sua astúcia inata, os minotauros utilizam seus labirintos para atormentar inimigos incautos que os procuram ou que simplesmente se perdem ao tropeçar em seus domínios, caçando lentamente os invasores enquanto eles tentam em vão achar uma saída. Apenas quando o desespero se instala por completo é que o minotauro avança para abater suas vítimas encurraladas.
 
-Ao lidar com um grupo, os minotauros frequentemente deixam uma criatura escapar, para espalhar a história de horror e atrair outros aos seus labirintos na esperança de matar as bestas. Claro, para os minotauros, esses heróis em potencial são refeições deliciosas.
+Ao lidar com um grupo, os minotauros frequentemente deixam um sobrevivente escapar para espalhar a história de horror e atrair novos aventureiros ao labirinto na esperança de matar a fera. É claro que, para os minotauros, esses pretensos heróis não passam de refeições deliciosas.
 ]],
 [race_ed_dd3]=[[
-Minotauros também podem ser encontrados a serviço de um monstro ou criatura maligna mais poderosa, servindo-a enquanto ainda podem caçar e se alimentar como quiserem.
+Minotauros também podem ser encontrados a serviço de monstros mais poderosos ou de criaturas malignas, trabalhando para eles desde que continuem livres para caçar e se banquetear como quiserem.
 
-Normalmente isso significa guardar algum objeto poderoso ou local valioso, mas também pode ser um tipo de trabalho mercenário, caçando os inimigos de seu mestre.
+Geralmente, isso envolve guardar um artefato poderoso ou um local de grande valor, mas também pode assumir a forma de trabalho mercenário, caçando os inimigos de seu mestre.
 ]],
 [race_ed_dd4]=[[
 ]],
 [race_ed_phy]=[[
 ]],
 [race_ed_btl]=[[
-Minotauros preferem combate corpo a corpo, onde sua grande força lhes serve bem.
+Os minotauros preferem o combate corpo a corpo, onde sua força descomunal se destaca.
 
-Minotauros são combatentes relativamente diretos, usando seus chifres para ferir gravemente a criatura viva mais próxima quando o combate começa.
+São combatentes relativamente diretos, usando seus chifres para golpear com violência a criatura viva mais próxima assim que o combate começa.
 ]],
 [race_ed_soc]=[[
 ]],
@@ -2251,39 +2251,39 @@ Minotauros são combatentes relativamente diretos, usando seus chifres para feri
 }
 
 
-s_centaur_charge		="Carga de Centauro"
-s_centaur_charge_d		="Um centauro empunhando uma arma de alcance causa dano dobrado ao carregar, assim como um cavaleiro em montaria."
+s_centaur_charge		="Investida do centauro"
+s_centaur_charge_d		="Um centauro empunhando uma arma com alcance causa o dobro de dano ao realizar uma investida, exatamente como um cavaleiro montado."
 
 s_centaur="Centauro"
-s_centaur_c="Esta criatura tem a parte superior bronzeada pelo sol de um guerreiro experiente e a parte inferior de um cavalo de guerra elegante."
-s_centaur_fav_cls="Centauros vivem em tribos que vagueiam por vastas planícies ou nas bordas de florestas antigas. São caçadores lendários e guerreiros habilidosos."
+s_centaur_c="Esta criatura possui o torso bronzeado de um guerreiro veterano e o corpo inferior de um cavalo de guerra vigoroso."
+s_centaur_fav_cls="Centauros vivem em tribos que percorrem vastas planícies ou os limites de florestas arcanas. São caçadores lendários e guerreiros habilidosos."
 s_centaur_traits=[[
-<b c=tg>+8 For, +4 Dex, +4 Con, +2 Wis, <c=tr>-2 Int: </c></b>Centauros são fortes e resistentes, flexíveis e alertas, mas geralmente pouco perspicazes e selvagens.
+<b c=tg>+8 For, +4 Des, +4 Con, +2 Sab, <c=tr>-2 Int: </c></b>Centauros são fortes, resistentes, ágeis e atentos, mas geralmente rudes e de raciocínio lento.
 
-<b>Dados de Vida Raciais: </b>Um centauro começa com quatro níveis de humanoide monstruoso, que fornecem 4d8 Dados de Vida.
+<b>Dados de Vida raciais: </b>Um centauro começa com quatro níveis de humanoide terrível, que fornecem 4d8 Dados de Vida.
 
-<b>Perícias Raciais: </b>Os níveis de humanoide monstruoso de um centauro dão a ele pontos de perícia iguais a 7 x (2 + modificador de Int). Suas perícias de classe são Ouvir, Mover Silenciosamente, Observar e Sobrevivência.
+<b>Perícias raciais: </b>Os níveis de humanoide terrível do centauro concedem pontos de perícia iguais a 7 x (2 + modificador de Int). Suas perícias de classe são Ouvir, Mover-se em Silêncio, Observar e Sobrevivência.
 
-<b>Talentos Raciais: </b>Os níveis de humanoide monstruoso de um centauro dão a ele dois talentos.
+<b>Talentos raciais: </b>Os níveis de humanoide terrível do centauro concedem dois talentos.
 
-<b>Armadura: </b>+3 bônus de armadura natural.
+<b>Armadura: </b>Bônus de +3 na armadura natural.
 
-<b>Proficiência em Armas e Armadura: </b>Proficiente com armas simples e armas marciais (lâminas pesadas, arcos).
+<b>Proficiência com armas e armaduras: </b>Proficiente com armas simples e armas marciais (lâminas pesadas, arcos).
 
-<b>Qualidades Especiais: </b><t=@pwr_centaur_charge c=fc_b>Carga de Centauro</t>.
+<b>Qualidades especiais: </b><t=@pwr_centaur_charge c=fc_b>Investida do centauro</t>.
 ]]
 s_centaur_langs=[[
-<b>Línguas Automáticas: </b>Sylvan e Élfico.
-<b>Línguas Bônus: </b>Comum, Gnomo e Halfling.
+<b>Idiomas automáticos: </b>Silvestre e élfico.
+<b>Idiomas adicionais: </b>Comum, gnômico e halfling.
 
-<c=twc>Centaurs geralmente falam Sylvan e Élfico, mas indivíduos relativamente inteligentes também falam Comum.</c>
+<c=twc>Centauros geralmente falam silvestre e élfico, mas indivíduos mais inteligentes também falam comum.</c>
 ]]
 s_centaur_d=[[
-Caçadores lendários e guerreiros habilidosos, centaurs são parte homem e parte cavalo.
+Caçadores lendários e guerreiros habilidosos, os centauros são metade homem e metade cavalo.
 
-Os centaurs são uma raça antiga que só lentamente está aceitando o mundo moderno. Em alguns casos raros, porém, tribos inteiras sob líderes progressistas passaram a comerciar ou fazer alianças com outras comunidades humanoides - tipicamente elfos, mas às vezes gnomos, e raramente humanos ou anões.
+Os centauros formam um povo antigo que apenas lentamente começa a aceitar o mundo moderno. Em raros casos, contudo, tribos inteiras lideradas por chefes progressistas passaram a comerciar ou forjar alianças com outras comunidades humanoides.
 
-Embora a maioria dos centaurs ainda viva em tribos que vagueiam vastas planícies ou as bordas de florestas eldritch, muitos abandonaram os caminhos isolacionistas de seus ancestrais para caminhar entre as cidades mais cosmopolitas do mundo.
+Embora a maioria dos centauros ainda viva em tribos errantes pelas vastas planícies ou nas bordas de florestas místicas, muitos abandonaram o isolacionismo de seus ancestrais para caminhar entre as cidades mais cosmopolitas do mundo.
 ]]
 s_centaur_eds={
 [race_ed_dd1]=[[
@@ -2295,31 +2295,31 @@ s_centaur_eds={
 [race_ed_dd4]=[[
 ]],
 [race_ed_phy]=[[
-Um centaur é parte homem e parte cavalo. É tão grande quanto um cavalo de carga, mas muito mais alto e um pouco mais pesado.
+O centauro é metade homem e metade cavalo. É tão grande quanto um cavalo de tração, porém muito mais alto e ligeiramente mais pesado.
 
-Tipicamente encontrados nas bordas da civilização, esses povos estoicos variam amplamente em aparência, seus tons de pele geralmente parecem profundamente bronzeados mas semelhantes aos humanos que habitam regiões próximas, enquanto suas partes inferiores adotam as colorações dos equinos locais.
+Geralmente encontrados nas bordas da civilização, esses seres estoicos variam muito em aparência: seu tom de pele costuma ser profundamente bronzeado, semelhante ao dos humanos das regiões próximas, enquanto a metade inferior adota a pelagem dos equinos locais.
 
-Cabelos e olhos de centaur tendem a cores mais escuras e suas feições costumam ser largas, enquanto a massa geral de seus corpos é influenciada pelo tamanho dos cavalos que suas partes inferiores lembram. Assim, enquanto um centaur médio tem mais de 2,1 metros de altura e pesa mais de 900 kg, há vastas variações regionais - de corredores esguios das planícies a caçadores robustos das montanhas.
+Os cabelos e olhos dos centauros tendem a cores escuras e suas feições costumam ser largas, enquanto o porte físico geral é influenciado pela raça do cavalo à qual sua metade inferior se assemelha. Assim, embora um centauro médio meça mais de 2,10 m de altura e pese mais de 900 kg, há enormes variações regionais, de corredores de planícies a assustadores caçadores das montanhas.
 
-Centaurs normalmente vivem cerca de 60 anos. Centaurs falam Sylvan e Élfico.
+Os centauros costumam viver cerca de 60 anos. Falam o idioma silvestre e élfico.
 ]],
 [race_ed_btl]=[[
 ]],
 [race_ed_soc]=[[
 ]],
 [race_ed_rel]=[[
-Distantes das outras raças e até mesmo em conflito com sua própria espécie, os centaurs são uma raça antiga que só lentamente está aceitando o mundo moderno.
+Distantes de outras raças e em atrito constante até mesmo entre si, os centauros são um povo antigo que apenas aos poucos aceita o mundo moderno.
 
-Em alguns casos raros, porém, tribos inteiras sob líderes progressistas passaram a comerciar ou fazer alianças com outras comunidades humanoides - tipicamente elfos, mas às vezes gnomos, e raramente humanos ou anões.
+Em raros casos, contudo, tribos inteiras lideradas por chefes progressistas passam a comerciar ou forjar alianças com outras comunidades humanoides, principalmente elfos, mas por vezes gnomos, e raramente humanos ou anões.
 
-Muitas raças permanecem cautelosas em relação aos centaurs, porém, principalmente devido a lendas de bestas territoriais e aos frequentes encontros violentos que os centaurs têm com colonos obstinados e países expansionistas.
+Muitas raças permanecem receosas com os centauros, em grande parte devido a lendas sobre homens-fera territorialistas e aos frequentes confrontos violentos que os centauros travam contra colonos obstinados e reinos expansionistas.
 ]],
 [race_ed_aln]=[[
 ]],
 [race_ed_adv]=[[
-Embora a maioria dos centaurs ainda viva em tribos que vagueiam vastas planícies ou as bordas de florestas eldritch, muitos abandonaram os caminhos isolacionistas de seus ancestrais para caminhar entre as cidades mais cosmopolitas do mundo.
+Embora a maioria dos centauros ainda viva em tribos errantes pelas vastas planícies ou nos limites de florestas arcanas, muitos abandonaram o isolacionismo de seus ancestrais para viver entre as cidades mais cosmopolitas do mundo.
 
-Frequentemente, esses centaurs de espírito livre são considerados párias e são rejeitados por suas próprias tribos, tornando a decisão de deixar uma tribo pesada.
+Frequentemente, esses centauros de espírito livre são considerados párias e rejeitados por suas próprias tribos, tornando a decisão de partir um fardo pesado.
 ]],
 [race_ed_nam]=[[
 ]],
@@ -2327,619 +2327,619 @@ Frequentemente, esses centaurs de espírito livre são considerados párias e s�
 
 
 s_medusa	= "Medusa"
-s_medusa_c	= "Esta mulher esbelta e atraente tem olhos estranhamente brilhantes e uma cabeleira cheia de cobras sibilantes."
-s_medusa_d	= [[Medusas são criaturas semelhantes a humanos com cobras ao invés de cabelo. A distâncias de 30 pés ou mais, uma medusa pode facilmente passar por uma mulher bonita se usar algo para cobrir suas tranças serpenteantes - ao vestir roupas que ocultam sua cabeça e rosto, pode ser confundida com um humano em distâncias ainda mais próximas.
+s_medusa_c	= "Esta mulher atraente e esguia tem olhos estranhamente brilhantes e uma cabeleira inteira formada por serpentes sibilantes."
+s_medusa_d	= [[Medusas são criaturas humanoides com serpentes no lugar de cabelos. A distâncias de 9 m ou mais, uma medusa pode facilmente se passar por uma mulher bela se cobrir suas mechas serpentinas; usando roupas que ocultem a cabeça e o rosto, ela pode ser confundida com uma humana a distâncias ainda menores.
 
-Uma medusa típica tem de 5 a 6 pés de altura e aproximadamente o mesmo peso que um humano. Medusas falam Comum.
+Uma medusa típica mede de 1,50 m a 1,80 m de altura e tem peso semelhante ao de um humano. As medusas falam comum.
 
-Uma medusa tenta disfarçar sua verdadeira natureza até que a vítima pretendida esteja dentro do alcance de seu olhar petrificante, usando subterfúgios e jogos de blefe para convencer o alvo de que não há perigo. Ela usa armas normais para atacar aqueles que desviam o olhar ou sobrevivem ao seu olhar, enquanto suas cobras venenosas atacam oponentes adjacentes.]]--A medusa is indistinguishable from a normal human at distances greater than 30 feet (or closer, if its face is concealed). The creature often wears garments that enhance its body while hiding its face behind a hood or veil.
+A medusa tenta disfarçar sua verdadeira natureza até que a vítima pretendida esteja ao alcance de seu olhar petrificante, recorrendo a ardis e blefes para convencer o alvo de que não há perigo. Ela utiliza armas comuns para atacar aqueles que desviam os olhos ou sobrevivem ao seu olhar, enquanto suas serpentes venenosas atacam oponentes adjacentes.]]--A medusa is indistinguishable from a normal human at distances greater than 30 feet (or closer, if its face is concealed). The creature often wears garments that enhance its body while hiding its face behind a hood or veil.
 
-s_medusa_e	= [[Medusas usam mentiras e disfarces que ocultam seus rostos para chegar perto o suficiente dos oponentes para usar seu olhar petrificante, embora gostem de brincar com suas presas e possam disparar flechas à distância para conduzir inimigos a armadilhas.
+s_medusa_e	= [[As medusas usam mentiras e disfarces que cobrem o rosto para se aproximar o bastante de seus oponentes e usar o olhar petrificante, embora gostem de brincar com a presa e possam disparar flechas de longe para conduzir os inimigos até armadilhas.
 
-Algumas gostam de criar decorações intrincadas a partir de suas vítimas, usando seus restos petrificados como detalhes em suas tocas pantanosas, mas a maioria das medusas cuida de esconder as evidências de seus conflitos anteriores para que novos inimigos não tenham aviso prévio de sua presença.
+Algumas adoram criar decorações macabras com suas vítimas, usando os restos petrificados como adornos em seus covis pantanosos, mas a maioria toma o cuidado de ocultar os vestígios de combates passados para que novos invasores não tenham aviso prévio de sua presença.
 
-Acostumadas a se esconder, medusas nas cidades são geralmente ladinas, enquanto as da natureza frequentemente se passam por patrulheiros ou rastreadores. As medusas mais notórias e lendárias, porém, são aquelas que avançam como bardos ou clérigos.
+Acostumadas a se ocultar, as medusas nas cidades costumam ser ladinas, enquanto as que vivem nos ermos costumam se passar por patrulheiras ou rastreadoras. As medusas mais notórias e lendárias, contudo, são aquelas que adquirem níveis de barda ou clériga.
 
-Carismáticas e inteligentes, medusas urbanas costumam estar envolvidas com guildas de ladrões ou outros aspectos do submundo criminoso. Medusas podem formar alianças com criaturas cegas ou mortos-vivos inteligentes, ambos imunes ao seu olhar petrificante.
+Carismáticas e inteligentes, as medusas urbanas frequentemente se envolvem com guildas de ladrões ou outros setores do submundo do crime. Elas podem forjar alianças com criaturas cegas ou mortos-vivos inteligentes, ambos imunes ao seu olhar petrificante.
 
-Medusas conjuradoras frequentemente servem como oráculos ou profetas, geralmente habitando locais remotos de poder lendário ou história infame. Essas medusas-oráculo desfrutam enormemente de seus papéis e, se apresentadas com os presentes e bajulações adequados, os segredos que oferecem podem ser bastante úteis.
+Medusas conjuradoras costumam atuar como oráculos ou profetisas, habitando locais remotos de poder lendário ou fama sinistra. Essas profetisas sentem enorme prazer em seu ofício e, se bajuladas e presenteadas com as dádivas certas, os segredos que revelam podem ser de grande ajuda.
 
-É claro que as tocas de tais criaturas poderosas são abundantemente decoradas com estátuas daqueles que as ofenderam, portanto, o buscador de conhecimento é bem aconselhado a avançar cuidadosamente durante tais encontros.
+É claro que os covis de criaturas tão poderosas são fartamente decorados com estátuas daqueles que as ofenderam; portanto, quem busca conhecimento faz bem em agir com extrema cautela durante esses encontros.
 
-Todas as medusas conhecidas são femininas. Raramente, uma medusa pode decidir manter um humanoide masculino como parceiro, geralmente com a ajuda de elixires de amor ou magia similar, e sempre toma cuidado para não petrificar seu prisioneiro - pelo menos até se cansar de sua companhia.]]
-
-
-s_harpy		= "Harpy"
-s_harpy_c	= "Exceto pelas asas esfarrapadas e pés com garras, esta criatura se assemelha a uma mulher selvagem com um olhar indomável."
-s_harpy_d	= [[Exceto pelas asas esfarrapadas e pés com garras, uma harpia se assemelha a uma mulher selvagem com um olhar indomável.
-
-As harpias gostam de encantar viajantes desavisados com suas canções mágicas e conduzi-los a tormentos indescritíveis. Só quando uma harpia termina de brincar com seus novos "brinquedos" é que a liberta do sofrimento ao matá-los e consumi-los.
-
-As harpias tendem a usar bugigangas e quinquilharias roubadas de suas vítimas, pois gostam de se deleitar com os ornamentos brilhantes da humanidade. De perto, essas criaturas exalam o fedor de vítimas consumidas, e raramente deixam criaturas ainda não cativadas se aproximarem, para que não sintam o sangue e a decomposição em suas penas. Por essa razão, muitas harpias usam perfumes e óleos aromáticos.
-
-As harpias apresentam diferenças marcantes em diferentes regiões. Algumas parecem um amálgama de urubus e mulheres, enquanto outras ostentam marcas regais de falcões ou águias em suas penas. Grupos raros de harpias em áreas isoladas e tropicais até têm penas coloridas semelhantes a papagaios.]]
-
-s_harpy_e	= [[Frequentemente vistas como criaturas cruéis e corrompidas, as harpias sabem como as criaturas pensam e agem. Essa compreensão lhes dá vantagem ao buscar suas presas favoritas.
-
-Enquanto criaturas da selva caem facilmente vítimas de suas canções cativantes, essas vilas mulheres-pássaro preferem suas presas temperadas com pensamentos complexos e conscientes. Presas fáceis resultam em refeições entediantes.
-
-Embora sejam essencialmente selvagens e sem remorso por suas ações, várias harpias vivem próximas a sociedades humanoides e gostam de negociar com criaturas que consideram potenciais presas.
+Todas as medusas conhecidas são mulheres. Raramente, uma medusa pode decidir manter um macho humanoide como companheiro, geralmente com a ajuda de elixires do amor ou magias similares, tomando sempre o cuidado de não petrificar seu prisioneiro, ao menos até se cansar da companhia dele.]]
 
 
-<b>Harpy Archer</b>
-Um caçador cruel e bandido errante, o arqueiro harpia treinou como combatente especializado em combate à distância. Arqueiros harpia frequentemente tornam-se mercenários, vendendo seus serviços ao maior lance. Quando não estão empregados, sustentam-se como ladrões de estradas, forçando caravanas mercantes a pagar dinheiro de proteção.]]
+s_harpy		= "Harpia"
+s_harpy_c	= "Salvo pelas asas esfarrapadas e pés com garras afiadas, esta criatura lembra uma mulher selvagem de olhar feroz."
+s_harpy_d	= [[Salvo pelas asas esfarrapadas e pés com garras afiadas, a harpia lembra uma mulher selvagem de olhar feroz.
+
+As harpias adoram encantar viajantes desafortunados com seus cantos mágicos, conduzindo-os a tormentos inenarráveis. Apenas quando terminam de brincar com seus novos "brinquedos" é que elas os libertam do sofrimento, matando-os e devorando-os.
+
+As harpias costumam usar berloques e bugigangas roubados de suas vítimas, já que apreciam os adornos brilhantes da humanidade. De perto, essas criaturas exalam o fedor das presas consumidas; por isso, raramente deixam criaturas não encantadas se aproximarem demais, para que não sintam o cheiro de sangue e podridão em suas penas. Por essa razão, muitas harpias se banham em perfumes e óleos aromáticos.
+
+As harpias apresentam aparências muito distintas em diferentes regiões: algumas parecem uma mistura de abutres e mulheres, enquanto outras exibem em suas penas as marcas nobres de gaviões ou falcões. Ninhadas raras em partes isoladas e tropicais do mundo chegam a ter plumagens coloridas como as dos papagaios.]]
+
+s_harpy_e	= [[Frequentemente vistas como criaturas perversas e corrompidas, as harpias compreendem como os outros seres pensam e agem. Esse entendimento lhes garante grande vantagem na hora de caçar suas refeições favoritas.
+
+Embora animais selvagens caiam facilmente sob o efeito de seus cantos cativantes, essas mulheres-pássaro vis preferem que suas refeições venham temperadas com pensamentos complexos de seres inteligentes: presas fáceis resultam em banquetes sem graça.
+
+Apesar de serem selvagens e não sentirem remorso algum por seus atos, várias harpias vivem próximas a sociedades humanoides e adoram parlamentar com criaturas que consideram refeições em potencial.
 
 
-s_hag		= "Hag"
-s_hag_d		= [[Embora diferentes bruxas sejam únicas em aparência e maneirismo, elas compartilham muitos aspectos. Todas assumem a forma de velhas cujas silhuetas curvadas contradizem seu poder feroz e rapidez.
+<b>Harpia arqueira</b>
+Caçadora cruel e salteadora errante, a harpia arqueira treinou como guerreira especializada em combate à distância. Harpias arqueiras frequentemente se tornam mercenárias, vendendo seus serviços a quem pagar mais. Quando sem trabalho, ganham a vida como ladras de estrada, extorquindo dinheiro de proteção de caravanas de mercadores.]]
 
-As bruxas são tremendamente fortes. Elas são naturalmente resistentes a magias e podem conjurar magia própria. As bruxas frequentemente se reúnem para formar covis. Um covi, geralmente contendo uma bruxa de cada tipo, pode usar poderes além dos dos dos membros individuais.
 
-As bruxas falam Gigante e Comum.]]
+s_hag		= "Megera"
+s_hag_d		= [[Embora diferentes megeras sejam únicas em aparência e maneirismos, elas compartilham muitos aspectos. Todas assumem a forma de anciãs decrépitas cujos corpos curvados disfarçam sua força impressionante e agilidade.
+
+As megeras são tremendamente fortes. Possuem resistência natural a magias e são capazes de conjurar seus próprios feitiços. Elas frequentemente se reúnem em conciliábulos: um conciliábulo, geralmente composto por uma megera de cada tipo, é capaz de conjurar poderes que vão muito além dos feitiços individuais de cada integrante.
+
+As megeras falam gigante e comum.]]
 
 
 -- 异界生物	Outsider
 
 
-s_celestial_creature	= "Celestial Creature"
-s_celestial_creature_d	= [[Criaturas celestiais habitam os planos superiores, os reinos do bem, embora se assemelhem a seres encontrados no Plano Material. Elas são mais regais e mais belas que suas contrapartes terrenas.
+s_celestial_creature	= "Criatura celestial"
+s_celestial_creature_d	= [[Criaturas celestiais habitam os Planos Superiores, os reinos da bondade, embora se assemelhem a seres encontrados no Plano Material. Elas são mais nobres e belas que suas contrapartes terrenas.
 
-Criaturas celestiais frequentemente apresentam cores metálicas (geralmente prata, ouro ou platina). Elas podem ser confundidas com meio-celestiais, criaturas mais poderosas que surgem quando um celestial se acasala com um ser não celestial.]]
+Criaturas celestiais costumam exibir tons metálicos (geralmente prata, ouro ou platina). Podem ser confundidas com meio-celestiais, criaturas mais poderosas geradas pela união de um ser celestial com uma criatura não celestial.]]
 
 
-s_fiendish_creature		= "Fiendish Creature"
-s_fiendish_creature_d	= [[Criaturas diabólicas habitam os planos inferiores, os reinos do mal, embora se assemelhem a seres encontrados no Plano Material. Elas são mais temíveis em aparência do que seus equivalentes terrestres.]]
+s_fiendish_creature		= "Criatura abissal"
+s_fiendish_creature_d	= [[Criaturas abissais habitam os Planos Inferiores, os reinos da maldade, embora se assemelhem a seres encontrados no Plano Material. Elas possuem uma aparência muito mais aterrorizante que suas contrapartes terrenas.]]
 
 
 s_half_celestial	= "Meio-celestial"
-s_half_celestial_d	= [[Independentemente da forma, os meio-celestiais são sempre formosos e agradáveis aos sentidos, possuindo pele dourada, olhos cintilantes, asas angelicais ou algum outro sinal de sua natureza superior.]]
+s_half_celestial_d	= [[Não importa a sua forma, os meio-celestiais são sempre belos e encantadores aos sentidos, ostentando pele dourada, olhos brilhantes, asas angelicais ou algum outro sinal evidente de sua natureza superior.]]
 
 
-s_half_fiend	= "Meio-demoníaco"
-s_half_fiend_d	= [[Independentemente da forma, um meio-demoníaco é sempre horrível de se ver, possuindo escamas escuras, chifres, olhos vermelhos brilhantes, asas de morcego, um odor fétido ou algum outro sinal óbvio de que está contaminado com o mal.]]
+s_half_fiend	= "Meio-demônio"
+s_half_fiend_d	= [[Não importa a sua forma, um meio-demônio é sempre horrendo de se contemplar, possuindo escamas escuras, chifres, olhos vermelhos flamejantes, asas de morcego, odor fétido ou algum outro sinal evidente de sua mácula maligna.]]
 
 
 s_angel		= "Anjo"
-s_angel_d	= [[Anjos são uma raça de celestiais, ou forasteiros bons, nativos dos Planos Exteriores alinhados ao bem.
+s_angel_d	= [[Os anjos são uma raça de celestiais, ou extraplanares bondosos, nativos dos Planos Exteriores de tendência boa.
 
-Anjos podem ter qualquer alinhamento bom. Independentemente de seu alinhamento, anjos nunca mentem, trapaceiam ou roubam. Eles são impecavelmente honoráveis em todas as suas interações e frequentemente provam ser os mais confiáveis e diplomáticos de todos os celestiais.
+Os anjos podem pertencer a qualquer tendência boa. Independentemente de sua tendência, os anjos nunca mentem, trapaceiam ou roubam: são impecavelmente honrados em todas as suas relações e costumam ser os mais confiáveis e diplomáticos entre todos os celestiais.
 
-Todos os anjos são abençoados com aparência formosa, embora suas aparências reais variem amplamente.
+Todos os anjos são agraciados com aparência bela, embora suas formas reais variem bastante.
 
-Anjos falam Celestial, Infernal e Dracônico, embora possam falar com quase qualquer criatura graças à sua habilidade de línguas.]]
+Os anjos falam celestial, infernal e dracônico, embora possam se comunicar com quase qualquer criatura graças à sua habilidade idiomas.]]
 
 
-s_archon	= "Arcanjo"
-s_archon_d	= [[Arcanjos são uma raça de celestiais, ou forasteiros bons, nativos dos Planos Exteriores alinhados ao bem legal.
+s_archon	= "Arconte"
+s_archon_d	= [[Os arcontes são uma raça de celestiais, ou extraplanares bondosos, nativos dos Planos Exteriores de tendência leal e boa.
 
-Arcanjos falam Celestial, Infernal e Dracônico, mas podem falar com quase qualquer criatura graças à sua habilidade de línguas.]]
+Os arcontes falam celestial, infernal e dracônico, mas podem se comunicar com quase qualquer criatura graças à sua habilidade idiomas.]]
 
 
 s_demon		= "Demônio"
-s_demon_d	= [[Demônios são uma raça de criaturas nativas dos planos alinhados ao caos e ao mal. Eles são a personificação da ferocidade e atacarão qualquer criatura apenas por puro divertimento - até outros demônios.
+s_demon_d	= [[Os demônios são criaturas nativas dos planos de tendência caótica e má. Eles são a ferocidade personificada e atacam qualquer criatura por pura diversão, inclusive outros demônios.
 
-Demônios falam Abissal, Celestial e Dracônico.]]
+Os demônios falam abissal, celestial e dracônico.]]
 
 
 s_devil		= "Diabo"
-s_devil_d	= [[Diabos são demônios dos planos alinhados ao mal legal.
+s_devil_d	= [[Os diabos são ínferos nativos dos planos de tendência leal e má.
 
-Muitos diabos são cercados por uma aura de medo, que usam para dispersar grupos poderosos e derrotar oponentes aos poucos.
+Muitos diabos são envolvidos por uma aura de medo, que utilizam para dispersar grupos poderosos e derrotar seus oponentes um a um.
 
-Diabos com habilidades semelhantes a magias usam suas habilidades de ilusão para enganar e confundir os inimigos ao máximo. Um truque favorito é criar reforços ilusórios; os inimigos nunca podem ter certeza se uma ameaça é apenas uma ilusão ou diabos reais invocados que se juntam à batalha.
+Os diabos dotados de habilidades similares a magia empregam suas ilusões para enganar e desorientar os inimigos ao máximo. Um de seus truques favoritos é criar reforços ilusórios: seus adversários nunca sabem ao certo se a ameaça é apenas uma ilusão ou se são verdadeiros diabos invocados entrando no combate.
 
-Diabos falam Infernal, Celestial e Dracônico.]]
+Os diabos falam infernal, celestial e dracônico.]]
 
 
-s_planetouched		= "Tocado pelo Plano"
-s_planetouched_d	= [[Tocado pelo plano é uma palavra geral para descrever alguém que pode rastrear sua linhagem até um forasteiro, geralmente um demônio ou celestial.
+s_planetouched		= "Tocado pelos planos"
+s_planetouched_d	= [[Tocado pelos planos é um termo geral para descrever alguém cuja linhagem remonta a um ser extraplanar, geralmente um ínfero ou celestial.
 
-Os efeitos de ter um ser sobrenatural em sua herança duram por muitas gerações. Embora não tão dramaticamente alterados como um meio-celestial ou meio-demoníaco, os tocados pelo plano ainda retêm algumas qualidades especiais.
+Os efeitos de possuir um ser sobrenatural na ancestralidade perduram por muitas gerações. Embora não sejam tão profundamente alterados quanto um meio-celestial ou meio-demônio, os tocados pelos planos ainda preservam qualidades especiais.
 
-Aasimar e tiefling são as variedades mais comuns de tocados pelo plano. Aasimar são humanos com algum traço de sangue celestial em suas veias, e tieflings têm alguma demonicidade em sua árvore genealógica.]]
+Aasimar e tiefling são as variedades mais comuns de tocados pelos planos: os aasimars são humanos com traços de sangue celestial nas veias, enquanto os tieflings carregam herança abissal ou infernal em sua árvore genealógica.]]
 
 
 s_aasimar		= "Aasimar"
-s_aasimar_c		= "Esta mulher sobrenaturalmente bela parece humana, mas emana uma estranha sensação de calma e benevolência."
-s_aasimar_d		= [[Aasimar geralmente são altos, de boa aparência e geralmente agradáveis. Alguns têm um traço físico menor sugerindo sua herança, como cabelo prateado, olhos dourados ou um olhar intensamente incomum.
+s_aasimar_c		= "Esta mulher sobrenaturalmente bela até parece humana, mas emana uma estranha sensação de calma e benevolência."
+s_aasimar_d		= [[Os aasimars são geralmente altos, atraentes e afáveis. Alguns possuem pequenos traços físicos que revelam sua linhagem, como cabelos prateados, olhos dourados ou um olhar de intensidade sobrenatural.
 
-A maioria dos aasimar é decididamente alinhada ao bem. Eles lutam contra causas malignas e tentam persuadir outros a fazer o que é certo. Ocasionalmente assumem o aspecto vingativo e julgador de seu ancestral celestial, mas isso é raro.]]
-s_aasimar_fav_cls="Aasimar geralmente apreciam um concurso justo e direto. Contra um inimigo particularmente maligno, porém, eles lutam com total convicção e até a morte."
+A maioria dos aasimars tem tendência indiscutivelmente boa. Eles combatem causas malignas e tentam guiar os outros para o caminho do bem. Ocasionalmente, assumem o aspecto vingativo e julgador de seu ancestral celestial, mas isso é raro.]]
+s_aasimar_fav_cls="Aasimars geralmente apreciam disputas justas e diretas. Contra um inimigo especialmente maligno, contudo, lutam com convicção absoluta e até a morte."
 s_aasimar_traits=[[
-<b c=tg>+2 Wis, +2 Cha: </b>Aasimar são perspicazes, confiantes e afáveis.
+<b c=tg>+2 Sab, +2 Car: </b>Aasimars são perspicazes, confiantes e carismáticos.
 
-<b>Habilidoso: </b>+2 de bônus racial em testes de Percepção e Ouvir.]]
+<b>Perito: </b>Bônus racial de +2 em testes de Observar e Ouvir.]]
 .."\n\n"..xs_lbl("s_res_ace_5")
-.."\n\n".."<b>Habilidade Semelhante a Magia: </b>Pode conjurar <t=@pwr_sp_lt_3 c=fc_b>Luz do Dia</t> uma vez por dia. O nível do conjurador é igual ao nível do personagem."
+.."\n\n".."<b>Habilidade similar a magia: </b>Pode conjurar <t=@pwr_sp_lt_3 c=fc_b>luz do dia</t> uma vez ao dia. O nível de conjurador é igual ao nível do personagem."
 s_aasimar_langs=[[
-<b>Línguas Automáticas: </b>Comum e Celestial.
-<b>Línguas Bônus: </b>Dracônico, Anão, Élfico, Gnômico, Halfling e Silvano.
+<b>Idiomas automáticos: </b>Comum e celestial.
+<b>Idiomas adicionais: </b>Anão, dracônico, élfico, gnômico, halfling e silvestre.
 
-<c=twc>Aasimar falam Comum e Celestial.</c>
+<c=twc>Aasimars falam comum e celestial.</c>
 ]]
 s_aasimar_eds={
 [race_ed_dd1]=[[
-Aasimar são humanos com uma quantidade significativa de sangue celestial ou de outro forasteiro bom em sua ascendência. Embora nem sempre sejam benevolentes, aasimar tendem mais a atos de bondade do que ao mal, e gravitam em direção a fés ou organizações associadas aos celestiais.
+Os aasimars são humanos com uma parcela expressiva de sangue celestial ou de outros extraplanares bondosos em sua ancestralidade. Embora nem sempre sejam benevolentes, os aasimars inclinam-se mais a atos de bondade do que ao mal e gravitam em direção a crenças ou organizações ligadas aos celestiais.
 
-A herança aasimar pode permanecer dormente por gerações, aparecendo repentinamente no filho de dois pais aparentemente humanos. A maioria das sociedades interpreta nascimentos de aasimar como bons presságios, embora deva ser reconhecido que alguns aasimar aproveitam a reputação de sua espécie, subvertendo brutalmente as expectativas dos outros com atos de crueldade aterrorizante ou vilania absoluta. "É sempre aquele que você menos suspeita" é o axioma que esses aasimar malignos seguem, e frequentemente levam vidas duplas como cidadãos respeitáveis ou heróis falsos, mantendo sua corrupção bem oculta. Felizmente, esses poucos são a exceção e não a regra.
+A herança aasimar pode permanecer adormecida por gerações, manifestando-se de repente no filho de dois pais aparentemente humanos. A maioria das sociedades interpreta o nascimento de um aasimar como um bom presságio, embora seja preciso reconhecer que alguns indivíduos se aproveitam da boa fama de seu povo, subvertendo brutalmente as expectativas alheias com atos de terrível crueldade ou vilania descarada. "É sempre quem você menos suspeita" é o lema desses raros aasimars malignos, que costumam levar vidas duplas como cidadãos exemplares ou falsos heróis, mantendo sua corrupção bem oculta. Felizmente, esses indivíduos são a exceção, e não a regra.
 ]],
 [race_ed_dd2]=[[
-Aasimar são humanos com uma quantidade significativa de sangue celestial ou de outro forasteiro bom em sua ascendência. Aasimar não são sempre bons, mas essa é uma tendência natural deles, e eles gravitam para fés boas ou organizações associadas aos celestiais.
+Os aasimars são humanos com uma parcela considerável de sangue celestial ou de outros seres extraplanares bondosos em sua linhagem. Eles nem sempre são bons, mas essa é sua inclinação natural, sentindo atração por religiões benévolas ou ordens associadas aos celestiais.
 
-A herança aasimar pode ficar oculta por gerações, aparecendo repentinamente no filho de dois pais aparentemente humanos. A maioria das sociedades interpreta nascimentos de aasimar como bons presságios.
+A herança aasimar pode ficar oculta por gerações, surgindo de repente no filho de pais aparentemente humanos. A maioria das sociedades considera o nascimento de um aasimar um auspício favorável.
 
-Aasimar parecem quase humanos, exceto por algum traço físico menor que revela sua herança incomum. Características típicas de aasimar são cabelo que brilha como metal, cor de olhos ou pele incomum, ou até halos dourados brilhantes.
+Os aasimars parecem humanos comuns, exceto por pequenos traços físicos que revelam sua ascendência incomum: cabelos com brilho metálico, olhos ou pele de tons exóticos ou até auréolas douradas reluzentes.
 ]],
 [race_ed_phy]=[[
-Aasimar parecem quase humanos, exceto por algum traço físico menor que revela sua herança incomum.
+Os aasimars se parecem com humanos comuns, exceto por pequenos traços físicos que denunciam sua herança extraordinária.
 
-Características típicas de aasimar incluem cabelo que brilha como metal, olhos de tom joia, cor de pele lustrosa, ou até halos dourados e brilhantes.
+Traços típicos incluem cabelos de brilho metálico, olhos com cores de pedras preciosas, pele reluzente ou até auréolas douradas e luminosas.
 ]],
 [race_ed_btl]=s_aasimar_fav_cls,
 [race_ed_soc]=[[
-Aasimar não podem realmente ser considerados como tendo uma sociedade independente própria. Como um ramo da humanidade, eles adotam as normas sociais ao seu redor, embora a maioria se sinta atraída pelos elementos da sociedade que trabalham para a reparação de injustiças e o alívio do sofrimento.
+Não se pode dizer que os aasimars possuam uma sociedade independente própria. Como uma ramificação da humanidade, eles adotam os costumes das culturas ao seu redor, embora a maioria se sinta atraída por grupos dedicados a combater injustiças e aliviar o sofrimento.
 
-Isso às vezes os coloca do lado errado da lei em sociedades mais tirânicas, mas aasimar podem ser cuidadosos e astutos quando necessário, capazes de assumir uma fachada dissimulada para desviar a atenção dos opressores para outro lugar.
+Isso por vezes os coloca em conflito com as leis em sociedades tirânicas, mas os aasimars sabem ser cautelosos e astutos quando necessário, capazes de manter aparências para desviar a atenção dos opressores.
 
-Enquanto aasimar corruptos podem ser solitários ou estabelecer sociedades secretas para ocultar seu envolvimento em crimes, aasimar justos são frequentemente encontrados congregando em número como parte de organizações alinhadas ao bem, especialmente (embora nem sempre) igrejas e ordens religiosas.
+Enquanto aasimars corrompidos tendem a ser solitários ou fundar sociedades secretas para ocultar seus crimes, os aasimars honrados costumam se reunir em número expressivo em organizações bondosas, em especial (embora não exclusivamente) igrejas e ordens religiosas.
 ]],
 [race_ed_rel]=[[
-Aasimar são mais comuns e se sentem mais à vontade em comunidades humanas. Isso é especialmente verdadeiro para aqueles cuja linhagem é mais distante e que carregam apenas marcas tênues de sua ascendência celestial.
+Os aasimars são mais comuns e se sentem mais à vontade em comunidades humanas. Isso é verdade sobretudo para aqueles de linhagem mais distante, que trazem apenas sutis marcas de sua ancestralidade divina.
 
-Não está claro por que o toque do celestial é sentido muito mais fortemente na humanidade do que em outras raças, embora possa ser que a adaptabilidade inerente da humanidade e a afinidade por mudança sejam responsáveis pela evolução dos aasimar como uma raça distinta. Talvez as características raciais endêmicas de outras raças sejam muito profundamente enraizadas, muito presentes e muito resistentes à mudança. Quaisquer que sejam as relações que outras raças tenham tido com os habitantes dos planos superiores, a prole de tais uniões é extremamente rara e nunca se reproduziu verdadeiramente.
+Não se sabe ao certo por que a centelha celestial se manifesta com tanta força na humanidade e não em outras raças; talvez a adaptabilidade e a plasticidade humanas sejam as responsáveis pelo surgimento dos aasimars como um povo distinto. É possível que os traços hereditários de outras raças sejam fortes e arraigados demais para permitir tais mudanças. Sejam quais forem as uniões que outros povos tenham tido com habitantes dos Planos Superiores, seus frutos são raríssimos e nunca se consolidaram como uma linhagem contínua.
 
-No entanto, mesmo que geralmente tendam a sociedades humanas, aasimar podem se sentir confortáveis em praticamente qualquer ambiente. Eles possuem uma graça social fácil e são desarmantemente afáveis. Eles se dão bem com meio-elfos, que compartilham um status marginal semelhante ao não totalmente humano, embora suas relações sejam frequentemente menos cordiais com meio-orcs, que não têm paciência para as palavras e rostos excessivamente bonitos dos aasimar. Courtiers élficos às vezes descartam os aasimar como pouco sofisticados, e os criticam por dependerem de charme natural para superar gafes. Talvez de todas as raças conhecidas, os gnomos acham os aasimar mais fascinantes, e têm uma apreciação intensa por suas variadas aparências assim como o misticismo que envolve sua herança celestial.
+Contudo, mesmo que prefiram sociedades humanas, os aasimars conseguem se ambientar em quase qualquer lugar. Possuem uma graça social natural e um carisma cativante. Dão-se muito bem com meio-elfos, que compartilham uma condição semelhante de não pertencerem totalmente a um único mundo; por outro lado, suas relações costumam ser mais tensas com meio-orcs, que não têm paciência para rostos delicados e palavras pomposas. Nobres élficos às vezes consideram os aasimars simplórios, criticando-os por dependerem do charme natural para contornar gafes sociais. De todas as raças, talvez os gnomos sejam os mais fascinados pelos aasimars, demonstrando profundo apreço por suas aparências exóticas e pelo misticismo de sua herança celestial.
 ]],
-[race_ed_aln]=[[ 
-Aasimars são geralmente de alinhamento bom, embora isso não seja necessariamente universal, e aasimars que viraram as costas à retidão podem cair em um abismo insondável de depravação.
+[race_ed_aln]=[[
+Os aasimars quase sempre possuem tendência boa, embora isso não seja uma regra absoluta; aqueles que viram as costas para a retidão podem cair em um abismo insondável de depravação.
 
-Na maioria das vezes, porém, aasimars favorecem deuses de honra, valor, proteção, cura e refúgio, ou fés simples e prosaicas de lar, comunidade e família. Alguns também seguem os caminhos da arte, música e saber, encontrando verdade e sabedoria na beleza e no aprendizado.
+Na maior parte dos casos, contudo, os aasimars veneram divindades da honra, bravura, proteção, cura e refúgio, ou crenças simples voltadas ao lar, à comunidade e à família. Alguns também seguem caminhos ligados à arte, à música e ao conhecimento, encontrando verdade e sabedoria na beleza e no saber.
 ]],
-[race_ed_adv]=[[ 
-Aasimars frequentemente se tornam aventureiros, pois muitas vezes não se sentem realmente em casa na sociedade humana e sentem o chamado de um destino maior.
+[race_ed_adv]=[[
+Aasimars frequentemente se tornam aventureiros, pois costumam não se sentir plenamente integrados à sociedade humana e sentem o chamado de um destino grandioso.
 
-Clérigos e paladinos são os mais abundantes em suas fileiras, embora bardos e feiticeiros não sejam incomuns entre aqueles que têm afinidade com magia arcana. Bárbaros aasimar são raros, mas quando nascidos em tais tribos costumam ascender à liderança e encorajar seus clãs a abraçar totens celestiais.
+Clérigos e paladinos são os mais numerosos em suas fileiras, embora bardos e feiticeiros não sejam raros entre aqueles com apreço pela magia arcana. Bárbaros aasimars são incomuns, mas, quando nascem em tribos selvagens, costumam ascender à liderança e incentivar seus clãs a adotar totens celestiais.
 ]],
-[race_ed_nam]=[[ 
-<c=twa>Nomes Masculinos:</c>
+[race_ed_nam]=[[
+<c=twa>Nomes masculinos:</c>
 Aritian, Beltin, Cernan, Cronwier, Eran, Ilamin, Maudril, Okrin, Parant, Tural, Wyran, Zaigan.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Arken, Arsinoe, Davina, Drinma, Imesah, Masozi, Nijena, Niramour, Ondrea, Rhialla, Valtyra.
 ]],
 }
 
 
 s_tiefling		= "Tiefling"
-s_tiefling_c	= "Este homem esguio zomba enquanto desembainha sua espada. Pequenos chifres e uma cauda espinhosa revelam que ele é algo mais que humano."
-s_tiefling_d	= [[Diversos e frequentemente desprezados pela sociedade humanoide, tieflings são mortais manchados com o sangue de demônios.
+s_tiefling_c	= "Este sujeito alto e magro abre um sorriso debochado enquanto saca a espada. Chifrinhos e uma cauda com farpas deixam claro que ele passa longe de ser apenas humano."
+s_tiefling_d	= [[Variados e quase sempre malvistos pelos povos civilizados, os tieflings são mortais com sangue de demônios e diabos correndo nas veias.
 
-Outras raças raramente confiam neles, e essa falta de empatia geralmente faz com que tieflings abracem o mal, a depravação e a fúria que fervem dentro de seu sangue corrupto.
+Como quase ninguém confia neles, a maioria acaba se entregando de vez à maldade, ao ódio e aos vícios que seu sangue maldito pede.
 
-Poucos selecionados veem a luta para suprimir tais desejos sombrios como motivação para um heroísmo grandioso.]]
-s_tiefling_fav_cls="Os tieflings são sorrateiros, sutis e geralmente ardilosos. Preferem atacar de emboscada e normalmente evitam um combate justo se puderem."
-s_tiefling_traits=[[ 
-<b c=tg>+2 Dex, +2 Int, <c=tr>-2 Cha: </c></b>Tieflings são ágeis no corpo e na mente, mas são intrinsecamente estranhos.
+Mas alguns poucos usam a luta diária contra essa escuridão como combustível para se tornarem heróis de verdade.]]
+s_tiefling_fav_cls="Tieflings são traiçoeiros, discretos e cheios de truques. Preferem pegar os inimigos de surpresa e evitam brigas diretas sempre que podem."
+s_tiefling_traits=[[
+<b c=tg>+2 Des, +2 Int, <c=tr>-2 Car: </c></b>Tieflings são rápidos de corpo e mente, mas sua aura bizarra afasta as pessoas.
 
-<b>Talento: </b>+2 bônus racial em testes de Blefar e Esconder.]]
+<b>Perito: </b>Bônus racial de +2 em testes de Blefar e Esconder-se.]]
 .."\n\n"..xs_lbl("s_res_cef_5")
-.."\n\n".." <b>Habilidade Similar a Magia: </b>Pode conjurar <t=@pwr_sp_dk_2 c=fc_b>Escuridão</t> uma vez por dia. O nível do conjurador é igual ao nível do personagem."
-s_tiefling_langs=[[ 
-<b>Línguas Automáticas: </b>Comum e Infernal.
-<b>Línguas Bônus: </b>Dracônico, Anão, Élfico, Gnômico, Goblin, Halfling e Orc.
+.."\n\n".."<b>Habilidade similar a magia: </b>Pode lançar <t=@pwr_sp_dk_2 c=fc_b>escuridão</t> 1 vez ao dia. O nível de conjurador é igual ao nível do personagem."
+s_tiefling_langs=[[
+<b>Idiomas automáticos: </b>Comum e infernal.
+<b>Idiomas adicionais: </b>Anão, dracônico, élfico, gnômico, goblin, halfling e orc.
 
-<c=twc>Tieflings falam Comum e Infernal.</c>
+<c=twc>Tieflings falam comum e infernal.</c>
 ]]
 s_tiefling_eds={
-[race_ed_dd1]=[[ 
-Simultaneamente mais e menos que mortais, os tieflings são descendentes de humanos e demônios. Com sangue de outro mundo e traços correspondentes, os tieflings são frequentemente rejeitados e desprezados por medo reativo.
+[race_ed_dd1]=[[
+Nem humanos normais, nem demônios completos, os tieflings são o resultado do cruzamento de mortais com criaturas infernais. Carregando traços bizarros e sangue das profundezas, eles costumam ser alvos de medo e preconceito por onde passam.
 
-A maioria dos tieflings nunca conhece seu progenitor demoníaco, pois a união que gerou sua maldição ocorreu gerações antes. A mancha é duradoura e persistente, frequentemente manifestando-se ao nascer ou às vezes mais tarde na vida, como uma bênção poderosa, embora muitas vezes indesejada.
+A maioria nunca sequer viu a criatura que deu início à linhagem, já que essa união maldita aconteceu gerações atrás. Só que a herança é teimosa: passa de geração em geração e pode se manifestar no berço ou bem mais tarde na vida, trazendo um poder formidável, mesmo que muitas vezes indesejado.
 
-Apesar de sua aparência demoníaca e origens do submundo, os tieflings têm a capacidade humana de escolher seu destino, e enquanto muitos abraçam sua herança sombria e se alinham com poderes demoníacos, outros rejeitam suas predileções mais obscuras. Embora o poder de seu sangue chame quase todo tiefling para fúria, destruição e ira, até a prole de uma súcubo pode tornar-se um santo e o neto de um demônio do abismo um herói inesperado.
+Apesar da cara de monstro e da origem maligna, os tieflings têm a mesma liberdade que qualquer mortal para escolher quem querem ser. Muitos se rendem de vez ao chamado das trevas e se juntam aos demônios, mas outros batem o pé e recusam esse destino. O sangue nas veias pode até clamar por fúria e destruição, mas até a filha de uma súcubo pode se tornar santa, e o neto de um lorde do inferno pode acabar virando um herói.
 ]],
-[race_ed_dd2]=[[ 
-Tieflings são humanos com sangue demoníaco, diabólico ou de outro outsider maligno em sua ascendência. Frequentemente perseguidos por sua aparência estranha e maneirismos antinaturais, a maioria dos tieflings disfarça sua natureza ou é forçada a viver nas margens ou subterrâneos da sociedade civilizada. Embora não nasçam malignos, esse é um caminho fácil para eles, especialmente pois a maioria sofre nas mãos de pessoas "normais" enquanto cresce.
+[race_ed_dd2]=[[
+Tieflings são humanos que carregam sangue de demônios, diabos ou outros seres do plano inferior na árvore genealógica. Perseguidos pela aparência estranha e pelo jeito inquietante de agir, muitos escondem quem são ou acabam empurrados para os cantos mais perigosos e decadentes das cidades. Não nascem maus, mas esse é um caminho que encontram fácil, principalmente depois de passar a infância apanhando e sofrendo nas mãos de gente dita "normal".
 
-Tieflings parecem principalmente humanos, exceto por alguns traços físicos que revelam sua herança estranha. 
+Eles parecem quase humanos, a não ser por detalhes físicos que entregam sua herança bizarra.
 ]],
-[race_ed_phy]=[[ 
-Nenhum tiefling se parece com outro; o sangue demoníaco que corre em suas veias se manifesta de forma inconsistente, concedendo-lhes uma variedade de traços demoníacos.
+[race_ed_phy]=[[
+Não existem dois tieflings iguais: o sangue infernal se manifesta de um jeito completamente imprevisível em cada um.
 
-Um tiefling pode parecer um humano com pequenos chifres, uma cauda espinhosa e olhos de cor estranha, enquanto outro pode apresentar uma boca cheia de presas, pequenas asas e garras, e ainda outro pode possuir o cheiro perpétuo de sangue, incensos fétidos e enxofre.
+Um tiefling pode parecer uma pessoa comum, só que com chifrinhos, rabo pontiagudo e olhos de cores estranhas; outro já nasce com boca cheia de presas, asinhas de morcego e garras; e um terceiro pode exalar um cheiro eterno de sangue, enxofre e incenso profano.
 
-Tipicamente, essas qualidades remetem de alguma forma ao tipo de demônio que gerou a linhagem sanguínea do tiefling, mas mesmo assim a mistura de sangue humano e demoníaco raramente é regida por leis mortais e sensatas, e a enorme flexibilidade que produz nos tieflings é algo maravilhoso, variando de estranhamente belo a absolutamente terrível.
+Normalmente, esses traços lembram o tipo de demônio ou diabo da linhagem, mas a mistura de sangue mortal com o inferno nunca segue regra nenhuma. O visual pode variar do estranhamente atraente ao puro pesadelo.
 ]],
 [race_ed_btl]=s_tiefling_fav_cls,
-[race_ed_soc]=[[ 
-Tieflings no Plano Material raramente criam seus próprios assentamentos e propriedades. Em vez disso, vivem nas margens da terra onde nasceram ou escolhem se estabelecer. A maioria das sociedades vê os tieflings como aberrações ou maldições, mas em culturas onde há interações frequentes com demônios invocados, e especialmente onde o culto a demônios, diabos ou outros outsiders malignos é legal ou obrigatório, os tieflings podem ser muito mais numerosos e aceitos, até mesmo valorizados como bênçãos de seus senhores demoníacos.
+[race_ed_soc]=[[
+No Plano Material, tieflings quase nunca fundam cidades ou comunidades próprias. Eles costumam viver à margem dos reinos onde nasceram. A maior parte das pessoas os enxerga como aberrações ou maus agouros; mas em reinos que fazem pactos com demônios ou onde o culto a entidades malignas é liberado, os tieflings são bem mais comuns e chegam a ser tratados como abençoados pelos mestres infernais.
 
-Tieflings raramente encontram outro da sua espécie, e assim geralmente adotam simplesmente a cultura e os maneirismos de seus pais humanos. Em outros planos, tieflings formam enclaves de sua própria espécie. Mas frequentemente esses enclaves são menos que harmoniosos - a diversidade de formas e filosofias dos tieflings é uma fonte inerente de conflito entre os membros da raça, e clãs e facções se formam constantemente em uma hierarquia em constante mudança onde apenas os mais oportunistas ou ardilosos obtêm vantagem. Apenas aqueles de linhagens comuns ou que conseguem separar sua visão de mundo da natureza intrinsecamente egoísta, ardilosa e maligna de seu nascimento conseguem encontrar verdadeira aceitação, camaradagem e terreno comum entre outros de sua espécie.
+Como raramente encontram outros como eles, a maioria simplesmente adota os costumes da família humana. Já nos outros planos, até formam comunidades próprias, mas a convivência é um barril de pólvora: a variedade de linhagens e ideias gera brigas o tempo todo, cheias de panelinhas e traições onde só quem joga sujo sobe na vida. Amizade e confiança de verdade entre eles só existem quando compartilham o mesmo sangue ou quando deixam de lado o egoísmo e a malícia naturais do seu nascimento.
 ]],
-[race_ed_rel]=[[ 
-Tieflings enfrentam uma quantidade significativa de preconceito da maioria das outras raças, que os veem como descendentes de demônios, sementes do mal, monstros e maldições persistentes sobre o mundo.
+[race_ed_rel]=[[
+Os tieflings sofrem preconceito pesado de quase todo mundo, sendo tratados como crias do demônio, monstros ou pragas que não deveriam existir.
 
-Com muita frequência, raças civilizadas os evitam ou marginalizam, enquanto as mais monstruosas simplesmente os temem e rejeitam a menos que sejam forçadas ou intimidadas a aceitá-los. Mas meio-elfos, meio-orcs, fetchlings e, curiosamente, aasimars tendem a vê-los como espíritos afins que são frequentemente rejeitados ou que não se encaixam na maioria das sociedades por causa de seu nascimento.
+Com frequência, os povos civilizados os empurram para fora dos muros, enquanto os povos terríveis os rejeitam na base da violência. Por outro lado, meio-elfos, meio-orcs, fetchlings e, curiosamente, os aasimars costumam se identificar com eles, já que também sabem na pele o que é ser rejeitado por puro preconceito de berço.
 
-A suposição generalizada de que tieflings são inerentemente malignos - por mais infundada que seja - impede que muitos se integrem facilmente à maioria das culturas no Plano Material, exceto em nações extremamente cosmopolitas ou influenciadas planarmente.
+Essa mania generalizada de achar que todo tiefling já nasce mau é o que impede a maioria de viver em paz, a não ser em grandes metrópoles ou lugares acostumados com o trânsito de seres planares.
 ]],
-[race_ed_aln]=[[ 
-Apesar de sua herança demoníaca e da insidiosa influência do preconceito, tieflings podem ter qualquer alinhamento. Muitos deles caem nas sombras dos desejos sombrios que assombram suas psique, e cedem à sedução do mal sussurrante interior, porém outros rejeitam firmemente suas origens e lutam ativamente contra as tentações malignas e as suposições negativas que enfrentam dos outros ao praticar atos de bondade. A maioria, no entanto, busca simplesmente encontrar seu próprio caminho no mundo, embora tendam a adotar uma visão muito amoral e neutra ao fazê-lo.
+[race_ed_aln]=[[
+Apesar do sangue ruim e de todo o ódio que recebem, tieflings podem ter qualquer alinhamento moral. Muitos caem na conversa dos impulsos sombrios que atormentam sua mente e se entregam ao mal, mas outros batem o pé e fazem questão de agir com honra para provar que os outros estão errados. No fim das contas, a maioria só quer cuidar da própria vida, adotando uma postura neutra e sem frescuras.
 
-Embora muitas criaturas simplesmente assumam que tieflings adoram demônios e diabos, suas visões religiosas são tão variadas quanto suas formas físicas. Tieflings individuais adoram todo tipo de divindade, mas são igualmente propensos a rejeitar a religião completamente. Aqueles que cedem aos sussurros sombrios que assombram a psique de todos os tieflings servem a todo tipo de poderosos demônios.
+E embora muita gente ache que todo tiefling reza para o diabo, a fé deles varia tanto quanto sua aparência. Há quem seja devoto de deuses de toda espécie, assim como há quem não queira saber de religião nenhuma. Os que se entregam ao lado sombrio costumam servir a lordes demoníacos e diabólicos de todo tipo.
 ]],
-[race_ed_adv]=[[ 
-Tieflings raramente se integram às sociedades mortais que chamam de lar. Atraídos pela vida de aventureiro como método de fuga, esperam fazer uma vida melhor para si, provar sua liberdade da mancha de seu sangue, ou punir um mundo que os teme e rejeita.
+[race_ed_adv]=[[
+Como quase nunca encontram um lar acolhedor, muitos tieflings partem para a estrada como aventureiros. Entram nessa vida para fugir do passado, tentar enriquecer, provar que não são monstros ou simplesmente se vingar de um mundo que sempre os rejeitou.
 
-Tieflings se tornam ladinos habilidosos, magos poderosos e, especialmente, feiticeiros formidáveis, já que seu sangue potente os capacita. Aqueles que sucumbem ao mal interior frequentemente se tornam clérigos poderosos de poderes demoníacos.
+Eles são excelentes ladinos, magos talentosos e feiticeiros impressionantes, já que o sangue mágico dá uma bela vantagem. Os que abraçam o mal costumam se tornar clérigos temíveis a serviço de forças infernais.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Baru, Dellisar, Maldrek, Molos, Sarvin, Shoremoth, Temerith, Voren, Zoren.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Allizsah, Indranna, Kasidra, Kilarra, Mellisan, Mordren, Nisha.
 ]],
 }
 
 
-s_pc_elm_a="Sílfo"
-s_pc_elm_a_c="Esta mulher pálida e frágil, com o cabelo ondulando em uma brisa inexistente, parece que pode desaparecer em névoa a qualquer minuto."
-s_pc_elm_a_fav_cls="Esse amor combinado por subterfúgio e a habilidade de escapar de qualquer situação comprometida torna os sílfos perfeitamente adequados a vidas como ladinos, ladrões e espiões, e sob a aparência tímida e frágil do sílfos médio esconde-se uma mente capaz e calculista, constantemente avaliando a concorrência e analisando as saídas mais eficazes de qualquer sala."
+s_pc_elm_a="Sílfide"
+s_pc_elm_a_c="Esta mulher franzina e pálida, com cabelos que flutuam como se soprasse uma brisa invisível, parece que vai se desmanchar em névoa a qualquer momento."
+s_pc_elm_a_fav_cls="O talento para agir na surdina e a facilidade para escapar de enrascadas fazem das sílfides ladinas, ladras e espiãs naturais. Por trás do jeitinho tímido e indefeso de uma sílfide comum, esconde-se uma mente afiada e calculista, que mede os adversários de cima a baixo e já grava as melhores saídas da sala."
 s_pc_elm_a_traits=[[
-<b c=tg>+2 Dex, +2 Int, <c=tr>-2 Con: </c></b>Sílfos são rápidos e perspicazes, mas frágeis e delicados.]]
+<b c=tg>+2 Des, +2 Int, <c=tr>-2 Con: </c></b>Sílfides são rápidas e astutas, mas têm corpo franzino e delicado.]]
 .."\n\n"..xs_lbl("s_res_ace_5")
 .."\n\n"..xs_lbl("s_res_spl_air_race_1")
 .."\n\n"..[[
-<b>Treinado: </b>+2 bônus racial em testes de Esconder-se, Ouvir, Disfarçar e Obter Informação.
+<b>Perito: </b>Bônus racial de +2 em testes de Esconder-se, Ouvir, Disfarce e Obter Informações.
 
-<b>Habilidades semelhantes a magia: </b>Pode lançar <t=@pwr_sp_litn c=fc_b>Lightning Bolt</t>, <t=@pwr_sp_displacement c=fc_b>Displacement</t>, <t=@pwr_sp_cats_grace c=fc_b>Cat's Grace</t> uma vez por dia. O nível de conjurador é igual ao nível do personagem.
+<b>Habilidades similares a magia: </b>Pode lançar <t=@pwr_sp_litn c=fc_b>relâmpago</t>, <t=@pwr_sp_displacement c=fc_b>deslocamento</t> e <t=@pwr_sp_cats_grace c=fc_b>graça do gato</t> 1 vez ao dia. O nível de conjurador é igual ao nível do personagem.
 ]]
 s_pc_elm_a_langs=[[
-<b>Línguas automáticas: </b>Common and Auran.
-<b>Línguas bônus: </b>Aquan, Dwarven, Elven, Gnome, Halfling, Ignan, and Terran.
+<b>Idiomas automáticos: </b>Comum e auran.
+<b>Idiomas adicionais: </b>Anão, aquan, élfico, gnômico, halfling, ignan e terran.
 
-<c=twc>Sílfos falam Common and Auran.</c>
+<c=twc>Sílfides falam comum e auran.</c>
 ]]
 s_pc_elm_a_d=[[
-Povo etéreo do elemento ar, os sílfos são o resultado de sangue humano misturado com o de povos elementais aéreos.
+Criaturas etéreas ligadas ao elemento do ar, as sílfides nascem da união do sangue humano com o de seres dos ventos.
 
-Como ifrits, oreads e undines, eles podem se tornar poderosos feiticeiros elementais com domínio sobre sua respectiva esfera elemental.
+Assim como os ifrits, oreadas e ondinas, elas podem se tornar feiticeiras elementais formidáveis, dominando os poderes do ar.
 
-Eles tendem a ser belos e ágeis, e têm talento para escutar aos segredos.
+Costumam ser graciosas e esguias, com uma curiosidade insaciável para ouvir a conversa dos outros.
 ]]
 s_pc_elm_a_eds={
 [race_ed_dd1]=[[
-Nascidos dos descendentes de humanos e seres do elemento ar como djinn, os sílfos são uma raça tímida e reclusa consumida por curiosidade intensa.
+Nascidas da união entre humanos e seres do ar como os gênios djinns, as sílfides são criaturas tímidas e reservadas, mas com uma curiosidade que não cabe no peito.
 
-Os sílfos passam suas vidas se misturando à multidão, permanecendo despercebidos enquanto espionam e escutam os segredos das pessoas ao seu redor. Eles chamam esse hobby de "ouvir o vento", e para muitos sílfos isso se torna uma obsessão.
+Elas passam a vida se camuflando na multidão, sempre invisíveis enquanto espiam e ouvem as conversas ao redor. Chamam esse hábito de "escutar o vento", e para muitas isso vira uma verdadeira obsessão.
 
-Os sílfos confiam em seus intelectos capazes e calculistas e no conhecimento obtido ao escutar segredos para livrá-los do perigo.
+Na hora do aperto, confiam na mente afiada e nos segredos que pescaram por aí para escapar do perigo.
 ]],
 [race_ed_dd2]=[[
-Sílfos são humanos cujas árvores genealógicas incluem seres elementais do ar, como djinn. Eles tendem a ser pálidos e finos a ponto de parecer delicados, embora seus corpos esguios sejam mais resilientes do que aparentam. Enquanto muitos podem passar despercebidos pelas multidões humanas, os sílfos exibem sua herança de maneiras sutis, e quem os estuda cuidadosamente às vezes percebe que brisas parecem seguir um sílfo onde quer que ele vá, até mesmo dentro de salas sem janelas. Quando consumidos por acessos de raiva ou paixão, essas tendências se tornam mais evidentes, com ventos cercando o sílfo, despenteando seu cabelo ou derrubando pequenos objetos das prateleiras. Muitos sílfos têm marcas complexas em sua pele pálida que se assemelham a pequenos desenhos espirais como tatuagens azuis e cinzas, e os mais exóticos de sua espécie têm cabelos que se torcem e enrolam quase como se fossem feitos de névoa viva.
+As sílfides trazem no sangue a herança de criaturas do ar, como os djinns. São pálidas e tão magrinhas que parecem de vidro, mas aguentam o tranco muito melhor do que a aparência sugere. Embora consigam passar no meio do povo sem chamar atenção, sua origem sempre deixa pistas sutis: quem repara bem nota que uma brisa leve parece seguir a sílfide por onde ela anda, até mesmo em quartos fechados sem janela nenhuma. Quando ficam irritadas ou muito empolgadas, o vento sopra de verdade, levantando seus cabelos e derrubando coisas das estantes. Muitas têm marcas azuis e cinzentas na pele que lembram tatuagens em espiral, e as mais raras têm cabelos ondulados que parecem feitos de pura névoa.
 
-Como pessoas, os sílfos tendem a ser tímidos e reclusos, misturando-se às multidões ou evitando habilidosamente aqueles que não desejam encontrar. Ainda que frequentemente prefiram manipular situações e evitar conflitos, a maioria dos sílfos permanece intensamente curiosa sobre outras pessoas, e muitas vezes vai a grandes esforços para espionar ou escutar segredos daqueles que despertam seu interesse (um hobby frequentemente chamado de "ouvir o vento"). Esse amor combinado por subterfúgio e a habilidade de escapar de qualquer situação comprometida torna os sílfos perfeitamente adequados a vidas como ladinos, ladrões e espiões, e sob a aparência tímida do sílfos médio esconde-se uma mente capaz e calculista, constantemente avaliando a concorrência e analisando as saídas mais eficazes de qualquer sala.
+No dia a dia, são tímidas e discretas, sumindo na multidão e evitando quem não querem ver. Só que, apesar de preferirem agir nas sombras sem comprar briga, são curiosas ao extremo e movem céus e terras para bisbilhotar a vida de quem chama sua atenção (hábito que chamam de "escutar o vento"). Essa habilidade para espionar e a facilidade para dar no pé fazem delas ladinas e batedoras perfeitas. Por trás da pose ingênua, há uma cabeça calculista sempre atenta a tudo e pronta para fugir se a situação complicar.
 ]],
 [race_ed_phy]=[[
-Sílfos tendem a ser pálidos e finos a ponto de parecer delicados, mas seus corpos esguios são frequentemente mais resilientes do que aparentam.
+As sílfides costumam ser pálidas e magras a ponto de parecerem frágeis, mas o corpo franzino aguenta muito mais do que parece.
 
-Muitos sílfos podem facilmente passar por humanos com algum esforço, embora as complexas marcas azuis que giram sobre sua pele revelem sua ascendência elemental.
+Com um pouco de cuidado, muitas conseguem se passar por humanas normais, embora as espirais azuladas que desenham sua pele entreguem sua origem elemental.
 
-Sílfos também apresentam sinais mais sutis de sua herança, como uma leve brisa que os segue onde quer que vão. Esses sinais tornam-se mais pronunciados quando um sílfo experimenta paixão ou raiva intensas, com rajadas espontâneas de vento despenteando o cabelo do sílfo ou sopros quentes derrubando pequenos objetos das prateleiras.
+Elas também carregam sinais mais discretos, como uma leve brisa que as acompanha aonde quer que vão. Se a sílfide se irrita ou se emociona, o vento sopra mais forte, bagunçando seu cabelo ou derrubando objetos de mesas e prateleiras.
 ]],
 [race_ed_soc]=[[
-Sílfos geralmente nascem de pais humanos, e por isso são criados segundo os costumes humanos. A maioria dos sílfos não gosta da atenção que recebem ao crescer na sociedade humana, sendo comum que deixem o lar logo após atingir a maioridade. Eles raramente abandonam a civilização completamente, porém preferem encontrar alguma nova cidade ou assentamento onde possam passar despercebidos entre (e espionar) as massas.
+Como quase sempre nascem de famílias humanas, as sílfides crescem seguindo os costumes locais. Só que a maioria se incomoda com os olhares curiosos na infância e acaba saindo de casa assim que vira adulta. Elas não fogem da civilização: preferem se mudar para outra cidade onde possam viver anônimas no meio da multidão (e espionar todo mundo à vontade).
 
-Um sílfos que encontra outro sílfos sem ser notado instantaneamente se torna obcecado por seu parente, espionando e aprendendo o máximo possível sobre o outro. Só depois de ponderar todos os prós e contras e formular planos para cada resultado potencial o sílfos se apresentará ao outro.
+Se uma sílfide repara em outra sem ser vista, fica imediatamente obcecada, vigiando a conterrânea para saber tudo sobre ela. Só depois de calcular todos os riscos e pensar em cada desfecho é que resolve se aproximar.
 
-Raramente, dois sílfos descobrirão a presença um do outro em uma comunidade ao mesmo tempo. O que se segue é uma espécie de jogo de gato e rato, uma dança convoluta na qual cada sílfos espiona o outro enquanto ambos tentam obter vantagem. Sílfos que se encontram dessa forma sempre se tornam ou amigos inseparáveis ou inimigos intransigentes.
+E quando duas sílfides descobrem a presença uma da outra ao mesmo tempo, começa um verdadeiro jogo de gato e rato: uma espionando a outra para ver quem leva a melhor. Sílfides que se conhecem desse jeito viram amigas inseparáveis ou inimigas mortais para o resto da vida.
 ]],
 [race_ed_rel]=[[
-Sílfos gostam de bisbilhotar os assuntos da maioria das outras raças, mas têm pouco interesse em realmente se associar com a maioria delas.
+As sílfides adoram se meter na vida dos outros povos, mas não têm paciência para conviver de verdade com quase ninguém.
 
-Sílfos podem se identificar em algum nível com elfos, que compartilham sua tendência à distância, mas frequentemente estragam qualquer relacionamento possível ao violar o senso de privacidade dos elfos.
+Elas até se dão bem com os elfos, que também são reservados, mas costumam estragar tudo enfiando o nariz onde não são chamadas e invadindo o espaço alheio.
 
-Anões desconfiam intensamente dos sílfos, considerando-os volúveis e pouco confiáveis.
+Os anões não confiam nelas de jeito nenhum, achando-as volúveis e cabeças de vento.
 
-Eles formam excelentes parcerias com halflings, confiando na coragem e nas habilidades sociais dos pequenos para compensar suas próprias deficiências.
+Já com os halflings a parceria é ótima: a coragem e o carisma dos pequeninos cobrem perfeitamente os pontos fracos da sílfide.
 
-Sílfos se divertem com as reações irritadas que provocam nos ifrits, e acham os oreads muito entediantes para lhes dar atenção.
+Elas adoram cutucar os ifrits só para vê-los irritados e acham as oreadas paradas demais para perder tempo.
 ]],
 [race_ed_aln]=[[
-Sílfos têm pouco respeito por leis e tradições, pois tais restrições frequentemente proíbem as coisas que os sílfos amam - subterfúgio e sigilo. Isso não significa que os sílfos sejam contra a lei, apenas que utilizam os meios mais expedientes disponíveis para alcançar seus objetivos, sejam eles legais ou não. A maioria dos sílfos, portanto, tem alinhamento neutro.
+As sílfides não dão muita bola para regras e tradições, já que essas amarras costumam proibir justamente o que elas mais gostam: segredos e disfarces. Isso não significa que sejam criminosas convictas, apenas que usam o atalho mais prático para conseguir o que querem, dentro da lei ou não. Por isso, a maioria tem tendência neutra.
 
-Sílfos são naturalmente atraídos por cultos misteriosos e por divindades que se concentram em segredos, viagens ou conhecimento.
+Elas têm atração natural por cultos de mistérios e divindades ligadas aos segredos, às viagens e ao conhecimento.
 ]],
 [race_ed_adv]=[[
-Um impulso inato de chegar ao fundo das coisas leva muitos sílfos à vida de aventureiro.
+A curiosidade inata de fuçar até descobrir a verdade empurra muitas sílfides para a estrada.
 
-Um sílfos que se depara com a trilha de um mistério nunca ficará satisfeito até ter descoberto cada pista de evidência, seguido cada pista, e encontrado o cerne do problema.
+Quando tropeçam no rastro de um mistério, não sossegam enquanto não reviram cada pista e chegam ao coração do problema.
 
-Esses sílfos fazem muitos inimigos ao fuçar nos assuntos de outras pessoas, e geralmente recorrem aos seus talentos ladinos ou à magia para se defender.
+Como arranjam muitos desafetos por se meterem onde não devem, costumam recorrer aos truques de ladino ou à magia arcana para escapar ilesas.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Akaash, Eydan, Hanuun, Siival, Vasaam.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Inam, Keeya, Lissi, Nava, Radaya, Tena.
 ]],
 }
 
 
 s_pc_elm_f="Ifrit"
-s_pc_elm_f_c="Este homem musculoso, de pele flamejante, tem cabelos em chamas e chifres manchados na testa."
-s_pc_elm_f_fav_cls="Frequentemente expulsos das cidades por sua habilidade de manipular chamas, os ifrits tornam-se poderosos feiticeiros e guerreiros de fogo que podem manejar a chama como nenhuma outra raça."
+s_pc_elm_f_c="Este homem musculoso de pele avermelhada tem cabelos em chamas e chifres rajados na testa."
+s_pc_elm_f_fav_cls="Geralmente enxotados das cidades por controlarem o fogo, os Ifrits tornam-se feiticeiros de fogo devastadores e guerreiros que manipulam as chamas como nenhum outro povo."
 s_pc_elm_f_traits=[[
-<b c=tg>+2 Dex, +2 Cha, <c=tr>-2 Wis: </c></b>Ifrits são passionais e rápidos, mas também impetuosos e destrutivos.]]
+<b c=tg>+2 Des, +2 Car, <c=tr>-2 Sab: </c></b>Ifrits são impetuosos e rápidos, mas também explosivos e destrutivos.]]
 .."\n\n"..xs_lbl("s_res_f_5")
 .."\n\n"..xs_lbl("s_res_spl_fire_race_1")
 .."\n\n"..[[
-<b>Talento: </b>+2 de bônus racial em testes de Salto, Rolamento, Intimidação e Blefe.
+<b>Perito: </b>Bônus racial de +2 em testes de Salto, Acrobacia, Intimidação e Blefar.
 
-<b>Habilidades semelhantes a magias: </b>Pode lançar <t=@pwr_sp_burning_hands c=fc_b>Mãos Flamejantes</t>, <t=@pwr_sp_fire_ball c=fc_b>Bola de Fogo</t>, <t=@pwr_sp_rage2 c=fc_b>Fúria</t> uma vez por dia. O nível de conjurador é igual ao nível do personagem.
+<b>Habilidades similares a magia: </b>Pode lançar <t=@pwr_sp_burning_hands c=fc_b>mãos flamejantes</t>, <t=@pwr_sp_fire_ball c=fc_b>bola de fogo</t> e <t=@pwr_sp_rage2 c=fc_b>fúria</t> 1 vez ao dia. O nível de conjurador é igual ao nível do personagem.
 ]]
 s_pc_elm_f_langs=[[
-<b>Línguas automáticas: </b>Comum e Ignano.
-<b>Línguas bônus: </b>Aquano, Aúreo, Anão, Élfico, Gnômico, Halfling e Terrano.
+<b>Idiomas automáticos: </b>Comum e ignan.
+<b>Idiomas adicionais: </b>Anão, aquan, auran, élfico, gnômico, halfling e terran.
 
-<c=twc>Ifrits falam Comum e Ignano.</c>
+<c=twc>Ifrits falam comum e ignan.</c>
 ]]
 s_pc_elm_f_d=[[
-Ifrits são uma raça descendente de mortais e dos estranhos habitantes do Plano do Fogo.
+Os Ifrits descendem da união de mortais com criaturas do Plano do Fogo.
 
-Seus traços físicos e personalidades frequentemente traem suas origens flamejantes, e tendem a ser inquietos, independentes e imperiosos.
+Seus traços físicos e seu gênio entregam logo sua origem ígnea: costumam ser inquietos, rebeldes e mandões.
 
-Frequentemente expulsos das cidades por sua habilidade de manipular chamas, os ifrits tornam-se poderosos feiticeiros de fogo e guerreiros que podem manejar a chama como nenhuma outra raça.
+Frequentemente expulsos das cidades por brincarem com fogo, viram feiticeiros e guerreiros de fogo formidáveis, capazes de manipular as chamas como ninguém.
 ]]
 s_pc_elm_f_eds={
 [race_ed_dd1]=[[
-Humanos cuja ascendência inclui seres elementais de fogo como efreet, os ifrits são uma raça apaixonada e volúvel.
+Descendentes de humanos com seres do fogo elemental, como os efreetis, os ifrits formam um povo explosivo e inconstante.
 
-Nenhum ifrit se satisfaz com uma vida sedentária; como um incêndio florestal, os ifrits devem continuar se movendo ou se queimar até o nada. Ifrits não apenas adoram chamas, mas também personificam múltiplos aspectos delas, incorporando tanto a energia dinâmica e sempre mutável do fogo quanto sua natureza destrutiva e impiedosa.
+Nenhum ifrit aguenta uma vida parada: feito labareda, eles precisam se mover ou acabam se apagando. Os ifrits não apenas amam as chamas, como personificam o próprio fogo, tanto sua energia viva e imprevisível quanto sua fúria destrutiva e sem piedade.
 ]],
 [race_ed_dd2]=[[
-Ifrits são humanos cuja ascendência inclui seres elementais de fogo, como efreet. Eles têm orelhas pontiagudas, chifres vermelhos ou manchados na testa, e cabelos que tremulam e ondulam como se fossem chamas.
+Os ifrits são humanos que trazem no sangue a herança de criaturas do fogo, como os efreetis. Eles têm orelhas pontiagudas, chifres avermelhados ou rajados na testa e cabelos que tremeluzem e ondulam feito fogo vivo.
 
-Todos os ifrits são, em algum nível, piromaníacos. Adorando o fogo em todas as suas formas, tendem a ser apaixonados e rápidos à ação, com predileção por atacar primeiro em qualquer conflito-um traço que os mantém vivos, mas não lhes rende muitos amigos. Ifrits geralmente buscam a companhia de servos menos poderosos que podem ser intimidados a obedecer, ou indivíduos calmos e frios que podem equilibrá-los.
+No fundo, todo ifrit tem alma de piromaníaco. Apaixonados pelo fogo em todas as suas formas, são esquentados, partem logo para a ação e costumam atacar primeiro em qualquer confusão, um costume que ajuda a mantê-los vivos, mas não rende muitos amigos. No geral, preferem andar com capangas mais fracos que possam intimidar à vontade ou com pessoas calmas e centradas que sirvam de contrapeso para sua impulsividade.
 ]],
 [race_ed_phy]=[[
-Ifrits variam em aparência tanto quanto seus ancestrais elementais. A maioria tem orelhas pontiagudas, chifres vermelhos ou manchados na testa, e cabelos que tremulam e ondulam como se estivessem em chamas. Alguns possuem pele da cor de latão polido ou têm escamas de tom carvão cobrindo braços e pernas.
+A aparência dos ifrits varia tanto quanto a dos seus ancestrais planares. A maioria tem orelhas pontiagudas, chifres avermelhados na testa e cabelos que dançam e crepitam como chamas. Alguns exibem pele no tom de latão polido ou escamas cor de carvão cobrindo braços e pernas.
 
-Ifrits preferem roupas reveladoras e ostentosas em laranjas e vermelhos vibrantes, de preferência combinadas com joias chamativas.
+Eles adoram roupas chamativas e abertas, em tons berrantes de laranja e vermelho, combinadas com joias espalhafatosas.
 ]],
 [race_ed_soc]=[[
-Ifrits nascem, na maioria das vezes, em comunidades humanas e raramente formam sociedades próprias.
+Quase sempre nascidos em comunidades humanas, os ifrits raramente fundam sociedades próprias.
 
-Aqueles que crescem em uma cidade são quase sempre presos ou expulsos antes de alcançar a idade adulta; a maioria é simplesmente impulsiva demais e independente para se encaixar na sociedade civilizada, e sua predileção por piromaníacos não os torna queridos pelas autoridades locais.
+Os que crescem em cidades grandes quase sempre acabam presos ou expulsos antes de virar adultos: são cabeças-quentes e rebeldes demais para a vida civilizada, e a mania de atear fogo nas coisas não ajuda em nada a agradar os guardas.
 
-Os nascidos em sociedades nômades ou tribais se saem muito melhor, já que o impulso instintivo dos ifrits de explorar e conquistar seu entorno pode facilmente garantir-lhes um lugar na liderança da tribo.
+Já os que nascem em tribos ou caravanas nômades se dão bem melhor, pois a vontade instintiva de explorar e dominar o ambiente ao redor os coloca rapidinho nos postos de liderança do bando.
 ]],
 [race_ed_rel]=[[
-Mesmo os ifrits de melhor índole tendem a ver outros indivíduos como ferramentas a serem usadas como bem entenderem, e por isso se dão melhor com raças que podem encantar ou intimidar até a submissão.
+Até os Ifrits mais bem-humorados tendem a tratar as outras pessoas como ferramentas para conseguir o que querem; por isso, lidam melhor com quem conseguem seduzir ou dobrar na base do grito.
 
-Meio-elfos e gnomos frequentemente se veem envolvidos nos esquemas de um ifrit, enquanto halflings, meio-orcs e anões geralmente se rebelam contra a natureza controladora dos ifrits.
+Meio-elfos e gnomos vivem caindo nas jogadas de um Ifrit, enquanto halflings, meio-orcs e anões logo batem de frente contra seu jeito autoritário.
 
-Estranhamente, os ifrits às vezes formam laços incrivelmente próximos com elfos, cuja natureza calma e distante parece contrabalançar a impulsividade de um ifrit.
+Curiosamente, às vezes criam laços muito fortes com os elfos, cuja calma e frieza equilibram a impulsividade do Ifrit.
 
-A maioria dos ifrits recusa associar-se com sílfides, mas de resto mantém termos pacíficos com as outras raças tocadas por elementais.
+A maioria recusa qualquer contato com as sílfides, mas convive em paz com os outros povos tocados pelos elementos.
 ]],
 [race_ed_aln]=[[
-Ifrits são um povo dicotômico-por um lado, ferozmente independentes, e por outro, imperiosos e exigentes. São frequentemente acusados de serem moralmente empobrecidos, mas seu comportamento problemático raramente é motivado por verdadeira malícia. Ifrits são geralmente neutro-legal ou neutro-caótico, com alguns poucos caindo em neutralidade pura.
+Os Ifrits são pura contradição: extremamente independentes, mas autoritários e exigentes com os outros. Vivem sendo acusados de falta de escrúpulos, mas suas confusões quase nunca nascem de pura maldade. Costumam ser leais e neutros ou caóticos e neutros, com alguns poucos totalmente neutros.
 
-A maioria dos ifrits não tem a mentalidade para seguir os ensinamentos de um deus, e ressentem as restrições impostas por uma fé organizada. Quando os ifrits passam a adorar (geralmente venerando uma divindade relacionada ao fogo), provam ser seguidores zelosos e devotados.
+Quase nenhum Ifrit tem paciência para seguir dogmas religiosos e eles odeiam as amarras de igrejas formais. Mas quando resolvem abraçar a fé (geralmente cultuando deuses ligados ao fogo), tornam-se devotos fanáticos e obstinados.
 ]],
 [race_ed_adv]=[[
-Ifrits aventuram-se pelo puro prazer disso e pela chance de testar sua perícia contra adversários dignos, mas acima de tudo aventuram-se em busca de poder.
+Os Ifrits se jogam na vida de aventureiro pela adrenalina, pela chance de medir forças contra rivais à altura e, acima de tudo, em busca de poder.
 
-Uma vez que os ifrits se dedicam a uma tarefa, a perseguem sem vacilar, nunca parando para considerar os perigos à frente. Quando essa ousadia finalmente os alcança, os ifrits costumam contar com a feitiçaria ou magia bardica para combater os problemas resultantes.
+Quando põem uma ideia na cabeça, vão até o fim sem pensar duas vezes nos perigos à frente. E quando essa imprudência finalmente cobra o preço, costumam recorrer à feitiçaria ou à magia dos bardos para sair do buraco.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Aja, Denat, Efit, Elum, Jalij, Maqej, Urah.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Alayi, Etwa, Maqan, Qari, Sami, Zetaya.
 ]],
 }
 
 
-s_pc_elm_w="Undina"
-s_pc_elm_w_c="Este homem de cabelos azuis e pele azulada move-se com uma graça líquida. Suas orelhas são semelhantes a nadadeiras, e suas mãos e pés são palmados."
-s_pc_elm_w_fav_cls="A afinidade das Undinas com a água as torna particularmente boas druidas."
+s_pc_elm_w="Ondina"
+s_pc_elm_w_c="Este homem de pele e cabelos azulados move-se com uma graça fluida. Suas orelhas lembram barbatanas e suas mãos e pés são palmados."
+s_pc_elm_w_fav_cls="A afinidade natural com a água faz das ondinas excelentes druidas."
 s_pc_elm_w_traits=[[
-<b c=tg>+2 Dex, +2 Wis, <c=tr>-2 Str: </c></b>Undinas são ao mesmo tempo perceptivas e ágeis, mas tendem a se adaptar ao invés de confrontar força com força.]]
+<b c=tg>+2 Des, +2 Sab, <c=tr>-2 For: </c></b>Ondinas são perspicazes e ágeis, mas preferem se adaptar a bater de frente com a força bruta.]]
 .."\n\n"..xs_lbl("s_res_c_5")
 .."\n\n"..xs_lbl("s_res_spl_water_race_1")
 .."\n\n"..[[
-<b>Talento: </b>+2 de bônus racial em testes de Natação, Avaliação, Cura e Diplomacia.
+<b>Perito: </b>Bônus racial de +2 em testes de Natação, Avaliação, Cura e Diplomacia.
 
-<b>Habilidades semelhantes a magias: </b>Pode lançar <t=@pwr_sp_heal c=fc_b>Cura Ferimentos</t>, <t=@pwr_sp_bless c=fc_b>Bênção</t>, <t=@pwr_sp_aid c=fc_b>Ajuda</t> uma vez por dia. O nível de conjurador é igual ao nível do personagem.
+<b>Habilidades similares a magia: </b>Pode lançar <t=@pwr_sp_heal c=fc_b>curar ferimentos</t>, <t=@pwr_sp_bless c=fc_b>bênção</t> e <t=@pwr_sp_aid c=fc_b>auxílio</t> 1 vez ao dia. O nível de conjurador é igual ao nível do personagem.
 ]]
 s_pc_elm_w_langs=[[
-<b>Línguas automáticas: </b>Comum e Aquano.
-<b>Línguas bônus: </b>Aúreo, Anão, Élfico, Gnômico, Halfling, Ignano e Terrano.
+<b>Idiomas automáticos: </b>Comum e aquan.
+<b>Idiomas adicionais: </b>Anão, auran, élfico, gnômico, halfling, ignan e terran.
 
-<c=twc>Undinas falam Comum e Aquano.</c>
+<c=twc>Ondinas falam comum e aquan.</c>
 ]]
 s_pc_elm_w_d=[[
-Como seus primos, os ifrits, oreads e sílfides, as undinas são humanos tocados por elementos planares.
+Assim como seus primos ifrits, oreadas e sílfides, as ondinas são humanas tocadas pelos planos elementais.
 
-São descendentes da água elemental, igualmente graciosas tanto em terra quanto na água.
+Herdeiras da água elemental, movem-se com a mesma graça tanto em terra firme quanto debaixo d'água.
 
-Undinas são adaptáveis e resistentes ao frio, e têm afinidade com magia da água.
+As ondinas são adaptáveis, resistentes ao frio e têm uma forte afinidade com a magia da água.
 ]]
 s_pc_elm_w_eds={
 [race_ed_dd1]=[[
-Undinas são humanos que traçam sua ascendência a criaturas do Plano da Água. Mesmo à primeira vista, nota-se a potência de sua ascendência, pois a própria carne de uma undina imita a cor de lagos, mares e oceanos. Seja sangue de marids ou mefítos da água, todas as undinas definem-se por sua linhagem. Elas percebem suas diferenças individuais como dons e exploram ao máximo os aspectos sobrenaturais de sua herança única.
+As ondinas são humanas com sangue de seres do Plano da Água. Basta bater o olho para notar essa herança: a própria pele delas reflete as cores de lagos, mares e oceanos. Seja descendendo de marids ou de mephits da água, toda ondina se orgulha de sua origem, enxergando suas peculiaridades como dons e explorando sua magia natural ao máximo.
 
-As undinas são uma raça orgulhosa e demonstram pouco medo externo. Embora de boa índole e um tanto brincalhonas entre os próprios, comportam-se com um pouco mais de reserva e seriedade na companhia de não-undinas. Possuem excelente controle emocional e podem mudar seu humor de calmo a furioso e voltar novamente em poucos minutos. Embora alguns chamem seu comportamento de errático, as undinas são simplesmente um pouco mais melodramáticas que a maioria das raças. Certamente, não são temperamentais e não se irritam, excitam ou ficam emocionais sem provocação. Como amigas próximas, algumas as consideram excessivamente possessivas, embora também sejam extremamente protetoras com quem amam.
+São criaturas orgulhosas e que raramente demonstram medo. Amigáveis e brincalhonas entre si, ficam bem mais contidas e sérias perto de outros povos. Têm um domínio impressionante sobre as próprias emoções, capazes de ir da mais absoluta calmaria à tempestade de fúria e voltar em questão de minutos. Quem não as conhece pode achar esse jeito instável, mas elas são apenas mais expressivas que a média. Não são de guardar rancor à toa nem se irritam sem motivo. Como amigas, podem ser possessivas e ciumentas, mas protegem quem amam com unhas e dentes.
 
-Undinas tendem a se estabelecer perto da água, geralmente em climas mais quentes. Embora sejam habitantes da terra, passam boa parte do tempo na água. Por isso, a maioria se veste de forma esparsa, usando apenas roupas suficientes para se proteger dos elementos, e poucas usam calçados. Evitam usar joias ao redor do pescoço e mantêm o cabelo penteado para trás e preso em nós apertados, evitando que cabelos ou objetos se tornem distrações ou impedimentos ao nadar. Da mesma forma, undinas que seguem classes marciais escolhem armas que podem manejar eficientemente tanto em terra quanto na água.
+As ondinas costumam se fixar perto da água, de preferência em regiões quentes. Embora vivam em terra, passam boa parte do tempo mergulhadas; por isso, vestem pouca roupa, usam apenas o necessário para se proteger do clima e quase nunca usam sapatos. Evitam colares e prendem os cabelos em nós firmes para não atrapalhar o nado. Da mesma forma, as que seguem carreira marcial escolhem armas fáceis de empunhar tanto em terra quanto sob a água.
 ]],
 [race_ed_dd2]=[[
-Undines são humanos cuja ascendência inclui seres elementais de água, como marids.
+As ondinas são humanas que carregam no sangue a herança de criaturas da água, como os marids.
 
-Essa conexão com o Plano da Água se manifesta mais notavelmente em sua coloração, que tende a imitar a de lagos ou oceanos - todos os undines têm olhos límpidos e azuis, e sua pele e cabelo podem variar de azul-branco pálido ao azul profundo ou verde do mar.
+Essa ligação com o Plano da Água fica clara na sua coloração, que lembra lagos e oceanos: todas têm olhos azuis cristalinos, e sua pele e cabelos variam do azul-esbranquiçado claro ao verde e azul-marinho profundo.
 ]],
 [race_ed_phy]=[[
-Undines exibem uma ampla variação de tons de pele, que vão de turquesa pálido a azul profundo e verde mar. O cabelo liso e espesso de uma undine tende a ser de cor semelhante, porém ligeiramente mais escura que sua pele. Todas têm olhos límpidos e azuis.
+A tonalidade de pele das ondinas varia do turquesa-claro ao azul-profundo e ao verde-mar. Seus cabelos lisos e grossos costumam ter uma cor parecida com a da pele, só que um pouco mais escura. Todas possuem olhos azuis límpidos.
 
-Fisicamente, undines mais se assemelham a humanos, e seus físicos mostram a diversidade humana em relação à altura e tipo corporal geral.
+Fisicamente, lembram humanos em altura e tipo físico.
 
-Além da coloração, suas características raciais mais definidoras permanecem as orelhas em forma de nadadeira e mãos e pés palmados.
+Além da cor incomum, seus traços mais marcantes são as orelhas em formato de barbatana e as membranas entre os dedos das mãos e dos pés.
 ]],
 [race_ed_soc]=[[
-Undines se definem como uma raça única e são capazes de gerar descendentes undine. Embora ainda possam cruzar com humanos, tendem a se manter isoladas e formam pequenas comunidades reclusas perto de corpos d'água, ou, em alguns casos, assentamentos flutuantes. O casamento interno nas comunidades undine é comum, com crianças criadas coletivamente.
+As ondinas se reconhecem como um povo próprio e geram filhos ondinas. Embora possam se cruzar com humanos, costumam ficar na delas, formando pequenas vilas reservadas à beira d'água ou até aldeias flutuantes. O casamento entre membros da comunidade é comum, e os filhos são criados por todos.
 
-Uma comunidade undine típica vive sob a orientação de um pequeno conselho composto por oficiais nomeados por consenso. Os cargos no conselho podem ser mantidos indefinidamente, embora uma comunidade insatisfeita com o desempenho de um membro do conselho possa solicitar sua renúncia.
+A comunidade típica é guiada por um pequeno conselho de líderes escolhidos por consenso. Os cargos não têm prazo fixo, mas a população pode pedir a saída de qualquer conselheiro se o trabalho não estiver agradando.
 
-Existe uma considerável diversidade regional na cultura undine, influenciada pela ascendência específica de assentamentos independentes. Também deve ser observado que nem todos os undines em um único assentamento reivindicam a mesma ascendência, pois undines podem casar com outros undines de fora de suas próprias comunidades.
+Há uma boa dose de variedade cultural entre os povoados, moldada pelas linhagens de cada região. Nem todas as ondinas de uma mesma vila compartilham a mesma ascendência, já que é comum casarem-se com membros de outras comunidades.
 ]],
 [race_ed_rel]=[[
-Undines não têm preconceitos ou preconceitos contra nenhuma raça em particular. Suas comunidades dependem principalmente do comércio, proporcionando amplas oportunidades de interagir com uma variedade diversa de forasteiros e estrangeiros. Elas não têm problemas em estabelecer bairros dentro dos assentamentos de outras raças, desde que seja dado respeito adequado tanto aos undines quanto aos corpos d'água próximos. Ainda assim, nesses casos, uma comunidade undine faz o que pode para manter sua autonomia.
+As ondinas não guardam preconceito contra nenhum povo. Como suas vilas vivem do comércio, elas têm muito contato com forasteiros de toda espécie. Não veem problema em montar bairros dentro de cidades de outras raças, desde que tanto elas quanto as águas próximas sejam tratadas com respeito, mas mesmo assim, fazem questão de manter sua autonomia.
 
-Undines se dão bem com elfos e gnomos. Frequentemente essas raças compartilham deveres de proteção sobre lagos e riachos florestais. Da mesma forma, interagem favoravelmente com humanoides aquáticos bons ou neutros, compartilhando muitos interesses comuns. Elas negociam livremente com humanos e anões por recursos como metal e tecido.
+Elas se dão muito bem com elfos e gnomos, muitas vezes dividindo a guarda de rios e lagos em florestas. Também se entendem com facilidade com povos aquáticos bondosos ou neutros e negociam com humanos e anões para conseguir metais e tecidos.
 ]],
 [race_ed_aln]=[[
-A maioria dos undines é neutra. Seus interesses principais residem no bem-estar de seu povo, e assim suas preocupações morais focam na comunidade e em si mesmos. Essa visão neutra também lhes permite interagir com um amplo espectro de raças não-undine com as quais negociam.
+A maioria das ondinas tem tendência neutra. Como sua prioridade é o bem-estar do seu povo, suas preocupações morais giram em torno da própria comunidade. Essa neutralidade também facilita as negociações com os vários povos com quem comerciam.
 
-Embora não sejam profundamente religiosos, undines possuem uma forte conexão espiritual tanto com seus ancestrais sobrenaturais quanto com a própria água. Aqueles que seguem caminhos não seculares quase sempre adoram os deuses de seus ancestrais ou deuses cujo domínio inclui algum aspecto da água.
+Embora não sejam devotas fanáticas, mantêm uma forte ligação espiritual com seus ancestrais planares e com o próprio elemento da água. As que seguem o sacerdócio quase sempre cultuam deuses ligados às águas ou as divindades de seus antepassados.
 ]],
 [race_ed_adv]=[[
-Ocasionalmente, uma undine deixa seu povo para buscar uma vida de aventura. Como a própria água, algumas undines simplesmente sentem-se compelidas a se mover, e a aventura lhes dá uma desculpa abundante para viver na estrada.
+De vez em quando, uma ondina deixa seu povo para desbravar o mundo. Assim como a própria água, algumas simplesmente sentem a necessidade de fluir e se mover, e a vida de aventureira é a desculpa perfeita para cair na estrada.
 
-Outras aventuram-se por razões menos nobres, e o exílio é uma punição comum para crimes dentro da sociedade undine. Com poucas outras opções, a maioria dos exilados recorre à aventura na esperança de encontrar um novo lugar no mundo.
+Outras partem por motivos menos nobres: o exílio é uma punição comum para crimes na sociedade ondina, e quem é expulso acaba virando aventureiro por falta de opção, na esperança de achar seu lugar no mundo.
 
-A afinidade das undines com a água as torna particularmente boas druidas, enquanto feiticeiros undine geralmente têm linhagens aquáticas.
+Sua afinidade com a água faz delas ótimas druidas, enquanto as feiticeiras ondinas quase sempre carregam linhagens aquáticas.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Aven, Dharak, Ghiv, Jamash, Maakor, Ondir, Radid, Shiradahz.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Afzara, Baarah, Calah, Iryani, Maarin, Nylgune, Pari, Radabeh, Urdahna.
 ]],
 }
 
 
-s_pc_elm_e="Oread"
-s_pc_elm_e_c="Esta grande guerreira parece pesada e sólida, com traços esculpidos e angulares que a fazem parecer quase como uma estátua trazida à vida."
-s_pc_elm_e_fav_cls="Oreads são bons monges e combatentes graças à sua força prodigiosa e autodisciplina."
+s_pc_elm_e="Oreada"
+s_pc_elm_e_c="Esta guerreira imponente parece maciça e pesada, com feições angulosas e esculpidas que a fazem parecer uma estátua viva."
+s_pc_elm_e_fav_cls="As oreadas são ótimas monjas e guerreiras graças à sua força descomunal e disciplina férrea."
 s_pc_elm_e_traits=[[
-<b c=tg>+2 For, +2 Sab, <c=tr>-2 Car: </c></b>Oreads são fortes, sólidos, estáveis e estoicos.]]
+<b c=tg>+2 For, +2 Sab, <c=tr>-2 Car: </c></b>Oreadas são fortes, firmes, estáveis e estoicas.]]
 .."\n\n"..xs_lbl("s_res_a_5")
 .."\n\n"..xs_lbl("s_res_spl_earth_race_1")
 .."\n\n"..[[
-<b>Habilidoso: </b>+2 bônus racial em testes de Escalar, Percepção, Sobrevivência e Concentração.
+<b>Perito: </b>Bônus racial de +2 em testes de Escalar, Observar, Sobrevivência e Concentração.
 
-<b>Habilidades Semelhantes a Magia: </b>Pode lançar <t=@pwr_sp_shield_other c=fc_b>Shield Other</t>, <t=@pwr_sp_stoneskin c=fc_b>Stoneskin</t>, <t=@pwr_sp_bears_endurance c=fc_b>Bear's Endurance</t> uma vez por dia. O nível de conjurador equivale ao nível do personagem.
+<b>Habilidades similares a magia: </b>Pode lançar <t=@pwr_sp_shield_other c=fc_b>proteger outro</t>, <t=@pwr_sp_stoneskin c=fc_b>pele de pedra</t> e <t=@pwr_sp_bears_endurance c=fc_b>vigor do urso</t> 1 vez ao dia. O nível de conjurador é igual ao nível do personagem.
 ]]
 s_pc_elm_e_langs=[[
-<b>Línguas Automáticas: </b>Comum e Terrano.
-<b>Línguas Bônus: </b>Aquan, Auran, Anão, Élfico, Gnomo, Halfling, Ignan e Subcomum.
+<b>Idiomas automáticos: </b>Comum e terran.
+<b>Idiomas adicionais: </b>Anão, aquan, auran, élfico, gnômico, halfling, ignan e subterrâneo.
 
-<c=twc>Oreads falam Comum e Terrano.</c>
+<c=twc>Oreadas falam comum e terran.</c>
 ]]
 s_pc_elm_e_d=[[
-Criaturas de ascendência humana misturadas com o sangue de criaturas do Plano da Terra, os oreads são tão fortes e sólidos quanto pedra. 
+Fruto do sangue humano misturado ao de seres do Plano da Terra, as oreadas são fortes e sólidas como pedra bruta.
 
-Frequentemente teimosos e firmes, sua natureza inflexível dificulta a convivência com a maioria das raças, exceto anões.
+Obstinadas e firmes em suas convicções, seu jeito inflexível dificulta a convivência com a maioria dos outros povos, exceto os anões.
 
-Oreads são excelentes guerreiros e feiticeiros que podem manipular o poder bruto da pedra e da terra.
+As oreadas são excelentes guerreiras e feiticeiras capazes de moldar o poder bruto da rocha e da terra.
 ]]
 s_pc_elm_e_eds={
 [race_ed_dd1]=[[
-Oreads são humanos cuja ascendência inclui o toque de um ser elemental da terra em algum ponto da linhagem, frequentemente o de um gênio shaitã.
+Descendentes de humanos com criaturas da terra elemental, como os gênios shaitans, as oreadas formam um povo calmo e paciente.
 
-Estoicos e contemplativos, os oreads são uma raça que não se deixa mover facilmente, mas quase imparável quando incitados à ação. Eles permanecem um mistério para a maior parte do mundo graças à sua natureza reclusa, mas quem os procura em seus refúgios montanhosos isolados encontra oreads quietos, confiáveis e protetores de seus amigos.
+Estoicas e reflexivas, é difícil tirar uma oreada do sério, mas quando entram em ação, ninguém consegue segurar. Elas continuam sendo um mistério para quase todo mundo pelo seu jeito recluso, mas quem sobe as montanhas para procurá-las descobre pessoas leais, de poucas palavras e prontas para defender os amigos até o fim.
 ]],
 [race_ed_dd2]=[[
-Oreads são humanos cuja ascendência inclui o toque de um ser elemental da terra em algum ponto da linhagem, frequentemente o de um gênio shaitã. Oreads são fortes e de constituição sólida, e preferem vestir tons terrosos que combinam com a coloração de sua carne e cabelo - tons de cinza, marrom, preto ou branco. Em casos raros, as características semelhantes a pedra dos oreads são tão marcantes que não deixam dúvidas sobre sua natureza, com crescimentos como saliências rochosas que sobressaem da pele ou cabelo como espinhos cristalinos.
+As oreadas são humanas que trazem no sangue o toque de seres da terra elemental, como os gênios shaitans. Têm corpo forte e tronco maciço, e preferem roupas em tons de terra que combinem com sua pele e cabelos: cinza, marrom, preto ou branco. Em casos raros, os traços minerais são tão fortes que não deixam dúvida sobre sua origem, com cristas rochosas brotando da pele ou cabelos pontiagudos como cristais de pedra.
 
-Oreads tendem a ser estoicos e contemplativos, lentos a se irritar mas terríveis quando provocados. Fora do combate, costumam ser quietos, confiáveis e protetores de seus amigos.
+Costumam ser calmas e reservadas, demoram para se irritar, mas viram uma avalanche quando provocadas. Fora de combate, são quietas, confiáveis e extremamente leais aos seus companheiros.
 ]],
 [race_ed_phy]=[[
-Oreads são fortes e de constituição sólida, com pele e cabelo em tons pedregosos de preto, marrom, cinza ou branco.
+As oreadas têm porte pesado e físico maciço, com pele e cabelos em tons minerais de preto, marrom, cinza ou branco.
 
-Embora todos os oreads pareçam vagamente terrosos, alguns exibem sinais mais pronunciados de sua herança elemental - pele que brilha como ônix polido, saliências rochosas que sobressaem da carne, gemas luminosas nos olhos ou cabelo como espinhos cristalinos.
+Embora todas lembrem pedra em alguma medida, algumas exibem traços elementais bem mais evidentes: pele com brilho de ônix polido, lascas de rocha despontando pelos braços, olhos brilhantes como pedras preciosas ou cabelos espetados como cristais pontiagudos.
 
-Costumam vestir tons terrosos, usando roupas práticas adequadas a atividade física vigorosa e preferindo flores frescas, gemas simples e outros detalhes naturais a joias manufaturadas complexas.
+Costumam vestir roupas práticas em tons terrosos, próprias para esforço físico pesado, e preferem flores do campo e pedras brutas a joias lapidadas e cheias de requinte.
 ]],
 [race_ed_soc]=[[
-Como um ramo menor da raça humana, os oreads não possuem uma sociedade própria bem estabelecida. Em vez disso, a maioria dos oreads cresce em comunidades humanas aprendendo os costumes de seus pais.
+Como não passam de uma linhagem especial de humanos, as oreadas não têm uma sociedade própria. Quase todas crescem em cidades e vilas humanas, aprendendo os costumes da família.
 
-Oreads adultos têm uma reputação merecida entre outras raças por serem eremitas e solitários. Poucos se adaptam bem ao agito da vida urbana, preferindo passar seus dias em contemplação silenciosa no topo de algum pico montanhoso remoto ou nas profundezas da terra em uma caverna isolada.
+Quando adultas, ganham fama merecida de solitárias e eremitas. Poucas aguentam a correria e o barulho da cidade grande, preferindo passar os dias em silêncio no topo de montanhas isoladas ou no fundo de cavernas esquecidas.
 
-Oreads com maior tolerância à vida entre humanos frequentemente se juntam à guarda da cidade, ou encontram outra forma de servir sua comunidade em posição de responsabilidade.
+As que têm mais paciência para viver entre humanos costumam entrar na guarda urbana ou assumir postos de confiança na comunidade.
 ]],
 [race_ed_rel]=[[
-Oreads se sentem confortáveis na companhia dos anões, com quem têm muito em comum.
+As oreadas se sentem em casa na companhia dos anões, com quem têm quase tudo a ver.
 
-Eles acham os gnomos muito estranhos e muitos halflings excessivamente ousados, e por isso evitam essas raças em geral.
+Já os gnomos parecem esquisitos demais e muitos halflings são atirados além da conta, então elas preferem evitar esses povos.
 
-Oreads associam-se alegremente com meio-orcs e meio-elfos, sentindo um senso de afinidade com as outras raças meio-humanas apesar dos inevitáveis conflitos de personalidade.
+Elas convivem bem com meio-orcs e meio-elfos, sentindo simpatia por outras raças mestiças, apesar de alguns choques inevitáveis de personalidade.
 
-Entre as raças tocadas por elementais, os oreads têm poucos amigos, mas nenhum inimigo verdadeiro.
+Entre os outros povos tocados pelos elementos, as oreadas têm poucos amigos, mas nenhum inimigo declarado.
 ]],
 [race_ed_aln]=[[
-Oreads são, talvez acima de tudo, rígidos em seus costumes, e qualquer interrupção de sua rotina é recebida com silenciosa desaprovação.
+As oreadas são apegadas à rotina acima de tudo, e qualquer mudança no seu ritmo é recebida com cara feia e silêncio.
 
-Oreads são ferozmente protetores de seus amigos, mas não parecem particularmente preocupados com o bem-estar daqueles fora de seu pequeno círculo de conhecidos. Como tal, a maioria dos oreads é leal neutro.
+Elas protegem os amigos com unhas e dentes, mas não dão a mínima para quem estiver fora do seu círculo de confiança. Por isso, a maioria é leal e neutra.
 
-A vida religiosa vem facilmente aos tocados pela terra. Eles apreciam a vida tranquila e contemplativa da ordem monástica, e a maioria se dedica ao culto de divindades relacionadas à terra ou à natureza.
+A vida religiosa é natural para elas: adoram o silêncio e a disciplina de ordens monásticas, e quase todas se dedicam a deuses ligados à terra e à natureza.
 ]],
 [race_ed_adv]=[[
-Oreads são aventureiros inicialmente hesitantes. Eles não gostam de deixar suas casas e não lidam bem com o choque de novas experiências. Normalmente é preciso alguma força externa para incitar os oreads à ação, frequentemente ameaçando suas casas, vidas ou amigos. Uma vez que a ameaça inicial é resolvida, porém, os oreads costumam descobrir que se acostumaram à vida de aventureiro, e continuam a persegui-la pelo resto de seus dias.
+As oreadas costumam demorar para cair na estrada. Detestam sair de casa e não lidam nada bem com surpresas e novidades. Quase sempre precisam de um empurrão externo para agir, geralmente uma ameaça direta ao seu lar, à sua vida ou a seus amigos. Mas depois que resolvem o primeiro problema, acabam pegando gosto pela estrada e continuam se aventurando pelo resto dos seus dias.
 
-Oreads são bons monges e guerreiros graças à sua força prodigiosa e autodisciplina.
+Sua força bruta e autodisciplina fazem delas ótimas monjas e guerreiras.
 ]],
 [race_ed_nam]=[[
-<c=twa>Nomes Masculinos:</c>
+<c=twa>Nomes masculinos:</c>
 Andanan, Jeydavu, Mentys, Oret, Sithundan, Urtar.
 
-<c=twa>Nomes Femininos:</c>
+<c=twa>Nomes femininos:</c>
 Besthana, Echane, Ghatiyara, Irice, Nysene, Pashe.
 ]],
 }
 
 
-s_heat="Calor"
-s_heat_d="O corpo de um azer é intensamente quente, portanto seus ataques desarmados causam dano de fogo extra. Suas armas metálicas também conduzem esse calor."
+s_heat="Calorento"
+s_heat_d="O corpo de um Azer é extremamente quente, fazendo com que seus ataques desarmados causem dano de fogo adicional. Suas armas de metal também conduzem esse calor."
 
 s_azer="Azer"
-s_azer_c="Calor ondula o ar ao redor deste humanoide baixo, de pele latão. Sua cabeça e ombros ardem com uma crina de fogo."
-s_azer_fav_cls="Capazes de canalizar calor através de armas e ferramentas de metal, os azers quase nunca usam armas não metálicas, e geralmente se engajam em combate corpo a corpo ao invés de ataques à distância."
+s_azer_c="O Calorento distorce o ar ao redor deste humanoide atarracado de pele cor de latão. Uma juba de fogo arde em sua cabeça e ombros."
+s_azer_fav_cls="Capazes de conduzir calor através de ferramentas e armas de metal, os Azers quase nunca usam armas não metálicas e preferem o combate corpo a corpo direto a ataques à distância."
 s_azer_traits=[[
-<b c=tg>+2 Str, +2 Dex, +2 Con, +2 Int, +2 Wis, <c=tr>-2 Cha: </c></b>Embora pouco amigáveis e taciturnos, os azers se saem bem em todos os aspectos.
+<b c=tg>+2 For, +2 Des, +2 Con, +2 Int, +2 Sab, <c=tr>-2 Car: </c></b>Embora rudes e calados, os Azers são equilibrados e competentes em tudo o que fazem.
 
-<b>Dados de Vida Raciais: </b>Um azer começa com dois níveis de outsider, que fornecem Dados de Vida 2d8.
+<b>Dados de Vida raciais: </b>Um Azer começa com dois níveis de extraplanar, que fornecem 2d8 Dados de Vida.
 
-<b>Perícias Raciais: </b>Os níveis outsider de um azer dão a ele pontos de perícia iguais a 5 x (8 + modificador de Int). Suas perícias de classe são Avaliar, Escalar, Artesanato, Esconder, Pular, Ouvir, Buscar e Observar.
+<b>Perícias raciais: </b>Os níveis de extraplanar do azer concedem pontos de perícia iguais a 5 x (8 + modificador de Int). Suas perícias de classe são Avaliação, Escalar, Ofício, Esconder-se, Salto, Ouvir, Procurar e Observar.
 
-<b>Talentos Raciais: </b>Os níveis outsider de um azer dão a ele um talento.
+<b>Talentos raciais: </b>Os níveis de extraplanar do azer concedem um talento.
 
-<b>Armadura: </b>+6 de bônus de armadura natural.
+<b>Armadura: </b>Bônus de +6 na armadura natural.
 
-<b>Proficiência em Armas e Armaduras: </b>Proficiência com armas simples, martelo de guerra, armaduras leves e médias, e escudos.
+<b>Proficiência com armas e armaduras: </b>Proficiente com armas simples, martelo de guerra, armaduras leves e médias e escudos.
 
-<b>Qualidades Especiais: </b><t=@pwr_heat c=fc_b>Calor</t>, <t=@pwr_imm_f c=fc_b>Imunidade a Fogo</t>, <t=@pwr_vul_c c=fc_b>Vulnerabilidade a Frio</t>, <t=@pwr_spl_res_13 c=fc_b>Resistência a Magia 13+</t>.
+<b>Qualidades especiais: </b><t=@pwr_heat c=fc_b>Calorento</t>, <t=@pwr_imm_f c=fc_b>Imunidade a fogo</t>, <t=@pwr_vul_c c=fc_b>Vulnerabilidade a frio</t>, <t=@pwr_spl_res_13 c=fc_b>Resistência a magia 13+</t>.
 ]]
 s_azer_langs=[[
-<b>Línguas Automáticas: </b>Comum e Ignan.
-<b>Línguas Bônus: </b>Abissal, Aquano, Aúreo, Celestial, Infernal e Terrano.
+<b>Idiomas automáticos: </b>Comum e Ignan.
+<b>Idiomas adicionais: </b>Abissal, Aquan, Auran, Celestial, Infernal e Terran.
 
-<c=twc>Azers falam Ignan e Comum.</c>
+<c=twc>Azers falam o idioma Ignan e Comum.</c>
 ]]
 s_azer_d=[[
-Azers são seres semelhantes a anões nativos do Plano Elemental do Fogo. Eles vestem kilts de latão, bronze ou cobre, e falam Ignan e Comum. Azers parecem extremamente semelhantes uns aos outros para olhos não familiarizados. Eles têm 4 pés de altura, mas pesam 200 libras.
+Semelhantes a anões de fogo, os Azers são nativos do Plano Elemental do Fogo. Vestem saiotes de latão, bronze ou cobre e falam ignan e comum. Para quem não os conhece, parecem todos idênticos. Medem cerca de 1,20 m de altura, mas pesam em torno de 90 kg.
 
-Azers vivem em uma sociedade onde cada membro conhece seu lugar. Azers trabalham em suas fortalezas de bronze e latão, sempre prontos para sua longa e lenta guerra contra os efreet.
+Vivem em uma sociedade rígida onde cada um conhece seu lugar. Trabalham duro em suas fortalezas de bronze e latão, sempre prontos para a guerra eterna contra os efreetis.
 
-A lendária Cidade do Latão ostenta uma população de azers superior a meio milhão. A maioria desses azers desafortunados vive uma vida de servidão aos seus mestres efreet.
+A lendária Cidade de Bronze abriga mais de meio milhão de Azers, a maioria vivendo na servidão sob o chicote dos efreetis.
 
-Além da Cidade do Latão, os azers são livres para viver suas próprias vidas, frequentemente em outras metrópoles planares fabricando mercadorias, vendendo produtos e administrando tavernas.
+Fora da Cidade de Bronze, vivem livres em metrópoles planares, forjando armas, vendendo mercadorias e comandando tavernas.
 ]]
 s_azer_eds={
 [race_ed_dd1]=[[
@@ -2953,24 +2953,24 @@ s_azer_eds={
 [race_ed_phy]=[[
 ]],
 [race_ed_btl]=[[
-Azers usam lanças de cabeça larga ou martelos bem trabalhados em combate. Quando desarmados, tentam agarrar os inimigos.
+Em combate, os azers empunham lanças de ponta larga ou martelos de forja impecáveis. Se desarmados, tentam agarrar os inimigos.
 
-Capazes de canalizar calor através de armas e ferramentas de metal, os azers quase nunca usam armas não metálicas, e geralmente se engajam em combate corpo a corpo ao invés de ataques à distância.
+Como canalizam calor por armas e ferramentas de metal, quase nunca usam armas de outros materiais e preferem a briga corpo a corpo a ataques de longe.
 
-Embora pouco amigáveis e taciturnos, os azers raramente provocam uma luta exceto para tirar gemas de um inimigo, que eles adoram.
+Apesar de fechados e de poucos amigos, raramente compram briga de graça, a não ser para arrancar gemas preciosas dos inimigos, pelas quais são obcecados.
 
-Se ameaçados, lutam até a morte, mas reconhecem o valor de capturar prisioneiros. Azers frequentemente capturam prisioneiros, trazendo-os de volta às suas fortalezas e forçando-os a trabalhar por um ano e um dia.
+Se ameaçados, lutam até a morte, mas entendem o valor de fazer prisioneiros: costumam capturar inimigos e levá-los para suas fortalezas, forçando-os a trabalhar por um ano e um dia.
 ]],
 [race_ed_soc]=[[
-Azers vivem em uma sociedade onde cada membro conhece seu lugar. Nascidos em um dever específico, geralmente o ofício de seu pai ou mãe, um azer continua essa tarefa por toda a sua vida.
+Os azers vivem em uma sociedade onde cada um sabe exatamente o seu papel. Nascido para um ofício específico (quase sempre a profissão dos pais), o azer continua na mesma função pelo resto da vida.
 
-Um sistema de castas mantém a sociedade azer em ordem. Nobres, governando sem questionamento, vestem kilts de latão decorados como símbolo de casta, enquanto comerciantes e proprietários usam bronze robusto. Kilts de cobre designam a classe trabalhadora, composta por servos, artesãos e operários.
+O sistema de castas mantém tudo sob controle. Os nobres, que mandam sem serem contestados, vestem saiotes de latão decorado como símbolo de poder, enquanto mercadores e donos de tavernas usam bronze maciço. Saiotes de cobre identificam a classe trabalhadora, formada por servos, artífices e peões.
 
-A lendária Cidade do Latão ostenta uma população de azers superior a meio milhão. A maioria desses azers desafortunados vive uma vida de servidão aos seus mestres efreet.
+A lendária Cidade de Bronze abriga mais de meio milhão de azers, quase todos escravizados pelos efreetis.
 
-Azers submetidos a essa escravidão ainda cumprem seus deveres sem questionar, preferindo aguardar o fim de seus contratos ou esperando que seus mestres morram ou sejam derrubados. Uma dedicação à ordem arde forte nesta raça, a ponto de alguns azers escravizados atuarem como capatazes sobre seus próprios parentes.
+Mesmo sob escravidão, os azers cumprem seus deveres sem pestanejar, preferindo esperar o fim de seus contratos ou torcendo para que seus mestres morram ou sejam derrubados. A devoção à ordem é tão forte que alguns chegam a atuar como capatazes sobre os próprios parentes.
 
-Além da Cidade do Latão, os azers são livres para viver suas próprias vidas, frequentemente em outras metrópoles planares fabricando mercadorias, vendendo produtos e administrando tavernas.
+Longe da Cidade de Bronze, vivem como bem entendem, muitas vezes em grandes cidades planares, forjando armas, vendendo produtos e tocando tavernas.
 ]],
 [race_ed_rel]=[[
 ]],
@@ -2983,9 +2983,9 @@ Além da Cidade do Latão, os azers são livres para viver suas próprias vidas,
 }
 
 s_genie			="Gênio"
-s_genie_d		=[[Genies são seres semelhantes a humanos que habitam os planos elementais. Eles são famosos por sua força, astúcia e perícia com magia de ilusão.
+s_genie_d		=[[Gênios são seres humanoides que habitam os planos elementais. São famosos por sua força, esperteza e talento com magias de ilusão.
 
-Genies preferem superar e superar mentalmente seus inimigos. Não são tão orgulhosos a ponto de não fugir se isso significa que viverão para lutar outro dia. Se aprisionados, negociam, oferecendo tesouros ou favores em troca de suas vidas e liberdade.]]
+Eles preferem vencer os inimigos na base da tática e da esperteza. Não têm vergonha nenhuma de fugir se isso garantir que viverão para lutar outro dia. E se forem encurralados, negociam sem hesitar, oferecendo tesouros e favores em troca da vida e da liberdade.]]
 
 -- 元素		Elemental
 s_elm_sz_s		="Pequeno"
@@ -2995,189 +2995,189 @@ s_elm_sz_h		="Enorme"
 s_elm_sz_g		="Maior"
 s_elm_sz_e		="Ancião"
 
-s_elm_a_s		="Elemental do Ar Pequeno"
-s_elm_a_m		="Elemental do Ar Médio"
-s_elm_a_l		="Elemental do Ar Grande"
-s_elm_a_h		="Elemental do Ar Enorme"
-s_elm_a_g		="Elemental do Ar Maior"
-s_elm_a_e		="Elemental do Ar Ancião"
+s_elm_a_s		="Elemental do ar pequeno"
+s_elm_a_m		="Elemental do ar médio"
+s_elm_a_l		="Elemental do ar grande"
+s_elm_a_h		="Elemental do ar enorme"
+s_elm_a_g		="Elemental do ar maior"
+s_elm_a_e		="Elemental do ar ancião"
 
-s_elm_e_s		="Elemental da Terra Pequeno"
-s_elm_e_m		="Elemental da Terra Médio"
-s_elm_e_l		="Elemental da Terra Grande"
-s_elm_e_h		="Elemental da Terra Enorme"
-s_elm_e_g		="Elemental da Terra Maior"
-s_elm_e_e		="Elemental da Terra Ancião"
+s_elm_e_s		="Elemental da terra pequeno"
+s_elm_e_m		="Elemental da terra médio"
+s_elm_e_l		="Elemental da terra grande"
+s_elm_e_h		="Elemental da terra enorme"
+s_elm_e_g		="Elemental da terra maior"
+s_elm_e_e		="Elemental da terra ancião"
 
-s_elm_f_s		="Elemental do Fogo Pequeno"
-s_elm_f_m		="Elemental do Fogo Médio"
-s_elm_f_l		="Elemental de Fogo Grande"
-s_elm_f_h		="Elemental de Fogo Enorme"
-s_elm_f_g		="Elemental de Fogo Maior"
-s_elm_f_e		="Elemental de Fogo Ancião"
+s_elm_f_s		="Elemental do fogo pequeno"
+s_elm_f_m		="Elemental do fogo médio"
+s_elm_f_l		="Elemental do fogo grande"
+s_elm_f_h		="Elemental do fogo enorme"
+s_elm_f_g		="Elemental do fogo maior"
+s_elm_f_e		="Elemental do fogo ancião"
 
-s_elm_w_s		="Elemental de Água Pequeno"
-s_elm_w_m		="Elemental de Água Médio"
-s_elm_w_l		="Elemental de Água Grande"
-s_elm_w_h		="Elemental de Água Enorme"
-s_elm_w_g		="Elemental de Água Maior"
-s_elm_w_e		="Elemental de Água Ancião"
+s_elm_w_s		="Elemental da água pequeno"
+s_elm_w_m		="Elemental da água médio"
+s_elm_w_l		="Elemental da água grande"
+s_elm_w_h		="Elemental da água enorme"
+s_elm_w_g		="Elemental da água maior"
+s_elm_w_e		="Elemental da água ancião"
 
-s_elm_a2		="Elemental de Ar"	s_elm_a2_d=[[Elementais de ar falam Auran, embora raramente escolham fazê-lo.
-
-<b c=tw>Combate</b>
-Sua velocidade rápida torna os elementais de ar úteis em vastos campos de batalha ou em combate aéreo prolongado.
-
-<b c=tw>Tamanhos do Elemental de Ar</b>
-<b c=tw>Elemental\tAltura\tPeso</b>
-Pequeno\t4 ft.\t1 lb.
-Médio\t8 ft.\t2 lb.
-Grande\t16 ft.\t4 lb.
-Enorme\t32 ft.\t8 lb.
-Maior\t36 ft.\t10 lb.
-Ancião\t40 ft.\t12 lb.]]
-
-s_elm_e2		="Elemental de Terra"	s_elm_e2_d=[[Quando invocado ao Plano Material, um elemental de terra consiste nos tipos de terra, pedras, metais preciosos e gemas dos quais foi conjurado.
-
-Elementais de terra falam Terran, embora raramente escolham fazê-lo.
+s_elm_a2		="Elemental do ar"	s_elm_a2_d=[[Os elementais do ar falam auran, embora raramente se deem ao trabalho.
 
 <b c=tw>Combate</b>
-Embora um elemental de terra se mova lentamente, ele é um oponente implacável. Pode viajar através de solo sólido ou pedra tão facilmente quanto humanos caminham na superfície da terra. No entanto, não pode nadar, devendo contornar um corpo d'água ou atravessar o solo sob ele. Um elemental de terra pode mover-se ao fundo de um corpo d'água, mas prefere não fazê-lo.
+Sua velocidade impressionante faz dos elementais do ar tropas valiosas em campos de batalha abertos ou em combates aéreos prolongados.
 
-<b c=tw>Tamanhos do Elemental de Terra</b>
-<b c=tw>Elemental\tAltura\tPeso</b>
-Pequeno\t4 ft.\t80 lb.
-Médio\t8 ft.\t750 lb.
-Grande\t16 ft.\t6,000 lb.
-Enorme\t32 ft.\t48,000 lb.
-Maior\t36 ft.\t54,000 lb.
-Ancião\t40 ft.\t60,000 lb.]]
+<b c=tw>Tamanhos de elemental do ar</b>
+<b c=tw>Elemental	Altura	Peso</b>
+Pequeno	1,20 m	500 g
+Médio	2,40 m	1 kg
+Grande	4,80 m	2 kg
+Enorme	9,60 m	4 kg
+Maior	10,80 m	5 kg
+Ancião	12 m	6 kg]]
 
-s_elm_f2		="Elemental de Fogo"	s_elm_f2_d=[[Um elemental de fogo não pode entrar em água ou qualquer outro líquido não inflamável. Um corpo d'água é uma barreira intransponível, a menos que o elemental de fogo possa pisar ou pular sobre ele.
+s_elm_e2		="Elemental da terra"	s_elm_e2_d=[[Quando invocado no Plano Material, o elemental da terra é formado por qualquer tipo de terra, rocha, metais preciosos ou gemas de onde foi conjurado.
 
-Elementais de fogo falam Ignan, embora raramente escolham fazê-lo.
-
-<b c=tw>Combate</b>
-Um elemental de fogo é um oponente feroz que ataca seus inimigos de forma direta e selvagem. Ele sente prazer em queimar criaturas e objetos do Plano Material até cinzas.
-
-<b c=tw>Tamanhos do Elemental de Fogo \t\tCD de Teste de Queimar</b>
-<b c=tw>Elemental\tAltura\tPeso</b>
-Pequeno\t4 ft.\t1 lb.\t11
-Médio\t8 ft.\t2 lb.\t14
-Grande\t16 ft.\t4 lb.\t17
-Enorme\t32 ft.\t8 lb.\t22
-Maior\t36 ft.\t10 lb.\t24
-Ancião\t40 ft.\t12 lb.\t26]]
-
-s_elm_w2		="Elemental de Água"	s_elm_w2_d=[[Um elemental de água não pode se aventurar a mais de 180 pés do corpo d'água do qual foi conjurado.
-
-Elementais de água falam Aquan, embora raramente escolham fazê-lo.
+Os elementais da terra falam terran, embora raramente o façam.
 
 <b c=tw>Combate</b>
-Um elemental de água prefere lutar em um grande corpo d'água onde pode desaparecer sob as ondas e surgir repentinamente atrás de seus oponentes.
+Embora se mova devagar, o elemental da terra é um adversário incansável. Ele consegue atravessar rocha e solo sólido com a mesma facilidade que um humano caminha pela superfície. Não sabe nadar, precisando contornar massas de água ou passar por baixo do leito. Ele até consegue se mover pelo fundo de rios e lagos, mas evita fazer isso.
 
-<b c=tw>Tamanhos do Elemental de Água</b>
-<b c=tw>Elemental\tAltura\tPeso</b>
-Pequeno\t4 ft.\t34 lb.
-Médio\t8 ft.\t280 lb.
-Grande\t16 ft.\t2,250 lb.
-Enorme\t32 ft.\t18,000 lb.
-Maior\t36 ft.\t21,000 lb.
-Ancião\t40 ft.\t24,000 lb.]]
+<b c=tw>Tamanhos de elemental da terra</b>
+<b c=tw>Elemental	Altura	Peso</b>
+Pequeno	1,20 m	36 kg
+Médio	2,40 m	340 kg
+Grande	4,80 m	2,7 t
+Enorme	9,60 m	22 t
+Maior	10,80 m	25 t
+Ancião	12 m	27 t]]
 
-s_air_mastery	="Mestria do Ar"		s_air_mastery_d		="Criaturas voadoras recebem penalidade de -1 nas rolagens de ataque e dano contra um elemental de ar."
-s_earth_mastery	="Mestria da Terra"	s_earth_mastery_d	="Um elemental de terra recebe bônus de +1 nas rolagens de ataque e dano se ele e seu inimigo estiverem tocando o chão. Se um oponente estiver voando ou na água, o elemental recebe penalidade de -4 nessas rolagens."
-s_water_mastery	="Mestria da Água"	s_water_mastery_d	="Um elemental de água recebe bônus de +1 nas rolagens de ataque e dano se ele e seu oponente estiverem tocando a água. Se o oponente ou o elemental estiver tocando o chão, o elemental recebe penalidade de -4 nessas rolagens.\n\nUm elemental de água pode ser uma ameaça séria a uma embarcação que cruza seu caminho. Um elemental pode facilmente virar pequenas embarcações (5 pés de comprimento por dado de vida do elemental) e parar embarcações maiores (10 pés de comprimento por dado de vida). Até navios grandes (20 pés de comprimento por dado de vida) podem ser reduzidos à metade da velocidade."
-s_earth_push	="Empurrar"				s_earth_push_d		="Um elemental de terra pode iniciar a manobra de investida sem provocar ataque de oportunidade. Os modificadores de combate concedidos em Mestria da Terra também se aplicam aos testes de manobra de combate do elemental."
-s_earth_glide	="Deslizamento Terrestre"		s_earth_glide_d		="Um elemental de terra pode deslizar através de pedra, terra ou quase qualquer outro tipo de solo, exceto metal, tão facilmente quanto um peixe nada na água. Seu escavação não deixa túnel ou buraco, nem cria ondulações ou quaisquer sinais de sua presença."
-s_fire_burn		="Queimar"				s_fire_burn_d		="O ataque de pancada de um elemental de fogo causa dano contuso mais dano de fogo proveniente do corpo flamejante do elemental. Quem for atingido por esse ataque também deve passar em um teste de resistência de Reflexo (CD = 10 + HD/2 do elemental + modificador de Constituição) ou pegar fogo. A chama queima por 1d4 rodadas. Uma criatura em chamas pode usar uma ação de movimento para apagar a chama.\n\nCriaturas que atingem um elemental de fogo com armas naturais ou ataques desarmados recebem dano de fogo como se fossem atingidas pelo ataque do elemental, e também pegam fogo a menos que passem no teste de resistência de Reflexo."
-s_water_drench	="Molhar"			s_water_drench_d	="O toque do elemental apaga tochas, fogueiras, lanternas expostas e outras chamas abertas de origem não mágica se forem de tamanho Grande ou menor. A criatura pode dissipar fogo mágico que toca como dissipar magia (nível de conjurador igual ao HD do elemental)."
-s_water_skls	="Perícias"			s_water_skls_d		="Um elemental de água tem bônus racial de +8 em qualquer teste de Nadar para realizar alguma ação especial ou evitar um perigo. Ele pode sempre escolher fazer 10 no teste de Nadar, mesmo se distraído ou em perigo. Ele pode usar a ação correr enquanto nada, desde que nade em linha reta."
-s_air_whirlwind	="Redemoinho"		s_air_whirlwind_d	=""
-s_water_vortex	="Vórtice"			s_water_vortex_d	=""
+s_elm_f2		="Elemental do fogo"	s_elm_f2_d=[[O elemental do fogo não consegue entrar na água ou em qualquer outro líquido não inflamável. Rios, lagos e poças são barreiras intransponíveis, a menos que ele consiga passar por cima num salto ou com um passo largo.
+
+Os elementais do fogo falam ignan, embora raramente o façam.
+
+<b c=tw>Combate</b>
+O elemental do fogo é um oponente feroz que ataca seus alvos de forma direta e implacável, sentindo prazer em reduzir criaturas e objetos do Plano Material a cinzas.
+
+<b c=tw>Tamanhos de elemental do fogo 		CD de queimar</b>
+<b c=tw>Elemental	Altura	Peso</b>
+Pequeno	1,20 m	500 g	11
+Médio	2,40 m	1 kg	14
+Grande	4,80 m	2 kg	17
+Enorme	9,60 m	4 kg	22
+Maior	10,80 m	5 kg	24
+Ancião	12 m	6 kg	26]]
+
+s_elm_w2		="Elemental da água"	s_elm_w2_d=[[O elemental da água não pode se afastar mais de 54 m do corpo de água de onde foi conjurado.
+
+Os elementais da água falam aquan, embora raramente o façam.
+
+<b c=tw>Combate</b>
+O elemental da água prefere lutar em grandes corpos de água, onde pode submergir nas ondas e surgir de surpresa logo atrás dos inimigos.
+
+<b c=tw>Tamanhos de elemental da água</b>
+<b c=tw>Elemental	Altura	Peso</b>
+Pequeno	1,20 m	15 kg
+Médio	2,40 m	125 kg
+Grande	4,80 m	1 t
+Enorme	9,60 m	8 t
+Maior	10,80 m	9,5 t
+Ancião	12 m	11 t]]
+
+s_air_mastery	="Maestria aérea"		s_air_mastery_d		="Criaturas em voo sofrem uma penalidade de –1 nas jogadas de ataque e dano contra o elemental do ar."
+s_earth_mastery	="Maestria na terra"	s_earth_mastery_d	="O elemental da terra recebe um bônus de +1 nas jogadas de ataque e dano se ele e o inimigo estiverem tocando o solo. Se o oponente estiver em voo ou na água, o elemental sofre uma penalidade de –4 nessas jogadas."
+s_water_mastery	="Maestria aquática"	s_water_mastery_d	="O elemental da água recebe um bônus de +1 nas jogadas de ataque e dano se ele e o oponente estiverem tocando a água. Se o oponente ou o elemental estiver tocando o chão, o elemental sofre uma penalidade de –4 nessas jogadas.\n\nO elemental da água é uma ameaça terrível para qualquer embarcação que cruzar seu caminho: ele pode facilmente virar botes pequenos (1,5 m de comprimento por Dado de Vida do elemental) e parar embarcações maiores (3 m de comprimento por DV). Até navios grandes (6 m de comprimento por DV) têm sua velocidade reduzida pela metade."
+s_earth_push	="Empurrão"				s_earth_push_d		="O elemental da terra pode iniciar a manobra empurrar sem provocar ataques de oportunidade. Os modificadores de combate de Maestria na terra também se aplicam aos seus testes de manobra de combate."
+s_earth_glide	="Deslizar na terra"	s_earth_glide_d		="O elemental da terra desliza através de pedra, terra ou quase qualquer outro solo (exceto metal) com a mesma facilidade que um peixe nada na água. Seu deslocamento subterrâneo não deixa buracos, túneis nem qualquer rastro de sua passagem."
+s_fire_burn		="Queimar"				s_fire_burn_d		="A pancada do elemental do fogo causa dano de impacto mais o dano de fogo de seu corpo em chamas. Quem for atingido pela pancada também deve passar em um teste de Reflexos (CD = 10 + metade dos DV do elemental + modificador de Con) para não pegar fogo. As chamas queimam por 1d4 rodadas. Uma criatura em chamas pode gastar uma ação de movimento para apagar o fogo.\n\nCriaturas que atingirem o elemental do fogo com armas naturais ou ataques desarmados sofrem dano de fogo como se tivessem sido atingidas pelo ataque dele e também pegam fogo, a menos que passem no teste de Reflexos."
+s_water_drench	="Apagar chamas"		s_water_drench_d	="O toque do elemental apaga tochas, fogueiras, lanternas expostas e outras chamas abertas não mágicas de tamanho Grande ou menor. Ele também dissipa fogo mágico que tocar, funcionando como dissipar magia (nível de conjurador igual aos DV do elemental)."
+s_water_skls	="Perícias"				s_water_skls_d		="O elemental da água possui um bônus racial de +8 em qualquer teste de Natação para realizar ações especiais ou evitar perigos. Ele pode sempre escolher 10 em testes de Natação, mesmo se estiver distraído ou sob ameaça. Ele pode realizar a ação de corrida enquanto nada, desde que se mova em linha reta."
+s_air_whirlwind	="Turbilhão"			s_air_whirlwind_d	=""
+s_water_vortex	="Vórtice"				s_water_vortex_d	=""
 
 -- 异怪		Aberration
 s_naga			="Naga"
-s_naga_d		=[[Todas as nagas têm corpos longos, semelhantes a serpentes, cobertos por escamas reluzentes, e rostos mais ou menos humanos. Elas variam em comprimento de 10 a 20 pés e pesam de 200 a 500 libras. Os olhos de uma naga são brilhantes e inteligentes, ardendo com uma luz interior quase hipnótica.
+s_naga_d		=[[Todas as Nagas têm corpos longos de serpente cobertos de escamas brilhantes e rostos com traços humanos. Medem entre 3 e 6 m de comprimento e pesam de 90 a 225 kg. Seus olhos são vivos e inteligentes, brilhando com uma luz quase hipnótica.
 
-Nagas preferem magias a outras formas de combate. Como quase sempre são encontradas nas masmorras que guardam e conhecem bem, podem organizar a maioria dos encontros para atender aos seus desejos.]]
+As Nagas preferem magias ao combate físico. Como quase sempre são encontradas guardando covis que conhecem como a palma da mão, conseguem armar os combates exatamente do jeito que preferem.]]
 
 -- 龙		Dragon
-s_true_dragon	="True Dragon"
-s_true_dragon_d	=[[As variedades conhecidas de verdadeiros dragões (em oposição a outras criaturas que têm o tipo dragão) se dividem em duas categorias amplas: cromáticas e metálicas.
+s_true_dragon	="Dragão verdadeiro"
+s_true_dragon_d	=[[Os dragões verdadeiros conhecidos (diferente de outras criaturas do tipo dragão) dividem-se em duas grandes famílias: cromáticos e metálicos.
 
-Os dragões cromáticos são preto, azul, verde, vermelho e branco; todos são malignos e extremamente ferozes.
+Os dragões cromáticos são os pretos, azuis, verdes, vermelhos e brancos; são todos malignos e extremamente cruéis.
 
-Os dragões metálicos são latão, bronze, cobre, ouro e prata; todos são bons, geralmente nobres, e altamente respeitados pelos sábios.
+Os dragões metálicos são os de latão, bronze, cobre, ouro e prata; são todos bondosos, honrados e muito respeitados pelos sábios.
 
-Todos os verdadeiros dragões ganham mais habilidades e maior poder à medida que envelhecem. (Outras criaturas que têm o tipo dragão não o fazem.) Eles variam em comprimento de alguns pés ao nascer até mais de 100 pés após alcançar o status de grande wyrm. O tamanho de um dragão específico varia conforme a idade e a variedade.
+Todos os dragões verdadeiros ganham novos poderes e ficam mais fortes conforme envelhecem (outras criaturas do tipo dragão não têm essa evolução). Seu tamanho vai de pouco mais de 1 metro ao sair do ovo até mais de 30 metros ao atingirem o estágio de grande serpe. O tamanho exato varia com a idade e a espécie.
 
-Todos os dragões falam Dracônico.]]
-s_true_dragon_e	=[[O metabolismo de um dragão funciona como uma fornalha altamente eficiente e pode metabolizar até material inorgânico. Alguns dragões desenvolveram um gosto por esse tipo de alimento.
+Todos os dragões falam dracônico.]]
+s_true_dragon_e	=[[O estômago de um dragão funciona como uma fornalha mágica e consegue digerir até matéria inorgânica. Alguns chegam a desenvolver gosto por esse tipo de banquete.
 
-Embora metas e ideais variem entre as variedades, todos os dragões são cobiçosos. Eles gostam de acumular riquezas, coletando montes de moedas e reunindo o maior número possível de gemas, joias e itens mágicos. Aqueles com grandes tesouros relutam em deixá-los por muito tempo, aventurando-se fora de suas masmorras apenas para patrulhar a área imediata ou para conseguir comida. Para os dragões, não existe algo como tesouro suficiente. É agradável de se olhar, e eles se deleitam em seu brilho. Dragões gostam de fazer camas com seus tesouros, moldando cantos e montes para se adequar aos seus corpos. Quando um dragão atinge a idade de grande wyrm, centenas de gemas e moedas podem estar embutidas em sua pele.]]
+Embora cada espécie tenha seus próprios objetivos, todos os dragões são gananciosos ao extremo. Adoram acumular tesouros, juntando pilhas de moedas, joias raras e itens mágicos em seus covis. Aqueles que possuem grandes tesouros odeiam sair de perto deles, deixando a toca apenas para caçar ou patrulhar a região. Para um dragão, riqueza nunca é demais: eles adoram admirar o brilho do ouro e se banhar na sua luz. Fazem camas sobre suas montanhas de moedas, moldando o tesouro para encaixar no corpo. Quando um dragão atinge a idade máxima, centenas de moedas e pedras preciosas já estão incrustadas em suas escamas.]]
 
-s_half_dragon	="Half-dragon"
-s_half_dragon_d	=[[Criaturas meio-dragão são sempre mais formidáveis que outras de sua espécie que não possuem sangue de dragão, e sua aparência revela sua natureza - escamas, traços alongados, olhos reptilianos e dentes e garras exagerados. Às vezes têm asas.]]
+s_half_dragon	="Meio-dragão"
+s_half_dragon_d	=[[Criaturas meio-dragões são sempre muito mais perigosas que seus semelhantes sem sangue dracônico, e sua aparência entrega logo sua origem: escamas, feições alongadas, olhos de réptil e presas e garras avantajadas. Alguns chegam a ter asas.]]
 
 -- 动物		Animal
-s_rat			="Rat"
-s_rat_d			=[[Esses roedores onívoros prosperam quase em qualquer lugar. Quando confrontados com uma luta, os ratos geralmente fogem. Eles mordem apenas como último recurso.]]
+s_rat			="Rato"
+s_rat_d			=[[Esses roedores onívoros vivem em qualquer canto. Se acuados, costumam fugir; mordem apenas como último recurso.]]
 
-s_rat_x			="Dire Rat"
-s_rat_x_c		="Este rato imundo tem o tamanho de um cachorro pequeno. Possui um pelo áspero, uma cauda longa e escamosa, e dois olhos cintilantes."
-s_rat_x_d		=[[Ratos terríveis são necrófagos onívoros, mas atacam para defender seus ninhos e territórios. Bandos de ratos terríveis atacam destemidamente, mordendo e mastigando com seus incisivos afiados. Eles são ameaças comuns em masmorras e nos esgotos das cidades.
+s_rat_x			="Rato Terrível"
+s_rat_x_c		="Este rato imundo tem o tamanho de um cão pequeno, com pelos grossos e eriçados, uma cauda longa e cheia de crostas e olhos que brilham na penumbra."
+s_rat_x_d		=[[Ratos Terrívels são carniceiros onívoros que atacam com ferocidade para defender seus ninhos e tocas. Atacam em bandos sem medo, mordendo com dentes afiados. São pragas comuns tanto em masmorras quanto nos esgotos das cidades.
 
-Um rato terrível pode crescer até 4 pés de comprimento e pesar mais de 50 libras. Um rato terrível tem o tamanho de um cachorro pequeno. Possui um pelo áspero, uma cauda longa e escamosa, e dois olhos cintilantes.]]
+Um Rato Terrível pode atingir até 1,20 m de comprimento e pesar mais de 20 kg. Tem o tamanho de um cão pequeno, com pelos grossos, cauda descascada e olhos brilhantes.]]
 
-s_cat			="Cat"
-s_cheetah		="Cheetah"
-s_leopard		="Leopard"
-s_lion			="Lion"
-s_lion_x		="Dire Lion"
-s_tiger			="Tiger"
-s_tiger_x		="Dire Tiger"
+s_cat			="Gato"
+s_cheetah		="Guepardo"
+s_leopard		="Leopardo"
+s_lion			="Leão"
+s_lion_x		="Leão Terrível"
+s_tiger			="Tigre"
+s_tiger_x		="Tigre Terrível"
 
-s_dog			="Dog"
-s_dog_ride		="Riding Dog"
-s_hyena			="Hyena"
+s_dog			="Cão"
+s_dog_ride		="Cão de montaria"
+s_hyena			="Hiena"
 
-s_wolf			="Wolf"
-s_wolf_c		="Este canino poderoso observa sua presa com olhos amarelos penetrantes, lançando a língua sobre dentes brancos e afiados."
-s_wolf_d		=[[Lobos são caçadores de matilha conhecidos por sua persistência e astúcia. Vagando sozinhos ou em bandos, os lobos ocupam o topo da cadeia alimentar. Ferocamente territoriais e excepcionalmente de amplo alcance em sua caça, os bandos de lobos cobrem áreas extensas.
+s_wolf			="Lobo"
+s_wolf_c		="Este canídeo forte observa a presa com olhos amarelos penetrantes, passando a língua entre dentes brancos e afiados."
+s_wolf_d		=[[Lobos são caçadores de matilha famosos pela insistência e esperteza. Sozinhos ou em bando, ocupam o topo da cadeia alimentar. Muito territorialistas e donos de um fôlego invejável, cobrem territórios imensos durante a caça.
 
-As patas largas de um lobo contêm uma leve membrana entre os dedos que ajuda a mover-se sobre a neve, e seu pelo é uma densa camada resistente à água, variando em cor de cinza a marrom e até preto em algumas espécies. Suas patas possuem glândulas de cheiro que marcam o chão enquanto se deslocam, auxiliando na navegação e transmitindo sua localização aos companheiros de matilha.
+Suas patas largas têm pequenas membranas entre os dedos que facilitam a corrida na neve, e a pelagem espessa e impermeável varia do cinza ao marrom e preto. Têm glândulas de cheiro nas patas que marcam o chão por onde passam, facilitando a navegação e avisando o restante da matilha onde estão.
 
-Geralmente, um lobo mede de 2 ½ a 3 pés de altura no ombro e pesa entre 45 e 150 libras, com as fêmeas sendo ligeiramente menores.
+Em geral, um lobo mede de 75 a 90 cm de altura na cernelha e pesa entre 20 e 70 kg, sendo as fêmeas um pouco menores.
 
-Uma tática favorita é enviar alguns indivíduos contra a frente do inimigo enquanto o resto da matilha circula e ataca pelos flancos ou pela retaguarda.]]
+Sua tática favorita é mandar alguns membros chamarem a atenção pela frente enquanto o resto do bando cerca e ataca pelos flancos ou por trás.]]
 
-s_wolf_x		="Dire Wolf"
-s_wolf_x_c		="Este imenso lobo negro tem o tamanho de um cavalo, com presas tão grandes e afiadas quanto facas."
-s_wolf_x_d		=[[Uma versão enorme de um lobo normal, os lobos terríveis representam o lobo em sua forma mais primal. Essas criaturas seguem os mesmos comportamentos básicos dos lobos regulares, mas são muito mais agressivas. Lobos terríveis preferem atacar em bandos, cercando e flanqueando um inimigo quando podem. Lobos terríveis são caçadores de matilha eficientes que matam tudo o que conseguem capturar.
+s_wolf_x		="Lobo Terrível"
+s_wolf_x_c		="Este lobo preto gigantesco tem o tamanho de um cavalo, com presas grandes e afiadas feito facas."
+s_wolf_x_d		=[[Versão colossal do Lobo Comum, o Lobo Terrível representa a fera em sua forma mais primitiva e selvagem. Ele se comporta como um lobo normal, só que é muito mais agressivo. Lobos Terríveis caçam em bandos eficientes, cercando e flanqueando os inimigos para matar qualquer coisa que conseguirem alcançar.
 
-Lobos terríveis frequentemente servem a gigantes como companheiros de caça e animais de guarda ferozes. Alguns humanoides ferozes e lenhadores usam lobos terríveis treinados como montarias.
+Frequentemente servem aos gigantes como cães de guarda e companheiros de caça. Certos povos bárbaros e caçadores selvagens também treinam essas feras como montarias.
 
-Mais escuros que lobos normais, os pelos dos lobos terríveis tendem ao preto e a cinzas profundas e manchadas. Um lobo terrível adulto tem tipicamente cerca de 9 pés de comprimento e pesa aproximadamente 800 libras. Um lobo terrível tem o tamanho de um cavalo, com presas tão grandes e afiadas quanto facas.]]-- Dire wolves are mottled gray or black, about 9 feet long and weighing some 800 pounds.
+Mais escuros que os lobos comuns, têm pelagem preta ou cinza-escura manchada. Um adulto mede cerca de 2,70 m de comprimento e pesa em torno de 360 kg. Tem o tamanho de um cavalo e presas afiadas como facas.]]-- Dire wolves are mottled gray or black, about 9 feet long and weighing some 800 pounds.
 
-s_weasel		="Weasel"
-s_weasel_x		="Dire Weasel"
-s_badger		="Badger"
-s_badger_x		="Dire Badger"
-s_wolverine		="Wolverine"
-s_wolverine_x	="Dire Wolverine"
+s_weasel		="Doninha"
+s_weasel_x		="Doninha Terrível"
+s_badger		="Texugo"
+s_badger_x		="Texugo Terrível"
+s_wolverine		="Carcaju"
+s_wolverine_x	="Carcaju Terrível"
 
-s_donkey		="Donkey"
-s_pony			="Pony"
-s_pony_war		="Pônei de Guerra"
-s_horse_l		="Cavalo Leve"
-s_horse_h		="Cavalo Pesado"
-s_horse_war_l	="Cavalo de Guerra Leve"
-s_horse_war_h	="Cavalo de Guerra Pesado"
+s_donkey		="Burro"
+s_pony			="Pônei"
+s_pony_war		="Pônei de guerra"
+s_horse_l		="Cavalo leve"
+s_horse_h		="Cavalo pesado"
+s_horse_war_l	="Cavalo de guerra leve"
+s_horse_war_h	="Cavalo de guerra pesado"
 s_mule			="Mula"
 
 s_camel			="Camelo"
-s_camel_2		="Camelo de Duas Corcundas"
+s_camel_2		="Camelo de duas corcovas"
 s_boar			="Javali"
 s_boar_x		="Javali Terrível"
 s_bison			="Bisão"
@@ -3186,12 +3186,12 @@ s_elephant		="Elefante"
 
 s_monkey		="Macaco"
 s_baboon		="Babuíno"
-s_ape			="Símio"
-s_ape_x			="Símio Terrível"
+s_ape			="Gorila"
+s_ape_x			="Gorila Terrível"
 
-s_bear_k		="Urso Preto"
-s_bear_y		="Urso Marrom"
-s_bear_w		="Urso Polar"
+s_bear_k		="Urso-negro"
+s_bear_y		="Urso-pardo"
+s_bear_w		="Urso-polar"
 s_bear_x		="Urso Terrível"
 
 s_bat			="Morcego"
@@ -3202,95 +3202,95 @@ s_hawk			="Falcão"
 s_eagle			="Águia"
 
 s_toad			="Sapo"
-s_snake_v_t		="Cobra Víbora Minúscula"
-s_snake_v_s		="Cobra Víbora Pequena"
-s_snake_v_m		="Cobra Víbora Média"
-s_snake_v_l		="Cobra Víbora Grande"
-s_snake_v_h		="Cobra Víbora Enorme"
-s_snake_c		="Cobra Constritora"
-s_snake_c_g		="Cobra Constritora Gigante"
+s_snake_v_t		="Víbora miúda"
+s_snake_v_s		="Víbora pequena"
+s_snake_v_m		="Víbora média"
+s_snake_v_l		="Víbora grande"
+s_snake_v_h		="Víbora enorme"
+s_snake_c		="Serpente constritora"
+s_snake_c_g		="Serpente constritora gigante"
 s_lizard		="Lagarto"
-s_lizard_g		="Lagarto Monitor"
+s_lizard_g		="Lagarto-monitor"
 s_croc			="Crocodilo"
-s_croc_g		="Crocodilo Gigante"
+s_croc_g		="Crocodilo gigante"
 
-s_dino_dein		="Deinonychus"
+s_dino_dein		="Deinonico"
 s_dino_mega		="Megaraptor"
-s_dino_elas		="Elasmosaurus"
-s_dino_tric		="Triceratops"
-s_dino_tyra		="Tyrannosaurus"
+s_dino_elas		="Elasmossauro"
+s_dino_tric		="Tricerátopo"
+s_dino_tyra		="Tiranossauro"
 
-s_manta_ray		="Raia Manta"
+s_manta_ray		="Arraia-manta"
 s_octopus		="Polvo"
-s_octopus_g		="Polvo Gigante"
-s_porpoise		="Baleia-porco"
-s_shark_m		="Tubarão Médio"
-s_shark_l		="Tubarão Grande"
-s_shark_h		="Tubarão Enorme"
+s_octopus_g		="Polvo gigante"
+s_porpoise		="Boto"
+s_shark_m		="Tubarão médio"
+s_shark_l		="Tubarão grande"
+s_shark_h		="Tubarão enorme"
 s_shark_x		="Tubarão Terrível"
 s_squid			="Lula"
-s_squid_g		="Lula Gigante"
-s_whale_baln	="Baleia de Barbatanas"
-s_whale_cach	="Baleia Cachalote"
+s_squid_g		="Lula gigante"
+s_whale_baln	="Baleia-de-barbatanas"
+s_whale_cach	="Cachalote"
 s_whale_orca	="Orca"
 
 s_dire_animal	="Animal Terrível"
-s_dire_animal_d	=[[Animais terríveis são versões maiores, mais resistentes e mais cruéis de animais comuns. Cada tipo tende a ter uma aparência selvagem, pré-histórica ou até demoníaca.]]
+s_dire_animal_d	=[[Animais Terríveis são versões maiores, mais resistentes e mais agressivas de animais comuns. Quase todos têm um aspecto pré-histórico, selvagem ou até demoníaco.]]
 
 s_dinosaur		="Dinossauro"
-s_dinosaur_d	=[[Dinossauros vêm em muitos tamanhos e formas. Variedades maiores têm coloração apagada, enquanto dinossauros menores têm marcas mais coloridas. A maioria dos dinossauros tem uma textura de pele pedregosa.
+s_dinosaur_d	=[[Dinossauros existem em diversas formas e tamanhos. As espécies maiores costumam ter cores discretas, enquanto os menores exibem desenhos e tons mais vivos. Quase todos têm pele grossa e texturizada.
 
-Dinossauros aproveitam ao máximo seu tamanho e velocidade. Os carnívoros ágeis perseguem presas, permanecendo ocultos em cobertura até que possam entrar em alcance de carga e avançar para o ataque. Herbívoros frequentemente sobrepõem e atropelam seus oponentes.]]
+Eles aproveitam ao máximo o tamanho e a velocidade que têm: os carnívoros rápidos espreitam a presa na vegetação até encurtar a distância para dar o bote, enquanto os herbívoros atropelam e pisoteiam qualquer um que entrar no seu caminho.]]
 
 -- 魔法兽	Magical Beast
 s_basilisk		="Basilisco"
-s_basilisk_c	="Este monstro reptiliano e robusto tem oito pernas, espinhos ósseos projetando-se de suas costas, e olhos que brilham com fogo verde pálido."
-s_basilisk_d	=[[Um basilisco é um monstro reptiliano que petrifica criaturas vivas com um simples olhar.
+s_basilisk_c	="Este réptil atarracado e terrível tem oito patas, espinhos ósseos brotando do dorso e olhos que ardem com um fogo verde-pálido."
+s_basilisk_d	=[[O basilisco é um monstro reptiliano capaz de transformar criaturas vivas em pedra com um simples olhar.
 
-Um basilisco geralmente tem um corpo marrom opaco com ventre amarelado. Alguns espécimes exibem um chifre curto e curvo no topo do nariz. O corpo de um basilisco adulto cresce até cerca de 6 pés de comprimento, sem contar sua cauda, que pode alcançar um comprimento adicional de 5 a 7 pés. A criatura pesa cerca de 300 libras.
+Geralmente tem corpo marrom-opaco com a barriga amarelada. Alguns espécimes exibem um chifre curto e curvado sobre o focinho. O corpo de um basilisco adulto mede cerca de 1,80 m de comprimento, sem contar a cauda, que pode atingir mais 1,50 m a 2,10 m. O monstro pesa em torno de 135 kg.
 
-Um basilisco depende de seu ataque de olhar, mordendo apenas quando os oponentes chegam ao alcance. Embora tenha oito pernas, seu metabolismo lento o torna relativamente vagaroso, de modo que não gasta energia desnecessariamente. Intrusos que fogem de um basilisco ao invés de lutar podem esperar, no máximo, uma perseguição sem entusiasmo.
+O basilisco confia quase que exclusivamente no seu olhar petrificante, mordendo apenas quando o inimigo chega perto demais. Embora tenha oito patas, seu metabolismo lento o torna relativamente lerdo, fazendo com que evite gastar energia à toa. Invasores que preferem fugir a lutar podem esperar, no máximo, uma perseguição desajeitada e curta.
 
-Essas criaturas tendem a passar a maior parte do tempo aguardando presas, que incluem pequenos mamíferos, aves, répteis e criaturas semelhantes.]]
-s_basilisk_e	=[[O basilisco, frequentemente chamado de "Rei das Serpentes", na verdade não é uma serpente, mas sim um réptil de oito pernas com disposição agressiva e a habilidade de transformar criaturas em pedra com seu olhar. O folclore sustenta que, assim como a cockatrice, os primeiros basiliscos eclodiram de ovos postos por cobras e incubados por galos, mas pouca coisa na fisiologia do basilisco dá credibilidade a essa afirmação.
+Essas criaturas passam a maior parte do tempo deitadas à espreita de presas, que incluem pequenos mamíferos, pássaros, répteis e outros bichos similares.]]
+s_basilisk_e	=[[O basilisco, muitas vezes chamado de "rei das serpentes", na verdade não é serpente coisa nenhuma: trata-se de um réptil de oito patas, de temperamento péssimo e com o dom aterrorizante de transformar qualquer criatura em pedra com o olhar. O folclore conta que, assim como a cocatriz, os primeiros basiliscos nasceram de ovos de serpente chocados por galos, mas quase nada na biologia do bicho dá crédito a essa lenda.
 
-Basiliscos vivem em quase qualquer ambiente terrestre, de florestas a desertos, e suas peles tendem a combinar e refletir o entorno - um basilisco que habita o deserto pode ser bege ou marrom, enquanto um que vive na floresta pode ser verde brilhante. Eles costumam fazer suas tocas em cavernas, tocas ou outras áreas protegidas, e esses abrigos são frequentemente marcados por estátuas de pessoas e animais em poses realistas - os restos petrificados daqueles que tiveram a infelicidade de tropeçar no basilisco.
+Basiliscos vivem em quase qualquer ambiente terrestre, de matas fechadas a desertos áridos, e suas escamas costumam puxar as cores do terreno: um basilisco do deserto tende a ser marrom ou cor de areia, enquanto um de floresta pode ser verde-vivo. Eles costumam montar covis em cavernas, tocas ou fendas rochosas, e seus esconderijos são facilmente reconhecidos por estátuas de pessoas e animais em poses assustadoramente realistas: os restos petrificados dos desavisados que cruzaram seu caminho.
 
-Basiliscos têm a capacidade de consumir as criaturas que petrificam, seu ácido estomacal dissolvendo e extraindo nutrientes da pedra, mas o processo é lento e ineficiente, tornando-os preguiçosos e lentos. Como resultado, basiliscos raramente perseguem presas ou caçam quem evita seu olhar, contando com sua furtividade e o elemento surpresa para se manterem seguros e alimentados. Quando não estão à espera de pequenos mamíferos, aves e répteis que normalmente compõem sua dieta, basiliscos passam o tempo dormindo em suas tocas, e aqueles corajosos o bastante para capturá-los ou esconder tesouros perto deles descobrem que eles se tornam guardiões naturais e cães de guarda.
+O basilisco consegue se alimentar das criaturas que petrifica: os ácidos fortíssimos de seu estômago dissolvem e extraem nutrientes da própria pedra. Só que esse processo de digestão é lento e ineficiente, deixando o monstro lerdo e preguiçoso. Por isso, ele raramente persegue presas ou corre atrás de quem escapa do seu olhar, confiando na camuflagem e no elemento surpresa para se manter alimentado e em segurança. Quando não está à espreita de pequenos mamíferos, pássaros e lagartos que compõem sua dieta normal, dorme em seu covil. Quem tem a audácia de capturar basiliscos ou esconder tesouros perto deles logo descobre que funcionam como excelentes cães de guarda.
 
-Um basilisco adulto tem 13 pés de comprimento, com metade disso formado por sua longa cauda, e pesa 300 libras. Algumas raças têm chifres curtos e curvos no nariz ou pequenas cristas de crescimento ósseo no topo da cabeça como coroas. Embora normalmente criaturas solitárias, reunindo-se apenas para acasalar e botar ovos, em áreas particularmente perigosas pequenos grupos podem se unir para proteção e atacar intrusos em massa.
+Um basilisco adulto mede quase 4 metros de comprimento (com metade desse tamanho ocupado pela cauda longa) e pesa cerca de 135 kg. Algumas espécies têm chifres curtos no focinho ou pequenas cristas ósseas na cabeça que lembram coroas. Embora sejam bichos solitários que só se juntam para acasalar e botar ovos, em áreas especialmente perigosas podem formar pequenos bandos para proteção mútua e atacar invasores em grupo.
 
-Por razões desconhecidas, doninhas e furões são imunes ao olhar do basilisco e às vezes se infiltram nas tocas enquanto um adulto caça, a fim de consumir seus filhotes. Algumas lendas sugerem que o sangue de um basilisco pode transmutar pedras comuns em outros materiais, mas isso provavelmente é um caso de testemunhas interpretando erroneamente a restauração mágica de criaturas ou partes do corpo previamente petrificadas.]]
+Por motivos desconhecidos, doninhas e furões são imunes ao olhar do basilisco, chegando a invadir seus covis enquanto os pais caçam para devorar os filhotes. Algumas lendas dizem que o sangue do basilisco é capaz de transmutar pedras comuns em outros materiais, mas isso provavelmente é confusão de testemunhas que viram a reversão mágica de criaturas ou membros que haviam sido petrificados.]]
 
-s_liz_l		="Lagarto Choque"
-s_liz_l_c	="Este lagarto do tamanho de um cão tem dois chifres, um em cada lado da cabeça, e escamas que crepitam com faíscas de relâmpago."-- green scales
-s_liz_l_d	=[[Um lagarto choque tem um ventre pálido cinza ou azul, escurecendo nas costas. Possui marcas azul-preto ao longo das costas e da cauda.
+s_liz_l		="Lagarto elétrico"
+s_liz_l_c	="Este lagarto do tamanho de um cão tem dois chifres, um de cada lado da cabeça, e escamas que crepitam com faíscas de eletricidade."-- green scales
+s_liz_l_d	=[[O lagarto elétrico tem o ventre cinza-claro ou azulado, escurecendo em direção ao dorso. Possui manchas azul-escuras ao longo das costas e da cauda.
 
-Um lagarto choque mede cerca de 30 cm de altura no ombro e pesa cerca de 25 libras. Esta criatura do tamanho de um cão tem dois chifres, um em cada lado da cabeça, e escamas que crepitam com faíscas de relâmpago.
+Mede cerca de 30 cm de altura na cernelha e pesa em torno de 11 kg. Do tamanho de um cão pequeno, tem dois chifres nas laterais da cabeça e escamas que estalam com faíscas elétricas.
 
-Um lagarto choque depende de suas habilidades elétricas em combate. O lagarto costuma morder apenas depois que seu choque deixa o oponente inconsciente ou quando o choque parece não ter efeito algum. Um lagarto solitário foge após aplicar seus choques, mas se outros lagartos choque estiverem próximos, todos se concentram nas descargas do companheiro e tentam aplicar seus choques ao inimigo.]]
-s_liz_l_e	=[[Um lagarto choque tem um ventre amarelo pálido, com escamas verde-brilhante em todo o corpo de 90 cm de comprimento, e pesa cerca de 25 libras. Lagartos choque tendem a viver em grupo, pois suas habilidades elétricas aumentam de potência quando estão próximos de outro lagarto.
+O lagarto elétrico depende de seus choques em combate. Ele só costuma morder depois que seus choques deixam o adversário desacordado ou quando a eletricidade parece não surtir efeito nenhum. Um lagarto solitário foge logo após disparar seus choques, mas se houver outros por perto, todos convergem para as descargas dos companheiros e tentam eletrocutar o inimigo juntos.]]
+s_liz_l_e	=[[O lagarto elétrico tem o ventre amarelo-claro e escamas verdes brilhantes no resto do corpo de 90 cm de comprimento, pesando cerca de 11 kg. Eles preferem viver em bando, já que seus poderes elétricos aumentam de força quando estão perto uns dos outros.
 
-Uma colônia de lagartos choque costuma ficar perto de uma fonte de água. Uma vez que a colônia se estabelece em um local, os lagartos tornam-se muito territoriais e atacam qualquer intruso. Um lagarto choque solitário é uma criatura tímida e hesitante, mas quando vários se reúnem tornam-se oponentes formidáveis e temíveis, capazes de matar criaturas várias vezes maiores que eles mesmos.
+As colônias de lagartos elétricos costumam ficar perto da água. Uma vez estabelecido o ninho, eles se tornam extremamente territorialistas e atacam qualquer criatura que invada seu espaço. Sozinho, um lagarto elétrico é medroso e hesitante; mas quando vários se reúnem, viram oponentes temíveis, capazes de abater presas muitas vezes maiores do que eles.
 
-Um lagarto choque depende de suas habilidades elétricas em combate, e o lagarto costuma morder apenas depois que seu choque deixa o oponente inconsciente, ou quando o choque parece não ter efeito algum. Um lagarto solitário foge após aplicar seus choques, mas se outros lagartos choque estiverem próximos, todos se concentram nas descargas do companheiro e tentam aplicar choques letais ao inimigo.
+O lagarto elétrico confia na eletricidade para lutar: só morde depois que o choque nocauteia o alvo ou quando o ataque elétrico não faz efeito. Um indivíduo solitário foge depois de dar o choque, mas se outros lagartos estiverem por perto, todos se guiam pelas descargas elétricas do bando para focar seus choques e descarregar voltagens letais no inimigo.
 
-Muitos tentaram capturar e domar lagartos choque, mas isso costuma ser uma tarefa difícil e dolorosa. Sozinhos e em cativeiro, lagartos choque tendem a murchar e morrer rapidamente, a menos que seus cuidadores passem muito tempo cuidando e brincando com eles para fazer companhia. Mantidos em pares ou em números maiores, lagartos choque em cativeiro prosperam, mas sua crescente capacidade elétrica os torna mais difíceis de manejar para cuidadores que não são imunes à eletricidade.]]
+Muita gente tenta capturar e domesticar lagartos elétricos, mas a tarefa costuma ser difícil e dolorosa. Sozinho em cativeiro, o bicho definha e morre rápido, a menos que o tratador passe muito tempo cuidando dele e fazendo companhia. Em pares ou grupos maiores, eles vivem muito bem, mas a força combinada dos choques torna o manejo perigoso para qualquer criador que não seja imune a eletricidade.]]
 
 -- 虫类		Vermin
-s_ant_g		="Formiga Gigante"
-s_ant_g_c	="Uma formiga delgada de seis pernas, do tamanho de um pônei, está pronta, com suas mandíbulas chiando e seu ferrão pingando veneno."
-s_ant_g_d	=[[Formigas gigantes estão entre os vermes mais resistentes e adaptáveis.
+s_ant_g		="Formiga-gigante"
+s_ant_g_c	="Uma formiga esguia de seis patas do tamanho de um pônei se coloca em posição de ataque, estalando as mandíbulas e gotejando veneno pelo ferrão."
+s_ant_g_d	=[[As formigas-gigantes estão entre os insetos mais resistentes e adaptáveis da natureza.
 
-Uma formiga gigante tem o tamanho de um pônei. Soldados e operárias medem cerca de 6 pés de comprimento, enquanto rainhas podem crescer até 9 pés de comprimento.
+Uma formiga-gigante tem o tamanho de um pônei. Soldados e operárias medem cerca de 1,80 m de comprimento, enquanto as rainhas podem chegar a 2,70 m.
 
-Formigas gigantes são tão industriosas quanto seus parentes de tamanho normal. Embora seus ninhos geralmente não consistam em milhares, seu tamanho enormemente aumentado compensa amplamente.]]
+Elas são tão trabalhadoras quanto suas primas de tamanho normal. Embora seus formigueiros raramente cheguem aos milhares, o tamanho descomunal compensa com folga o número reduzido.]]
 
-s_spider_mons	="Aranha Monstruosa"
-s_spider_mons_c	="Uma aranha do tamanho de um homem rasteja silenciosamente das profundezas de sua teia em forma de funil."
-s_spider_mons_d	=[[Todas as aranhas monstruosas são predadores agressivos que usam suas mordidas venenosas para subjugar ou matar presas.
+s_spider_mons	="Aranha monstruosa"
+s_spider_mons_c	="Uma aranha do tamanho de um homem rasteja em silêncio das profundezas de sua teia em formato de funil."
+s_spider_mons_d	=[[Todas as aranhas monstruosas são predadoras agressivas que usam picadas venenosas para paralisar ou matar suas presas.
 
-Aranhas monstruosas vêm em dois tipos gerais: caçadores e tecelões de teia. Caçadores vagueiam, enquanto tecelões de teia geralmente tentam capturar presas. Aranhas caçadoras podem tecer teias para usar como covis, mas não podem usar suas teias como armas como os tecelões de teia podem.]]
+Elas se dividem em dois tipos principais: caçadoras e tecelãs. As caçadoras perambulam pelo terreno atrás de presas, enquanto as tecelãs armam armadilhas de teia. As aranhas caçadoras até conseguem tecer fios para forrar seus covis, mas não usam teias como armas em combate como fazem as tecelãs.]]
 
 -- 植物		Plant
 
@@ -3298,588 +3298,588 @@ Aranhas monstruosas vêm em dois tipos gerais: caçadores e tecelões de teia. C
 
 -- 不死生物	Undead
 s_skeleton		="Esqueleto"
-s_skeleton_d	=[[Esqueletos são os ossos animados dos mortos, autômatos sem mente que obedecem às ordens de seus mestres malignos.
+s_skeleton_d	=[[Esqueletos são os ossos animados dos mortos: autômatos sem mente própria que obedecem cegamente às ordens de seus mestres malignos.
 
-Um esqueleto raramente se veste com algo além dos restos apodrecidos de qualquer roupa ou armadura que estava usando quando foi morto.
+Um esqueleto raramente veste mais do que os trapos podres das roupas ou da armadura que usava quando foi morto.
 
-Um esqueleto faz apenas o que lhe é ordenado. Não pode tirar conclusões próprias e não toma iniciativa. Por causa dessa limitação, suas instruções devem ser sempre simples.
+Ele faz apenas o que lhe é mandado: é incapaz de tirar conclusões próprias ou tomar qualquer iniciativa. Por causa dessa limitação, suas instruções devem ser sempre muito simples e diretas.
 
-Um esqueleto ataca até ser destruído.]]
+Um esqueleto ataca sem parar até ser destruído.]]
 
 s_zombie	="Zumbi"
-s_zombie_d	=[[Zumbis são cadáveres reanimados por magia sombria e sinistra.
+s_zombie_d	=[[Zumbis são cadáveres reanimados por meio de magia sombria e nefasta.
 
-Devido à total falta de inteligência, as instruções dadas a um zumbi recém-criado devem ser muito simples.]]
+Pela total falta de inteligência, as ordens dadas a um zumbi recém-criado precisam ser extremamente simples.]]
 
 s_ghost		="Fantasma"
-s_ghost_d	=[[Fantasmas são os remanescentes espectrais de seres inteligentes que, por um motivo ou outro, não podem descansar facilmente em seus túmulos.
+s_ghost_d	=[[Fantasmas são os resquícios espectrais de seres inteligentes que, por um motivo ou outro, não conseguem descansar em paz no túmulo.
 
-Um fantasma se assemelha muito à sua forma corpórea em vida, mas em alguns casos a forma espiritual é um pouco alterada.]]
+O fantasma lembra muito a forma física que tinha em vida, embora em certos casos sua silhueta espiritual se mostre distorcida.]]
 
-s_ghoul		="Carniça"
-s_ghoul_c	="Esta criatura humanoide tem dentes longos e afiados, e sua carne pálida está esticada firmemente sobre seu corpo faminto."
-s_ghoul_d	=[[Carniças são mortos-vivos que assombram cemitérios e comem cadáveres. Lendas dizem que as primeiras carniças eram humanos canibais cuja fome antinatural os trouxe de volta da morte ou humanos que em vida se alimentavam dos restos apodrecidos de seus parentes e morreram (e renasceram) por causa da doença repugnante - a verdadeira origem desses saqueadores mortos-vivos é incerta.
+s_ghoul		="Carniçal"
+s_ghoul_c	="Esta criatura humanoide tem dentes longos e afiados, com a pele pálida esticada sobre um corpo esquelético de pura fome."
+s_ghoul_d	=[[Carniçais são mortos-vivos que assombram cemitérios e devoram cadáveres. As lendas contam que os primeiros carniçais foram humanos canibais cuja fome profana os puxou de volta da morte, ou pessoas que em vida se alimentaram dos restos apodrecidos de seus semelhantes e morreram (renascendo) dessa doença asquerosa; a verdadeira origem dessas pragas continua um mistério.
 
-Carniças espreitam nas bordas da civilização (em ou perto de cemitérios ou nos esgotos da cidade) onde podem encontrar abundantes suprimentos de sua comida favorita. Embora prefiram corpos em decomposição e frequentemente enterrem suas vítimas por um tempo para melhorar o sabor, comem presas frescas se estiverem famintas o suficiente. Embora a maioria das carniças de superfície viva de forma primitiva, rumores falam de cidades de carniças nas profundezas subterrâneas lideradas por sacerdotes que adoram deuses antigos e cruéis ou estranhos senhores demônios da fome. Essas carniças "civilizadas" não são menos horríveis em seus hábitos alimentares, e de fato o conceito de uma mesa de banquete de carniça bem preparada é talvez ainda mais aterrorizante que o conceito de tomar uma refeição fresca do caixão.]]
+Eles rondam as margens da civilização (dentro de cemitérios ou nos esgotos das cidades), onde encontram farto suprimento de sua comida favorita. Embora prefiram corpos em decomposição (muitas vezes enterrando as vítimas por um tempo para apurar o sabor), comem presas frescas se a fome apertar. A maioria dos carniçais da superfície vive de forma selvagem, mas correm boatos de verdadeiras cidades subterrâneas de carniçais, governadas por sacerdotes devotos de deuses cruéis ou de lordes demônios da fome. Esses carniçais "civilizados" não são menos aterrorizantes em seus banquetes: a visão de uma mesa de jantar de carniçais ricamente servida é talvez ainda mais horripilante do que vê-los rasgando um caixão recém-enterrado.]]
 
 s_lich		="Lich"
-s_lich_d	=[[Um lich é um conjurador morto-vivo, geralmente um mago ou feiticeiro, mas às vezes um clérigo ou outro conjurador, que usou seus poderes mágicos para estender sua vida de forma antinatural.
+s_lich_d	=[[O lich é um conjurador morto-vivo (quase sempre um mago ou feiticeiro, mas às vezes um clérigo) que usou seus poderes mágicos para estender a própria existência de forma artificial e profana.
 
-Um lich é um humanoide magro e esquelético com carne murcha esticada firmemente sobre ossos horrivelmente visíveis. Seus olhos há muito se perderam na decadência, mas pequenos pontos de luz carmesim brilham nas cavidades vazias.
+Ele tem a aparência de um humanoide cadavérico e seco, com a pele ressequida esticada sobre ossos visíveis. Seus olhos há muito se perderam na podridão, mas pontos de luz rubra ardem no fundo das órbitas vazias.
 
-Liches falam Comum mais quaisquer outras línguas que conheciam em vida.
+Os liches falam comum e todos os idiomas que conheciam em vida.
 
-<b>Personagens Lich</b>
-O processo de se tornar um lich é indescritivelmente maligno e só pode ser empreendido por um personagem disposto. Um lich retém todas as habilidades de classe que possuía em vida.
+<b>Personagens liches</b>
+O ritual para se tornar um lich é indescritivelmente maligno e só pode ser realizado por um personagem voluntário. O lich mantém todas as habilidades de classe que tinha em vida.
 
-<b>A Filacteria do Lich</b>
-Uma parte integral de se tornar um lich é criar uma filacteria mágica na qual o personagem armazena sua força vital. Cada lich deve fazer sua própria filacteria.
+<b>O filactério do lich</b>
+Parte fundamental da transformação em lich é a criação de um filactério mágico, onde o personagem armazena sua força vital. Cada lich precisa fabricar seu próprio filactério.
 
-A forma mais comum de filacteria é uma pequena caixa de metal selada contendo tiras de pergaminho nas quais frases mágicas foram transcritas. Outras formas de filacterias podem existir, como anéis, amuletos ou itens semelhantes.
+A forma mais comum é uma caixinha de metal selada, contendo tiras de pergaminho com fórmulas mágicas transcritas. Outros filactérios podem ser anéis, amuletos ou objetos semelhantes.
 
-Como regra, a única maneira de se livrar de um lich com certeza é destruir sua filacteria. A menos que sua filacteria seja localizada e destruída, um lich reaparece 1d10 dias após sua morte aparente.]]
+Em regra, a única forma de destruir um lich de vez é destruindo seu filactério. A menos que ele seja encontrado e destruído, o lich ressurge 1d10 dias após sua aparente destruição.]]
 
 s_vampire	="Vampiro"
-s_vampire_d	=[[Vampiros aparecem exatamente como eram em vida, embora suas feições frequentemente estejam endurecidas e selvagens, com o olhar predatório de lobos.
+s_vampire_d	=[[Os vampiros têm a mesma aparência que tinham em vida, embora suas feições fiquem mais duras e animalescas, com o olhar predatório de um lobo.
 
-Como os liches, eles costumam abraçar a pompa e a decadência e podem assumir a aparência de nobreza.
+Assim como os liches, costumam se vestir com elegância e luxo, muitas vezes assumindo a postura de nobres refinados.
 
-Apesar de sua aparência humana, vampiros podem ser facilmente reconhecidos, pois não projetam sombras e não refletem em espelhos.
+Apesar da aparência humana, são fáceis de reconhecer: não projetam sombra e não têm reflexo em espelhos.
 
-Vampiros falam quaisquer línguas que conheciam em vida.]]
-s_vampire_e	=[[<b>Fraquezas dos Vampiros</b>
-Por todo o seu poder, vampiros têm várias fraquezas.
+Os vampiros falam todos os idiomas que sabiam em vida.]]
+s_vampire_e	=[[<b>Fraquezas do vampiro</b>
+Apesar de todo o seu poder, os vampiros têm várias fraquezas conhecidas.
 
-<b>Rejeitando um Vampiro:</b> Vampiros não toleram o forte odor de alho e não entrarão em uma área impregnada com ele. Da mesma forma, recuam de um espelho ou de um símbolo sagrado fortemente apresentado. Essas coisas não machucam o vampiro - apenas o mantêm à distância. Um vampiro recuando deve ficar a pelo menos 5 pés de distância de uma criatura segurando o espelho ou símbolo sagrado e não pode tocar ou fazer ataques corpo a corpo contra a criatura que segura o item pelo resto do encontro.
+<b>Como repelir um vampiro:</b> Vampiros não suportam o cheiro forte de alho e não entram em áreas impregnadas com ele. Da mesma forma, recuam diante de espelhos ou de um símbolo sagrado empunhado com firmeza. Essas coisas não ferem o vampiro diretamente; apenas o mantêm afastado. Um vampiro repelido deve ficar a pelo menos 1,5 m de distância da criatura que segura o espelho ou símbolo sagrado e não pode tocar nem fazer ataques corpo a corpo contra ela durante o resto do combate.
 
-Vampiros também são incapazes de atravessar água corrente, embora possam ser transportados sobre ela enquanto descansam em seus caixões ou a bordo de um navio.
+Eles também são incapazes de cruzar água corrente por conta própria, embora possam ser transportados por ela dentro de seus caixões ou a bordo de navios.
 
-Eles são totalmente incapazes de entrar em uma casa ou outro edifício a menos que sejam convidados por alguém com autoridade para fazê-lo. Eles podem entrar livremente em locais públicos, já que estes são, por definição, abertos a todos.
+Eles não conseguem entrar em casas ou residências a menos que sejam convidados por alguém que more lá. Já em locais públicos podem entrar livremente, pois são abertos a todos por definição.
 
-<b>Matando um Vampiro:</b> Reduzir os pontos de vida de um vampiro a 0 ou menos o incapacita, mas não o destrói sempre. Contudo, certos ataques podem matar vampiros.
+<b>Como destruir um vampiro:</b> Reduzir os pontos de vida de um vampiro a 0 ou menos o deixa incapacitado, mas nem sempre o destrói. No entanto, certos ataques são fatais.
 
-Expor qualquer vampiro à luz solar direta o desorienta: ele pode realizar apenas uma única ação de movimento ou de ataque e é destruído totalmente no próximo turno se não puder escapar.
+A luz direta do sol desorienta o vampiro: ele só pode realizar uma única ação de movimento ou de ataque por rodada e é completamente destruído na rodada seguinte se não conseguir escapar para a sombra.
 
-De forma semelhante, imergir um vampiro em água corrente lhe retira um terço dos pontos de vida a cada rodada até que ele seja destruído ao final da terceira rodada de imersão.
+Da mesma forma, mergulhar um vampiro em água corrente drena um terço de seus pontos de vida a cada rodada, destruindo-o ao final da terceira rodada de imersão.
 
-Enfiar uma estaca de madeira no coração de um vampiro o mata instantaneamente. Contudo, ele volta à vida se a estaca for removida, a menos que o corpo seja destruído.
+Cravar uma estaca de madeira no coração do monstro o mata instantaneamente. Contudo, ele volta à vida se a estaca for retirada, a menos que o corpo seja destruído.
 
-Uma tática popular é cortar a cabeça da criatura e encher sua boca com hóstias sagradas (ou equivalente).]]
+Um método clássico é cortar a cabeça do vampiro e encher sua boca com hóstias sagradas (ou seu equivalente).]]
 
-s_vampire_spawn		="Filho de Vampiro"
-s_vampire_spawn_d	=[[Filhos de vampiro são criaturas mortas-vivas que surgem quando vampiros matam mortais. Como seus criadores, os filhos permanecem ligados aos seus caixões e ao solo de suas sepulturas. Filhos de vampiro aparecem muito como eram em vida, embora suas feições frequentemente estejam endurecidas, com um olhar predatório.
+s_vampire_spawn		="Cria vampírica"
+s_vampire_spawn_d	=[[Crias vampíricas são mortos-vivos gerados quando vampiros drenam mortais até a morte. Assim como seus criadores, as crias continuam presas a seus caixões e à terra de seus túmulos. Parecem muito com o que eram em vida, embora com traços endurecidos e um ar predatório.
 
-Filhos de vampiro falam Comum.
+As crias vampíricas falam comum.
 
-Filhos de vampiro usam sua força inumana ao enfrentar mortais, golpeando seus inimigos com pancadas poderosas e arremessando-os contra rochas ou paredes. Eles também utilizam sua forma gasosa e habilidades de voo para atacar onde os oponentes são mais vulneráveis.
+Elas usam sua força sobrenatural para espancar os mortais com golpes pesados, arremessando os inimigos contra pedras e paredes. Também usam sua forma gasosa e capacidade de voo para golpear onde o adversário estiver mais vulnerável.
 
-Filhos de vampiro são vulneráveis a todos os ataques e efeitos que repelem ou matam vampiros.]]
+As crias vampíricas sofrem com todas as fraquezas e efeitos que repelem ou destroem os vampiros verdadeiros.]]
 
 -- 构装体	Construct
 s_golem		="Golem"
-s_golem_d	=[[Golems são autômatos criados magicamente de grande poder. Construir um envolve o uso de magia poderosa e forças elementais.
+s_golem_d	=[[Golems são autômatos criados por magia de grande poder. Construir um exige o domínio de magias poderosas e forças elementais.
 
-A força animadora de um golem é um espírito do Plano Elemental da Terra. O processo de criação do golem vincula o espírito relutante ao corpo artificial e o submete à vontade do criador do golem.
+A força que anima um golem é um espírito do Plano Elemental da Terra. O processo de criação prende esse espírito relutante ao corpo artificial, dobrando-o à vontade do criador.
 
-Golems são tenazes em combate e prodigiosamente fortes também. Golems têm imunidade à maioria dos efeitos mágicos e sobrenaturais. Por serem sem mente, não fazem nada sem ordens de seus criadores. Eles seguem instruções explicitamente e são incapazes de qualquer estratégia ou tática. São sem emoção em combate e não podem ser provocados.]]
-s_golem_e	=[[O criador de um golem pode comandá-lo se o golem estiver dentro de 60 pés e puder ver e ouvir seu criador. Se não comandado, um golem geralmente segue sua última instrução da melhor forma possível, embora se atacado retorne o ataque.
+Golems são incansáveis em combate e donos de uma força assombrosa. Possuem imunidade à maioria dos efeitos mágicos e sobrenaturais. Como não têm mente própria, não fazem nada sem ordens diretas de seus mestres: seguem instruções ao pé da letra e são incapazes de bolar táticas ou estratégias. São totalmente frios em combate e não se deixam provocar.]]
+s_golem_e	=[[O criador do golem pode comandá-lo se estiver a até 18 m de distância e puder ser visto e ouvido por ele. Sem ordens, o golem costuma seguir sua última instrução da melhor forma possível, embora revide se for atacado.
 
-O criador pode dar ao golem um comando simples para governar suas ações na sua ausência. O criador do golem pode ordenar que o golem obedeça aos comandos de outra pessoa (que pode, por sua vez, colocar o golem sob o controle de outra pessoa, e assim por diante), mas o criador do golem pode sempre retomar o controle de sua criação comandando o golem para obedecer apenas a ele.]]
+O criador pode deixar um comando simples para guiar as ações do golem em sua ausência. Também pode ordenar que o golem obedeça a outra pessoa (que, por sua vez, pode passar o controle para terceiros), mas o criador original pode sempre retomar o controle total ordenando que a criatura obedeça apenas a ele.]]
 
 s_inevitable	="Inevitável"
-s_inevitable_d	=[[Inevitáveis são construtos cujo único objetivo é fazer cumprir as leis naturais do universo.
+s_inevitable_d	=[[Os inevitáveis são construtos cujo único propósito é fazer cumprir as leis naturais do universo.
 
-Cada tipo de inevitável é projetado para encontrar e punir um tipo particular de transgressão, caçando uma pessoa ou grupo que violou um princípio fundamental. Quando um inevitável é criado, ele recebe sua primeira missão, então encontra os transgressores e impõe a punição apropriada. A sentença costuma ser a morte, embora alguns inevitáveis insiram compensação à parte prejudicada, usando juramento e marca de justiça para garantir a conformidade.
+Cada tipo de inevitável é projetado para punir uma transgressão específica, caçando qualquer indivíduo ou grupo que tenha violado um princípio cósmico fundamental. Quando é criado, o inevitável recebe sua primeira missão, caça os infratores e aplica a devida punição. A sentença quase sempre é a morte, embora alguns exijam compensações à parte lesada, usando magias como missão e marca da justiça para garantir o cumprimento da pena.
 
-Inevitáveis tendem a se destacar na multidão enquanto estão em modo de observação, mas parecem alheios à atenção. Suas formas variam, mas todos os inevitáveis são criaturas de relógios de ouro e prata, com engrenagens e pistões onde músculos estariam em criaturas de carne e osso. Seus olhos brilham com uma radiação dourada.
+Eles costumam chamar muita atenção quando estão observando multidões, mas não dão a menor importância aos olhares curiosos. Suas formas variam, mas todos são seres mecânicos de ouro e prata, com engrenagens e pistões no lugar de músculos. Seus olhos brilham com uma luz dourada.
 
-Observe que, ao contrário da maioria dos construtos, inevitáveis têm uma pontuação de Inteligência e podem pensar, aprender e lembrar.
+Diferente da maioria dos construtos, os inevitáveis possuem valor de Inteligência: conseguem pensar, aprender e lembrar.
 
-Inevitáveis falam Abissal, Celestial, Infernal e a língua nativa de seu primeiro alvo.]]
-s_inevitable_e	=[[Desde o primeiro passo, um inevitável foca totalmente em seu alvo. Ele continua seus esforços não importando quão fria seja a trilha ou desesperada a tarefa. Inevitáveis são obstinados na perseguição de sua presa, mas recebem ordens para deixar inocentes em paz. Cúmplices de sua presa são alvos legítimos, porém isso às vezes cria conflitos em sua programação.
+Os inevitáveis falam abissal, celestial, infernal e o idioma nativo de seu primeiro alvo.]]
+s_inevitable_e	=[[Desde o primeiro passo, o inevitável foca exclusivamente no seu alvo. Ele continua sua caçada sem parar, não importa quão fria esteja a pista ou quão impossível pareça a missão. Eles são obstinados na perseguição, mas têm ordens expressas de não ferir inocentes, embora cúmplices da presa sejam considerados alvos válidos, o que às vezes gera conflitos em sua programação.
 
-A menos que sua própria existência esteja ameaçada, inevitáveis focam completamente no transgressor a quem foram designados, ignorando completamente outros combatentes. Um inevitável pode atacar qualquer um que atrapalhe seu progresso, mas não permanecerá além do ponto em que possa retomar a perseguição da sua presa. Inevitáveis levam a autodefesa muito a sério; quem atacar um inevitável com o que a criatura percebe como força letal será respondido com força letal.
+A menos que sua própria existência esteja ameaçada, o inevitável foca 100% no transgressor designado, ignorando completamente outros combatentes. Ele pode atacar qualquer um que tente bloquear seu caminho, mas não perde tempo além do necessário para retomar a perseguição do alvo. Autodefesa é coisa séria para eles: quem atacar um inevitável com o que ele considerar força letal receberá força letal em resposta.
 
-Inevitáveis sacrificam-se de bom grado para completar uma missão, mas não são suicidas. Diante de uma derrota iminente, eles provavelmente recuarão e buscarão uma forma de equilibrar as chances. São adversários determinados, porém pacientes. Eles se aliam a outros se isso ajudar a cumprir sua missão, mas têm dificuldade em manter aliados por muito tempo.]]
+Eles se sacrificam sem hesitar para cumprir a missão, mas não são suicidas: diante de uma derrota certa, costumam recuar para bolar um jeito de equilibrar o jogo. São inimigos pacientes e determinados. Podem se aliar a terceiros se isso ajudar na missão, mas dificilmente mantêm aliados por muito tempo.]]
 
 -- 其他		Others
 s_lycanthrope	="Licantropo"
-s_lycanthrope_d	=[[Licantropos são humanoides ou gigantes que podem se transformar em animais.
+s_lycanthrope_d	=[[Licantropos são humanoides ou gigantes capazes de se transformar em animais.
 
-Em sua forma natural, um licántropo parece qualquer outro membro de sua espécie, embora licántropos naturais e aqueles que foram afligidos por muito tempo tendam a ter ou adquirir características que lembram suas formas animais.
+Em sua forma natural, o licantropo se parece com qualquer outro membro de sua raça, embora licantropos naturais e aqueles infectados há muito tempo costumem adquirir traços que lembram suas formas animais.
 
-Em forma animal, um licántropo assemelha-se a uma versão poderosa do animal normal, mas ao observar de perto, seus olhos (que frequentemente brilham em vermelho no escuro) mostram uma faísca tênue de inteligência não natural.
+Na forma animal, ele se parece com uma versão mais forte do bicho comum, mas um olhar atento em seus olhos (que costumam brilhar vermelhos no escuro) revela uma centelha de inteligência sobrenatural.
 
-A licantropia pode se espalhar como uma doença. Às vezes um licántropo começa a vida como um humanoide ou gigante normal que posteriormente contrai licantropia após ser ferido por um licántropo. Essa criatura é chamada de licántropo afligido. Outros licántropos nascem como licántropos, e são conhecidos como licántropos naturais.
+A licantropia se espalha como uma doença: às vezes a criatura nasce como um humanoide comum e contrai a maldição após ser ferida por um licantropo (chamado de licantropo infectado). Outros já nascem licantropos, sendo conhecidos como licantropos naturais.
 
-Licántropos comuns incluem lobisomens, ratos-lobisomens, ursos-lobisomens, tigres-lobisomens e javalis-lobisomens.]]
-s_lycanthrope_e	=[[Um licántropo em sua forma humanoide (ou gigante) usa quaisquer táticas e armas preferidas por outros de sua espécie, embora tende a ser ligeiramente mais agressivo. Um licántropo possui os sentidos de sua forma animal, incluindo olfato e visão em baixa luminosidade, e tem uma profunda empatia (e capacidade de comunicar-se) com animais de sua forma animal. Um licántropo afligido danificado em combate pode ser dominado pela fúria, fazendo-o mudar para sua forma animal involuntariamente.
+Entre os tipos mais comuns estão os lobisomens, homens-ratos, homens-ursos, homens-tigres e homens-javalis.]]
+s_lycanthrope_e	=[[Na forma humanoide (ou de gigante), o licantropo luta com as táticas e armas normais de sua raça, embora costume ser um pouco mais agressivo. Ele mantém os sentidos da forma animal, incluindo faro e visão na penumbra, e possui forte empatia e capacidade de se comunicar com animais da mesma espécie. Um licantropo infectado ferido em combate pode ser tomado pela fúria, transformando-se involuntariamente.
 
-Um licántropo em forma animal luta como o animal que se assemelha, embora sua mordida carregue a doença da licantropia. Ele é preternaturalmente astuto e forte, e possui redução de dano que só é superada por armas prateadas.
+Na forma animal, luta como o bicho que representa, só que sua mordida transmite a maldição da licantropia. Ele é assombrosamente ágil e forte, contando com redução de dano que só é superada por armas de prata.
 
-Finalmente, um licántropo natural (ou um licántropo afligido que tomou consciência de sua aflição) pode assumir uma forma híbrida que é uma mistura de suas formas humanoide e animal. Um híbrido tem mãos e pode usar armas, mas também pode atacar com seus dentes e garras. Um híbrido pode espalhar licantropia com sua mordida, e tem a mesma redução de dano que sua forma animal possui.]]
-
-
-s_u_tps			= "Tipos de Criatura"
-s_u_tps_d		= [[Cada criatura tem um tipo, que define amplamente suas habilidades. Algumas criaturas também têm um ou mais subtipos.
-
-Uma criatura não pode violar as regras de seu subtipo sem uma habilidade ou qualidade especial que explique a diferença - modelos podem frequentemente mudar drasticamente o tipo de uma criatura.
+Por fim, o licantropo natural (ou o infectado que aprendeu a controlar a maldição) pode assumir uma forma híbrida entre humanoide e animal. O híbrido tem mãos funcionais para empunhar armas, mas também ataca com dentes e garras. Ele transmite a licantropia pela mordida e possui a mesma redução de dano da forma animal.]]
 
 
-Cada descrição de um tipo de criatura é organizada no mesmo formato geral, conforme descrito abaixo.
+s_u_tps			= "Tipos de criatura"
+s_u_tps_d		= [[Cada criatura possui um tipo, que define a base de suas habilidades e características. Algumas também possuem um ou mais subtipos.
+
+Nenhuma criatura pode violar as regras de seu subtipo sem uma habilidade especial que justifique a exceção: modelos e arquétipos frequentemente alteram o tipo de uma criatura de forma drástica.
+
+
+Cada descrição de tipo de criatura segue o mesmo formato geral, como explicado abaixo.
 
 
 <b>Dados de Vida (ou Dado de Vida, DV)</b>
-Na forma singular, um dado rolado para gerar pontos de vida. Embora existam também fatores como a pontuação de Constituição, Dados de Vida podem ser usados como referência importante para medir os pontos de vida de uma criatura.
+No singular, é o dado rolado para determinar os pontos de vida. Embora fatores como a Constituição também entrem na conta, os Dados de Vida são a principal referência para medir a vitalidade de uma criatura.
 
-Na forma plural, uma medida de poder relativo que é sinônimo de nível de personagem. Contudo, criaturas sem classe (ou com certas complicações) precisam substituir a medida pelo número de Dados de Vida.
-
-
-<b>Bônus Base de Ataque (BBA)</b>
-Baseado no tipo de criatura, o BBA de uma criatura é igual ao seu total de DV (como guerreiro), ou 3/4 (como clérigo), ou 1/2 (como mago).
+No plural, funcionam como uma medida de poder equivalente ao nível de personagem. Criaturas sem classes de personagem usam seu número total de Dados de Vida como parâmetro de poder.
 
 
-<b>Testes de resistência favoráveis</b>
-Diferentes tipos de criatura têm diferentes testes de resistência favoráveis: um ou mais testes são maiores que os outros. Contudo, há alguns tipos de criatura que são bons em todos os testes.
+<b>Bônus de Ataque Base (BAB)</b>
+De acordo com o tipo, o BAB da criatura é igual ao total de DV (como guerreiro), 3/4 dos DV (como clérigo) ou 1/2 dos DV (como mago).
 
 
-<b>Pontos de Perícia por DV</b>
-Para cada DV que uma criatura ganha, ela recebe pontos de perícia iguais a x + modificador de Int, mínimo 1, com quatro vezes mais pontos de perícia no primeiro Dado de Vida.
-
-Mas o pressuposto é que a criatura tem uma pontuação de Int, caso contrário ganha 0 pontos de perícia por DV. Algumas criaturas são sem mente e não ganham pontos de perícia ou talentos.
+<b>Testes de resistência bons</b>
+Tipos diferentes de criatura possuem resistências diferentes: uma ou mais jogadas de salvamento sobem mais rápido que as outras. Alguns poucos tipos são bons em todas as resistências.
 
 
-<c=twa>(Para completude, todos os tipos de criatura nas regras são listados abaixo para referência, incluindo aqueles que ainda não aparecem no jogo.)</c>]]
+<b>Pontos de perícia por DV</b>
+Para cada DV que a criatura possui, ela recebe pontos de perícia iguais a x + modificador de Int (mínimo 1), recebendo o quadruplo de pontos no primeiro Dado de Vida.
+
+Isso vale apenas para criaturas que possuam valor de Inteligência; criaturas sem mente recebem 0 pontos de perícia e nenhum talento.
 
 
-s_u_sub_tps		= "Subtipos de Criatura"
-s_u_sub_tps_d	= [[Algumas criaturas têm um ou mais subtipos. Subtipos adicionam habilidades e qualidades adicionais a uma criatura.
-
-<c=twa>(Para completude, todos os subtipos de criatura nas regras são listados abaixo para referência, incluindo aqueles que ainda não aparecem no jogo.)</c>]]
+<c=twa>(Para fins de referência completa, todos os tipos de criaturas das regras estão listados abaixo, incluindo aqueles que ainda não apareceram no jogo.)</c>]]
 
 
-s_ut_hum_hd		= "DV dos Humanoides"
-s_ut_hum_hd_d	= [[Humanoides com 1 Dado de Vida trocam as características de seu Dado de Vida humanoide pelas características de classe de um PC ou NPC.
+s_u_sub_tps		= "Subtipos de criatura"
+s_u_sub_tps_d	= [[Algumas criaturas possuem um ou mais subtipos. Os subtipos adicionam qualidades e habilidades extras à criatura.
 
-Humanoides desse tipo são apresentados como guerreiros de 1º nível, o que significa que têm habilidade de combate média e testes de resistência fracos.
+<c=twa>(Para fins de referência completa, todos os subtipos de criaturas das regras estão listados abaixo, incluindo aqueles que ainda não apareceram no jogo.)</c>]]
 
-Humanoides com mais de 1 Dado de Vida são os únicos humanoides que utilizam as características do tipo humanoide.]]
+
+s_ut_hum_hd		= "Dados de Vida de humanoides"
+s_ut_hum_hd_d	= [[Humanoides com apenas 1 Dado de Vida trocam as características desse DV inicial pelas características de uma classe de personagem ou de PdM.
+
+Humanoides desse tipo são apresentados como combatentes de nível 1, o que significa que têm perícia de combate mediana e testes de resistência fracos.
+
+Humanoides com mais de 1 Dado de Vida são os únicos que utilizam diretamente os benefícios do tipo humanoide.]]
 
 
 -- z_u_tp
 u_tps_text={
 
-[uc_hum]={n="Humanoide"	,d=[[Um humanoide geralmente tem dois braços, duas pernas e uma cabeça, ou um tronco semelhante ao humano, braços e cabeça.
+[uc_hum]={n="Humanoide"	,d=[[O humanoide geralmente tem dois braços, duas pernas e uma cabeça, ou torso, braços e cabeça de formato humano.
 
-Humanoides têm poucas ou nenhuma habilidade sobrenatural ou extraordinária, mas a maioria pode falar e geralmente tem sociedades bem desenvolvidas.
+Humanoides têm poucas ou nenhuma habilidade sobrenatural ou extraordinária, mas quase todos sabem falar e costumam se organizar em sociedades estruturadas.
 
-Eles geralmente são Pequenos ou Médios. Cada criatura humanoide também tem um subtipo.
+Normalmente são de tamanho Pequeno ou Médio. Toda criatura humanoide também possui um subtipo.
 
 <b>Características:</b>
-- Dados de Vida: d8, ou por classe de personagem.
-- Bônus Base de Ataque: 3/4 do total de DV.
-- Testes de resistência favoráveis: Reflejo (geralmente; o teste favorável de um humanoide varia).
-- Pontos de Perícia por DV: 2 + modificador de Int, ou por classe de personagem.
+- Dados de Vida: d8, ou pela classe de personagem.
+- Bônus de Ataque Base: 3/4 do total de DV.
+- Teste de resistência bom: Reflexos (geralmente; varia conforme o humanoide).
+- Pontos de perícia por DV: 2 + modificador de Int, ou pela classe de personagem.
 
 <b>Traços:</b>
-- Proficiência com todas as armas simples, ou por classe de personagem.
-- Se usar armadura, proficiência com esse tipo de armadura e todos os tipos mais leves, além de escudos; ou por classe de personagem.
-- Necessita comer, dormir e respirar.]]},
+- Proficiente com todas as armas simples, ou pela classe de personagem.
+- Se usar armadura, proficiente com aquele tipo de armadura e todas as mais leves, além de escudos; ou pela classe de personagem.
+- Precisa comer, dormir e respirar.]]},
 
 
-[uc_gnt]={n="Gigante"	,d=[[Um gigante é uma criatura em forma de humanoide de grande força, geralmente de tamanho Grande ou maior.
+[uc_gnt]={n="Gigante"	,d=[[O gigante é uma criatura de forma humanoide e força descomunal, geralmente de tamanho Grande ou maior.
 
-Todos os gigantes falam Gigante. Aqueles com pontuações de Int de 10 ou mais também falam Comum.
+Todos os gigantes falam gigante. Aqueles com valor de Int de 10 ou mais também falam comum.
 
 <b>Características:</b>
 - Dados de Vida: d8.
-- Bônus Base de Ataque: 3/4 do total de Dados de Vida.
-- Testes de resistência bons: Fortitude.
-- Pontos de Perícia por Dado de Vida: 2 + modificador de Int.
+- Bônus de Ataque Base: 3/4 do total de DV.
+- Teste de resistência bom: Fortitude.
+- Pontos de perícia por DV: 2 + modificador de Int.
 
 <b>Traços:</b>
-- Visão em luz baixa.
-- Proficiência com todas as armas simples e marciais, bem como quaisquer armas naturais.
-- Se usar armadura, proficiente com esse tipo de armadura e todos os tipos mais leves, além de escudos.
-- Necessita comer, dormir e respirar.]]},
+- Visão na penumbra.
+- Proficiente com todas as armas simples e marciais, além de suas armas naturais.
+- Se usar armadura, proficiente com aquele tipo de armadura e todas as mais leves, além de escudos.
+- Precisa comer, dormir e respirar.]]},
 
 
-[uc_fey]={n="Fada"	,d=[[Uma fada é uma criatura com habilidades sobrenaturais e conexões com a natureza ou com alguma outra força ou lugar. Fadas geralmente têm forma humana.
+[uc_fey]={n="Criatura feérica"	,d=[[A criatura feérica é um ser com poderes sobrenaturais e forte ligação com a natureza ou com outras forças e planos. Feéricos costumam ter forma humanoide.
 
 <b>Características:</b>
 - Dados de Vida: d6.
-- Bônus Base de Ataque: 1/2 do total de Dados de Vida.
-- Testes de resistência bons: Reflexo e Vontade.
-- Pontos de Perícia por Dado de Vida: 6 + modificador de Int.
+- Bônus de Ataque Base: 1/2 do total de DV.
+- Testes de resistência bons: Reflexos e Vontade.
+- Pontos de perícia por DV: 6 + modificador de Int.
 
 <b>Traços:</b>
-- Visão em luz baixa.
-- Proficiência com todas as armas simples e quaisquer armas de uso.
-- Se usar armadura, proficiente com esse tipo de armadura e todos os tipos mais leves, além de escudos.
-- Necessita comer, dormir e respirar.]]},
+- Visão na penumbra.
+- Proficiente com todas as armas simples e com as armas que estiver usando.
+- Se usar armadura, proficiente com aquele tipo de armadura e todas as mais leves, além de escudos.
+- Precisa comer, dormir e respirar.]]},
 
 
-[uc_hmm]={n="Humanoide Monstruoso"	,d=[[Humanoides monstruosos são semelhantes a humanoides, mas com características monstruosas ou animalísticas. Eles também costumam ter habilidades mágicas.
+[uc_hmm]={n="Humanoide Terrível"	,d=[[Humanoides Terríveis são parecidos com humanoides comuns, mas com traços bestiais ou terríveis. Frequentemente também possuem habilidades mágicas.
 
 <b>Características:</b>
 - Dados de Vida: d8.
-- Bônus Base de Ataque: Total de Dados de Vida.
-- Testes de resistência bons: Reflexo e Vontade.
-- Pontos de Perícia por Dado de Vida: 2 + modificador de Int.
+- Bônus de Ataque Base: igual ao total de DV.
+- Testes de resistência bons: Reflexos e Vontade.
+- Pontos de perícia por DV: 2 + modificador de Int.
 
 <b>Traços:</b>
-- Visão no escuro 60 pés.
-- Proficiência com todas as armas simples e quaisquer armas de uso.
-- Se usar armadura, proficiente com esse tipo de armadura e todos os tipos mais leves, além de escudos.
-- Necessita comer, dormir e respirar.]]},
+- Visão no escuro 18 m.
+- Proficiente com todas as armas simples e com as armas que estiver usando.
+- Se usar armadura, proficiente com aquele tipo de armadura e todas as mais leves, além de escudos.
+- Precisa comer, dormir e respirar.]]},
 
 
-[uc_out]={n="Extraplanar"	,d=[[Um extraplanar é composto ao menos parcialmente da essência (mas não necessariamente do material) de algum plano diferente do Plano Material.
+[uc_out]={n="Extraplanar"	,d=[[O extraplanar é composto, ao menos em parte, pela essência de algum outro plano que não o Plano Material.
 
-Algumas criaturas começam como outro tipo e se tornam extraplanares quando atingem um estado espiritual mais alto (ou mais baixo).
+Algumas criaturas começam como outros tipos e viram extraplanares quando atingem um estágio espiritual superior (ou inferior).
 
-Extraplanares típicos incluem anjos, demônios e gênios, entre outros. Os planetouched são extraplanares nativos típicos.
+Exemplos típicos incluem anjos, diabos e gênios. Os tocados pelos planos são extraplanares nativos típicos.
 
 <b>Características:</b>
 - Dados de Vida: d8.
-- Bônus Base de Ataque: Total de Dados de Vida.
-- Testes de resistência bons: Fortitude, Reflexo e Vontade.
-- Pontos de Perícia por Dado de Vida: 8 + modificador de Int.
+- Bônus de Ataque Base: igual ao total de DV.
+- Testes de resistência bons: Fortitude, Reflexos e Vontade.
+- Pontos de perícia por DV: 8 + modificador de Int.
 
 <b>Traços:</b>
-- Visão no escuro 60 pés.
-- Ao contrário da maioria das outras criaturas vivas, um extraplanar não tem natureza dupla - sua alma e corpo formam uma única unidade. Quando um extraplanar é morto, nenhuma alma é liberada. Magias normais que restauram almas aos seus corpos não funcionam em um extraplanar não nativo. É necessário um efeito mágico mais poderoso para restaurá-lo à vida.
-- Proficiência com todas as armas simples e marciais, bem como quaisquer armas de uso.
-- Se usar armadura, proficiente com esse tipo de armadura e todos os tipos mais leves, além de escudos.
-- Necessita respirar, mas não precisa comer ou dormir (embora possam fazê-lo se desejarem). Extraplanares nativos comem, dormem e respiram.]]},
+- Visão no escuro 18 m.
+- Diferente da maioria das criaturas vivas, o extraplanar não tem natureza dual: sua alma e seu corpo formam uma unidade única. Quando é morto, nenhuma alma se solta. Magias comuns que trazem a alma de volta ao corpo não funcionam em extraplanares não nativos, exigindo magias muito mais poderosas para ressuscitá-los.
+- Proficiente com todas as armas simples e marciais, além das armas que estiver usando.
+- Se usar armadura, proficiente com aquele tipo de armadura e todas as mais leves, além de escudos.
+- Precisa respirar, mas não precisa comer nem dormir (embora possa fazê-lo se quiser). Extraplanares nativos precisam comer, dormir e respirar.]]},
 
 
-[uc_elm]={n="Elemental"	,d=[[Um elemental é um ser composto por um dos quatro elementos clássicos: ar, terra, fogo ou água. Elementais são encarnações dos elementos que compõem a existência.
+[uc_elm]={n="Elemental"	,d=[[O elemental é um ser composto por um dos quatro elementos clássicos: ar, terra, fogo ou água. Eles são a encarnação viva dos elementos que formam a existência.
 
 <b>Características:</b>
 - Dados de Vida: d8.
-- Bônus Base de Ataque: 3/4 do total de Dados de Vida.
-- Testes de resistência bons: Fortitude (terra, água) ou Reflexo (ar, fogo).
-- Pontos de Perícia por Dado de Vida: 2 + modificador de Int.
+- Bônus de Ataque Base: 3/4 do total de DV.
+- Teste de resistência bom: Fortitude (terra, água) ou Reflexos (ar, fogo).
+- Pontos de perícia por DV: 2 + modificador de Int.
 
 <b>Traços:</b>
-- Visão no escuro 60 pés.
-- Imunidade a veneno, efeitos de sono, paralisia e atordoamento.
-- Não sujeito a golpes críticos ou flanqueamento.
-- Ao contrário da maioria das outras criaturas vivas, um elemental não tem natureza dupla - sua alma e corpo formam uma única unidade. Quando um elemental é morto, nenhuma alma é liberada. Magias que restauram almas aos seus corpos não funcionam em um elemental. É necessário um efeito mágico mais poderoso para restaurá-lo à vida.
-- Proficiência apenas com armas naturais, a menos que tenha forma geralmente humanoide, caso em que é proficiente com todas as armas simples e quaisquer armas de uso.
-- Se usar armadura, proficiente com esse tipo de armadura e todos os tipos mais leves, além de escudos.
-- Não come, dorme ou respira.]]},
+- Visão no escuro 18 m.
+- Imunidade a veneno, sono, paralisia e atordoamento.
+- Imune a acertos críticos e a ser flanqueado.
+- Não possui natureza dual: corpo e alma formam uma só unidade. Magias comuns de ressurreição não funcionam nele.
+- Proficiente apenas com armas naturais, a menos que tenha forma humanoide (caso em que é proficiente com armas simples e as que estiver empunhando).
+- Se usar armadura, proficiente com aquele tipo de armadura e todas as mais leves, além de escudos.
+- Não precisa comer, dormir nem respirar.]]},
 
 
-[uc_abr]={n="Aberração"	,d=[[Uma aberração tem uma anatomia bizarra, habilidades estranhas, uma mentalidade alienígena, ou qualquer combinação das três.
+[uc_abr]={n="Aberração"	,d=[[A aberração possui anatomia bizarra, poderes estranhos, mente alienígena ou qualquer combinação desses três elementos.
 
 <b>Características:</b>
 - Dados de Vida: d8.
-- Bônus Base de Ataque: 3/4 do total de Dados de Vida.
-- Testes de resistência bons: Vontade.
-- Pontos de Perícia por Dado de Vida: 2 + modificador de Int.
+- Bônus de Ataque Base: 3/4 do total de DV.
+- Teste de resistência bom: Vontade.
+- Pontos de perícia por DV: 2 + modificador de Int.
 
 <b>Traços:</b>
-- Visão no escuro 60 pés.
-- Proficiência com suas armas naturais. Se geralmente tem forma humanoide, proficiente com todas as armas simples e quaisquer armas de uso.
-- Se usar armadura, proficiente com esse tipo de armadura e todos os tipos mais leves, além de escudos.
-- Necessita comer, dormir e respirar.]]},
+- Visão no escuro 18 m.
+- Proficiente com suas armas naturais. Se tiver forma humanoide, proficiente com armas simples e as que estiver usando.
+- Se usar armadura, proficiente com aquele tipo de armadura e todas as mais leves, além de escudos.
+- Precisa comer, dormir e respirar.]]},
 
 
-[uc_dgn]={n="Dragão"	,d=[[Um dragão é uma criatura semelhante a réptil, geralmente alada, com habilidades mágicas ou incomuns.
+[uc_dgn]={n="Dragão"	,d=[[O dragão é uma criatura reptiliana, geralmente com asas e dotada de poderes mágicos ou extraordinários.
 
 <b>Características:</b>
 - Dados de Vida: d12.
-- Bônus Base de Ataque: Total de Dados de Vida.
-- Testes de resistência bons: Fortitude, Reflexo e Vontade.
-- Pontos de Perícia por Dado de Vida: 6 + modificador de Int.
+- Bônus de Ataque Base: igual ao total de Dados de Vida.
+- Testes de resistência bons: Fortitude, Reflexos e Vontade.
+- Pontos de perícia por Dados de Vida: 6 + modificador de Int.
 
 <b>Traços:</b>
-- Visão no escuro 60 pés e visão em luz baixa.
-- Imunidade a efeitos de sono mágico e efeitos de paralisia.
-- Proficiência apenas com suas armas naturais, a menos que tenha forma humanoide (ou seja capaz de assumir forma humanoide), caso em que é proficiente com todas as armas simples e quaisquer armas de uso.
-- Proficiência sem armadura.
-- Necessita comer, dormir e respirar.]]},
+- Visão no escuro 18 m e visão na penumbra.
+- Imunidade a efeitos mágicos de sono e paralisia.
+- Proficiente apenas com armas naturais, a menos que tenha forma humanoide (ou possa assumir uma), caso em que é proficiente com armas simples e as que estiver usando.
+- Não é proficiente com nenhuma armadura.
+- Precisa comer, dormir e respirar.]]},
 
 
-[uc_ani]={n="Animal"	,d=[[Um animal é uma criatura viva, não humana, geralmente um vertebrado sem habilidades mágicas e sem capacidade inata para linguagem ou cultura.
+[uc_ani]={n="Animal"	,d=[[O animal é uma criatura viva e não humana, geralmente um vertebrado sem poderes mágicos e sem capacidade de linguagem ou cultura.
 
-Essas criaturas geralmente operam por instinto, movidas por necessidades simples como comida e reprodução. A maioria dos animais, mesmo predadores, não atacam a menos que eles ou seus filhotes estejam ameaçados.
+Esses seres agem por puro instinto, movidos por necessidades básicas como alimentação e procriação. Quase nenhum animal ataca a menos que se sinta encurralado ou veja seus filhotes ameaçados.
 
-Animais não são capazes de raciocínio detalhado, embora com a perícia Domar Animal seja possível domar um animal e ensiná-lo a executar certos truques.
+Animais não têm raciocínio complexo, mas com a perícia Adestrar Animais é possível domesticá-los e ensiná-los truques.
 
-Alguns animais herbívoros normalmente não usam suas armas naturais para atacar. Como tal, suas armas naturais são tratadas como ataques secundários.
+Alguns herbívoros não usam suas armas naturais como ataque principal, sendo tratadas como ataques secundários.
 
 <b>Características:</b>
 - Dados de Vida: d8.
-- Bônus Base de Ataque: 3/4 do total de Dados de Vida.
-- Testes de resistência bons: Fortitude e Reflexo (animais terríveis têm os 3 testes bons; certos animais têm diferentes testes bons).
-- Pontos de Perícia por Dado de Vida: 2 + modificador de Int.
+- Bônus de Ataque Base: 3/4 do total de DV.
+- Testes de resistência bons: Fortitude e Reflexos (animais atrozes têm os 3 testes bons; certos animais podem ter valores diferentes).
+- Pontos de perícia por DV: 2 + modificador de Int.
 
 <b>Traços:</b>
-- Pontuação de Int de 1 ou 2 (nenhuma criatura com pontuação de Int 3 ou superior pode ser um animal).
-- Visão em luz baixa.
-- Alinhamento: Sempre neutro. Animais não são governados por um senso humano de moralidade.
-- Tesouro: Geralmente não possuem tesouro. Para aqueles que possuem, esse tesouro consiste em posses anteriormente pertencentes a uma criatura que o monstro matou.
-- Proficiência apenas com suas armas naturais. Um herbívoro não combativo usa suas armas naturais como ataque secundário. Esses ataques são feitos com penalidade de -5 nas rolagens de ataque da criatura, e o animal recebe apenas 1/2 de seu modificador de Força como ajuste de dano.
-- Proficiência sem armadura, a menos que treinado para a guerra.
-- Necessita comer, dormir e respirar.]]},
+- Valor de Int 1 ou 2 (nenhuma criatura com Int 3 ou mais pode ser um animal).
+- Visão na penumbra.
+- Tendência: Sempre neutro. Animais não seguem conceitos morais humanos.
+- Tesouro: Geralmente nenhum (no máximo restos de vítimas anteriores).
+- Proficiente apenas com armas naturais. Herbívoros não agressivos usam armas naturais como ataque secundário (com penalidade de –5 no ataque e apenas metade do modificador de Força no dano).
+- Não é proficiente com nenhuma armadura, a menos que seja treinado para a guerra.
+- Precisa comer, dormir e respirar.]]},
 
 
-[uc_anm]={n="Besta Mágica"	,d=[[Bestas mágicas são semelhantes a animais, mas podem ter pontuações de Int superiores a 2. Bestas mágicas geralmente têm habilidades sobrenaturais ou extraordinárias, mas às vezes são apenas bizarras em aparência ou hábitos.
+[uc_anm]={n="Besta mágica"	,d=[[Bestas mágicas são parecidas com animais, mas podem ter Inteligência maior que 2. Costumam possuir habilidades sobrenaturais ou extraordinárias, ou simplesmente hábitos e aparências bizarras.
 
 <b>Características:</b>
 - Dados de Vida: d10.
-- Bônus Base de Ataque: Total de HD.
-- Testes de resistência bons: Fortitude e Reflexo.
-- Pontos de Perícia por HD: 2 + modificador de Int.
+- Bônus de Ataque Base: igual ao total de DV.
+- Testes de resistência bons: Fortitude e Reflexos.
+- Pontos de perícia por DV: 2 + modificador de Int.
 
 <b>Traços:</b>
-- Visão no Escuro 60 ft. e visão em luz baixa.
-- Proficiência apenas com suas armas naturais.
-- Proficiência sem armadura.
-- Necessita comer, dormir e respirar.]]},
+- Visão no escuro 18 m e visão na penumbra.
+- Proficiente apenas com suas armas naturais.
+- Não é proficiente com nenhuma armadura.
+- Precisa comer, dormir e respirar.]]},
 
 
-[uc_bug]={n="Vermes"	,d=[[Este tipo inclui insetos, aracnídeos, outros artrópodes, vermes e invertebrados semelhantes.
+[uc_bug]={n="Inseto"	,d=[[Este tipo inclui insetos, aracnídeos, outros artrópodes, vermes e invertebrados semelhantes.
 
-Essas criaturas operam por instinto, guiadas por necessidades simples como comida e reprodução. Exceto onde indicado, vermes atacam apenas quando famintos ou ameaçados.
+Agem por puro instinto, movidos por comida e reprodução. Salvo menção em contrário, só atacam quando famintos ou ameaçados.
 
 <b>Características:</b>
 - Dados de Vida: d8.
-- Bônus Base de Ataque: 3/4 do total de HD.
-- Testes de resistência bons: Fortitude.
-- Pontos de Perícia por HD: 2 + modificador de Int. A maioria dos vermes são sem mente e não ganham pontos de perícia ou talentos.
+- Bônus de Ataque Base: 3/4 do total de DV.
+- Teste de resistência bom: Fortitude.
+- Pontos de perícia por DV: 2 + modificador de Int. A maioria não tem mente e não recebe perícias nem talentos.
 
 <b>Traços:</b>
-- Sem mente: Sem pontuação de Int e imunidade a todos os efeitos que afetam a mente.
-- Visão no Escuro 60 ft.
-- Alinhamento: Sempre neutro. Vermes não são governados por um senso humano de moralidade.
-- Tesouro: Geralmente não possuem tesouro. Para aqueles que possuem, esse tesouro consiste em posses anteriormente pertencentes a uma criatura que o monstro matou.
-- Proficiência apenas com suas armas naturais.
-- Proficiência sem armadura.
-- Necessita comer, dormir e respirar.]]},
+- Sem mente: sem valor de Int e imune a todos os efeitos que afetam a mente.
+- Visão no escuro 18 m.
+- Tendência: Sempre neutro.
+- Tesouro: Geralmente nenhum.
+- Proficiente apenas com armas naturais.
+- Não é proficiente com nenhuma armadura.
+- Precisa comer, dormir e respirar.]]},
 
 
-[uc_plt]={n="Planta"	,d=[[Este tipo compreende criaturas vegetais. Observe que plantas regulares, como as que se encontram crescendo em jardins e campos, não têm pontuações de Sabedoria e Carisma e não são criaturas, mas objetos, embora estejam vivas.
+[uc_plt]={n="Planta"	,d=[[Este tipo engloba criaturas vegetais. Plantas normais de jardins e lavouras não possuem valores de Sabedoria ou Carisma e são consideradas objetos, não criaturas.
 
 <b>Características:</b>
 - Dados de Vida: d8.
-- Bônus Base de Ataque: 3/4 do total de HD.
-- Testes de resistência bons: Fortitude.
-- Pontos de Perícia por HD: 2 + modificador de Int. Algumas criaturas vegetais são sem mente e não ganham pontos de perícia ou talentos.
+- Bônus de Ataque Base: 3/4 do total de DV.
+- Teste de resistência bom: Fortitude.
+- Pontos de perícia por DV: 2 + modificador de Int. Algumas não têm mente e não recebem perícias nem talentos.
 
 <b>Traços:</b>
-- Visão em luz baixa.
-- Imunidade a todos os efeitos que afetam a mente.
-- Imunidade a veneno, efeitos de sono, paralisia, polimorfia e atordoamento.
-- Não está sujeita a acertos críticos.
-- Proficiência apenas com suas armas naturais.
-- Proficiência sem armadura.
-- Necessita comer e respirar, mas não dorme.]]},
+- Visão na penumbra.
+- Imunidade a efeitos mentais.
+- Imunidade a veneno, sono, paralisia, metamorfose e atordoamento.
+- Imune a acertos críticos.
+- Proficiente apenas com armas naturais.
+- Não é proficiente com nenhuma armadura.
+- Precisa se alimentar e respirar, mas não dorme.]]},
 
 
-[uc_ooz]={n="Gosma"	,d=[[Uma gosma é uma criatura amorfa ou mutável que vive apenas para comer, geralmente sem mente.
+[uc_ooz]={n="Gosma"	,d=[[A gosma é uma criatura amorfa ou mutável que vive apenas para devorar, geralmente desprovida de mente.
 
-Elas habitam áreas subterrâneas ao redor do mundo, percorrendo cavernas, ruínas e masmorras em busca de matéria orgânica - viva ou morta.
+Habita cavernas, masmorras e ruínas subterrâneas, rastejando atrás de qualquer matéria orgânica, viva ou morta.
 
-Gosmas atacam quaisquer criaturas que encontram. Elas atacam com pseudópodes ou simplesmente engolem os oponentes com seus corpos, que secretam ácidos que ajudam a capturar ou digerir sua presa.
+Ataca qualquer ser que encontrar, golpeando com pseudópodes ou simplesmente engolfando os alvos com seu corpo viscoso e ácido.
 
 <b>Características:</b>
 - Dados de Vida: d10.
-- Bônus Base de Ataque: 3/4 do total de HD.
+- Bônus de Ataque Base: 3/4 do total de DV.
 - Testes de resistência bons: Nenhum.
-- Pontos de Perícia por HD: 2 + modificador de Int. A maioria das gosmas são sem mente e não ganham pontos de perícia ou talentos.
+- Pontos de perícia por DV: 2 + modificador de Int. A maioria não tem mente e não recebe perícias nem talentos.
 
 <b>Traços:</b>
-- Sem mente: Sem pontuação de Int e imunidade a todos os efeitos que afetam a mente.
-- Cega (mas possui a qualidade especial visão às cegas), com imunidade a ataques de olhar, efeitos visuais, ilusões e outras formas de ataque que dependem da visão.
-- Visão às cegas (Ex): Todo o corpo de uma gosma é um órgão sensorial primitivo que pode detectar presas por cheiro e vibração dentro de 60 ft.
-- Imunidade a veneno, efeitos de sono, paralisia, polimorfia e atordoamento.
-- Algumas gosmas têm a habilidade de causar dano de ácido a objetos. Nesse caso, a quantidade de dano é igual a 10 + 1/2 HD da gosma + modificador de Con da gosma por rodada completa de contato.
-- Não está sujeita a acertos críticos ou flanqueamento.
-- Proficiência apenas com suas armas naturais.
-- Proficiência sem armadura.
-- Necessita comer e respirar, mas não dorme.]]},
+- Sem mente: sem valor de Int e imune a efeitos mentais.
+- Cega (mas possui percepção às cegas 18 m), imune a ataques de olhar, efeitos visuais e ilusões.
+- Percepção às cegas (Ext): sente presas por vibração e cheiro a até 18 m.
+- Imunidade a veneno, sono, paralisia, metamorfose e atordoamento.
+- Algumas causam dano de ácido a objetos (10 + metade dos DV + modificador de Con por rodada de contato).
+- Imune a acertos críticos e a ser flanqueada.
+- Proficiente apenas com armas naturais.
+- Não é proficiente com nenhuma armadura.
+- Precisa se alimentar e respirar, mas não dorme.]]},
 
 
-[uc_und]={n="Mortos-vivos"	,d=[[Mortos-vivos são criaturas que antes eram vivas, animadas por forças espirituais ou sobrenaturais.
+[uc_und]={n="Morto-vivo"	,d=[[Mortos-vivos são seres que já estiveram vivos e foram reanimados por forças espirituais ou sobrenaturais.
 
 <b>Características:</b>
 - Dados de Vida: d12.
-- Bônus Base de Ataque: 1/2 do total de HD.
-- Testes de resistência bons: Vontade.
-- Pontos de Perícia por HD: 4 + modificador de Int. Muitos mortos-vivos são sem mente e não ganham pontos de perícia ou talentos.
+- Bônus de Ataque Base: 1/2 do total de DV.
+- Teste de resistência bom: Vontade.
+- Pontos de perícia por DV: 4 + modificador de Int. Muitos não têm mente e não recebem perícias nem talentos.
 
 <b>Traços:</b>
-- Sem pontuação de Con.
-- Visão no Escuro 60 ft.
-- Imunidade a todos os efeitos que afetam a mente.
-- Imunidade a veneno, efeitos de sono, paralisia, atordoamento, doença e efeitos de morte.
-- Imunidade a qualquer efeito que exija teste de Fortitude (a menos que o efeito também funcione em objetos ou seja inofensivo).
-- Não está sujeito a acertos críticos, dano não letal, drenagem de habilidade ou drenagem de energia. Imune a dano em seus atributos físicos (For, Des e Con), bem como a efeitos de fadiga e exaustão.
-- Não pode curar dano por conta própria se não tiver pontuação de Int, embora possa ser curado. Energia negativa pode curar mortos-vivos. A qualidade especial de cura rápida funciona independentemente da pontuação de Int da criatura.
-- Não é afetado por ressuscitar ou magias ou habilidades semelhantes.
-- Usa seu modificador de Carisma para testes de Concentração.
-- Proficiência com suas armas naturais, todas as armas simples e quaisquer armas de uso.
-- Se usar armadura, é proficiente com esse tipo de armadura e todos os tipos mais leves, além de escudos.
-- Não come, dorme ou respira.]]},
+- Sem valor de Con.
+- Visão no escuro 18 m.
+- Imunidade a efeitos mentais.
+- Imunidade a veneno, sono, paralisia, atordoamento, doenças e efeitos de morte.
+- Imunidade a qualquer efeito que exija teste de Fortitude (a menos que funcione em objetos ou seja inofensivo).
+- Imune a acertos críticos, dano não letal, dreno de atributo e dreno de energia. Imune a dano em seus atributos físicos (For, Des, Con), fadiga e exaustão.
+- Não se cura sozinho se não tiver Int, mas pode ser curado por energia negativa. A cura acelerada funciona normalmente.
+- Imune a magias como reviver os mortos.
+- Usa modificador de Car em testes de Concentração.
+- Proficiente com armas naturais, armas simples e as que estiver usando.
+- Se usar armadura, proficiente com aquele tipo e todas as mais leves, além de escudos.
+- Não precisa comer, dormir nem respirar.]]},
 
 
-[uc_cst]={n="Construto"	,d=[[Um construto é um objeto animado ou criatura artificialmente construída.
+[uc_cst]={n="Criatura forjada"	,d=[[A criatura forjada é um objeto animado por magia ou um ser construído artificialmente.
 
 <b>Características:</b>
 - Dados de Vida: d10.
-- Bônus Base de Ataque: 3/4 do total de HD.
-- Nenhum teste de resistência bom.
-- Pontos de Perícia por HD: 2 + modificador de Int. A maioria dos construtos são sem mente e não ganham pontos de perícia ou talentos.
+- Bônus de Ataque Base: 3/4 do total de Dados de Vida.
+- Testes de resistência bons: nenhum.
+- Pontos de perícia por Dado de Vida: 2 + modificador de Inteligência. A maioria não tem mente e não ganha perícias nem talentos.
 
 <b>Traços:</b>
-- Sem pontuação de Con.
-- Visão no Escuro 60 ft. e visão em luz baixa.
-- Imunidade a todos os efeitos que afetam a mente.
-- Imunidade a veneno, efeitos de sono, paralisia, atordoamento, doença, efeitos de morte e efeitos de necromancia.
-- Imunidade a qualquer efeito que exija teste de Fortitude (a menos que o efeito também funcione em objetos ou seja inofensivo).
-- Não está sujeito a acertos críticos, dano não letal, dano de habilidade, drenagem de habilidade, fadiga, exaustão ou drenagem de energia.
-- Não pode curar dano por conta própria, mas frequentemente pode ser reparado ao expô-lo a certo tipo de efeito. Um construto com a qualidade especial de cura rápida ainda se beneficia dessa qualidade.
-- Como nunca esteve vivo, um construto não pode ser ressuscitado ou levantado.
-- Porque seu corpo é uma massa de matéria não viva, um construto é difícil de destruir. Ele ganha pontos de vida bônus baseados no tamanho, como mostrado na tabela a seguir.
-	Tamanho do Construto	Pontos de Vida Bônus
-	Fino		-
-	Diminuto	-
-	Minúsculo		-
+- Não tem Constituição.
+- Visão no escuro 18 m e visão na penumbra.
+- Imune a todos os efeitos que afetam a mente.
+- Imune a veneno, sono, paralisia, atordoamento, doenças, efeitos de morte e magia de necromancia.
+- Imune a qualquer efeito que exija teste de Fortitude (a não ser que também afete objetos ou seja inofensivo).
+- Imune a acertos críticos, dano não letal, dano ou dreno de atributo, cansaço, exaustão e dreno de energia.
+- Não se cura por conta própria, mas pode ser consertada com magias ou efeitos específicos. Se tiver a qualidade cura acelerada, ela funciona normalmente.
+- Como nunca teve vida biológica, não pode ser revivida nem ressuscitada.
+- Por ser feita de matéria inanimada, é dura na queda e ganha pontos de vida extras conforme o seu tamanho:
+	Tamanho da criatura forjada	Pontos de vida extras
+	Minúsculo	-
+	Muito pequeno	-
+	Miúdo		-
 	Pequeno		10
 	Médio		20
 	Grande		30
 	Enorme		40
-	Gigantesco	60
-	Colossal		80
-- Proficiência apenas com suas armas naturais, a menos que seja geralmente humanoide em forma, caso em que é proficiente com quaisquer armas de uso.
-- Proficiência sem armadura.
-- Não come, dorme ou respira.]]},
+	Imenso		60
+	Colossal	80
+- Sabe lutar apenas com armas naturais, a não ser que tenha corpo humanoide (aí sabe usar qualquer arma que empunhar).
+- Não sabe usar armaduras.
+- Não come, não dorme e não respira.]]},
 }
 
 -- z_u_sub_tp
 u_sub_tps_text={
-[ust_hum]={n="Humano"		,d="Este subtipo é aplicado a humanos e criaturas relacionadas a humanos."},
-[ust_elf]={n="Elfo"			,d="Este subtipo é aplicado a elfos e criaturas relacionadas a elfos, como meio-elfos.\n\nCriaturas com o subtipo elfo têm visão em luz baixa."},
-[ust_dwf]={n="Anão"		,d="Este subtipo é aplicado a anões e criaturas relacionadas a anões.\n\nCriaturas com o subtipo anão têm visão no escuro 60 pés."},
-[ust_gnm]={n="Gnomo"		,d="Este subtipo é aplicado a gnomos e criaturas relacionadas a gnomos.\n\nCriaturas com o subtipo gnomo têm visão em luz baixa."},
-[ust_hfl]={n="Halfling"		,d="Este subtipo é aplicado a halflings e criaturas relacionadas a halflings."},
-[ust_orc]={n="Orc"			,d="Este subtipo é aplicado a orcs e criaturas relacionadas a orcs, como meio-orcs.\n\nCriaturas com o subtipo orc têm visão no escuro 60 pés e sensibilidade à luz (meio-orcs não têm sensibilidade à luz)."},
+[ust_hum]={n="Humano"		,d="Usado para humanos e raças aparentadas."},
+[ust_elf]={n="Elfo"			,d="Usado para elfos e criaturas com sangue élfico, como os meio-elfos.\n\nCriaturas com este subtipo têm visão na penumbra."},
+[ust_dwf]={n="Anão"		,d="Usado para anões e criaturas de sangue anão.\n\nCriaturas com este subtipo têm visão no escuro 18 m."},
+[ust_gnm]={n="Gnomo"		,d="Usado para gnomos e raças aparentadas.\n\nCriaturas com este subtipo têm visão na penumbra."},
+[ust_hfl]={n="Halfling"		,d="Usado para halflings e seres de sangue halfling."},
+[ust_orc]={n="Orc"			,d="Usado para orcs e criaturas com sangue orc, como os meio-orcs.\n\nCriaturas com este subtipo têm visão no escuro 18 m e sensibilidade à luz forte (os meio-orcs não têm essa fraqueza à luz)."},
 [ust_gob]={n=s_goblinoid	,d=s_goblinoid_d},
 [ust_gnl]={n=s_gnoll		,d=s_gnoll_d	},
 [ust_cat]={n=s_catfolk		,d=s_catfolk_d	},
-[ust_rep]={n="Reptiliano"	,d="Essas criaturas são escamosas e geralmente de sangue frio.\n\nO subtipo reptiliano é usado apenas para descrever um conjunto de raças humanoides, não todos os animais e monstros que são verdadeiramente répteis."},
-[ust_aqu]={n="Aquático"		,d="Essas criaturas sempre têm velocidade de nado e, portanto, podem se mover na água sem fazer testes de Nado.\n\nUma criatura aquática pode respirar debaixo d'água. Ela não pode respirar ar a menos que possua a qualidade especial anfíbia."},
-[ust_aug]={n="Aumentado"	,d="Uma criatura recebe este subtipo sempre que algo acontece e altera seu tipo original.\n\nAlgumas criaturas (aquelas com um modelo herdado) nascem com este subtipo; outras o adquirem quando assumem um modelo adquirido.\n\nO subtipo aumentado é sempre emparelhado com o tipo original da criatura. Uma criatura com o subtipo aumentado geralmente tem as características de seu tipo atual, mas as características do seu tipo original."},
-[ust_fir]={n="Fogo"			,d="Uma criatura com o subtipo fogo tem imunidade a fogo. Ela tem vulnerabilidade a frio, o que significa que recebe 1,5 vezes o dano normal de frio, independentemente de um teste de resistência ser permitido, ou se o teste for sucesso ou falha."},
-[ust_col]={n="Frio"			,d="Uma criatura com o subtipo frio tem imunidade a frio. Ela tem vulnerabilidade a fogo, o que significa que recebe 1,5 vezes o dano normal de fogo, independentemente de um teste de resistência ser permitido, ou se o teste for sucesso ou falha."},
-[ust_air]={n="Ar"			,d="Este subtipo geralmente é usado para elementais e extraplanos com conexão ao Plano Elemental do Ar.\n\nCriaturas do ar sempre têm velocidade de voo e geralmente têm manobrabilidade perfeita."},
-[ust_wtr]={n="Água"		,d="Este subtipo geralmente é usado para elementais e extraplanos com conexão ao Plano Elemental da Água.\n\nCriaturas da água sempre têm velocidade de nado e podem se mover na água sem fazer testes de Nado.\n\nUma criatura da água pode respirar debaixo d'água e geralmente também pode respirar ar."},
-[ust_eth]={n="Terra"		,d="Este subtipo geralmente é usado para elementais e extraplanos com conexão ao Plano Elemental da Terra.\n\nCriaturas da terra geralmente têm velocidade de escavação, e a maioria delas pode escavar através de rocha sólida."},
-[ust_goo]={n="Bom"			,d="Um subtipo geralmente aplicado apenas a extraplanos nativos dos Planos Externos alinhados ao bem.\n\nA maioria das criaturas que têm este subtipo também tem alinhamentos bons; porém, se seus alinhamentos mudarem, elas ainda mantêm o subtipo.\n\nQualquer efeito que dependa de alinhamento afeta uma criatura com este subtipo como se ela tivesse um alinhamento bom, não importando qual seja seu alinhamento real. A criatura também sofre efeitos de acordo com seu alinhamento real.\n\nUma criatura com o subtipo bom supera redução de dano como se suas armas naturais e quaisquer armas que empunhe fossem alinhadas ao bem."},
-[ust_evl]={n="Mal"			,d="Um subtipo geralmente aplicado apenas a extraplanos nativos dos Planos Externos alinhados ao mal.\n\nA maioria das criaturas que têm este subtipo também tem alinhamentos malignos; porém, se seus alinhamentos mudarem, elas ainda mantêm o subtipo.\n\nQualquer efeito que dependa de alinhamento afeta uma criatura com este subtipo como se ela tivesse um alinhamento maligno, não importando qual seja seu alinhamento real. A criatura também sofre efeitos de acordo com seu alinhamento real.\n\nUma criatura com o subtipo maligno supera redução de dano como se suas armas naturais e quaisquer armas que empunhe fossem alinhadas ao mal.\n\nExtraplanos malignos também são chamados de demônios."},
-[ust_law]={n="Leal"		,d="Um subtipo geralmente aplicado apenas a extraplanos nativos dos Planos Externos alinhados à lei.\n\nA maioria das criaturas que têm este subtipo também tem alinhamentos leais; porém, se seus alinhamentos mudarem, elas ainda mantêm o subtipo.\n\nQualquer efeito que dependa de alinhamento afeta uma criatura com este subtipo como se ela tivesse um alinhamento leal, não importando qual seja seu alinhamento real. A criatura também sofre efeitos de acordo com seu alinhamento real.\n\nUma criatura com o subtipo leal supera redução de dano como se suas armas naturais e quaisquer armas que empunhe fossem alinhadas à lei."},
-[ust_cho]={n="Caótico"		,d="Um subtipo geralmente aplicado apenas a extraplanos nativos dos Planos Externos alinhados ao caos. A maioria das criaturas que têm este subtipo também tem alinhamentos caóticos; porém, se seus alinhamentos mudarem, elas ainda mantêm o subtipo.\n\nQualquer efeito que dependa de alinhamento afeta uma criatura com este subtipo como se ela tivesse um alinhamento caótico, não importando qual seja seu alinhamento real. A criatura também sofre efeitos de acordo com seu alinhamento real.\n\nUma criatura com o subtipo caótico supera redução de dano como se suas armas naturais e quaisquer armas que empunhe fossem alinhadas ao caos."},
-[ust_nat]={n="Nativo"		,d="Um subtipo aplicado apenas a extraplanos. Essas criaturas têm ancestrais mortais ou forte conexão com o Plano Material e podem ser criadas, reencarnadas ou ressuscitadas assim como outras criaturas vivas podem ser.\n\nCriaturas com este subtipo são nativas do Plano Material (daí o nome do subtipo).\n\nAo contrário de verdadeiros extraplanos, extraplanos nativos precisam comer e dormir."},
-[ust_ext]={n="Extraplanar"	,d="Um subtipo aplicado a qualquer criatura quando está em um plano diferente de seu plano nativo. Uma criatura que viaja pelos planos pode ganhar ou perder este subtipo conforme passa de plano em plano.\n\nDescrições relacionadas assumem que encontros com criaturas ocorrem no Plano Material, e toda criatura cujo plano nativo não seja o Plano Material tem o subtipo extraplanar (mas não o teria quando está em seu plano de origem).\n\nToda criatura extraplanar tem um plano de origem mencionado em sua descrição. Criaturas não rotuladas como extraplanares são nativas do Plano Material, e ganham o subtipo extraplanar se deixarem o Plano Material.\n\nNenhuma criatura tem o subtipo extraplanar quando está em um plano transitório, como o Plano Astral, o Plano Etéreo e o Plano das Sombras."},
+[ust_rep]={n="Reptiliano"	,d="Criaturas de pele escamosa e sangue-frio.\n\nEste subtipo serve apenas para classificar certas raças de humanoides (como homens-lagartos e trogloditas), e não todos os animais ou monstros que são répteis de verdade."},
+[ust_aqu]={n="Aquático"		,d="Criaturas aquáticas sempre sabem nadar com facilidade e se movem na água sem precisar de testes de Natação.\n\nElas respiram debaixo d'água, mas só conseguem respirar ar se tiverem a qualidade especial anfíbio."},
+[ust_aug]={n="Aprimorado"	,d="A criatura ganha este subtipo sempre que alguma coisa transforma seu tipo original.\n\nAlgumas já nascem modificadas (por herança mágica), enquanto outras ganham o subtipo mais tarde por maldições ou rituais.\n\nO subtipo aprimorado vem sempre acompanhado do tipo original. A criatura ganha os poderes do tipo novo, mas mantém os dados básicos (como Dados de Vida e resistências) de sua forma original."},
+[ust_fir]={n="Fogo"			,d="Criaturas deste subtipo não sofrem dano de fogo, mas são muito vulneráveis a frio, tomando 50% a mais de dano (+50%) de ataques gelados, mesmo que passem no teste de resistência."},
+[ust_col]={n="Frio"			,d="Criaturas deste subtipo não sofrem dano de frio, mas são muito vulneráveis a fogo, tomando 50% a mais de dano (+50%) de ataques de chamas, mesmo que passem no teste de resistência."},
+[ust_air]={n="Ar"			,d="Usado para elementais e seres de outros planos ligados ao Plano do Ar.\n\nCriaturas do ar sempre voam com agilidade e controle perfeitos."},
+[ust_wtr]={n="Água"			,d="Usado para elementais e seres de outros planos ligados ao Plano da Água.\n\nNadam com facilidade natural sem precisar rolar testes. Respiram debaixo d'água e quase sempre respiram ar normalmente."},
+[ust_eth]={n="Terra"		,d="Usado para elementais e seres de outros planos ligados ao Plano da Terra.\n\nQuase sempre conseguem cavar a terra com rapidez, e a maioria atravessa até rocha sólida sem esforço."},
+[ust_goo]={n="Bom"			,d="Usado para seres de outros planos que vêm de reinos celestiais e bondosos.\n\nA maioria é leal ao bem, mas mesmo se mudarem de lado ainda mantêm o subtipo.\n\nMagias e poderes que afetam criaturas bondosas sempre atingem esse ser, além dos efeitos de seu alinhamento real.\n\nSeus ataques contam como armas sagradas para vencer a resistência a dano dos inimigos."},
+[ust_evl]={n="Mau"			,d="Usado para seres de outros planos que vêm de reinos infernais e malignos (também chamados de ínferos).\n\nA maioria é leal ao mal, mas mesmo se mudarem de lado ainda mantêm o subtipo.\n\nMagias e poderes que afetam criaturas malignas sempre atingem esse ser, além dos efeitos de seu alinhamento real.\n\nSeus ataques contam como armas profanas para vencer a resistência a dano dos inimigos."},
+[ust_law]={n="Leal"		,d="Usado para seres de outros planos que vêm de reinos de pura ordem.\n\nQualquer magia ou poder que atinja seres leais afeta esta criatura, além dos efeitos de seu alinhamento real.\n\nSeus ataques contam como armas da ordem para vencer a resistência a dano dos inimigos."},
+[ust_cho]={n="Caótico"		,d="Usado para seres de outros planos que vêm de reinos de puro caos.\n\nQualquer magia ou poder que atinja seres caóticos afeta esta criatura, além dos efeitos de seu alinhamento real.\n\nSeus ataques contam como armas do caos para vencer a resistência a dano dos inimigos."},
+[ust_nat]={n="Nativo"		,d="Usado para seres de outros planos que possuem sangue mortal ou ligação direta com o nosso mundo. Podem ser revividos e ressuscitados normalmente como qualquer pessoa comum.\n\nAo contrário dos seres planares puros, os nativos precisam comer e dormir."},
+[ust_ext]={n="Extraplanar"	,d="Dado a qualquer criatura que esteja fora de seu mundo ou dimensão de origem. Quem viaja entre os mundos ganha ou perde este subtipo conforme troca de lugar.\n\nAs regras presumem que as aventuras acontecem no mundo mortal; por isso, qualquer ser de outra dimensão recebe este subtipo (mas não o tem quando está em sua terra natal).\n\nCriaturas do mundo mortal ganham o subtipo extraplanar apenas se viajarem para outras dimensões."},
 
 
 [ust_ang]={n=s_angel		,d=s_angel_d.."\n\n"..[[
 <b>Traços:</b>
-- Visão no escuro 60 ft. e visão em luz baixa.
-- Imunidade a ácido, frio e petrificação.
-- Resistência a eletricidade 10 e fogo 10.
-- Bônus racial +4 em testes contra veneno.
-- Aura Protetora (Su): Contra ataques ou efeitos criados por criaturas malignas, esta habilidade fornece um bônus de deflexão +4 à classe de armadura e um bônus de resistência +4 em testes de resistência a qualquer pessoa dentro de 20 ft. do anjo. Caso contrário, funciona como um círculo mágico contra o mal e um globo menor de invulnerabilidade, ambos com raio de 20 ft. (nível de conjurador igual ao HD do anjo). Esta aura pode ser dissipada, mas o anjo pode criá-la novamente como ação livre em seu próximo turno. (Os benefícios defensivos do círculo não estão incluídos no bloco de estatísticas do anjo.)
-- Línguas (Su): Todos os anjos podem falar com qualquer criatura que tenha uma linguagem, como se usassem a magia línguas (nível de conjurador igual ao HD do anjo). Esta habilidade está sempre ativa.]]},
+- Visão no escuro 18 m e visão na penumbra.
+- Imune a ácido, frio e petrificação.
+- Resistência 10 contra eletricidade e fogo.
+- +4 de bônus nas jogadas de proteção contra venenos.
+- Aura protetora: contra ataques e magias de criaturas malignas, garante +4 na Classe de Armadura e +4 em testes de resistência para todos os aliados a até 6 m do anjo. Também cria uma barreira protetora constante contra o mal com 6 m de raio (nível de conjurador igual aos Dados de Vida do anjo). Se for dissipada, o anjo pode reativá-la de graça na sua vez. (Os bônus de proteção não aparecem na ficha básica do anjo).
+- Comunicação universal: anjos conseguem conversar com qualquer criatura que saiba falar uma língua. Habilidade sempre ativa.]]},
 
 
 [ust_arc]={n=s_archon		,d=s_archon_d.."\n\n"..[[
 <b>Traços:</b>
-- Visão no escuro 60 ft. e visão em luz baixa.
-- Imunidade a eletricidade e petrificação.
-- Bônus racial +4 em testes contra veneno.
-- Aura de Ameaça (Su): Uma aura justa rodeia os arcontes que lutam ou ficam irritados. Qualquer criatura hostil dentro de um raio de 20 ft. de um arconte deve ter sucesso em um teste de Vontade para resistir aos seus efeitos. A CD do teste varia com o tipo de arconte, baseia-se em Car, e inclui um bônus racial +2. Quem falhar recebe penalidade de -2 em ataques, classe de armadura e testes por 24 horas ou até acertar com sucesso o arconte que gerou a aura. Uma criatura que tenha resistido ou quebrado o efeito não pode ser afetada novamente pela mesma aura de arconte por 24 horas.
-- Círculo Mágico contra o Mal (Su): Um efeito de círculo mágico contra o mal sempre rodeia um arconte (nível de conjurador igual ao HD do arconte). (Os benefícios defensivos do círculo não estão incluídos no bloco de estatísticas do arconte.)
-- Teleporte (Su): Arcontes podem usar teleporte maior à vontade, como a magia (nível de conjurador 14º), exceto que a criatura pode transportar apenas a si mesma e até 50 libras de objetos.
-- Línguas (Su): Todos os arcontes podem falar com qualquer criatura que tenha uma linguagem, como se usassem a magia línguas (nível de conjurador 14º). Esta habilidade está sempre ativa.]]},
+- Visão no escuro 18 m e visão na penumbra.
+- Imune a eletricidade e petrificação.
+- +4 de bônus nas jogadas de proteção contra venenos.
+- Aura de ameaça: uma aura de justiça envolve o arconte em batalha. Qualquer inimigo a até 6 m precisa passar num teste de Vontade; quem falhar sofre –2 nos ataques, na Classe de Armadura e nas defesas por 24 horas ou até conseguir acertar um golpe no arconte.
+- Círculo mágico de proteção: vive cercado por uma barreira mágica contínua contra o mal (nível de conjurador igual aos Dados de Vida do arconte). (Os bônus de proteção não aparecem na sua ficha básica).
+- Teletransporte: pode se teletransportar à vontade por longas distâncias (nível de conjurador 14), levando a si mesmo e até 23 kg de carga.
+- Comunicação universal: arcontes conseguem conversar com qualquer criatura que saiba falar uma língua. Habilidade sempre ativa.]]},
 
 
-[ust_shp]={n="Metamorfo"	,d=[[Um metamorfoseador tem a habilidade sobrenatural de assumir uma ou mais formas alternativas. Muitos efeitos mágicos permitem algum tipo de mudança de forma, e nem toda criatura que pode mudar de forma tem o subtipo metamorfoseador.
+[ust_shp]={n="Metamorfo"	,d=[[Metamorfos possuem o poder de trocar de corpo e assumir outras formas.
 
-<b>Características:</b>
-- Proficiência com suas armas naturais, com armas simples e com quaisquer armas mencionadas na descrição da criatura.
-- Se usar armadura, proficiente com esse tipo de armadura e todos os tipos mais leves, além de escudos.]]},
-
-
-[ust_inc]={n="Incorpóreo"	,d=[[Uma criatura incorpórea não tem corpo físico. Ela pode ser ferida apenas por outras criaturas incorpóreas, armas mágicas ou criaturas que atacam como armas mágicas, e magias, habilidades semelhantes a magia ou habilidades sobrenaturais. É imune a todas as formas de ataque não mágicas. Mesmo quando atingida por magias ou armas mágicas, tem 50% cchance de ignorar qualquer dano de uma fonte corpórea (exceto energia positiva, energia negativa, efeitos de força como míssil mágico, ou ataques feitos com armas de toque fantasma). Embora não seja um ataque mágico, água benta pode afetar mortos-vivos incorpóreos, mas um acerto com água benta tem 50% cchance de não afetar uma criatura incorpórea.
-
-Uma criatura incorpórea não tem bônus de armadura natural, mas tem um bônus de deflexão igual ao seu bônus de Cha (sempre pelo menos +1, mesmo se a pontuação de Cha da criatura normalmente não conceder bônus).
-
-Uma criatura incorpórea pode entrar ou atravessar objetos sólidos, mas deve permanecer adjacente ao exterior do objeto, e portanto não pode atravessar completamente um objeto cujo espaço seja maior que o seu. Ela pode perceber a presença de criaturas ou objetos dentro de um quadrado adjacente à sua localização atual, mas inimigos têm ocultamento total (chance de erro de 50%) de uma criatura incorpórea que está dentro de um objeto. Para ver mais longe do objeto em que está e atacar normalmente, a criatura incorpórea deve emergir. Uma criatura incorpórea dentro de um objeto tem cobertura total, mas quando ataca uma criatura fora do objeto tem apenas cobertura, de modo que uma criatura externa com ação preparada poderia golpeá-la enquanto ela ataca. Uma criatura incorpórea não pode atravessar um efeito de força.
-
-Os ataques de uma criatura incorpórea atravessam (ignorando) armadura natural, armadura e escudos, embora bônus de deflexão e efeitos de força (como armadura de mago) funcionem normalmente contra ela. Criaturas incorpóreas atravessam e operam na água tão facilmente quanto no ar. Criaturas incorpóreas não podem cair ou receber dano de queda. Criaturas incorpóreas não podem fazer ataques de derrubar ou agarrar, nem podem ser derrubadas ou agarradas. De fato, não podem realizar nenhuma ação física que mova ou manipule um oponente ou seu equipamento, nem estão sujeitas a tais ações. Criaturas incorpóreas não têm peso e não acionam armadilhas que são disparadas por peso.
-
-Uma criatura incorpórea se move silenciosamente e não pode ser ouvida com testes de Percepção se não desejar. Não tem pontuação de For, então seu modificador de Des se aplica tanto aos seus ataques corpo a corpo quanto aos seus ataques à distância. Sentidos não visuais, como olfato e visão às cegas, são ineficazes ou apenas parcialmente eficazes em relação a criaturas incorpóreas. Criaturas incorpóreas têm um senso inato de direção e podem se mover em velocidade total mesmo quando não podem ver.]]},
+<b>Traços:</b>
+- Sabe lutar com suas armas naturais, armas simples e com qualquer arma citada na sua descrição.
+- Se usar armadura, sabe usar aquela armadura, todas as mais leves e escudos.]]},
 
 
-[ust_swm]={n="Enxame"	,d=[[Um enxame é massas densas de criaturas Fine, Diminutive ou Tiny que age como uma única criatura. Enxames não seriam particularmente perigosos em pequenos grupos, mas podem ser inimigos terríveis quando reunidos em número suficiente.
+[ust_inc]={n="Incorpóreo"	,d=[[Uma criatura incorpórea não tem corpo físico. Só pode ser ferida por outras criaturas incorpóreas, armas mágicas, magias ou habilidades sobrenaturais, sendo imune a ataques não mágicos. Mesmo ao ser atingida por magias ou armas mágicas, tem 50% de chance de ignorar qualquer dano de origem corpórea (exceto energia positiva, energia negativa, efeitos de força como mísseis mágicos ou armas com a propriedade toque espectral). Água benta afeta mortos-vivos incorpóreos, mas ainda há 50% de chance de não causar efeito.
 
-Muitas criaturas diferentes podem se agrupar em enxames; enxames de morcegos, enxames de centopéias, enxames de vespas infernais, enxames de gafanhotos, enxames de ratos e enxames de aranhas.
+Não têm armadura natural, mas ganham bônus de proteção na Classe de Armadura baseado no Carisma (no mínimo +1).
 
-O tipo do enxame varia conforme a natureza da criatura componente (a maioria são animais ou vermes), mas todos os enxames têm o subtipo enxame.
+Podem entrar e atravessar paredes e objetos sólidos, mas precisam ficar perto da superfície externa e não cruzam estruturas maiores que seu próprio tamanho. Elas sentem presas encostadas na parede onde estão, mas quem está de fora não consegue vê-las direito (50% de chance de erro no ataque). Para enxergar bem e bater com precisão, a criatura precisa colocar a cabeça ou o corpo para fora. Dentro de um objeto têm cobertura total, mas ao atacar ficam expostas a reações do inimigo. Não atravessam efeitos de força.
 
-Um enxame tem as características de seu tipo, exceto conforme anotado aqui. Um enxame possui um único conjunto de Dados de Vida e pontos de vida, um único modificador de iniciativa, uma única velocidade e uma única classe de armadura. Ele faz testes de resistência como uma única criatura.
+Seus ataques ignoram armaduras comuns, escudos e armadura natural. Movem-se na água tão fácil quanto no ar. Não tomam dano de queda, não têm peso, não ativam armadilhas de chão e não podem ser agarradas ou derrubadas, nem realizar ações para mover oponentes ou itens.
 
-Um único enxame ocupa um quadrado (se for composto por criaturas não voadoras) ou um cubo (de criaturas voadoras) de 10 pés de lado, mas seu alcance é 0 pés, como suas criaturas componentes.
-
-Para atacar, ele se move para o espaço de um oponente, o que provoca um ataque de oportunidade.
-
-Ele pode ocupar o mesmo espaço que uma criatura de qualquer tamanho, já que rasteja sobre sua presa, mas continua sendo uma criatura com um espaço de 10 pés.
-
-Enxames nunca fazem ataques de oportunidade, mas podem provocar ataques de oportunidade.
-
-Um enxame pode mover-se através de quadrados ocupados por inimigos e vice-versa sem impedimento, embora o enxame provoque um ataque de oportunidade se o fizer.
-
-Ao contrário de outras criaturas com um espaço de 10 pés, um enxame é moldável. Ele pode ocupar quaisquer quatro quadrados contíguos e pode se espremer através de qualquer espaço grande o suficiente para conter uma de suas criaturas componentes. Um enxame pode mover-se através de fissuras ou buracos grandes o bastante para suas criaturas componentes.
-
-Um enxame de criaturas Tiny consiste em 300 criaturas não voadoras ou 1.000 criaturas voadoras.
-
-Um enxame de criaturas Diminutive consiste em 1.500 criaturas não voadoras ou 5.000 criaturas voadoras.
-
-<b>Características:</b>
-Um enxame composto por criaturas Fine ou Diminutive é imune a todo dano de arma.
-Um enxame formado por criaturas Tiny recebe metade do dano de armas cortantes e perfurantes.
-Um enxame não tem frente ou costas claras nem anatomia discernível, portanto não está sujeito a acertos críticos ou flanqueamento.
-Um enxame não pode ser derrubado, agarrado ou sofrer carga, e não pode agarrar um oponente.
-Um enxame é imune a qualquer magia ou efeito que tenha como alvo um número específico de criaturas (incluindo magias de alvo único como desintegrar), exceto efeitos que afetam a mente se o enxame possuir pontuação de Inteligência e uma mente coletiva.
-Reduzir um enxame a 0 pontos de vida ou menos faz com que ele se desfaça, embora o dano recebido até então não degrade sua capacidade de atacar ou resistir a ataques. Enxames nunca ficam cambaleantes ou são reduzidos a um estado moribundo por dano.
-Um enxame recebe metade do dano adicional de magias ou efeitos que afetam uma área, como armas de explosão e muitas magias de evocação.
-Enxames compostos por criaturas Diminutive ou Fine são suscetíveis a ventos fortes, como o criado pela magia rajada de vento. Para fins de determinar os efeitos do vento sobre um enxame, trate o enxame como uma criatura do mesmo tamanho de suas criaturas componentes. Um enxame que fica inconsciente por dano não letal torna-se desorganizado e disperso, e não se recompõe até que seus pontos de vida excedam o dano não letal.
-
-Vulnerabilidades dos Enxames: Enxames são extremamente difíceis de combater com ataques físicos. Contudo, eles têm algumas vulnerabilidades especiais, conforme segue.
-Uma tocha acesa usada como arma improvisada causa 1d3 pontos de dano de fogo por acerto.
-Uma arma com habilidade especial, como flamejante ou gelada, causa seu dano total de energia a cada acerto, mesmo que o dano normal da arma não possa afetar o enxame.
-Uma lanterna acesa pode ser usada como arma arremessada, causando 1d4 pontos de dano de fogo a todas as criaturas nos quadrados adjacentes ao ponto onde ela se quebra.
+Movem-se em silêncio absoluto. Como não têm Força, usam a Destreza para atacar tanto de perto quanto de longe. Sentidos não visuais (como faro e percepção cega) quase não funcionam contra elas. Têm senso de direção perfeito e correm na velocidade máxima mesmo no breu total.]]},
 
 
-Ataque de Enxame: Criaturas com o subtipo enxame não fazem ataques corpo a corpo padrão. Em vez disso, infligem dano automático a qualquer criatura cujo espaço ocupam ao final de seu movimento, sem necessidade de rolagem de ataque. Ataques de enxame não têm bônus de ataque e não estão sujeitos a chance de erro por ocultação ou cobertura.
+[ust_swm]={n="Enxame"	,d=[[Um enxame é uma massa densa de criaturas Minúsculas, Muito pequenas ou Miúdas que age como uma única criatura. Enxames não seriam especialmente perigosos em grupos pequenos, mas podem ser adversários terríveis quando reunidos em grande número.
 
-A quantidade de dano que um enxame causa baseia-se em seus Dados de Vida, conforme mostrado abaixo.
-HD do Enxame	Dano Base do Enxame
-1-5		1d6
-6-10		2d6
-11-15		3d6
-16-20		4d6
+Muitas criaturas diferentes podem se agrupar em enxames: enxames de morcegos, centopeias, vespas do inferno, gafanhotos, ratos e aranhas. O tipo do enxame varia com a natureza da criatura constituinte (a maioria é animal ou insetos e vermes), mas todos os enxames possuem o subtipo enxame.
+
+O enxame possui as características de seu tipo, exceto conforme indicado aqui. Possui uma reserva única de Dados de Vida e pontos de vida, um único modificador de iniciativa, um único deslocamento e uma única Classe de Armadura, realizando testes de resistência como uma criatura só.
+
+Um único enxame ocupa um quadrado de 3 m de lado (se formado por criaturas terrestres) ou um cubo de 3 m de lado (se voadoras), mas seu alcance natural é de 0 metros, assim como o de suas criaturas constituintes.
+
+Para atacar, ele precisa entrar no espaço de um oponente, o que provoca ataque de oportunidade.
+
+Ele pode ocupar o mesmo espaço de uma criatura de qualquer tamanho, rastejando sobre a presa, mas continua sendo uma criatura de 3 m de espaço.
+
+Enxames nunca realizam ataques de oportunidade, mas podem provocar ataques de oportunidade dos adversários.
+
+O enxame pode se mover através de quadrados ocupados por inimigos e vice-versa sem impedimento, embora provoque ataque de oportunidade ao fazê-lo.
+
+Ao contrário de outras criaturas de 3 m de espaço, o formato do enxame é moldável. Ele pode ocupar quaisquer quatro quadrados contíguos e se espremer por qualquer fresta ou buraco grande o bastante para a passagem de uma de suas criaturas constituintes.
+
+Um enxame de criaturas Miúdas é formado por cerca de 300 indivíduos terrestres ou 1.000 voadores.
+Um enxame de criaturas Muito pequenas é composto por cerca de 1.500 indivíduos terrestres ou 5.000 voadores.
+Um enxame de criaturas Minúsculas é formado por cerca de 10.000 criaturas, sejam voadoras ou não.
+
+Enxames de criaturas não voadoras contêm muito mais indivíduos do que normalmente caberia em um quadrado de 3 m pelo seu espaço individual, pois se amontoam densamente e rastejam uns sobre os outros e sobre a presa ao se mover ou atacar. Enxames maiores são representados por múltiplos de enxames simples e grandes hordas são formadas por dúzias de enxames próximos.
+
+<b>Traços:</b>
+Enxames compostos por criaturas Minúsculas ou Muito pequenas são imunes a qualquer dano de armas.
+Enxames de criaturas Miúdas sofrem apenas metade do dano de armas cortantes e perfurantes.
+O enxame não possui frente, costas ou anatomia discernível, sendo imune a acertos críticos e a ser flanqueado.
+O enxame não pode ser derrubado, agarrado ou empurrado, e não pode realizar manobras de agarrar.
+É imune a magias e efeitos que tenham alvos individuais específicos (como desintegrar), exceto efeitos que afetam a mente se o enxame tiver valor de Inteligência e mente de colmeia.
+Reduzir o enxame a 0 pontos de vida ou menos faz com que ele se disperse, mas o dano sofrido até então não diminui seu ataque ou resistências. Enxames nunca ficam abalados ou moribundos.
+O enxame sofre 50% a mais de dano (+50%) de magias e efeitos de área, como armas de respingo e magias de evocação.
+Enxames de criaturas Muito pequenas ou Minúsculas são vulneráveis a ventos fortes como os gerados pela magia lufada de vento. Um enxame nocauteado por dano não letal dispersa-se e não se recompõe até que seus pontos de vida superem o dano não letal acumulado.
+
+Vulnerabilidades de enxames: Enxames são difíceis de combater com ataques físicos normais, mas possuem algumas vulnerabilidades específicas.
+Uma tocha acesa usada como arma improvisada causa 1d3 de dano de fogo por golpe.
+Armas com propriedades especiais como flamejante ou congelante causam todo o seu dano de energia a cada golpe, mesmo se o dano normal da arma for ineficaz contra o enxame.
+Uma lanterna acesa pode ser arremessada, causando 1d4 de dano de fogo a todas as criaturas nos quadrados adjacentes ao ponto de impacto.
+
+
+Ataque de enxame: Criaturas com o subtipo enxame não realizam ataques corpo a corpo padrão. Em vez disso, causam dano automático a qualquer criatura cujo espaço ocupem ao final de seu movimento, sem necessidade de rolagem de ataque. Ataques de enxame não possuem bônus de ataque e não sofrem chance de erro por camuflagem ou cobertura.
+
+A quantidade de dano que o enxame causa é baseada em seus Dados de Vida, como mostrado na tabela abaixo.
+Dados de Vida	Dano base
+1–5		1d6
+6–10		2d6
+11–15		3d6
+16–20		4d6
 21+		5d6
 
-Os ataques de um enxame são não mágicos, salvo especificação em contrário. Redução de dano suficiente para reduzir o dano de um ataque de enxame a 0, ser incorpóreo e outras habilidades especiais geralmente concedem a uma criatura imunidade (ou ao menos resistência) ao dano de um enxame. Alguns enxames também possuem ataques de ácido, veneno, drenagem de sangue ou outros ataques especiais além do dano normal.
+Os ataques do enxame são não mágicos a menos que especificado em contrário. Redução de dano que anule o dano a 0, condição incorpórea e outras habilidades especiais concedem imunidade ou resistência ao dano do enxame. Alguns enxames também possuem ácido, veneno, dreno de sangue ou outros ataques especiais associados ao dano normal.
 
 
-Enxames não ameaçam criaturas em seu quadrado e não fazem ataques de oportunidade com seu ataque de enxame. Contudo, eles distraem os inimigos cujos quadrados ocupam, conforme descrito abaixo.
+Enxames não ameaçam criaturas em seu quadrado e não realizam ataques de oportunidade com seu ataque de enxame. No entanto, eles distraem os oponentes cujos quadrados ocupam, conforme descrito a seguir.
 
-Distração (Ex): Qualquer criatura viva vulnerável ao dano de um enxame que iniciar seu turno com um enxame em seu quadrado fica nauseada por 1 rodada; um teste de resistência de Fortitude (CD 10 + 1/2 HD do enxame + modificador de Con do enxame) anula o efeito. Conjurar ou concentrar-se em magias dentro da área de um enxame requer um teste de concentração (CD 20 + nível da magia). Usar perícias que envolvem paciência e concentração requer um teste de concentração CD 20.]]},
+Distração (Ext): Qualquer criatura viva vulnerável ao dano do enxame que começar seu turno no mesmo espaço ocupado por ele fica enjoada por 1 rodada; um teste de Fortitude (CD 10 + metade dos DV do enxame + modificador de Con) anula o efeito. Lançar magias ou se concentrar dentro da área do enxame exige teste de Concentração (CD 20 + nível da magia). Usar perícias que exigem paciência e concentração exige um teste de Concentração contra CD 20.]]},
 }

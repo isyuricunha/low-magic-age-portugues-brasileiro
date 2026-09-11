@@ -7,3 +7,6 @@ translation-run.err.log
 translation-run.out.log
 __pycache__/translate_lua.cpython-314.pyc
 *.log
+.venv/
+__pycache__/
+scripts/

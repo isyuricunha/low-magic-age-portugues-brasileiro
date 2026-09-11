@@ -1,227 +1,227 @@
-s_lma_bg		="Antecedentes"
-s_cmt_101		="Técnicas Básicas de Combate"
-s_arn_rule		="Regras da Arena"
-s_lv_up			="Nível e Evolução"
-s_faq			="Perguntas Frequentes"
-s_credits		="Créditos e Agradecimentos"
-s_ogl			="Licença Aberta de Jogos (OGL)"
-s_ogl_diffs		="Diferenças com a OGL"
+s_lma_bg		="História do mundo"
+s_cmt_101		="Noções básicas de combate"
+s_arn_rule		="Regras da arena"
+s_lv_up			="Nível e evolução"
+s_faq			="Perguntas frequentes"
+s_credits		="Créditos e agradecimentos"
+s_ogl			="Licença de Jogo Aberto (OGL)"
+s_ogl_diffs		="Diferenças em relação ao D&D 3.5 (OGL)"
 s_other_content	="Outros conteúdos."
 
 
-lma_bg=[[Após a queda dos antigos impérios arcanos, a era dourada da magia chegou ao fim. A maioria das magias e conhecimentos relacionados foi perdida, até mesmo itens encantados tornaram-se escassos e preciosos.
+lma_bg=[[Com a queda dos antigos impérios arcanos, a era de ouro da magia chegou ao fim. A maior parte dos feitiços e conhecimentos arcanos se perdeu com o tempo, e até mesmo os itens encantados tornaram-se relíquias raras e cobiçadas.
 
-No entanto, sempre há uma bênção disfarçada. A baixa maré da magia também trouxe um desenvolvimento sem precedentes das técnicas de combate tradicionais, e todos os truques e táticas de combate progrediram muito. Cada vez mais aventureiros, mercenários e caçadores de recompensas juntaram-se à onda de mudança. Até os magos, antes ocultos em suas torres espirais, entraram no campo de batalha com grimórios e adagas nas mãos.
+Porém, há males que vêm para o bem. Essa escassez mágica impulsionou uma evolução sem precedentes nas técnicas tradicionais de combate, refinando manobras, táticas e estilos marciais como nunca antes. Cada vez mais aventureiros, mercenários e caçadores de recompensa abraçaram essa nova era. Até os magos, antes reclusos em suas torres espirais, marcharam para o campo de batalha com grimórios em uma mão e adagas na outra.
 
-Nessa era, você e seus companheiros empunham espadas longas de herança, murmuram as magias quase extintas e iniciam sua jornada de aventuras...]]
+É neste cenário que você e seus companheiros empunham espadas herdadas de família, murmuram feitiços quase esquecidos e dão os primeiros passos na sua jornada de aventuras...]]
 
 
 cmt_101=[[<b> </b>
 
-<h3 c=ty>1. Combate por Turnos</h3>
-Quando o combate começa, todos os personagens iniciam seus turnos seguindo a sequência de seus testes de iniciativa. Após um personagem concluir todas as suas ações, seu turno termina e passa para o próximo. Quando todos os combatentes terminaram seus turnos, uma rodada se encerra e o combatente mais rápido inicia seu turno novamente. Repita esses passos até que o combate termine, o que significa que um grupo de combatentes perdeu todas as suas capacidades de combate.
+<h3 c=ty>1. Combate por turnos</h3>
+Quando a luta começa, todos os personagens agem seguindo a ordem de suas jogadas de iniciativa. Cada personagem realiza suas ações e passa a vez para o próximo. Ao final da vez de todos, completa-se uma rodada e o ciclo recomeça a partir do combatente mais rápido. As rodadas se repetem até que um dos lados seja completamente derrotado.
 
 
-<h3 c=ty>2. Ações com Estratégia</h3>
-Um personagem pode realizar duas ações por turno: uma <c=y>Ação Padrão</c> e uma <c=g>Ação de Movimento</c>. Atacar e conjurar uma magia são normalmente ações padrão, enquanto ações mais simples como mover e trocar de arma são ações de movimento.
+<h3 c=ty>2. Aja com estratégia</h3>
+Em cada turno, o personagem pode realizar duas ações: uma <c=y>Ação padrão</c> e uma <c=g>Ação de movimento</c>. Atacar e conjurar magias costumam ser ações padrão, enquanto mover-se ou trocar de arma são ações de movimento.
 
-Uma técnica típica de combate é mover-se para uma casa adjacente a um inimigo e atacá-lo. Se você já estiver adjacente ao inimigo, pode simplesmente permanecer onde está (ou deslocar, veja abaixo) e fazer seu <c=y>Ataque de Turno Completo</c>. Esse ataque consumirá automaticamente ambas as suas ações padrão e de movimento e é mais poderoso!
-
-
-<h3 c=ty>3. Cuidado com <c=r>Ataques de Oportunidade</c> dos inimigos!</h3>
-É perigoso ficar distraído com outras coisas e baixar a guarda durante uma luta feroz. Os oponentes próximos mirarão seu ponto fraco e desferirão um golpe devastador! Esse tipo de ataque gratuito desencadeado é chamado de <c=r>Ataques de Oportunidade</c>.
-
-Algumas ações provocarão ataques de oportunidade, como mover-se, ataque à distância e conjuração de magia.
-
-Pense duas vezes antes de atirar em um inimigo adjacente ou simplesmente fugir dele. Usar o <c=g>Deslocamento</c> adequadamente pode ajudá-lo a recuar com segurança.
+Uma tática clássica é se mover até um quadrado colado ao inimigo e desferir o ataque. Mas se você já estiver colado nele, pode simplesmente ficar onde está (ou usar o passo de ajuste) e desferir um <c=y>Ataque total</c>. Esse golpe consome tanto a sua ação padrão quanto a de movimento, liberando múltiplos ataques e muito mais dano!
 
 
-Avance, e procure por mais técnicas de combate por conta própria entre sangue e aço...]]
+<h3 c=ty>3. Cuidado com os <c=r>Ataques de oportunidade</c> dos inimigos!</h3>
+Baixar a guarda ou se distrair no meio da luta corporal é pedir para levar pancada. Inimigos por perto aproveitam brechas na sua defesa para desferir golpes livres: os temidos <c=r>Ataques de oportunidade</c>.
+
+Certas ações abrem brechas imediatas para ataques de oportunidade, como andar na frente do adversário, disparar armas de ataque à distância ou conjurar magias corpo a corpo.
+
+Pense duas vezes antes de tentar atirar ou sair correndo na cara de um oponente. Use bem o <c=g>Passo de ajuste</c> (1 quadrado) para se reposicionar em total segurança.
 
 
-arena=[[Bem-vindo à Arena, calouro!
+Agora dê o primeiro passo e descubra as melhores táticas de combate no calor do aço e do sangue...]]
 
 
-Como iniciante, você pode iniciar seus desafios simplesmente com o grupo padrão. Ou criar seus próprios personagens primeiro.
-
-<b c=lbl>Preparação para Batalhas: </b>Não é permitido usar mochilas em combate. Apenas armas de reserva estão disponíveis. Portanto, prepare-se cuidadosamente antes de lutar.
-
-<b c=lbl>Recuperação Automática: </b>Personagens caídos serão revividos automaticamente após uma batalha. E todo o grupo será restaurado à melhor condição também.
-
-<b c=lbl>Compra de Equipamento: </b>Visite a Loja frequentemente. Os itens serão renovados sempre que você vencer uma batalha.
-
-<b c=lbl>Desafios Infinitos: </b>Reinicie a arena quando completar um conjunto de desafios. À medida que seu grupo sobe de nível, haverá mais e mais fortes oponentes esperando por você!
+arena=[[Boas-vindas à Arena, novato!
 
 
-É isso. Que a batalha comece!]]
+Se estiver começando agora, você pode encarar os desafios com o grupo padrão do jogo ou criar seus próprios heróis personalizados antes de pisar na areia.
+
+<b c=lbl>Preparação para as lutas: </b>Não é permitido abrir a mochila durante o combate; apenas suas armas secundárias ficam acessíveis. Por isso, equipe-se com cuidado antes de cada luta.
+
+<b c=lbl>Recuperação automática: </b>Personagens caídos ressuscitam sozinhos ao fim de cada batalha, e todo o grupo é restaurado ao melhor estado de saúde.
+
+<b c=lbl>Compra de equipamentos: </b>Visite a loja com frequência. O estoque de armas e itens se renova a cada vitória na arena.
+
+<b c=lbl>Desafios infinitos: </b>Atualize a arena sempre que vencer uma bateria de combates. Conforme seu grupo sobe de nível, adversários cada vez mais perigosos e recompensas maiores estarão esperando por vocês!
 
 
-phb={n="Manual de Aventura",d=[[Este é um mundo fantástico composto por guerreiros heroicos, atiradores ágeis, magos poderosos e monstros horríveis.
-
-Este é um mundo misterioso cheio de ruínas antigas e cavernas vastas que só os heróis mais corajosos ousam adentrar.
-
-Este é um mundo de espada e magia, com elfos e goblins, com drows e liches.
-
-Você está pronto para entrar nesse mundo, como um aventureiro que sonha em se tornar um herói lendário: um guerreiro invencível, um clérigo indomável ou um mago misterioso. Você luta por pedidos sagrados e missões lendárias, e mede sua força diante de desafios severos e monstros sanguinários.
-
-Esteja preparado, novo aventureiro de possibilidades infinitas. Este manual inclui tudo que você precisa para se tornar um herói. Leia-o cuidadosamente, e em breve você será capaz de enfrentar o primeiro desafio de sua vida épica!]]}
+É isso aí. Que comece o combate!]]
 
 
-s_hlp_basics="Noções Básicas"
+phb={n="Manual do aventureiro",d=[[Este é um mundo fantástico habitado por guerreiros destemidos, atiradores velozes, magos imponentes e monstros aterrorizantes.
+
+Um cenário misterioso repleto de ruínas ancestrais e cavernas profundas onde apenas os heróis mais corajosos ousam pisar.
+
+Um universo de espada e magia, de elfos e goblins, de drows e liches lendários.
+
+Você está pronto para entrar nessa lenda como um aventureiro que sonha em se tornar um herói imortal: um guerreiro invencível, um clérigo inabalável ou um mago misterioso. Você lutará por causas sagradas e missões épicas, testando a própria coragem diante de desafios implacáveis e feras sedentas de sangue.
+
+Prepare-se, jovem aventureiro! Este manual contém tudo o que você precisa para forjar a sua lenda. Leia com atenção e logo você estará pronto para o primeiro grande desafio da sua jornada épica!]]}
+
+
+s_hlp_basics="Regras básicas"
 s_hlp_basics_d=[[
-<s b=c:ty><b>Mecânica Central:</b> Sempre que você tenta uma ação que tem alguma chance de falhar, rola um dado de vinte faces (d20).
+<s b=c:ty><b>A Mecânica Central:</b> Sempre que você tenta realizar uma ação que tenha alguma chance de falha, você rola um dado de vinte faces (d20).
 
-Para determinar se seu personagem tem sucesso em uma tarefa, faça o seguinte:
-• Role um d20.
-• Some quaisquer modificadores relevantes.
-• Compare o resultado com um número-alvo.
+Para saber se o seu herói teve sucesso em uma ação, siga estes passos:
+• Role 1d20.
+• Some os modificadores aplicáveis.
+• Compare o resultado com o número-alvo (Classe de Dificuldade ou Classe de Armadura).
 
-Se o resultado for igual ou superior ao número-alvo, seu personagem tem sucesso.
+Se o resultado for igual ou superior ao número-alvo, você teve sucesso.
 
-Se o resultado for inferior ao número-alvo, você falha.
+Se o resultado for menor, a ação falhou.
 
 
-<b>Dados:</b> Rolagens de dados são descritas com expressões como "3d4+3", que significa "role três dados de quatro faces e adicione 3" (resultando em um número entre 6 e 15).
+<b>Dados:</b> As rolagens de dados são descritas em fórmulas como “3d4+3”, que significa “role três dados de quatro faces e some 3 ao total” (gerando um número entre 6 e 15).
 
 O primeiro número indica quantos dados rolar (somando os resultados).
 
-O número imediatamente após o "d" indica o tipo de dado a ser usado.
+O número logo após o “d” indica o tipo de dado utilizado.
 
-Qualquer número depois disso indica uma quantidade que será adicionada ou subtraída do resultado.
-
-
-<b>d%:</b> Dados percentuais funcionam um pouco diferente.
-
-Você gera um número entre 1 e 100 rolando dois dados de dez faces diferentes.
-
-Um (designado antes de rolar) representa a dezena. O outro representa a unidade.
-
-Dois zeros representam 100.
+Qualquer número somado ou subtraído depois representa o modificador fixo aplicado ao resultado.
 
 
-<b>Arredondamento de Frações:</b> Em geral, se você acabar com uma fração, arredonde para baixo, mesmo que a fração seja meio ou maior.
+<b>Dado Percentual (d%):</b> O dado percentual funciona de forma um pouco diferente.
 
-<b c=tw>Exceção:</b> Certas rolagens, como dano e pontos de vida, têm um mínimo de 1.
+Gera-se um número de 1 a 100 rolando dois dados de dez faces de cores diferentes.
 
+Um dado representa a dezena e o outro a unidade.
 
-<b>Multiplicação:</b> Às vezes uma regra faz você multiplicar um número ou uma rolagem de dado.
-
-
-Desde que você esteja aplicando um único multiplicador, multiplique o número normalmente.
+Dois zeros (00) representam o resultado 100.
 
 
-Quando dois ou mais multiplicadores se aplicam a qualquer valor abstrato (como um modificador ou rolagem de dado), combine-os em um único múltiplo, com cada múltiplo extra adicionando 1 a menos que seu valor ao primeiro múltiplo.
+<b>Arredondamento:</b> Como regra geral no sistema, frações são sempre arredondadas para baixo, mesmo se o valor for meio (0,5) ou maior.
 
-Assim, um duplo (×2) e outro duplo (×2) aplicados ao mesmo número resultam em um triplo (×3, porque 2 + 1 = 3).
+<b c=tw>Exceção:</b> Certas rolagens, como dano e pontos de vida recebidos, têm valor mínimo garantido de 1.
 
 
-Ao aplicar multiplicadores a valores do mundo real (como peso ou distância), as regras normais de matemática se aplicam.
+<b>Multiplicadores:</b> Às vezes uma regra exige multiplicar um valor ou rolagem de dados.
 
-Uma criatura cujo tamanho dobra (multiplicando seu peso por 8) e depois é transformada em pedra (o que multiplicaria seu peso por aproximadamente 3) agora pesa cerca de 24 vezes o normal, não 10 vezes.
 
-Similarmente, uma criatura cega tentando atravessar terreno difícil contaria cada quadrado como 4 quadrados (dobrando o custo duas vezes, totalizando um multiplicador de ×4), ao invés de 3 quadrados (adicionando 100% duas vezes).
+Ao aplicar um único multiplicador, multiplique o valor normalmente.
+
+
+Quando dois ou mais multiplicadores se aplicam a um valor abstrato (como um modificador ou dado de dano), combine-os em um único multiplicador: cada multiplicador extra soma seu valor menos um ao primeiro.
+
+Assim, dobrar (x2) duas vezes o mesmo valor resulta em triplicar (x3, pois 2 + 1 = 3).
+
+
+Ao aplicar multiplicadores a grandezas físicas reais (como peso ou distância), usam-se as regras normais da matemática.
+
+Uma criatura que dobra de tamanho (multiplicando seu peso por 8) e depois é petrificada (o que triplica seu peso pela densidade da pedra) passa a pesar cerca de 24 vezes o normal, e não 10 vezes.
+
+Da mesma forma, uma criatura cega tentando andar em terreno difícil gasta 4 quadrados de movimento para cada quadrado percorrido (dobrando duas vezes, multiplicador x4), e não 3 quadrados.
 ]]
 
 
-poorlunch_tips={n="Apêndice 1: Citações do Caçador de Tesouros",d=[[Poorlunch, o lendário aventureiro ainda em serviço ativo, é o ídolo de muitos jovens aventureiros. Além de suas habilidades de combate excepcionais e experiência de vida épica, sua disposição em ajudar e compartilhar com os jovens também é uma razão importante para o respeito e adoração.
+poorlunch_tips={n="Apêndice 1: Dicas do caçador de tesouros",d=[[Poorlunch, um aventureiro lendário que continua na ativa, é o ídolo da garotada que sonha com a glória. Além de sua técnica marcial impecável e de uma vida cheia de façanhas épicas, sua disposição em aconselhar novatos conquistou o respeito de todos.
 
-Estranhamente, ele sempre responde muito brevemente sempre que outros aventureiros lhe fazem perguntas. Às vezes ele divide a resposta em duas partes embora devesse ser um parágrafo, e é preciso perguntá-lo duas vezes...
+Curiosamente, ele sempre responde às perguntas com frases telegráficas e curtas. Às vezes ele corta a explicação no meio de um parágrafo só para você ter que perguntar de novo...
 
-A razão permanece desconhecida, e aventureiros curiosos têm que fazer suas próprias especulações:
-Alguns dizem que é a sequela de ter sido dominado por muito tempo durante seu último combate com um demilich;
-Alguns dizem que o declínio da teia mágica afetou grandemente os aventureiros épicos;
-Entretanto, recentemente uma suposição de rápida disseminação parece bastante credível, que Poorlunch pensa que muitas palavras simplesmente atrasam a caça ao saque!
+Ninguém sabe ao certo o porquê dessa mania, e as teorias correm soltas nas tavernas:
+Uns dizem que é sequela de ter ficado sob controle mental por tempo demais na luta contra um semilich;
+Outros acham que a decadência da Trama da Magia afetou a mente dos heróis épicos;
+Mas o boato mais aceito é o mais simples: Poorlunch acha que falar demais só atrasa a hora de saquear os baús!
 
-Enfim, vamos apenas ignorar seu hábito pessoal estranho e ouvir suas citações concisas e benéficas:
+Enfim, ignorando o jeitão excêntrico do veterano, vale a pena ouvir seus conselhos curtos e certeiros:
 
 
-* Talentos à distância se aplicam a armas arremessáveis.
+* Talentos de ataque à distância funcionam com armas de arremesso.
 
-* Armas arremessáveis mágicas retornam.
+* Armas de arremesso mágicas voltam para a sua mão sozinhas.
 
-* Clérigos, vão arremessar clavas.
+* Clérigos, arremessem porretes sem dó.
 
-* Manuseio duplo de bestas de mão.
+* Bestas de mão combinam perfeitamente com o combate com duas armas.
 
-* Subir de nível não concede mais ataques. Apenas mais forte.
+* Subir de nível não dá mais ataques automáticos pelo bônus base de ataque. Apenas golpes mais fortes.
 
-* 10 níveis formam um tier. O dano base de arma/magia multiplica. Talentos de especialização em armas também.
+* A cada 10 níveis atinge-se um patamar. O dano base de armas e magias se multiplica. Talentos de especialização também.
 
-* Ataque de turno completo: +2 de bônus ao ataque e dano, dano multiplica com o tier.
+* Ataque total: +2 de bônus no ataque e no dano, multiplicando o dano pelo patamar.
 
-* Deslocamento: Não é uma ação. Pode aplicar ataques de turno completo. Não pode mover-se.
+* Passo de ajuste: Não consome ação. Permite desferir ataque total. Não permite outro movimento na rodada.
 
-* Investida: Em linha reta ou diagonal, duas casas, caminho plano, ataques corpo a corpo.
+* Investida: Em linha reta ou diagonal, no mínimo 2 quadrados, sem terreno difícil no caminho, apenas para ataques corpo a corpo.
 
-* Conjuração de magia: Habilidade principal de magia versus defesa dos alvos, metade do dano quando erra.]]}
+* Conjuração de magias: Atributo principal de magia contra a defesa do alvo; meio dano se errar o feitiço.]]}
 
 
 zero_tips={n="Apêndice 2: Guia avançado de combate",d=[["Por favor, feche este manual e me escute.
 
-Apenas pela sua postura amadora eu poderia apostar que as citações de alguém lhe servem muito melhor. Você deve ler isso primeiro e praticar um pouco de combate antes de ler este manual.
+Só pela sua postura desajeitada de novato, posso apostar que as frases curtas do sujeito ali combinam muito mais com você. Vá ler as dicas dele e treine um pouco antes de inventar de ler este tratado.
 
-Não, não vou impedir que você leia, mas não chore se sofrer algum dano nas habilidades mentais."
-	<r>- clérigo pré-bom, Xvim</r>
+Não vou proibir ninguém de ler, mas não venha chorar se fritar a cabeça tentando entender as regras."
+	<r>- Ex-clérigo do bem, Xvim</r>
 
 <s h3=c:lbl>
-<h3>Detalhes sobre combate com duas armas / manuseio duplo</h3>
-Ajuste padrão (mão principal/mão secundária): <c=r>-6/-10</c>
+<h3>Detalhes sobre o combate com duas armas</h3>
+Penalidade padrão (mão principal/mão inábil): <c=r>-6/-10</c>
 
-Com o talento "Two-Weapon Fighting": <c=g>+2/+6</c> (ajuste atual: <c=r>-4/-4</c>)
+Com o talento "Combater com Duas Armas": <c=g>+2/+6</c> (penalidade atual: <c=r>-4/-4</c>)
 
-Arma leve na mão secundária: <c=g>+2/+2</c> (ajuste atual: <c=r>-2/-2</c>)
+Arma leve na mão inábil: <c=g>+2/+2</c> (penalidade atual: <c=r>-2/-2</c>)
 
-Com o talento "Perfect Two-Weapon Fighting": Nenhuma penalidade, mesmo com uma arma não leve na mão secundária (ajuste atual: <c=r>0/0</c>).
-
-
-<h3>O talento "Two-Weapon Rending" funciona com bestas de mão duplas?</h3>
-Não, não funciona. "Two-Weapon Defense", "Improved Two-Weapon Defense", "Double Slice" e "Two-Weapon Rend" só funcionam com manuseio duplo corpo a corpo.
+Com o talento "Combater com Duas Armas Perfeito": Nenhuma penalidade, mesmo com arma pesada na mão inábil (penalidade atual: <c=r>0/0</c>).
 
 
-<h3>Como fazer uma investida?</h3>
-Uma investida é ativada automaticamente quando todos os pré-requisitos são atendidos: antes de um ataque corpo a corpo, fez um movimento em linha reta a partir de pelo menos 2 casas de distância, com todo o caminho livre de obstáculos e terreno difícil.
+<h3>O talento "Rasgar com Duas Armas" funciona com duas bestas de mão?</h3>
+Não. Os talentos "Defesa com Duas Armas", "Defesa com Duas Armas Aprimorada", "Golpe Duplo" e "Rasgar com Duas Armas" funcionam exclusivamente no combate corpo a corpo.
 
 
-<h3>Encantamento: Defendendo (Apenas armas)</h3>
-Em armas corpo a corpo pode haver um encantamento especial: Defendendo - +x bônus de escudo na classe de armadura, funciona de forma semelhante a um escudo equipado.
-
-Este bônus não se acumula com o bônus de classe de armadura de um escudo real, portanto é mais adequado para personagens com armas de duas mãos ou manuseio duplo e sem escudo.
-
-É um pouco mais complicado quando o encantamento de defesa ocorre em armas que são tanto corpo a corpo quanto arremessáveis, como uma lança: o encantamento funciona normalmente quando a arma é usada como corpo a corpo; mas não tem efeito se a arma for usada para arremesso.
+<h3>Como realizar uma investida?</h3>
+A investida engatilha automaticamente quando todos os requisitos são cumpridos: antes de um golpe corpo a corpo, você se desloca em linha reta por pelo menos 2 quadrados de distância, com todo o trajeto livre de obstáculos e sem terreno difícil.
 
 
-<h3>Clérigos' turn undead:</h3>
-Teste de Virar Morto: nível do personagem + modificador de Carisma + bônus de talento vs. defesa de Vontade do alvo + Resistência ao Virar Morto
+<h3>Encantamento: Defensora (apenas armas)</h3>
+Armas corpo a corpo podem receber um encantamento especial: Defensora, que concede +x de bônus de escudo na classe de armadura, funcionando como se você estivesse empunhando um escudo invisível.
+
+Este bônus não se acumula com o bônus de um escudo de verdade, sendo perfeito para quem luta com armas de duas mãos ou com duas armas sem escudo.
+
+Em armas híbridas (que atacam corpo a corpo e arremessam, como a azagaia), o encantamento funciona no corpo a corpo, mas perde o efeito se a arma for arremessada.
 
 
-<h3>Às vezes não há efeito ao conjurar uma magia que tem como alvo fora da visão.</h3>
-Conjurar uma magia requer linha de efeito. Se houver obstáculos invisíveis bloqueando a linha de efeito, a magia simplesmente falhará.
+<h3>Expulsão de mortos-vivos dos clérigos:</h3>
+Teste de expulsão: nível de personagem + modificador de Carisma + bônus de talentos contra a defesa de Vontade do alvo + Resistência a Expulsão.
 
 
-<h3>Como os obstáculos, inimigos e aliados afetam o campo de batalha?</h3>
-
-Influências no movimento:
-
-Obstáculos e inimigos não contidos bloquearão seu movimento. Você não pode atravessá-los.
-
-Casas adjacentes a inimigos não contidos são sua <c=r>Zona de Controle (ZoC)</c>, e você não pode atravessá-las. Você deve primeiro mover-se para tal casa e parar, então esperar seu próximo turno para continuar a mover-se.
-
-Inimigos não contidos equipando armas corpo a corpo atacarão qualquer oponente que tente sair de sua ZoC, tal ataque é chamado <c=r>Ataque de Oportunidade (AO)</c>. Mudar de posição usando <c=g>Deslocamento</c> (passo de 1 casa) pode prevenir AOs.
-
-Terreno difícil: terreno com pequenos obstáculos ou alguns efeitos de magia (Teia, Graxa, etc.), e casas ocupadas por seus aliados ou inimigos contidos são todos considerados terreno difícil. Esses terrenos exigem o dobro de esforço para atravessar, e <c=g>Deslocamento</c> não é permitido neles.
+<h3>Por que às vezes a magia falha ao mirar fora do campo de visão?</h3>
+Lançar uma magia exige linha de efeito desobstruída. Se houver paredes ou obstáculos invisíveis bloqueando o caminho, o feitiço simplesmente falha.
 
 
-Influências no ataque:
+<h3>Como obstáculos, inimigos e aliados afetam o campo de batalha?</h3>
 
-Obstáculos e inimigos não contidos podem afetar seus ataques se o alvo estiver sob <c=r>Cobertura</c> (ataque <c=r>-2</c>) ou <c=r>Cobertura Superior</c> (ataque <c=r>-4</c>); eles também podem bloquear sua área de ataque, incluindo ataques à distância e magias.
+Efeitos no movimento:
 
-</s>]]}
+Obstáculos e inimigos livres bloqueiam a sua passagem. Você não consegue atravessar o espaço deles.
+
+Os quadrados colados a inimigos livres formam sua <c=r>Zona de Controle (ZoC)</c>, impedindo a travessia direta. Você deve primeiro entrar no quadrado e parar, aguardando o próximo turno para continuar se movendo.
+
+Inimigos livres armados desferem um golpe livre contra quem tenta sair da sua Zona de Controle: o chamado <c=r>Ataque de oportunidade</c>. Usar o <c=g>Passo de ajuste</c> (1 quadrado) permite mudar de posição sem abrir brechas.
+
+Terreno difícil: áreas com pequenos obstáculos, teias, poças de graxa ou quadrados ocupados por aliados e inimigos imobilizados contam como terreno difícil. Custam o dobro de movimento para atravessar e impedem o uso do <c=g>Passo de ajuste</c>.
+
+
+Efeitos no ataque:
+
+Obstáculos e inimigos no caminho concedem <c=r>Cobertura</c> (ataque <c=r>-2</c>) ou <c=r>Cobertura superior</c> (ataque <c=r>-4</c>) ao alvo, podendo também bloquear sua linha de disparo para flechas e feitiços.
+
+Aliados e inimigos imobilizados não bloqueiam sua área de ataque nem atrapalham seus bônus.</s>]]}
 
 
 hlp_cmbt={n="Combate", d=
-[[Espadas poderosas se chocam, flechas sibilam no ar, garras rasgam e dilaceram; esses são os sons empolgantes da batalha. Aventureiros estão constantemente envolvidos em situações de combate - e não gostariam que fosse de outra forma!
+[[O tinir do aço contra o aço, flechas sibilando no ar, garras e presas dilacerando armaduras: este é o som inebriante da batalha. Aventureiros vivem se metendo em combates mortais, e não trocariam essa vida por nada!
 
-Se os aventureiros precisam repelir uma emboscada de bandidos em uma estrada deserta ou lutar para sair da caverna de bugbear na parte mais profunda de uma masmorra, as regras deste capítulo fornecem uma maneira empolgante de resolver qualquer situação de combate.]]}
+Seja repelindo uma emboscada de bandidos em uma estrada deserta ou abrindo caminho à força pelo covil de bugbears nas profundezas de uma masmorra, as regras deste capítulo ensinam como vencer qualquer combate.]]}
 
 hlp_cmbt_flow={n="", d=[[]]}
 
@@ -237,94 +237,94 @@ hlp_cmbt_mods_ex=[[]]
 faq=[[<c=twa>Perguntas Frequentes
 
 <s h3=c:tw>
-<h3>Q: Nada acontece depois que a resolução do vídeo foi alterada?</h3>
-A: Por favor, reinicie o jogo.
+<h3>P: Nada aconteceu após mudar a resolução de vídeo?</h3>
+R: Por favor, reinicie o jogo para aplicar as alterações.
 
 
-<h3>Q: Posso escolher as habilidades e talentos ao subir de nível?</h3>
-A: Selecione \"Custom\" ao criar um personagem e você está por conta própria. Os personagens \"Premade\" são projetados para jogadores iniciantes.
+<h3>P: Posso escolher os atributos e talentos manualmente ao subir de nível?</h3>
+R: Escolha a opção "Personalizado" ao criar seu personagem para ter controle total. Os "Modelos prontos" foram criados para facilitar a vida de jogadores iniciantes.
 
 
-<h3>Q: Qual é o nível máximo?</h3>
-A: Atualmente, não há limite superior para subir de nível no modo Arena. Nem o nível da Arena tem limite.
+<h3>P: Qual é o nível máximo do jogo?</h3>
+R: No momento, não há limite de nível no modo Arena, assim como a dificuldade da Arena escala indefinidamente.
 
 
-<h3>Q: Minha barra de habilidades está totalmente cheia e não consigo ver as novas habilidades.</h3>
-A: Clique com o botão direito na barra de habilidades para substituir e adicionar novas habilidades.
-   Clique com o botão direito no personagem para selecionar todas as habilidades disponíveis.
+<h3>P: Minha barra de habilidades encheu e não consigo ver os novos poderes.</h3>
+R: Clique com o botão direito na barra de habilidades para reorganizar ou adicionar novos atalhos.
+   Clique com o botão direito no herói para ver todas as habilidades disponíveis.
 
 
-<h3>Q: Como posso verificar a sequência de ação e outras informações dos combatentes?</h3>
-A: Pressione a tecla <b>Alt</b> para ver \"<b>Action sequence</b>\" e outras informações.
+<h3>P: Como vejo a ordem de turnos e os detalhes dos combatentes?</h3>
+R: Pressione a tecla <b>Alt</b> para ver a <b>ordem de ações</b> e outras informações táticas.
 
 
-<h3>Q: Posso usar retratos personalizados e outros recursos?</h3>
-A: Todos os recursos do jogo são abertos e você pode editá-los/substituí-los livremente.
-   pasta gfx: gráficos
-   pasta sfx: música e efeitos sonoros
-   pasta text: textos. en para Inglês, cs para Chinês, etc.
+<h3>P: Posso usar retratos personalizados e outros mods?</h3>
+R: Todos os arquivos do jogo são abertos e você pode editá-los livremente:
+   pasta gfx: gráficos e retratos
+   pasta sfx: músicas e efeitos sonoros
+   pasta text: textos (en para inglês, cs para chinês, etc.)
 
-Você também pode baixar mais recursos diretamente do <url=http://steamcommunity.com/app/576770/workshop/>Steam Workshop</url>.
-
-
-<h3>Q: Não é necessário recarregar uma besta? É um desequilíbrio que bestas pesadas são melhores que arcos longos tanto em alcance quanto em dano.</h3>
-A: Boa sugestão. O ponto é que clicar para recarregar é irritante, e avisos de ataque de oportunidade surgindo são ainda piores. Assim, a ação de recarregar foi removida junto com o talento Recarga Rápida.
-
-Haverá mais talentos para distinguir arcos e bestas em versões futuras: arcos são melhores para tiro rápido e múltiplos alvos, e bestas para dano maior e ataque perfurante.
+Você também pode baixar novos conteúdos direto da <url=http://steamcommunity.com/app/576770/workshop/>Oficina Steam</url>.
 
 
-<h3>Q: Por que as fundas são armas de duas mãos? Elas são tradicionalmente armas de uma mão.</h3>
-A: Sim, são armas de uma mão, mas requerem duas mãos para recarregar. Basta ter bestas de mão como as típicas armas de alcance de uma mão.
+<h3>P: Bestas não precisam ser recarregadas? É injusto que a besta pesada supere o arco longo em alcance e dano.</h3>
+R: Ótima observação! O motivo é que ter que clicar para recarregar a cada tiro era cansativo, e os avisos constantes de ataque de oportunidade atrapalhavam o ritmo. Por isso a recarga manual foi removida junto com o talento Recarga Rápida.
+
+Em versões futuras haverá talentos específicos para diferenciar arcos e bestas: arcos serão melhores para tiros múltiplos e disparos rápidos, enquanto bestas focarão em dano bruto e disparos perfurantes.
 
 
-<h3>Q: Por que não há correr, fintar, ajudar outros etc.? O jogo seria muito mais interessante!</h3>
-A: Sim, seria. Contudo, o foco principal agora é combate simples e direto. Estamos trabalhando em uma série de ações complicada como o sistema de Manobras de Combate de Pathfinder, e outras opções precisam ser adicionadas gradualmente com cautela.
+<h3>P: Por que fundas ocupam duas mãos se são armas de uma mão tradicionais?</h3>
+R: Elas são empunhadas com uma mão, mas exigem duas mãos livres para municiar e girar. As bestas de mão já cumprem perfeitamente o papel de armas de disparo de uma mão.
 
-Mais opções nem sempre são bem-vindas quando exigem muito tempo para encontrar a melhor solução. Elas podem desacelerar o fluxo de combate. No ADnD TRPG, esse caso ocorre mesmo sem tantas opções. Aqui está um exemplo REAL:
 
-   O lutador: \"Devo derrubá-lo ou empurrá-lo?\"
-   O ladino: \"Sem empurrar, preciso flanquear.\"
-   O clérigo: \"Isso é arriscado. Com um deslocamento de um quadrado, todos estamos na aura dele!\"
-   O ladino: \"Você recua. Eu poderia fazer um golpe de troca de posição.\"
-   O mago: \"Ou eu posso puxá-lo mais perto.\"
-   O lutador: \"Não, você não pode. É um canto sólido.\"
-   O mago: \"Posso mover para cá e puxar. Mas o clérigo deve ficar fora da linha.\"
-   O clérigo: \"Eu recuo e o ladino será esmagado.\"
+<h3>P: Por que não há corrida, fintas ou auxílio aos aliados? O combate seria muito mais variado!</h3>
+R: O foco atual é um combate ágil e direto. Estamos desenvolvendo um sistema complexo de manobras de combate (inspirado no Pathfinder) que será adicionado aos poucos de forma balanceada.
+
+Muitas opções nem sempre são bem-vindas se fizerem o turno demorar demais para ser resolvido. No RPG de mesa tradicional isso acontece direto. Veja um exemplo REAL de mesa:
+
+   O guerreiro: "Será que eu derrubo ele ou empurro?"
+   O ladino: "Nada de empurrar, eu preciso flanquear!"
+   O clérigo: "Isso é arriscado. Com um passo de ajuste dele, ficamos todos na aura!"
+   O ladino: "Recua você. Eu posso tentar um golpe de troca de posição."
+   O mago: "Ou eu posso puxar ele pra perto."
+   O guerreiro: "Não dá. Tem uma quina de parede ali."
+   O mago: "Eu posso andar até aqui e puxar. Mas o clérigo tem que sair da linha."
+   O clérigo: "Se eu der um passo pra trás, o ladino é esmagado."
    
-   Dez minutos depois, eles encontram a melhor jogada. O lutador rola o dado com confiança. O resultado é FALHA.
+   Dez minutos de discussão depois, eles encontram a jogada perfeita. O guerreiro rola o dado cheio de confiança. Resultado: ERROU.
 
-   \"Hora de repensar...\"
+   "Hora de pensar de novo..."
    
-     - De Sheepy, administrador do fórum TRPG www.goddessfantasy.net.
+     - De Sheepy, administrador do fórum de RPG www.goddessfantasy.net.
 </s></c>]]
 
 
-credits=[[<f=b6 c=lbl>Criador Principal & Programação</f>
+credits=[[<f=b6 c=lbl>Criação principal e programação</f>
 
 <url=http://www.lowmagicage.com>Thomas Lee (AM)</url>
 
 
-<f=b6 c=lbl>Redação de Descrições de Itens & Polimento de Texto em Inglês</f>
+<f=b6 c=lbl>Descrições de itens e revisão do texto em inglês</f>
 
 <url=https://discord.gg/zMPgh8r>Roy Riley</url>
 
 
-<f=b6 c=lbl>Arte</f>
+<f=b6 c=lbl>Arte visual</f>
 
-<url=http://www.rpgartkits.com>Raymond E. Gaustadnes</url> - Agradecimentos ao artista norueguês Raymond E. Gaustadnes (<url=http://shockbolt.deviantart.com/gallery>Shockbolt</url>) que fornece a licença comercial não exclusiva de um conjunto completo de imagens de monstros/itens/retratios.
+<url=http://www.rpgartkits.com>Raymond E. Gaustadnes</url> - Agradecimentos ao artista norueguês Raymond E. Gaustadnes (<url=http://shockbolt.deviantart.com/gallery>Shockbolt</url>) pela licença comercial não-exclusiva do conjunto completo de monstros, itens e retratos.
 
-<c=twa>Raymond fez outro conjunto de tiles para ToME4. Portanto, ambos os tilesets compartilham estilo semelhante e alguns tiles iguais.</c>
+<c=twa>Raymond também criou o conjunto gráfico de ToME4, por isso ambos os jogos compartilham estilos visuais e alguns cenários semelhantes.</c>
 
 <url=https://www.deviantart.com/joakimolofsson>Joakim Olofsson</url> - Algumas ilustrações
-<url=http://opengameart.org>OpenGameArt</url> - Vários recursos
-<url=http://ramah-palmer.deviantart.com>Andy (Ramah-Palmer)</url> - Alguns elementos de mapa desenhados à mão
-<url=http://game-icons.net>Game-Icons.net</url> - A maioria dos ícones<c=twa> (veja o apêndice para informações detalhadas)</c>
+<url=http://opengameart.org>OpenGameArt</url> - Recursos diversos
+<url=http://ramah-palmer.deviantart.com>Andy (Ramah-Palmer)</url> - Alguns elementos de mapas desenhados à mão
+<url=http://game-icons.net>Game-Icons.net</url> - Maioria dos ícones<c=twa> (veja o apêndice para informações detalhadas)</c>
 <url=http://p.yusukekamiyamane.com>Yusuke Kamiyamane</url> - Alguns ícones
 <url=https://www.patreon.com/justinnichol>Justin Nichol</url> - Alguns retratos
-<url=http://www.cbigame.com>cbigame</url> - Algumas cenas
-<url=https://github.com/adobe-fonts/source-han-sans/>Source Han Sans</url> - Fontes Chinesas<c=twa> (Simplificado & Tradicional)</c>
-<url=http://www.latofonts.com>Lato Fonts</url> - Fontes Inglesas
-<url=http://www.drivethrurpg.com>DriveThruRPG.com</url> - A Maior Loja de Download de RPG
+<url=http://www.cbigame.com>cbigame</url> - Alguns cenários
+<url=https://github.com/adobe-fonts/source-han-sans/>Source Han Sans</url> - Fontes em chinês<c=twa> (Simplificado e Tradicional)</c>
+<url=http://www.latofonts.com>Lato Fonts</url> - Fontes em inglês
+<url=http://www.drivethrurpg.com>DriveThruRPG.com</url> - A maior loja de downloads de RPG
 <url=http://www.drivethrurpg.com/browse/pub/3482/Sine-Nomine-Publishing.com>Sine Nomine Publishing</url> - Algumas ilustrações
 Aaron Lee
 Christ of Grobelski
@@ -334,7 +334,7 @@ Mohammed Agbadi
 Tan Ho Sim
 
 
-<f=b6 c=lbl>Música & Efeitos Sonoros</f>
+<f=b6 c=lbl>Música e efeitos sonoros</f>
 
 <url=http://www.matthewpablo.com>Matthew Pablo - MP Audio Solutions</url>
 <url=http://egoboo.sourceforge.net>Zefz</url>
@@ -343,12 +343,12 @@ Tan Ho Sim
 <url=http://www.littlerobotsoundfactory.com>Little Robot Sound Factory</url>
 
 
-<f=b6 c=lbl>Design Web & Redação de Documentos</f>
+<f=b6 c=lbl>Design do site e documentação</f>
 
 <url=http://www.shinegame.com>Diana Keller</url>
 
 
-<f=b6 c=lbl>Tradução</f>
+<f=b6 c=lbl>Tradução e localização</f>
 
 Inglês:
 Diana Keller
@@ -373,7 +373,7 @@ KillPower
 Targus
 JpDonald
 Soifran
-of http://rpgjeuxvideo.eklablog.fr/low-magic-age-a166591452
+de http://rpgjeuxvideo.eklablog.fr/low-magic-age-a166591452
 
 Japonês:
 <url=https://synctam.blogspot.com/2017/05/low-magic-age.html>Synctam</url>
@@ -383,18 +383,22 @@ KAZE NO KATACHI
 Espanhol:
 Miguel Lara
 
-
-<f=b6 c=lbl>Regras & Jogos de Referência</f>
-
-<url=http://www.wizards.com/default.asp?x=d20/article/srd35>Wizards of the Coast</url> - Licença Aberta de Jogos das regras oficiais, veja a seção OGL.
-<url=http://www.paizo.com>Paizo</url> - Pathfinder, um conjunto de maravilhosas regras de terceiros evoluídas das regras oficiais.
-<url=http://www.goddessfantasy.net>Goddess Fantasy</url> - Agradecimentos à comunidade Goddess Fantasy, um dos sites de TRPG mais famosos da China.
-<url=http://www.wesnoth.org>The Battle for Wesnoth</url> & <url=http://www.ubisoft.com.cn>Heroes of Might and Magic</url> - Algumas regras e UI.
+Português brasileiro:
+Beatriz Ilek
+Yuri Cunha
 
 
-<f=b6 c=lbl>Outros Envolvidos na Criação e Testes</f>
+<f=b6 c=lbl>Regras de referência e jogos inspiradores</f>
+
+<url=http://www.wizards.com/default.asp?x=d20/article/srd35>Wizards of the Coast</url> - Licença de Jogo Aberto (OGL) das regras oficiais, veja a seção OGL.
+<url=http://www.paizo.com>Paizo</url> - Pathfinder, um excelente conjunto de regras derivado do sistema oficial.
+<url=http://www.goddessfantasy.net>Goddess Fantasy</url> - Agradecimentos à comunidade Goddess Fantasy, um dos maiores portais de RPG de mesa da China.
+<url=http://www.wesnoth.org>The Battle for Wesnoth</url> e <url=http://www.ubisoft.com.cn>Heroes of Might and Magic</url> - Inspiração para algumas regras e interface.
+
+
+<f=b6 c=lbl>Outros colaboradores e testes</f>
 <c=twa>
-<h3>Comentário de Jogo & Produção de Vídeo</h3>
+<h3>Canais, gameplays e produção de vídeo</h3>
 <url=http://space.bilibili.com/6917320>kevinjones</url>
 <url=http://space.bilibili.com/504942>SCP166</url>
 <url=http://space.bilibili.com/1445474>Computer_NPC</url>
@@ -403,14 +407,14 @@ Miguel Lara
 <url=http://space.bilibili.com/14465526>Tang GAME</url>
 
 
-Por último, mas não menos importante, o apoio a longo prazo e as sugestões dos nossos jogadores são o maior incentivo que nos ajuda a melhorar o jogo. As sugestões e discussões podem ser vistas na <url=http://steamcommunity.com/app/576770/discussions/>Steam community</url>.
+Por último, mas não menos importante, o apoio contínuo e as sugestões dos jogadores são o maior combustível para aprimorarmos o jogo. Sugestões e discussões podem ser acompanhadas na <url=http://steamcommunity.com/app/576770/discussions/>comunidade Steam</url>.
 
 
 <f=b6 c=lbl>Apêndice</f>
 
-<c=twa>Ícones do Game-Icons.net fornecidos sob a licença Creative Commons 3.0 BY ou CC0 se mencionado abaixo.</c>
+<c=twa>Ícones do Game-Icons.net disponibilizados sob licença Creative Commons 3.0 BY ou CC0 conforme indicado abaixo.</c>
 
-Ícones feitos por:
+Ícones criados por:
 <url=http://lorcblog.blogspot.com>Lorc</url>
 <url=http://delapouite.com>Delapouite</url>
 <url=http://ninmunanmu.com>John Colburn</url>
@@ -433,24 +437,24 @@ Kier Heyl
 Aussiesim]]
 
 
-ogl_diffs=[[<c=twa>O conteúdo real deste jogo diverge das regras padrão 3.5 de várias maneiras. Estas são as principais diferenças:</c>
+ogl_diffs=[[<c=twa>A jogabilidade deste jogo possui algumas diferenças em relação às regras padrão do D&D 3.5. As principais mudanças são:</c>
 
 
-Muitos talentos e magias foram removidos, alguns foram modificados, alguns foram adicionados.
+Muitos talentos e magias foram reformulados, adicionados ou removidos.
 
-Todas as criaturas morrem com 0 HP.
+Todas as criaturas caem derrotadas ao atingir 0 pontos de vida.
 
-O alcance máximo da maioria das armas à distância e magias foi muito reduzido.
+O alcance máximo da maioria dos disparos à distância e magias foi encurtado para dinâmica do mapa.
 
-Power Attack e Charge são passivos agora, não é necessário escolher ou executar.
+Ataque Poderoso e Investida tornaram-se habilidades passivas integradas, sem necessidade de ativação manual.
 
-Criaturas grandes não ganham alcance especial e ocupam apenas 1 quadrado.
+Criaturas Grandes não possuem alcance extra por padrão e ocupam 1 quadrado no grid.
 
-Mais classes e outros conteúdos estão em desenvolvimento e aprimoramento...
+Novas classes e conteúdos continuam em constante desenvolvimento e aprimoramento...
 
 
-<b>Os seguintes recursos foram descartados ou ainda não implementados:</b>
-Pergaminhos, varas mágicas e varinhas
-Desarmar, Esmagar
-Poderes de domínio, magias de domínio
-Montaria]]
+<b>Os seguintes recursos não foram implementados ou foram descontinuados:</b>
+Pergaminhos, bastões mágicos e varinhas
+Desarmar, Quebrar
+Poderes e magias exclusivas de domínio
+Combate montado]]

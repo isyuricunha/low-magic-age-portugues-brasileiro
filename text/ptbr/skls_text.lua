@@ -1,874 +1,874 @@
-n_op_act			="Interagir"-- z_op
-n_op_atk			="Atacar"
-n_op_wait			="Esperar"
+n_op_act ="Interagir" -- z_op
+n_op_atk ="Atacar"
+n_op_wait ="Esperar"
 
-n_op_listen			="Ouvir"
-n_so_srch			="Buscar"
-n_so_srch20			="Buscar"
-n_so_untrap			="Desarmar Armadilha"
-n_so_unlock			="Abrir Tranca"
+n_op_listen ="Ouvir"
+n_so_srch ="Procurar"
+n_so_srch20 ="Procurar"
+n_so_untrap ="Desarmar armadilha"
+n_so_unlock ="Abrir fechadura"
 
-n_op_shovel			="Pá"
-n_op_chop			="Cortar"
-n_op_mine			="Minerar"
-n_op_gather			="Coletar"
-n_op_harvest		="Colher"
-n_op_fish			="Pescar"
+n_op_shovel ="Cavar"
+n_op_chop ="Cortar madeira"
+n_op_mine ="Minerar"
+n_op_gather ="Coletar"
+n_op_harvest ="Colher"
+n_op_fish ="Pescar"
 
-n_op_mov			="Mover"
-n_op_enter			="Entrar"
-n_op_leave			="Sair"
-n_op_up				="Voltar ao andar superior"
-n_op_down			="Ir ao andar inferior"
+n_op_mov ="Mover"
+n_op_enter ="Entrar"
+n_op_leave ="Sair"
+n_op_up ="Voltar ao piso superior"
+n_op_down ="Ir para o piso inferior"
 
 -- z_skl
-s_skl				="Perícia"		s_skl_d		="Perícias representam algumas das habilidades mais básicas e ainda assim mais fundamentais que um personagem possui.\n\nÀ medida que um personagem avança de nível, ele pode ganhar novas perícias e melhorar drasticamente suas perícias existentes."
-s_skls				="Perícias"		s_skls_d	=s_skl_d
-s_skls_trn			="Perícias Treinadas"
-s_skl_rk			="Rank de Perícia"
-s_cls_skls			="Perícias de Classe"
-s_cls_skl_of		="Perícia de Classe de"
-s_skl_pts_left		="Pontos de perícia não atribuídos"
-s_key_abi			="Habilidade Chave"
-s_synergy			="Sinergia"
-s_synergy_f			="Se você tem 5 ou mais ranks em %1$s, recebe um bônus de +2 em testes de %2$s."
-s_rel_bnss			="Bônus Relacionados"
-s_aid_chk_bns		="Concedendo um bônus de +2."
-s_sz_good			="Vantagem de Tamanho"
-s_sz_bad			="Desvantagem de Tamanho"
-s_anm_int			="Inteligência Animal"
-s_non_hum			="Não-humanoide"
-s_unhurt			="Ileso"
-s_treated			="Foi tratado"
-s_no_int			="Sem Inteligência"
-s_imm_fear			="Imune ao medo"
-s_show_skl_desc		="Mostrar descrição da perícia"
-s_show_skl_rank		="Mostrar nível da perícia"
-s_show_skl_mods		="Mostrar modificadores da perícia"
-s_li_s				="Mostrar itens de lista pequenos"
-s_town_svcs			="Serviços da cidade"	s_town_svcs_d	="Cidades e vilarejos são frequentados por aventureiros. Esses locais fornecem suprimentos e serviços necessários. Grandes cidades podem oferecer mais."
-s_trn_p_skls		="Aprender perícias de profissão"	s_trn_p_skls_d	="Aprenda perícias de profissão com especialistas locais."
-s_adv_guild			={n="Guilda dos Aventureiros", d="A Guilda dos Aventureiros fornece vários serviços que os aventureiros precisam, e as divisões focam de maneira diferente."}-- z_add_ex_builds
-s_cft_guild			={n="Guilda dos Artesãos", d="A Guilda dos Artesãos fornece vários serviços para artesãos de todas as profissões."}
-s_services			="Serviços"
-s_retrain			="Re-treinar"
-s_rst_pc_skls		={n="Re-treinar perícias", d="Restaurar todas as perícias do personagem ao seu estado original por uma taxa."}
-s_rst_pcs_skls		={n="Re-treinar perícias", d="Restaurar todas as perícias dos personagens ao seu estado original por uma taxa."}
-s_rst_pc_skls_cfm	="Re-treinar todas as perícias do personagem?\n\n<c=ty>Custo: </c>%s"
-s_rst_pcs_skls_cfm	="Re-treinar todas as perícias dos personagens selecionados?\n\n<c=ty>Custo: </c>%s"
-s_rst_pc_skls_done	="%s's perícias foram re-treinadas!"
-s_add_pcs_skl		="Treinar perícia"
-s_add_pcs_skl_cfm	="Treinar os personagens selecionados na perícia %s?\n\n<c=ty>Custo: </c>%s"
-s_add_pc_skl_done	="%s aprendeu a perícia %s!"
-s_unlearned			="Desaprendido"
-s_untrained			="Não treinado"
-s_need_learn		="Tutor Necessário"
-s_need_learn_d		="Esta perícia precisa ser ensinada por um tutor.\n\nEsta perícia aplica o mecanismo de proficiência. Ao usar a perícia, o personagem ganha pontos de proficiência que podem elevar o nível de proficiência.\n\nO nível de proficiência substitui o nível atribuído ao usar a perícia, e o nível atribuído obtido ao adicionar pontos apenas determina o limite superior do nível de proficiência."
-s_need_train		="Somente treinado"
-s_need_train_d		="Esta notação indica que você deve ter pelo menos 1 nível na perícia para usá-la.\n\nSe for omitida, a perícia pode ser usada sem treinamento (com nível 0).\n\nSe houver notas especiais que se apliquem ao uso treinado ou não treinado, elas são abordadas na seção Não treinado."
-s_u_xs_skl_trn		="Mostrar apenas perícias treinadas"
-s_skl_amr			="Penalidade de teste de armadura"
-s_skl_amr_d			="Esta perícia aplica penalidade de teste de armadura."
-s_skl_amr_2			="Penalidade de teste de armadura dobrada"
-s_skl_amr_2_d		="Os testes de perícia estão sujeitos à penalidade de teste de armadura dobrada e à penalidade de sobrecarga."
-local s_skl_hour	="O progresso de trabalho desta perícia é atualmente calculado em horas."
+s_skl ="Perícia" s_skl_d ="Perícias representam algumas das capacidades mais básicas e fundamentais de um personagem.\n\nÀ medida que sobe de nível, o personagem pode adquirir novas perícias e aprimorar consideravelmente as que já possui."
+s_skls ="Perícias" s_skls_d =s_skl_d
+s_skls_trn ="Perícias treinadas"
+s_skl_rk ="Pontos na perícia"
+s_cls_skls ="Perícias de classe"
+s_cls_skl_of ="Perícia de classe de"
+s_skl_pts_left ="Pontos de perícia não atribuídos"
+s_key_abi ="Atributo-chave"
+s_synergy ="Sinergia"
+s_synergy_f ="Se você possuir 5 ou mais pontos em %1$s, recebe um bônus de +2 em testes de %2$s."
+s_rel_bnss ="Bônus relacionados"
+s_aid_chk_bns ="Concedendo um bônus de +2."
+s_sz_good ="Vantagem de tamanho"
+s_sz_bad ="Desvantagem de tamanho"
+s_anm_int ="Inteligência animal"
+s_non_hum ="Não humanoide"
+s_unhurt ="Ileso"
+s_treated ="Já foi tratado"
+s_no_int ="Sem Inteligência"
+s_imm_fear ="Imune a medo"
+s_show_skl_desc ="Exibir descrição da perícia"
+s_show_skl_rank ="Exibir pontos da perícia"
+s_show_skl_mods ="Exibir modificadores da perícia"
+s_li_s ="Exibir itens em lista reduzida"
+s_town_svcs ="Serviços da cidade" s_town_svcs_d ="Cidades e aldeias são frequentadas por aventureiros. Esses locais oferecem suprimentos e serviços essenciais. Cidades grandes oferecem ainda mais opções."
+s_trn_p_skls ="Aprender perícias de ofício" s_trn_p_skls_d ="Aprenda perícias de ofício com especialistas locais."
+s_adv_guild ={n="Guilda dos Aventureiros", d="A Guilda dos Aventureiros oferece diversos serviços essenciais para aventureiros, com cada filial tendo um foco diferente."}-- z_add_ex_builds
+s_cft_guild ={n="Guilda dos Artesãos", d="A Guilda dos Artesãos oferece diversos serviços para artesãos de todos os ofícios."}
+s_services ="Serviços"
+s_retrain ="Retreinar"
+s_rst_pc_skls ={n="Retreinar perícias", d="Restaura todas as perícias do personagem ao estado original mediante pagamento de uma taxa."}
+s_rst_pcs_skls ={n="Retreinar perícias", d="Restaura todas as perícias dos personagens ao estado original mediante pagamento de uma taxa."}
+s_rst_pc_skls_cfm ="Deseja retreinar todas as perícias do personagem?\n\n<c=ty>Custo: </c>%s"
+s_rst_pcs_skls_cfm ="Deseja retreinar todas as perícias dos personagens selecionados?\n\n<c=ty>Custo: </c>%s"
+s_rst_pc_skls_done ="As perícias de %s foram retreinadas!"
+s_add_pcs_skl ="Treinar perícia"
+s_add_pcs_skl_cfm ="Treinar a perícia %s nos personagens selecionados?\n\n<c=ty>Custo: </c>%s"
+s_add_pc_skl_done ="%s aprendeu a perícia %s!"
+s_unlearned ="Não aprendida"
+s_untrained ="Não treinada"
+s_need_learn ="Requer tutor"
+s_need_learn_d ="Esta perícia precisa ser ensinada por um tutor.\n\nEsta perícia utiliza o mecanismo de proficiência. Ao usá-la, o personagem acumula pontos de proficiência que aumentam seu nível de proficiência.\n\nO nível de proficiência substitui o nível atribuído durante o uso da perícia, e o nível atribuído obtido pela distribuição de pontos define apenas o limite máximo do nível de proficiência."
+s_need_train ="Apenas treinada"
+s_need_train_d ="Esta indicação significa que você precisa ter ao menos 1 ponto na perícia para utilizá-la.\n\nSe for omitida, a perícia pode ser usada sem treinamento (com 0 pontos).\n\nQuaisquer regras especiais para o uso treinado ou não treinado são detalhadas na seção Sem treinamento."
+s_u_xs_skl_trn ="Exibir apenas perícias treinadas"
+s_skl_amr ="Penalidade de armadura"
+s_skl_amr_d ="Esta perícia sofre penalidade de armadura."
+s_skl_amr_2 ="Penalidade de armadura em dobro"
+s_skl_amr_2_d ="Os testes desta perícia sofrem o dobro da penalidade normal de armadura e de sobrecarga."
+local s_skl_hour ="O progresso de trabalho desta perícia é calculated atualmente em horas."
 
-s_use_skl			="Usar Perícia"
-s_use_x_skl			="Usar a perícia %s"
-s_skl_usr			="Usuário da perícia"
-s_skl_usrs			="Usuários da perícia"
-s_skl_usrs_d		="Atribua usuário e ajudantes para a perícia selecionada.\n\n<c=ty>Combinação de Tentativas de Perícia</c>\nAlgumas perícias permitem que múltiplos personagens (um usuário e um ou dois ajudantes) façam testes de perícia ao mesmo tempo. Quando o teste de um ajudante tem sucesso, o usuário recebe um bônus de +2 no seu teste."
-s_skl_adr			="Ajudante"
-s_no_skl_usr		="Nenhum usuário de perícia atribuído!"
-s_pty_no_skl		="Nenhum personagem aprendeu a perícia!"
-s_pty_no_skl_f		="Nenhum personagem aprendeu a perícia %s!"
-s_max_usrs			="Máximo de usuários combinados"
-s_max_skl_lv_pc		="Personagem de maior nível de perícia"
+s_use_skl ="Usar perícia"
+s_use_x_skl ="Usar a perícia %s"
+s_skl_usr ="Usuário da perícia"
+s_skl_usrs ="Usuários da perícia"
+s_skl_usrs_d ="Designa o usuário principal e os ajudantes para a perícia selecionada.\n\n<c=ty>Combinando esforços em perícias</c>\nAlgumas perícias permitem que múltiplos personagens (um usuário principal e um ou dois ajudantes) realizem testes ao mesmo tempo. Quando o teste de um ajudante é bem-sucedido, o usuário principal recebe um bônus de +2 em seu teste."
+s_skl_adr ="Ajudante"
+s_no_skl_usr ="Nenhum usuário de perícia atribuído!"
+s_pty_no_skl ="Nenhum personagem aprendeu a perícia!"
+s_pty_no_skl_f ="Nenhum personagem aprendeu a perícia %s!"
+s_max_usrs ="Máximo de usuários combinados"
+s_max_skl_lv_pc ="Personagem com mais pontos na perícia"
 
-s_low_skl_rank		="Nível de perícia insuficiente!"
-s_asgn_rank			="Nível Atribuído"
-s_prof_rank			="Nível de Proficiência"
-s_prof_pts			="Pontos de Proficiência"
-s_prof_pts_d		="Quando o nível de proficiência de uma perícia é inferior ao nível atribuído, usar a perícia concederá pontos de proficiência, que aumentarão o nível de proficiência.\n\nTestes de perícia falhados ou de ajudantes concedem menos pontos de proficiência."
-s_get_prof_pts_f	="%s ganhou <c=y>%d</c> pontos de proficiência de <c=ty>%s</c>."
-s_prof_lv_up_f		="O nível de proficiência de %s de <c=ty>%s</c> aumentou para <c=y>%d</c>!"
-s_prof_lv_max_f		="<c=tr>%s já atingiu o limite de nível atribuído para o nível de proficiência de <c=ty>%s</c>.</c>"
+s_low_skl_rank ="Pontos de perícia insuficientes!"
+s_asgn_rank ="Nível atribuído"
+s_prof_rank ="Nível de proficiência"
+s_prof_pts ="Pontos de proficiência"
+s_prof_pts_d ="Quando o nível de proficiência de uma perícia for menor que o nível atribuído, usar a perícia concederá pontos de proficiência que aumentarão o nível de proficiência.\n\nTestes com falha ou na ação de prestar auxílio concedem menos pontos de proficiência."
+s_get_prof_pts_f ="%s obteve <c=y>%d</c> pontos de proficiência em <c=ty>%s</c>."
+s_prof_lv_up_f ="O nível de proficiência de %s em <c=ty>%s</c> aumentou para <c=y>%d</c>!"
+s_prof_lv_max_f ="<c=tr>O nível de proficiência de %s em <c=ty>%s</c> já atingiu o limite do nível atribuído.</c>"
 
-s_post_succ_f		="%s teve sucesso!"
-s_post_fail_f		="<c=tr>%s falhou!</c>"
-s_shovelled_s		="%s - Removido."
-s_ready_for_f		="Pronto para %s"
-s_open_chest		="Abrir Baú"
+s_post_succ_f ="%s obteve sucesso!"
+s_post_fail_f ="<c=tr>%s falhou!</c>"
+s_shovelled_s ="%s - Removido."
+s_ready_for_f ="Pronto para %s"
+s_open_chest ="Abrir baú"
 
-s_no_tool			="Nenhuma ferramenta simples ou de ladrão!"
-s_tool_mod			="Modificadores de circunstância fornecidos por ferramentas"
-s_no_lockpick		="Nenhum lockpick!"
-s_lockpick_broken	="Quebrou um lockpick."
-s_try_i				="--- Tentativa #%d ---"
+s_no_tool ="Sem ferramentas simples ou ferramentas de ladrão!"
+s_tool_mod ="Modificadores de circunstância concedidos por ferramentas"
+s_no_lockpick ="Sem gazuas!"
+s_lockpick_broken ="Quebrou uma gazua."
+s_try_i ="--- Tentativa nº %d ---"
 
-s_workshop			="Oficina"
-s_workshops			="Oficinas"
-s_workshops_d		="Oficinas fornecem várias instalações necessárias e condições de trabalho para a criação."
-s_lost_hlf_mats		="Metade dos materiais está arruinada."
-s_lost_all_mats		="Todos os materiais estão arruinados."
-s_lack_mats			="Materiais insuficientes!"
-s_enching			="Encantamento"
-s_enching_d			="Encantar pode adicionar uma ou mais características mágicas a uma arma, armadura ou escudo.\n\nO item a ser encantado deve ser um item de obra-prima ou mágico, e deve ter uma raridade e bônus mágico inferiores ao produto final.\n\n<c=o>Se o processo falhar, todo ou parte dos materiais brutos serão perdidos, e o item de origem não mudará.</c>"
-s_upging_itms		="Atualizando Itens"
-s_upging_itms_d		="Aumente o bônus mágico de um item mágico existente através de um processo semelhante ao encantamento.\n\n<c=o>Se o processo falhar, todo ou parte dos materiais brutos serão perdidos, e o item de origem não mudará.</c>"
-s_uncft				="Desencantar"
-s_uncft_d			="Desencantar é o processo de transmutar itens mágicos em resíduos arcanos (poeira, essências, grânulos, fragmentos e cristais), que podem então ser usados para criar itens mágicos.\n\n<c=o>Seja bem-sucedido ou não, este processo destrói o item de origem!</c>"
-s_cft_i				="--- Criar %s: %d/%d ---"
-s_uncft_i			="--- Desencantar %s: %d/%d ---"
-s_cfting_			="--- Criando %s ---"
-s_cft_qty			="Quantidade de Criação"
-s_cft_fee			="Custo de Criação"
-s_cft_aborted		="Criação abortada."
-s_dc_std			="Componente Padrão"
-s_dc_mw				="Componente de Obra-Prima"
-s_dc_sm				="Componente de Material Especial"
-s_dc_mm				="Componente de Material Especial (considerado Obra-Prima)"
-s_var_bns			="Bônus Mágico Variável"
-s_fix_bns			="Bônus Mágico Constante"
-s_var_bns_d			="A maioria dos itens mágicos tem múltiplas versões baseadas em seus bônus mágicos. Os de nível baixo podem ser aprimorados para os de nível alto, e os valores relacionados mudarão de acordo."
-s_fix_bns_d			="Encantamentos de alguns itens maravilhosos são constantes e não podem ser aprimorados. Não há múltiplas versões de bônus mágico desses itens, e é mais difícil fabricá-los."
-s_cft_nm			="Criar Equipamento Comum"
-s_cft_nm_d			="Armas e armaduras feitas de materiais comuns não têm recursos adicionais e são menos difíceis de fabricar."
-s_cft_mw			="Criar Itens de Obra-Prima"
-s_cft_mw_d			="Você pode criar um item de obra-prima - uma arma, armadura ou escudo que concede um bônus em seu uso por meio de sua excepcional qualidade de fabricação, não por ser mágico.\n\nPara criar um item de obra-prima, você cria o componente de obra-prima como se fosse um item separado, além do item padrão. O componente de obra-prima tem seu próprio preço e um CD de Criação de 20. Quando tanto o componente padrão quanto o componente de obra-prima são concluídos, o item de obra-prima está finalizado."
-s_cft_magic_bns		="Bônus Mágico"
-s_cft_magic_bns_d	="Você pode especificar o bônus mágico ao criar itens mágicos (o limite máximo baseia-se no nível mais alto dos personagens do grupo). Quanto maior o bônus mágico, mais difícil será a criação e mais materiais serão necessários."
-s_rare_fltr_s		="Mostrar apenas itens de raridade%s"
-s_rare_fltr_op_s	="Mostrar apenas itens de raridade%sraridade selecionada"
-s_show_can_upg		="Mostrar itens aprimoráveis"
-s_show_non_upg		="Mostrar itens não aprimoráveis"
-s_show_can_upg_d	=s_var_bns_d
-s_show_non_upg_d	=s_fix_bns_d
-s_cft_show_ammo		="Mostrar itens de munição"
-s_cft_show_ammo_d	="Embora alguns encantamentos possam ser aplicados a munições, isso faz pouco sentido, pois os bônus de aprimoramento nas munições não podem ser empilhados com armas de projétil.\n\nExceção: Vincular prata às munições tem alguma importância prática."
-s_cft_x				="Produção em Volume"
-s_cft_x_d			="Materiais brutos podem ser produzidos em lotes, o que economiza tempo, mas é mais difícil."
-s_show_mats_ok		="Mostrar apenas materiais completos"
-s_show_pct_0		="Mostrar taxa de sucesso > 0% only"
-s_show_pct_50		="Mostrar taxa de sucesso ≥ 50% only"
-s_cft_show_eqpted	="Mostrar equipados ao transformar itens existentes"
-s_cft_show_in_bag	="Mostrar itens na mochila ao transformar itens existentes"
-s_show_itm_tp_sep	="Mostrar separadores de tipo de item"
-s_cft_use_bank		="Usar materiais na Caixa de Armazenamento"
-s_no_fit_itms		="Nenhum item adequado disponível"
-s_no_fit_recipes	="Nenhuma receita adequada disponível"
-s_for_recipes		="Para receitas"
-s_fast_cft_ani		="Animações rápidas de criação"
-s_cft_scrn_text		="Mostrar texto flutuante para resultados de criação"
+s_workshop ="Oficina"
+s_workshops ="Oficinas"
+s_workshops_d ="Oficinas oferecem diversas instalações essenciais e condições de trabalho adequadas para a fabricação de itens."
+s_lost_hlf_mats ="Metade dos materiais foi arruinada."
+s_lost_all_mats ="Todos os materiais foram arruinados."
+s_lack_mats ="Materiais insuficientes!"
+s_enching ="Encantamento"
+s_enching_d ="O encantamento permite adicionar uma ou mais propriedades mágicas a uma arma, armadura ou escudo.\n\nO item a ser encantado deve ser uma obra-prima ou item mágico, e deve possuir raridade e bônus mágico inferiores aos do produto final.\n\n<c=o>Se o processo falhar, parte ou a totalidade dos materiais brutos será perdida, mas o item base permanecerá inalterado.</c>"
+s_upging_itms ="Aprimorar itens"
+s_upging_itms_d ="Aumenta o bônus mágico de um item mágico existente por meio de um processo similar ao encantamento.\n\n<c=o>Se o processo falhar, parte ou a totalidade dos materiais brutos será perdida, mas o item base permanecerá inalterado.</c>"
+s_uncft ="Desencantar"
+s_uncft_d ="O desencantamento é o processo de transmutar itens mágicos em resíduos arcanos (poeiras, essências, grânulos, fragmentos e cristais), que podem então ser usados na confecção de novos itens mágicos.\n\n<c=o>Com ou sem sucesso, este processo destrói o item de origem!</c>"
+s_cft_i ="--- Fabricar %s: %d/%d ---"
+s_uncft_i ="--- Desencantar %s: %d/%d ---"
+s_cfting_ ="--- Criando %s ---"
+s_cft_qty ="Quantidade de fabricação"
+s_cft_fee ="Custo de fabricação"
+s_cft_aborted ="A fabricação foi cancelada."
+s_dc_std ="Componente padrão"
+s_dc_mw ="Componente de obra-prima"
+s_dc_sm ="Componente de material especial"
+s_dc_mm ="Componente de material especial (considerado obra-prima)"
+s_var_bns ="Bônus mágico variável"
+s_fix_bns ="Bônus mágico constante"
+s_var_bns_d ="A maioria dos itens mágicos possui múltiplas versões baseadas em seus bônus mágicos. Versões de nível menor podem ser aprimoradas para versões de nível maior, e os valores relacionados serão atualizados de acordo."
+s_fix_bns_d ="Os encantamentos de certos itens maravilhosos são constantes e não podem ser aprimorados. Não existem versões com múltiplos bônus mágicos para esses itens, e sua confecção é mais difícil."
+s_cft_nm ="Fabricar equipamento comum"
+s_cft_nm_d ="Armas e armaduras feitas com materiais comuns não possuem propriedades adicionais e são mais fáceis de fabricar."
+s_cft_mw ="Fabricar itens de obra-prima"
+s_cft_mw_d ="Você pode confeccionar um item de obra-prima, uma arma, armadura ou escudo que concede bônus ao seu uso devido à sua manufatura excepcional, e não por ser mágico.\n\nPara criar um item de obra-prima, você confecciona o componente de obra-prima como se fosse um item separado além do item padrão. O componente de obra-prima possui preço próprio e CD 20 em Ofício. Assim que o componente padrão e o componente de obra-prima forem concluídos, o item de obra-prima estará finalizado."
+s_cft_magic_bns ="Bônus mágico"
+s_cft_magic_bns_d ="Você pode definir o bônus mágico ao criar itens mágicos (o limite máximo é baseado no maior nível de personagem do grupo). Quanto maior o bônus mágico, maior a dificuldade de criação e mais materiais serão necessários."
+s_rare_fltr_s ="Exibir apenas itens de raridade %s"
+s_rare_fltr_op_s ="Exibir apenas itens de raridade %s à selecionada"
+s_show_can_upg ="Exibir itens aprimoráveis"
+s_show_non_upg ="Exibir itens não aprimoráveis"
+s_show_can_upg_d =s_var_bns_d
+s_show_non_upg_d =s_fix_bns_d
+s_cft_show_ammo ="Exibir munições"
+s_cft_show_ammo_d ="Embora certos encantamentos possam ser aplicados a munições, isso costuma ser pouco vantajoso, já que bônus de melhoria em munições não se acumulam com armas de projéteis.\n\nExceção: aplicar prata a munições possui grande utilidade prática."
+s_cft_x ="Produção em massa"
+s_cft_x_d ="Materiais brutos podem ser produzidos em lotes, o que economiza tempo, mas aumenta a dificuldade."
+s_show_mats_ok ="Exibir apenas com materiais completos"
+s_show_pct_0 ="Exibir apenas chance de sucesso › 0%"
+s_show_pct_50 ="Exibir apenas chance de sucesso ≥ 50%"
+s_cft_show_eqpted ="Exibir equipados ao transformar itens existentes"
+s_cft_show_in_bag ="Exibir itens na mochila ao transformar itens existentes"
+s_show_itm_tp_sep ="Exibir separadores de tipo de item"
+s_cft_use_bank ="Usar materiais do baú de armazenamento"
+s_no_fit_itms ="Nenhum item adequado disponível"
+s_no_fit_recipes ="Nenhuma receita adequada disponível"
+s_for_recipes ="Para receitas"
+s_fast_cft_ani ="Animações rápidas de fabricação"
+s_cft_scrn_text ="Exibir texto flutuante para resultados de fabricação"
 
 -- z_dc
-s_lock_15			="<c=a>Cadeado Muito Simples</c>"
-s_lock_20			="<c=g>Cadeado Simples</c>"
-s_lock_25			="<c=y>Cadeado Médio</c>"
-s_lock_30			="<c=o>Cadeado Bom</c>"
-s_lock_40			="<c=r>Cadeado Superior</c>"
-s_locked			="Trancado"
-s_locked2			="Trancado"
-s_unlocked2			="Destrancado"
+s_lock_15 ="<c=a>Tranca muito simples</c>"
+s_lock_20 ="<c=g>Tranca simples</c>"
+s_lock_25 ="<c=y>Tranca comum</c>"
+s_lock_30 ="<c=o>Tranca boa</c>"
+s_lock_40 ="<c=r>Tranca magistral</c>"
+s_locked ="Trancado"
+s_locked2 ="Trancado"
+s_unlocked2 ="Destrancado"
 
-s_bag_heavy			="Pesado"
-s_edged				="Afiado"
+s_bag_heavy ="Pesado"
+s_edged ="Afiado"
 
-s_tk_10				=" (levando 10)"
-s_tk_20				=" (levando 20)"
+s_tk_10 =" (escolhendo 10)"
+s_tk_20 =" (escolhendo 20)"
 
-s_matk_s			="Ataque corpo a corpo %s: "
-s_ratk_s			="Ataque à distância %s: "
-s_mtouch_atk_s		="Ataque de toque corpo a corpo %s: "
-s_rtouch_atk_s		="Ataque de toque à distância %s: "
+s_matk_s ="Ataque corpo a corpo %s: "
+s_ratk_s ="Ataque à distância %s: "
+s_mtouch_atk_s ="Ataque de toque corpo a corpo %s: "
+s_rtouch_atk_s ="Ataque de toque à distância %s: "
 
-s_s_do_s_save		="%s faz um teste de resistência %s: "
-s_avoided_trap		=" <c=tg>Evadiu a armadilha!</c>"
-s_s_unharmed		=" <c=tg>%s: Ileso!</c>"
-s_dmg_halved		=" <c=tg>Dano reduzido à metade.</c>"
-s_s_dmg_halved		=" <c=tg>%s: Dano reduzido à metade.</c>"
-s_only_pct_dmg		=" <c=tg>%s: Apenas recebeu %d%% de dano.</c>"
-s_fell_into_pit		=" <c=tr>Caiu na cova!</c>"
-s_trap_tgred		="Armadilha Ativada"
-s_s_disarmed		="%s está desarmada."
-s_s_tgred			="<c=tr>%s foi ativada!</c>"
-s_s_auto_rsted		="<c=tr>%s tem reinício automático.</c>"
-s_s_ineffective		="<c=tg>%s é ineficaz.</c>"
-s_rush				="Acionar Forçado"
-s_rush_d			="Selecione os personagens adequados para acionar a armadilha ativamente, permitindo que seu grupo atravesse a área da armadilha.\n\nMas uma armadilha em modo de reinício automático não perde suas funções quando acionada. Portanto, todos os membros do grupo devem atravessá-la juntos."
-s_rush_cfm			="Atravessar esta área de armadilha (modo de reinício automático)?"
-s_rush_ok			="Seu grupo atravessou a área da armadilha com sucesso!"
+s_s_do_s_save ="%s faz um teste de %s: "
+s_avoided_trap =" <c=tg>Escapou da armadilha!</c>"
+s_s_unharmed =" <c=tg>%s: Saiu ileso!</c>"
+s_dmg_halved =" <c=tg>Metade do dano.</c>"
+s_s_dmg_halved =" <c=tg>%s: Sofreu metade do dano.</c>"
+s_only_pct_dmg =" <c=tg>%s: Sofreu só %d%% de dano.</c>"
+s_fell_into_pit =" <c=tr>Caiu no fosso!</c>"
+s_trap_tgred ="Armadilha disparada"
+s_s_disarmed ="%s foi desarmada."
+s_s_tgred ="<c=tr>%s disparou!</c>"
+s_s_auto_rsted ="<c=tr>%s se rearmou automaticamente.</c>"
+s_s_ineffective ="<c=tg>%s não surtiu efeito.</c>"
+s_rush ="Forçar passagem"
+s_rush_d ="Escolha os personagens para acionar a armadilha de propósito e abrir caminho para o grupo passar.\n\nMas cuidado, armadilhas que se rearmam sozinhas continuam ativas depois de disparar, por isso todo o grupo precisa atravessar de uma vez só."
+s_rush_cfm ="Quer forçar a passagem por esta armadilha (rearme automático)?"
+s_rush_ok ="Seu grupo passou pela armadilha com sucesso!"
 
-s_found_something	="Encontrou algo!"
-s_found_s			="Encontrou %s!"
-s_srch_sup			="Procurando suprimentos"
-s_loot				="Saquear"
-s_loot_site_msg		="Você encontrou alguns itens extras neste local:"
+s_found_something ="Achou alguma coisa!"
+s_found_s ="Encontrou %s!"
+s_srch_sup ="Procurando suprimentos"
+s_loot ="Espólios"
+s_loot_site_msg ="Você encontrou espólios extras por aqui:"
 
-s_own_site			="Possuir o local"
-s_have_pl			="Possui licença de produção"
-s_no_pl				="Sem licença de produção"
-s_buy_pl_sd			="Comprar a licença de produção deste local?\n\n<c=ty>Custo: </c>%s\n\n<c=ty>Reputação mínima: </c>%s"
-s_got_pl_s			="Licença de produção recebida"
-s_occupied_by_mob	="Ocupado por monstros"
+s_own_site ="Tomar posse do local"
+s_have_pl ="Tem licença de produção"
+s_no_pl ="Sem licença de produção"
+s_buy_pl_sd ="Comprar a licença de produção deste local?\n\n<c=ty>Custo: </c>%s\n\n<c=ty>Reputação mínima: </c>%s"
+s_got_pl_s ="Licença de produção adquirida"
+s_occupied_by_mob ="Tomado por monstros"
 
-s_mon_pay			="Pagamento Mensal"
-s_week_pay			="Pagamento Semanal"
-s_pay_day			="Dia de Pagamento"
-s_no_pay			="Atraso Salarial"
-s_hire_rep			="O número máximo de mercenários depende da sua reputação."
-s_add_pty_wt_f		="+%d lb. carga do grupo"
-s_npc_up_f			="Aprimorar 1 mercenário(s)"
-s_pty_xp_f			="+%d%% XP de grupo ganho"
-s_npc_unlock		="%s abriu a fechadura com maestria!"
-s_npc_unlock_no		="%s não conseguiu abrir a fechadura!"
-s_npc_untrap		="%s desarmou a armadilha com maestria!"
-s_npc_untrap_no		="%s não conseguiu desarmar a armadilha!"
+s_mon_pay ="Salário mensal"
+s_week_pay ="Salário semanal"
+s_pay_day ="Dia de pagamento"
+s_no_pay ="Pagamento atrasado"
+s_hire_rep ="O limite de ajudantes contratados depende da sua reputação."
+s_add_pty_wt_f ="+%d kg de carga para o grupo"
+s_npc_up_f ="Melhorar 1 ajudante(s)"
+s_pty_xp_f ="+%d%% de EXP para o grupo"
+s_npc_unlock ="%s abriu a fechadura com facilidade!"
+s_npc_unlock_no ="%s não conseguiu abrir a fechadura!"
+s_npc_untrap ="%s desarmou a armadilha com facilidade!"
+s_npc_untrap_no ="%s não conseguiu desarmar a armadilha!"
 
-s_skls_sec	= s_skls_d.."\n\n"..[[
-Esta seção descreve cada perícia, incluindo usos comuns e modificadores típicos.
+s_skls_sec = s_skls_d.."\n\n"..[[
+Esta seção descreve cada perícia, incluindo seus usos mais comuns e modificadores típicos.
 
-Personagens podem às vezes usar perícias para propósitos diferentes dos aqui descritos.
+Os personagens também podem usar perícias para outras situações além das listadas aqui.
 ]]
 
 s_skl_grp_abi=[[
-Cada perícia corresponde a uma habilidade que se relaciona ao uso da perícia, chamada Habilidade-Chave.
+Cada perícia corresponde a um atributo relacionado ao seu uso, chamado de Atributo-chave.
 
-O modificador de habilidade usado em um teste de perícia é o modificador da habilidade-chave da perícia.
+O modificador de atributo somado ao teste de perícia vem justamente desse atributo-chave.
 
-Perícias com a mesma habilidade-chave também apresentam semelhanças em seus usos.
+Perícias com o mesmo atributo-chave costumam funcionar de forma parecida na prática.
 ]]
 
 s_skl_grp_spc=[[
-Concentração é a única perícia cuja habilidade-chave é Constituição.
+Concentração é a única perícia cujo atributo-chave é Constituição.
 
-A perícia Falar Língua não funciona como as demais. Ela tem "Nenhuma" como habilidade-chave porque seu uso não requer um teste.
+A perícia Falar idioma funciona de um jeito diferente, seu atributo-chave é "Nenhum", pois o uso desta perícia não requer testes.
 
-Conhecimento, Artesão, Profissão e Atuação são, na verdade, várias perícias distintas, cada uma com seus próprios ranks, adquiridas separadamente.
+Conhecimento, Ofício, Profissão e Atuação são, na verdade, várias perícias separadas, cada uma tem seus próprios pontos e precisa ser adquirida individualmente.
 ]]
 
-s_skls_summary="Resumo das Perícias"
+s_skls_summary="Resumo das perícias"
 s_skls_summary_d=[[
-<s b=c:ty>Para uma classe particular de um personagem, as perícias são divididas em perícias de classe e perícias fora de classe.
+<s b=c:ty>Para cada classe de personagem, as perícias são divididas em perícias de classe e perícias de outra classe.
 
-Perícias de classe são as perícias encontradas na lista de perícias de classe do seu personagem; perícias fora de classe são as que não estão listadas.
+Perícias de classe são aquelas listadas na descrição da sua classe, as que não estiverem lá são perícias de outra classe.
 
-Se você comprar uma perícia de classe, recebe 1 nível (equivalente a +1 de bônus nos testes com essa perícia) por ponto de perícia.
+Ao investir em uma perícia de classe, você ganha 1 ponto (que dá +1 de bônus nos testes dela) por ponto de perícia gasto.
 
-Se você comprar uma perícia fora de classe, recebe 1/2 nível por ponto de perícia. (Metades de nível não melhoram seu teste de perícia, mas duas metades de nível equivalem a 1 nível.)
+Ao investir em uma perícia de outra classe, você ganha apenas 1/2 ponto por ponto de perícia. Meios pontos não dão bônus sozinhos, mas dois meios pontos formam 1 ponto inteiro.
 
 Você não pode guardar pontos de perícia para gastar depois.
 
-Seu nível máximo em uma perícia de classe é o nível do seu personagem + 3.
+O limite de pontos em uma perícia de classe é o nível do seu personagem + 3.
 
-Seu nível máximo em uma perícia fora de classe é a metade desse número (não arredonde para cima ou para baixo).
+Em perícias de outra classe, o limite é a metade desse valor (sem arredondar para cima ou para baixo).
 
-Independentemente de a perícia ter sido comprada como perícia de classe ou fora de classe, se ela for uma perícia de classe para qualquer uma de suas classes, seu nível máximo equivale ao nível total do seu personagem + 3.
-
-
-<b>Usando Perícias: </b>Para fazer um teste de perícia, role: 1d20 + modificador de perícia.
-
-Modificador de perícia = nível da perícia + modificador de habilidade + modificadores diversos.
-
-Essa rolagem funciona como uma rolagem de ataque ou um teste de resistência - quanto maior a rolagem, melhor.
-
-Você pode estar tentando igualar ou superar uma certa Classe de Dificuldade (CD), ou tentar superar o resultado do teste de outro personagem.
+Independentemente de uma perícia ser comprada como de classe ou de outra classe, se ela for de classe para qualquer uma das suas classes, o limite máximo dela será o seu nível total de personagem + 3.
 
 
-<b>Níveis de Perícia: </b>O número de níveis de um personagem em uma perícia depende de quantos pontos de perícia ele investiu nessa perícia.
+<b>Como usar perícias: </b>Para fazer um teste de perícia, role: 1d20 + modificador de perícia.
 
-Muitas perícias podem ser usadas mesmo que o personagem não tenha níveis nelas; isso é chamado de fazer um teste de perícia não treinada.
+Modificador de perícia = pontos na perícia + modificador de atributo + modificadores diversos.
+
+Esse teste funciona como uma jogada de ataque ou teste de resistência: quanto maior o resultado, melhor.
+
+O objetivo é igualar ou superar uma determinada Classe de Dificuldade (CD) ou vencer o teste resistido de outro personagem.
 
 
-<b>Modificador de Habilidade: </b>O modificador de habilidade usado em um teste de perícia é o modificador da habilidade chave da perícia (a habilidade associada ao uso da perícia).
+<b>Pontos de perícia: </b>O total de pontos em uma perícia mostra quanto o personagem treinou e investiu nela.
 
-A habilidade chave de cada perícia está anotada em sua descrição.
+Muitas perícias podem ser usadas mesmo sem nenhum ponto investido nelas, isso é chamado de teste sem treinamento.
 
 
-<b>Modificadores Diversos: </b>Modificadores diversos incluem bônus raciais, penalidades de teste de armadura e bônus fornecidos por talentos, entre outros.
+<b>Modificador de atributo: </b>É o modificador do atributo-chave daquela perícia (o atributo ligado ao seu uso).
+
+O atributo-chave de cada perícia vem indicado na descrição dela.
+
+
+<b>Modificadores diversos: </b>Incluem bônus raciais, penalidades de armadura e bônus concedidos por talentos, entre outros.
 ]]
 
-s_skls_use="Usando Perícias"
+s_skls_use="Como usar perícias"
 s_skls_use_d=[[
-<s b=c:ty>Quando seu personagem usa uma perícia, você faz um teste de perícia para ver quão bem ele ou ela se sai.
+<s b=c:ty>Sempre que seu personagem tenta fazer algo com uma perícia, você rola um teste para ver o quão bem ele se sai.
 
-Quanto maior o resultado do teste de perícia, melhor.
+Quanto mais alto o resultado, melhor.
 
-Com base nas circunstâncias, seu resultado deve igualar ou superar um número específico (uma CD ou o resultado de um teste de perícia oposto) para que o teste seja bem-sucedido.
+Dependendo da situação, seu teste precisa igualar ou superar um valor-alvo (uma CD ou a rolagem de um oponente em um teste resistido).
 
-Quanto mais difícil a tarefa, maior o número que você precisa rolar.
+Quanto mais difícil for a tarefa, maior o número que você precisa tirar no dado.
 
-As circunstâncias podem afetar seu teste.
+O ambiente e as circunstâncias fazem toda a diferença:
 
-Um personagem que pode trabalhar sem distrações pode fazer uma tentativa cuidadosa e evitar erros simples.
+Um personagem que trabalha sem pressa e sem distrações pode agir com calma e evitar erros simples.
 
-Um personagem que tem muito tempo pode tentar repetidamente, garantindo o melhor resultado.
+Um personagem que dispõe de bastante tempo livre pode tentar várias vezes seguidas até acertar da melhor forma.
 
-Se outros ajudarem, o personagem pode ter sucesso onde de outra forma falharia.
-
-
-<b>Testes de Perícia: </b>Um teste de perícia leva em conta o treinamento do personagem (rank da perícia), talento natural (modificador de habilidade) e sorte (a rolagem do dado).
-
-Também pode considerar a aptidão da sua raça para certas coisas (bônus racial) ou a armadura que ele ou ela está usando (penalidade de teste de armadura), ou um determinado talento que o personagem possui, entre outras coisas.
-
-Para fazer um teste de perícia, role 1d20 e adicione o modificador de perícia do seu personagem para essa perícia.
-
-O modificador de perícia incorpora os ranks do personagem nessa perícia e o modificador de habilidade da habilidade chave da perícia, além de quaisquer outros modificadores diversos que possam se aplicar, incluindo bônus raciais e penalidades de teste de armadura.
-
-Quanto maior o resultado, melhor.
-
-Ao contrário de rolagens de ataque e testes de resistência, um resultado natural 20 no d20 não é um sucesso automático, e um resultado natural 1 não é uma falha automática.
+Se outros personagens ajudarem, o personagem pode ter sucesso onde sozinho fracassaria.
 
 
-<b>Classe de Dificuldade: </b>Alguns testes são feitos contra uma Classe de Dificuldade (CD).
+<b>Testes de perícia: </b>Um teste de perícia junta o treino do personagem (pontos na perícia), seu talento natural (modificador de atributo) e a sorte do dado.
 
-A CD é um número (definido usando as regras de perícia como diretriz) que você deve alcançar como resultado no seu teste de perícia para ter sucesso.
+Ele também leva em conta a aptidão da sua raça (bônus racial), o peso e tipo da armadura que está vestindo (penalidade de armadura), talentos especiais e outros fatores.
+
+Para fazer um teste de perícia, role 1d20 e adicione o modificador total do personagem naquela perícia.
+
+O modificador de perícia combina os pontos do personagem na perícia com o modificador do atributo-chave correspondente, além de quaisquer outros modificadores aplicáveis, como bônus raciais e penalidades de armadura.
+
+Quanto maior o total final, melhor.
+
+Diferente de jogadas de ataque e testes de resistência, tirar 20 natural no d20 não garante sucesso automático, e tirar 1 não é falha automática.
+
+
+<b>Classe de Dificuldade: </b>Muitos testes são realizados contra uma Classe de Dificuldade (CD).
+
+A CD é um número-alvo (definido pelas regras de cada perícia) que o seu teste precisa alcançar ou superar para dar certo.
 
 
 Exemplos de Classe de Dificuldade:
 
-<b c=ty7>DC	Dificuldade		Exemplo (Perícia Usada)</b>
+<b c=ty7>CD Dificuldade Exemplo (Perícia usada)</b>
 
-0	Muito fácil		<min_x=cur_x>Perceber algo grande à vista (Percepção)<min_x=0>
+0 Muito fácil <min_x=cur_x>Notar algo grande à vista de todos (Observar)<min_x=0>
 
-5	Fácil		<min_x=cur_x>Escalar uma corda emaranhada (Escalar)<min_x=0>
+5 Fácil <min_x=cur_x>Subir por uma corda com nós (Escalar)<min_x=0>
 
-10)	Média		<min_x=cur_x>Ouvir um guarda que se aproxima (Ouvir)<min_x=0>
+10) Normal <min_x=cur_x>Ouvir passos de um guarda se aproximando (Ouvir)<min_x=0>
 
-15)	Difícil		<min_x=cur_x>Armar uma roda de carroça para cair (Desativar Dispositivo)<min_x=0>
+15) Difícil <min_x=cur_x>Sabotar a roda de uma carroça para se soltar (Operar mecanismo)<min_x=0>
 
-20)	Desafiador	<min_x=cur_x>Nadar em água tempestuosa (Nadar)<min_x=0>
+20) Desafiador <min_x=cur_x>Nadar em águas tempestuosas (Natação)<min_x=0>
 
-25)	Formidável		<min_x=cur_x>Abrir uma fechadura média (Abrir Fechadura)<min_x=0>
+25) Formidável <min_x=cur_x>Abrir uma tranca comum (Abrir fechadura)<min_x=0>
 
-30)	Heróico		<min_x=cur_x>Saltitar sobre um abismo de 30 pés (Salto)<min_x=0>
+30) Heroico <min_x=cur_x>Saltar por cima de um abismo de 9 m (Salto)<min_x=0>
 
-40)	Quase impossível	<min_x=cur_x>Rastrear um pelotão de orcs em terreno duro após 24 horas de chuva (Sobrevivência)<min_x=0>
+40) Quase impossível <min_x=cur_x>Rastrear um pelotão de orcs em solo rochoso após 24 horas de chuva (Sobrevivência)<min_x=0>
 
 
-<b>Testes Opostos: </b>Um teste oposto é um teste cujo sucesso ou falha é determinado comparando o resultado do teste ao resultado do teste de outro personagem.
+<b>Testes resistidos: </b>Um teste resistido é aquele cujo sucesso ou falha é determinado pela comparação do seu resultado com o teste de outro personagem.
 
-Em um teste oposto, o resultado mais alto tem sucesso, enquanto o mais baixo falha.
+Em um teste resistido, o resultado mais alto vence, enquanto o mais baixo falha.
 
-Em caso de empate, o modificador de perícia mais alto vence.
+Em caso de empate, vence quem tiver o maior modificador de perícia.
 
-Se esses resultados forem iguais, role novamente para desempatar.
+Se os modificadores forem iguais, role novamente para desempatar.
 
 
-Exemplos de Testes Opostos:
+Exemplos de testes resistidos:
 
-<b c=ty7>Tarefa			Perícia (Habilidade Chave)		Perícia Oposta (Habilidade Chave)</b>
+<b c=ty7>Tarefa Perícia (Atributo-chave) Perícia resistida (Atributo-chave)</b>
 
-Enganar alguém		Blefar (Car)		Intuir Motivações (Sab)
+Passar a perna em alguém Blefar (Car) Sentir motivação (Sab)
 
-Fingir ser outra pessoa	Disfarçar (Car)		Percepção (Sab)
+Disfarçar-se de outra pessoa Disfarce (Car) Observar (Sab)
 
-Criar um mapa falso		Falsificação (Int)		Falsificação (Int)
+Criar um mapa falso Falsificação (Int) Falsificação (Int)
 
-Esconder-se de alguém		Esconder (Des)		Percepção (Sab)
+Esconder-se de alguém Esconder-se (Des) Observar (Sab)
 
-Fazer um valentão recuar	Intimidar (Car)		Especial(1)
+Fazer um valentão recuar Intimidação (Car) Especial(1)
 
-Aproximar-se sorrateiramente de alguém	Mover Silenciosamente (Des)		Ouvir (Sab)
+Aproximar-se sem ser notado Mover-se silenciosamente (Des) Ouvir (Sab)
 
-Roubar uma bolsa de moedas		Prestidigitação (Des)	Percepção (Sab)
+Bater uma carteira Prestidigitação (Des) Observar (Sab)
 
-Amarrar um prisioneiro com segurança	Usar Corda (Des)		Artista da Fuga (Des)
+Amarrar um prisioneiro com firmeza Usar cordas (Des) Arte da fuga (Des)
 
-1. Um teste de Intimidar é oposto ao teste de nível do alvo, não a um teste de perícia. Veja a descrição da perícia Intimidar para mais informações.
+1. O teste de Intimidação é resistido pelo teste de nível do alvo, e não por um teste de perícia. Consulte a descrição da perícia Intimidação para mais informações.
 
 
-<b>Tentando Novamente: </b>Em geral, você pode tentar refazer um teste de perícia se falhar, e pode continuar tentando indefinidamente.
+<b>Tentando novamente: </b>Em geral, quando você falha em um teste de perícia, pode tentar de novo quantas vezes quiser.
 
-No entanto, algumas perícias têm consequências de falha que devem ser consideradas.
+Algumas perícias, no entanto, acarretam consequências sérias em caso de falha que devem ser consideradas.
 
-Algumas perícias são praticamente inúteis depois que um teste falha ao tentar cumprir uma tarefa específica.
+Certas perícias tornam-se praticamente inúteis após uma falha na tentativa de realizar uma tarefa específica.
 
-Para a maioria das perícias, quando um personagem já teve sucesso uma vez em uma tarefa, sucessos adicionais são irrelevantes.
+Para a maioria das perícias, quando o personagem obtém sucesso em uma tarefa, sucessos adicionais não são necessários.
 
 
-<b>Testes de Perícia Não Treinada: </b>Em geral, se seu personagem tenta usar uma perícia que não possui, você faz um teste de perícia normalmente.
+<b>Testes de perícia sem treinamento: </b>Em geral, se o seu personagem tentar usar uma perícia na qual não possui pontos investidos, você realiza o teste normalmente.
 
-O modificador de perícia não inclui rank de perícia porque o personagem não tem ranks nessa perícia.
+O modificador de perícia não inclui pontos de treino, pois o personagem não investiu nela.
 
-Quaisquer outros modificadores aplicáveis, como o modificador da habilidade chave da perícia, são aplicados ao teste.
+Quaisquer outros modificadores aplicáveis, como o modificador do atributo-chave, continuam sendo somados ao teste.
 
-Muitas perícias só podem ser usadas por quem está treinado nelas.
+Muitas perícias só podem ser utilizadas por personagens devidamente treinados nelas.
 
 
-<b>Condições Favoráveis e Desfavoráveis: </b>Algumas situações podem tornar uma perícia mais fácil ou mais difícil de usar, resultando em um bônus ou penalidade ao modificador de perícia ou a uma mudança na CD do teste.
+<b>Condições favoráveis e desfavoráveis: </b>Determinadas situações podem tornar o uso de uma perícia mais fácil ou mais difícil, concedendo bônus ou penalidades ao modificador de perícia ou alterando a CD do teste.
 
 
-A chance de sucesso pode ser alterada de quatro maneiras para levar em conta circunstâncias excepcionais.
+A chance de sucesso pode ser alterada de quatro maneiras para refletir circunstâncias excepcionais:
 
-1. Conceda ao usuário da perícia um bônus circunstancial de +2 para representar condições que melhoram o desempenho, como ter a ferramenta perfeita para a tarefa, receber ajuda de outro personagem (veja Combinar Tentativas de Perícia), ou possuir informações incomumente precisas.
+1. Conceder ao usuário um bônus de circunstância de +2 para representar condições favoráveis, como dispor della ferramenta perfeita para o trabalho, receber ajuda de outro personagem (veja Combinando esforços) ou possuir informações de precisão incomum.
 
-2. Conceda ao usuário da perícia uma penalidade circunstancial de -2 para representar condições que dificultam o desempenho, como ser forçado a usar ferramentas improvisadas ou ter informações enganosas.
+2. Aplicar ao usuário uma penalidade de circunstância de -2 para representar condições desfavoráveis, como ser forçado a usar ferramentas improvisadas ou dispor de informações enganosas.
 
-3. Reduza a CD em 2 para representar circunstâncias que tornam a tarefa mais fácil, como ter um público amigável ou fazer um trabalho que pode ser medíocre.
+3. Reduzir a CD em 2 para representar circunstâncias que facilitam a tarefa, como lidar com uma plateia amigável ou realizar um trabalho que aceite acabamento rústico.
 
-4. Aumente a CD em 2 para representar circunstâncias que tornam a tarefa mais difícil, como ter um público não cooperativo ou fazer um trabalho que deve ser impecável.
+4. Aumentar a CD em 2 para representar circunstâncias que dificultam a tarefa, como lidar com uma plateia hostil ou realizar um trabalho que exija perfeição absoluta.
 
 
-Condições que afetam a capacidade do seu personagem de executar a perícia alteram o modificador de perícia.
+Condições que afetam a capacidade do personagem de executar a perícia alteram o modificador de perícia.
 
-Condições que modificam o quão bem o personagem deve executar a perícia para ter sucesso alteram a CD.
+Condições que modificam o padrão de exigência da tarefa em si alteram a CD.
 
-Um bônus ao modificador de perícia e uma redução na CD do teste têm o mesmo resultado: aumentam a chance de sucesso.
+Tanto conceder um bônus ao modificador quanto reduzir a CD do teste geram o mesmo efeito prático, aumentam as chances de sucesso.
 
-Mas eles representam circunstâncias diferentes, e às vezes essa diferença é importante.
+Porém, representam circunstâncias distintas, e essa distinção pode ser importante.
 
 
-<b>Tempo e Testes de Perícia: </b>Usar uma perícia pode levar um turno, não levar tempo, ou levar vários turnos ou ainda mais.
+<b>Tempo e testes de perícia: </b>O uso de uma perícia pode levar uma rodada, não consumir tempo algum, ou exigir várias rodadas e até mais.
 
-A maioria das utilizações de perícia são ações padrão, ações de movimento ou ações de turno completo.
+A maioria dos usos de perícia são ações padrão, ações de movimento ou ações de rodada completa.
 
-Tipos de ações definem quanto tempo as atividades levam para serem realizadas dentro do quadro de um turno de combate (6 segundos) e como o movimento é tratado em relação à atividade.
+Os tipos de ação definem quanto tempo uma atividade leva para ser concluída na estrutura de uma rodada de combate (6 segundos) e como o deslocamento é tratado em relação à tarefa.
 
-Alguns testes de perícia são instantâneos e representam reações a um evento, ou são incluídos como parte de uma ação. Esses testes de perícia não são ações. Outros testes de perícia representam parte do movimento.
+Alguns testes de perícia são instantâneos e representam reações a um evento, ou fazem parte de uma ação maior. Esses testes não contam como ações por si mesmos. Outros testes representam parte do próprio deslocamento.
 
 
-<b>Testes sem Rolagens: </b>Um teste de perícia representa uma tentativa de alcançar algum objetivo, geralmente sob algum tipo de pressão de tempo ou distração.
+<b>Testes sem rolagem: </b>Um teste de perícia representa uma tentativa de alcançar um objective, geralmente sob pressão de tempo ou sob distrações.
 
-Às vezes, porém, um personagem pode usar uma perícia em condições mais favoráveis e eliminar o fator sorte.
+Às vezes, porém, o personagem pode usar uma perícia em condições muito mais favoráveis, eliminando o fator sorte.
 
 
-<b c=ty7>Tomando 10: </b>Quando seu personagem não está sendo ameaçado ou distraído, você pode escolher tomar 10.
+<b c=ty7>Escolher 10: </b>Quando o seu personagem não estiver sob ameaça ou distrações imediatas, você pode optar por escolher 10.
 
-Ao invés de rolar 1d20 para o teste de perícia, calcule seu resultado como se tivesse rolado um 10.
+Em vez de rolar 1d20 no teste de perícia, calcule o resultado como se tivesse tirado 10 no dado.
 
-Para muitas tarefas rotineiras, tomar 10 as torna automaticamente bem-sucedidas.
+Para muitas tarefas rotineiras, escolher 10 garante sucesso automático.
 
-Distrações ou ameaças (como combate) tornam impossível que um personagem tome 10.
+Distrações ou ameaças imediatas (como o combate) tornam impossível escolher 10.
 
-Na maioria dos casos, tomar 10 é apenas uma medida de segurança - você sabe (ou espera) que uma rolagem média terá sucesso, mas teme que uma rolagem ruim falhe, então opta por ficar com a rolagem média (um 10).
+Na maioria das situações, escolher 10 é uma medida de segurança, você sabe que uma rolagem mediana será suficiente, mas teme que um resultado baixo cause uma falha, assim, opta pelo resultado médio garantido (um 10).
 
-Tomar 10 é especialmente útil em situações onde uma rolagem particularmente alta não ajudaria.
+Escolher 10 é especialmente útil em tarefas onde um resultado excepcionalmente alto não traria vantagens extras.
 
 
-<b c=ty7>Tomando 20: </b>Quando você tem muito tempo (geralmente 2 minutos para uma perícia que normalmente pode ser testada em 1 turno, uma ação de turno completo ou uma ação padrão), não há ameaças ou distrações, e a perícia em questão não traz penalidades por falha, você pode tomar 20.
+<b c=ty7>Escolher 20: </b>Quando você tiver tempo de sobra (geralmente 2 minutos para uma perícia que normalmente levaria 1 rodada, uma ação de rodada completa ou uma ação padrão), não estiver enfrentando ameaças nem distrações, e a perícia não trouxer penalidades em caso de falha, você pode escolher 20.
 
-Em outras palavras, eventualmente você obterá um 20 no 1d20 se rolar vezes suficientes.
+Em outras palavras, se rolar o dado vezes suficientes, você inevitavelmente tirará um 20 no 1d20.
 
-Ao invés de rolar 1d20 para o teste de perícia, simplesmente calcule seu resultado como se tivesse rolado um 20.
+Em vez de rolar 1d20 no teste de perícia, calcule o resultado como se tivesse tirado 20 no dado.
 
-Tomar 20 significa que você tenta até acertar, e assume que falha muitas vezes antes de ter sucesso.
+Escolher 20 significa tentar repetidamente até acertar, pressupondo que você falhará diversas vezes antes de alcançar o sucesso.
 
-Tomar 20 leva vinte vezes mais tempo do que fazer um único teste.
+Escolher 20 consome vinte vezes mais tempo do que a realização de um único teste.
 
-Como tomar 20 assume que o personagem falhará muitas vezes antes de ter sucesso, se você tentar tomar 20 em uma perícia que tem penalidades por falha, seu personagem incorreria automaticamente nessas penalidades antes de concluir a tarefa.
+Como escolher 20 pressupõe falhas repetidas antes do sucesso, se você tentar escolher 20 em uma perícia com penalidades automáticas por falha, seu personagem sofrerá essas penalidades antes de conseguir concluir a tarefa.
 
-Perícias comuns de "tomar 20" incluem Artista da Fuga, Abrir Fechadura e Busca.
+Perícias comuns em que se costuma escolher 20 incluem Arte da fuga, Abrir fechadura e Procurar.
 
 
-<b c=ty7>Testes de Habilidade e Testes de Nível de Conjurador: </b>As regras normais de tomar 10 e tomar 20 se aplicam a testes de habilidade.
+<b c=ty7>Testes de atributo e de nível de conjurador: </b>As regras normais de escolher 10 e escolher 20 se aplicam a testes puros de atributo.
 
 Nenhuma dessas regras se aplica a testes de nível de conjurador.
 
 
-<b>Combinando Tentativas de Perícia: </b>Quando mais de um personagem tenta a mesma perícia ao mesmo tempo e para o mesmo propósito, seus esforços podem se sobrepor.
+<b>Combinando esforços em perícias: </b>Quando mais de um personagem tenta usar a mesma perícia ao mesmo tempo e com o mesmo objetivo, seus esforços podem se somar.
 
 
-<b>Eventos Individuais: </b>Frequentemente, vários personagens tentam uma ação e cada um tem sucesso ou falha independentemente. O resultado do teste de Escalar de um personagem não influencia os resultados dos testes de Escalar dos outros personagens.
+<b>Ações individuais: </b>Muitas vezes, vários personagens tentam realizar uma mesma ação e cada um obtém sucesso ou falha de forma independente. O resultado do teste de Escalar de um personagem não afeta o teste de Escalar dos outros.
 
 
-<b>Ajudar Outro: </b>Você pode ajudar outro personagem a ter sucesso no seu teste de perícia fazendo o mesmo tipo de teste de perícia em um esforço cooperativo.
+<b>Prestar auxílio: </b>Você pode ajudar outro personagem a obter sucesso em seu teste de perícia realizando o mesmo tipo de teste em um esforço cooperativo.
 
-Se você rolar 10 ou mais no seu teste, o personagem que você está ajudando recebe um bônus de +2 no seu teste, conforme a regra de condições favoráveis. (Você não pode tomar 10 em um teste de perícia para ajudar outro.)
+Se obtiver um resultado de 10 ou mais no seu teste, o personagem auxiliado recebe um bônus de +2 no teste dele, conforme a regra de condições favoráveis. (Você não pode escolher 10 ao prestar auxílio.)
 
-Em muitos casos, a ajuda de um personagem não será benéfica, ou apenas um número limitado de personagens pode ajudar de uma vez.
+Em muitos casos, a ajuda de um personagem não trará benefícios, ou apenas um número limitado de ajudantes poderá intervir de cada vez.
 
-Em casos onde a perícia restringe quem pode alcançar certos resultados, você não pode ajudar outro a conceder um bônus a uma tarefa que seu personagem não poderia alcançar sozinho.
+Em casos onde a perícia restringe quem pode obter determinados resultados, você não pode prestar auxílio para conceder bônus em uma tarefa que não seria capaz de realizar sozinho.
 
 
-<b>Sinergia de Perícia: </b>É possível que um personagem tenha duas perícias que funcionam bem juntas.
+<b>Sinergia de perícias: </b>É possível que um personagem possua duas perícias que se complementem perfeitamente.
 
-Em geral, ter 5 ou mais ranks em uma perícia concede ao personagem um bônus de +2 nos testes de perícia com cada uma de suas perícias sinérgicas, conforme descrito na perícia.
+Em geral, possuir 5 ou mais pontos em uma perícia concede ao personagem um bônus de +2 nos testes de cada uma das suas perícias sinérgicas, conforme indicado na descrição da perícia.
 
 Em alguns casos, esse bônus se aplica apenas a usos específicos da perícia em questão, e não a todos os testes.
 
-Algumas perícias fornecem benefícios em outros testes feitos por um personagem, como aqueles testes necessários para usar certas características de classe.
+Certas perícias também oferecem bônus em outros tipos de testes, como os necessários para utilizar certas habilidades de classe.
 
 
-<b>Testes de Habilidade: </b>Às vezes um personagem tenta fazer algo para o qual nenhuma perícia específica se aplica.
+<b>Testes de atributo: </b>Às vezes, um personagem tenta realizar algo para o qual nenhuma perícia específica realmente se aplica.
 
-Nesses casos, você faz um teste de habilidade.
+Nesses casos, realiza-se um teste de atributo.
 
-Um teste de habilidade é uma rolagem de 1d20 mais o modificador de habilidade apropriado.
+Um teste de atributo consiste na rolagem de 1d20 somado ao modificador do atributo apropriado.
 
-Essencialmente, você está fazendo um teste de perícia não treinada.
+Na prática, funciona como um teste de perícia sem treinamento.
 
-Em alguns casos, uma ação é um teste direto da habilidade de alguém sem envolvimento de sorte.
+Em algumas situações, uma ação é uma simples comparação direta de capacidade, sem envolver a sorte.
 
-Assim como você não faria um teste de altura para ver quem é mais alto, você não faz um teste de Força para ver quem é mais forte.
+Assim como você não faz um teste de altura para ver quem é mais alto, você não faz um teste de Força para ver quem é mais forte quando a diferença é puramente estatística.
 ]]
 
-s_skls_descs="Descrições de Perícias"
+s_skls_descs="Descrição das perícias"
 s_skls_descs_d=[[
-<s b=c:ty>O formato a seguir é para descrições de perícias.
+Abaixo você confere o formato das descrições de cada perícia.
 
 
-<b>Nome da Perícia: </b>A linha de nome da perícia inclui (além do nome da perícia) as seguintes informações.
+<b>Nome da perícia: </b>A linha com o nome da perícia inclui (além do próprio nome) as seguintes informações:
 
 
-<b c=ty7>Habilidade Principal: </b>A abreviação da habilidade cujo modificador se aplica ao teste da perícia.
+<b c=ty7>Atributo-chave: </b>A abreviação do atributo cujo modificador é somado ao teste da perícia.
 
-Exceção: Falar Língua tem "Nenhum" como habilidade principal porque o uso desta perícia não requer um teste.
-
-
-<b c=ty7>Apenas Treinado: </b>Se esta notação estiver incluída na linha de nome da perícia, você deve ter pelo menos 1 rank na perícia para usá-la.
-
-Se for omitida, a perícia pode ser usada sem treinamento (com rank 0).
-
-Se houver notas especiais que se apliquem ao uso treinado ou não treinado, elas são abordadas na seção Não Treinado (veja abaixo).
+Exceção, Falar idioma tem "Nenhum" como atributo-chave, pois o uso desta perícia não requer testes.
 
 
-<b c=ty7>Penalidade de Teste de Armadura: </b>Se esta notação estiver incluída na linha de nome da perícia, uma penalidade de teste de armadura se aplica (quando apropriado) aos testes que usam esta perícia.
+<b c=ty7>Apenas treinada: </b>Se esta indicação estiver presente na linha do nome, você precisa ter ao menos 1 ponto investido na perícia para usá-la.
 
-Se esta entrada estiver ausente, a penalidade de teste de armadura não se aplica.
+Se ela for omitida, a perícia pode ser usada sem treinamento (com 0 pontos).
 
-
-A linha de nome da perícia é seguida por uma descrição geral do que usar a perícia representa. Após a descrição há alguns outros tipos de informação:
-
-
-<b>Teste: </b>O que um personagem ("você" na descrição da perícia) pode fazer com um teste de perícia bem-sucedido e o CD do teste.
+Se quaisquer regras especiais se aplicarem ao uso treinado ou não treinado, elas são detalhadas na seção Sem treinamento (veja abaixo).
 
 
-<b>Ação: </b>O tipo de ação que usar a perícia requer, ou a quantidade de tempo necessária para um teste.
+<b c=ty7>Penalidade de armadura: </b>Se esta anotação estiver presente na linha do nome, a penalidade de armadura se aplica (quando pertinente) aos testes que utilizem esta perícia.
+
+Se este tópico estiver ausente, a penalidade de armadura não se aplica.
 
 
-<b>Tentar Novamente: </b>Quaisquer condições que se aplicam a tentativas sucessivas de usar a perícia com sucesso.
-
-Se a perícia não permite que você tente a mesma tarefa mais de uma vez, ou se a falha traz uma penalidade inerente (como na perícia Escalar), você não pode usar a regra de tentar 20.
-
-Se este parágrafo for omitido, a perícia pode ser tentada novamente sem nenhuma penalidade inerente, além do tempo adicional necessário.
+A linha com o nome da perícia é seguida por uma descrição geral do que o uso da perícia representa. Após a descrição, vêm outras informações detalhadas:
 
 
-<b>Especial: </b>Quaisquer fatos extras que se aplicam à perícia, como efeitos especiais decorrentes de seu uso ou bônus que certos personagens recebem por causa de classe, escolhas de talento ou raça.
+<b>Teste: </b>O que o personagem ("você" na descrição da perícia) consegue fazer com um teste bem-sucedido e qual é a CD necessária.
 
 
-<b>Sinergia: </b>Algumas perícias concedem um bônus ao uso de uma ou mais outras perícias devido a um efeito sinérgico.
-
-Esta entrada, quando presente, indica quais bônus esta perícia pode conceder ou receber por causa de tais sinergias.
+<b>Ação: </b>O tipo de ação que o uso da perícia exige ou quanto tempo é necessário para um teste.
 
 
-<b>Restrição: </b>A utilidade completa de certas perícias é restrita a personagens de determinadas classes ou que possuam certos talentos.
+<b>Tentar de novo: </b>Quaisquer condições aplicáveis a tentativas sucessivas de usar a perícia com sucesso.
 
-Esta entrada indica se existem tais restrições para a perícia.
+Se a perícia não permitir tentar a mesma tarefa mais de uma vez, ou se a falha trouxer uma punição direta (como na perícia Escalar), você não pode escolher 20.
+
+Se este parágrafo for omitido, a perícia pode ser tentada novamente sem penalidades adicionais além do tempo gasto.
 
 
-<b>Não Treinado: </b>Esta entrada indica o que um personagem sem ao menos 1 rank na perícia pode fazer com ela.
+<b>Especial: </b>Fatos extras aplicáveis à perícia, como efeitos especiais derivados do seu uso ou bônus que certos personagens recebem por classe, talentos ou raça.
 
-Se esta entrada não aparecer, isso significa que a perícia funciona normalmente para personagens não treinados (se puder ser usada sem treinamento) ou que um personagem não treinado não pode tentar testes com esta perícia (para perícias designadas como "Apenas Treinado").
+
+<b>Sinergia: </b>Algumas perícias concedem bônus no uso de outras perícias por funcionarem bem em conjunto.
+
+Quando presente, este tópico indica quais bônus esta perícia pode conceder ou receber devido a essas sinergias.
+
+
+<b>Restrição: </b>A utilidade completa de certas perícias é restrita a personagens de classes específicas ou que possuam determinados talentos.
+
+Este tópico indica se existem restrições desse tipo para a perícia.
+
+
+<b>Sem treinamento: </b>Indica o que um personagem sem ao menos 1 ponto investido na perícia consegue fazer com ela.
+
+Se este tópico não aparecer, significa que a perícia funciona normalmente para personagens sem treino (se puder ser usada sem treino) ou que um personagem sem treino não pode fazer testes desta perícia (para perícias marcadas como "Apenas treinada").
 ]]
 
 
 
 
 skls_text={
-[skl_climb	]={n="Escalar"	,b="Use esta perícia para escalar um penhasco, chegar à janela do segundo andar da torre de um mago ou subir de um poço depois de cair por uma porta secreta."
+[skl_climb	]={n="Escalar"	,b="Use esta perícia para subir encostas íngremes, alcançar a janela no segundo andar da torre de um mago ou sair de um fosso após cair por um alçapão."
 ,d=[[
-<b>Teste: </b>Com um teste de Escalada bem-sucedido, você pode avançar para cima, para baixo ou atravessar uma encosta, uma parede ou outra inclinação íngreme (ou até um teto com apoios) a um quarto da sua velocidade normal.
+<b>Teste: </b>Com um teste bem-sucedido de Escalar, você pode subir, descer ou atravessar uma encosta, parede ou outra inclinação íngreme (e até tetos com apoios de mão) avançando com um quarto do seu deslocamento normal.
 
-Uma encosta é considerada qualquer inclinação com ângulo inferior a 60 graus; uma parede é qualquer inclinação com ângulo de 60 graus ou mais.
+Uma encosta é considerada qualquer inclinação em um ângulo menor que 60 graus, uma parede é qualquer inclinação em um ângulo de 60 graus ou mais.
 
-Um teste de Escalada que falha por 4 ou menos significa que você não avança.
+Falhar no teste de Escalar por 4 ou menos significa que você não avança.
 
-Um teste de Escalada que falha por 5 ou mais significa que você cai da altura que já alcançou.
+Falhar por 5 ou mais significa que você despenca de qualquer altura que já tenha alcançado.
 
-Um kit de escalada concede +2 de bônus circunstancial em testes de Escalada.
+O kit de escalada concede um bônus de circunstância de +2 em testes de Escalar.
 
 
-O CD do teste depende das condições da escalada. Compare a tarefa com as da tabela a seguir para determinar um CD adequado.
+A CD do teste varia de acordo com as condições da subida. Compare a situação com a tabela abaixo para determinar a CD adequada.
 
-<b c=ty7>Escalada CD		Exemplo de Superfície ou Atividade</b>
+<b c=ty7>CD de Escalar		Superfície ou atividade de exemplo</b>
 
-0		<min_x=cur_x>Uma encosta muito íngreme para subir a pé, ou uma corda amarrada com uma parede para se apoiar.<min_x=0>
+0		<min_x=cur_x>Uma encosta íngreme demais para subir a pé, ou uma corda com nós apoiada em uma parede.<min_x=0>
 
-5		<min_x=cur_x>Uma corda com uma parede para se apoiar, ou uma corda amarrada, ou uma corda afetada pela magia truque da corda.<min_x=0>
+5		<min_x=cur_x>Uma corda apoiada em uma parede, uma corda com nós, ou uma corda sob efeito da magia Truque da corda.<min_x=0>
 
-10		<min_x=cur_x>Uma superfície com saliências para segurar e ficar em pé, como uma parede muito áspera ou a rigging de um navio.<min_x=0>
+10		<min_x=cur_x>Uma superfície com saliências para se segurar e apoiar os pés, como uma parede bem irregular ou o cordame de um navio.<min_x=0>
 
-15		<min_x=cur_x>Qualquer superfície com apoios de mão e de pé adequados (naturais ou artificiais), como uma superfície rochosa natural muito áspera ou uma árvore, ou uma corda não amarrada, ou puxar-se para cima quando está pendurado pelas mãos.<min_x=0>
+15		<min_x=cur_x>Qualquer superfície com apoios adequados para mãos e pés (naturais ou artificiais), como um rochedo rústico, uma árvore, uma corda lisa sem nós, ou içar-se quando estiver pendurado pelas mãos.<min_x=0>
 
-20		<min_x=cur_x>Uma superfície irregular com alguns apoios de mão e de pé estreitos, como uma parede típica em uma masmorra ou ruínas.<min_x=0>
+20		<min_x=cur_x>Uma superfície irregular com apoios estreitos para mãos e pés, como uma parede típica de masmorra ou ruínas.<min_x=0>
 
-25		<min_x=cur_x>Uma superfície áspera, como uma parede de rocha natural ou uma parede de tijolos.<min_x=0>
+25		<min_x=cur_x>Uma superfície áspera, como uma parede de pedra natural ou de tijolos.<min_x=0>
 
-25	__<min_x=cur_x>Um teto ou saliência com apoios de mão, mas sem apoios de pé.<min_x=0>
+25		<min_x=cur_x>Uma saliência ou teto com apoios para as mãos, mas sem apoio para os pés.<min_x=0>
 
 -		<min_x=cur_x>Uma superfície perfeitamente lisa, plana e vertical não pode ser escalada.<min_x=0>
 
-<b c=ty7>Modificador de CD(1)	Exemplo de Superfície ou Atividade</b>
+<b c=ty7>Modificador de CD(1)	Superfície ou atividade de exemplo</b>
 
--10		<min_x=cur_x>Escalar uma chaminé (artificial ou natural) ou outro local onde você pode se apoiar em duas paredes opostas (reduz o CD em 10).<min_x=0>
+–10		<min_x=cur_x>Escalar uma chaminé (natural ou artificial) ou outro local onde você possa apoiar as costas e pés em duas paredes opostas (reduz a CD em 10).<min_x=0>
 
--5		<min_x=cur_x>Escalar um canto onde você pode se apoiar em paredes perpendiculares (reduz o CD em 5).<min_x=0>
+–5		<min_x=cur_x>Escalar um canto onde você possa se apoiar em paredes perpendiculares (reduz a CD em 5).<min_x=0>
 
-+5		<min_x=cur_x>Superfície escorregadia (aumenta o CD em 5).<min_x=0>
++5		<min_x=cur_x>A superfície está escorregadia (aumenta a CD em 5).<min_x=0>
 
-1. Esses modificadores de CD de escalada são cumulativos; use os que se aplicam.
-
-
-Você precisa de ambas as mãos livres para escalar, mas pode se agarrar a uma parede com uma mão enquanto lança uma magia ou realiza outra ação que requer apenas uma mão.
-
-Enquanto escala, você não pode se mover para evitar um golpe, portanto perde seu bônus de Destreza à classe de armadura (se houver). Também não pode usar escudo enquanto escala.
-
-Sempre que receber dano enquanto escala, faça um teste de Escalada contra o CD da encosta ou parede. Falhar significa que você cai da altura atual e sofre o dano de queda correspondente.
+1. Estes modificadores de CD de escalada são cumulativos, aplique todos os que forem pertinentes.
 
 
-<b c=ty7>Escalada Acelerada: </b>Você tenta escalar mais rápido que o normal. Ao aceitar uma penalidade de -5, pode mover metade da sua velocidade (em vez de um quarto da sua velocidade).
+Você precisa das duas mãos livres para escalar, mas pode se segurar com uma única mão enquanto lança uma magia ou realiza outra ação que exija apenas uma mão.
+
+Ao escalar, você não consegue se esquivar para evitar golpes, perdendo seu bônus de Destreza na CA (se houver). Você também não pode usar escudos enquanto escala.
+
+Sempre que sofrer dano enquanto escala, faça um teste de Escalar contra a CD da encosta ou parede. Se falhar, você cai da altura atual e sofre o dano de queda correspondente.
 
 
-<b c=ty7>Criando seus próprios apoios de mão e de pé: </b>Você pode criar seus próprios apoios de mão e de pé cravando pitões na parede.
-
-Isso leva 1 minuto por pitão, e um pitão é necessário a cada 3 pés de distância.
-
-Como qualquer superfície que oferece apoios de mão e de pé, uma parede com pitões tem CD 15.
-
-Da mesma forma, um escalador com um machado de mão ou ferramenta similar pode cortar apoios de mão em uma parede de gelo.
+<b c=ty7>Escalada acelerada: </b>Você tenta escalar mais rápido que o normal. Aceitando uma penalidade de -5 no teste, você pode se mover com metade do seu deslocamento (em vez de um quarto).
 
 
-<b c=ty7>Segurando-se ao cair: </b>É praticamente impossível segurar-se em uma parede enquanto cai.
+<b c=ty7>Criando seus próprios apoios: </b>Você pode criar seus próprios apoios para mãos e pés cravando pítons de escalada na parede.
 
-Faça um teste de Escalada (CD = CD da parede + 20) para isso.
+Fazer isso leva 1 minuto por píton, sendo necessário um píton a cada 1 metro de distância.
 
-É muito mais fácil segurar-se em uma encosta (CD = CD da encosta + 10).
+Assim como qualquer superfície com apoios para mãos e pés, uma parede com pítons tem CD 15.
 
-
-<b c=ty7>Segurando um personagem que está caindo enquanto escala: </b>Se alguém que está escalando acima de você ou ao seu lado cair, você pode tentar segurar o personagem que está caindo se ele estiver ao seu alcance.
-
-Isso requer um ataque corpo a corpo de toque bem-sucedido contra o personagem que está caindo (embora ele possa voluntariamente abrir mão de qualquer bônus de Destreza à classe de armadura, se desejar).
-
-Se acertar, deve imediatamente fazer um teste de Escalada (CD = CD da parede + 10).
-
-Sucesso indica que você segurou o personagem que está caindo, mas o peso total dele, incluindo equipamentos, não pode exceder seu limite de carga pesada, caso contrário você cai automaticamente.
-
-Se falhar seu teste de Escalada por 4 ou menos, não impede a queda do personagem, mas não perde o apoio na parede.
-
-Se falhar por 5 ou mais, não impede a queda do personagem e começa a cair também.
+Da mesma forma, um escalador com uma machadinha ou ferramenta parecida pode esculpir apoios em uma parede de gelo.
 
 
-<b>Ação: </b>Escalar faz parte do movimento, portanto geralmente faz parte de uma ação de movimento (e pode ser combinada com outros tipos de movimento em uma ação de movimento).
+<b c=ty7>Segurar-se durante uma queda: </b>É quase impossível conseguir se segurar em uma parede enquanto cai.
 
-Cada ação de movimento que inclui escalada requer um teste de Escalada separado.
+Faça um teste de Escalar (CD = CD da parede + 20) para tentar se segurar.
 
-Segurar a si mesmo ou outro personagem que está caindo não consome uma ação.
-
-
-<b>Especial: </b>Você pode usar uma corda para puxar um personagem para cima (ou abaixar um personagem) usando pura força. Dessa forma, pode levantar o dobro da sua carga máxima.
-
-Um halfling tem +2 de bônus racial em testes de Escalada porque halflings são ágeis e têm boa base.
-
-O mestre de um familiar lagarto ganha +3 de bônus em testes de Escalada.
-
-Se você tem o talento atlético, recebe +2 de bônus em testes de Escalada.
+Em uma encosta, segurar-se é bem mais fácil (CD = CD da encosta + 10).
 
 
-Uma criatura com velocidade de escalada tem +8 de bônus racial em todos os testes de Escalada.
+<b c=ty7>Segurar um companheiro em queda: </b>Se alguém escalando acima ou ao seu lado cair, você pode tentar segurar o companheiro em queda se ele estiver ao seu alcance.
 
-A criatura deve fazer um teste de Escalada para escalar qualquer parede ou encosta com CD maior que 0, mas sempre pode optar por usar o valor 10, mesmo se estiver apressada ou ameaçada enquanto escala.
+Isso exige acertar um ataque de toque corpo a corpo contra o companheiro em queda (ele pode abrir mão voluntariamente do bônus de Destreza na CA se desejar).
 
-Se uma criatura com velocidade de escalada escolher uma escalada acelerada (veja acima), ela se move ao dobro da sua velocidade de escalada (ou à sua velocidade terrestre, o que for mais lento) e faz um único teste de Escalada com penalidade de -5.
+Se acertar, você deve fazer imediatamente um teste de Escalar (CD = CD da parede + 10).
 
-Tal criatura mantém seu bônus de Destreza à classe de armadura (se houver) enquanto escala, e os oponentes não recebem bônus especial em seus ataques contra ela.
+Em caso de sucesso, você segura o companheiro em queda, mas o peso total dele (incluindo equipamentos) não pode ultrapassar o seu limite de carga pesada, ou você cairá automaticamente.
 
-Entretanto, não pode usar a ação de correr enquanto escala.
+Se falhar no teste de Escalar por 4 ou menos, você não consegue impedir a queda dele, mas não perde o apoio na parede.
+
+Se falhar por 5 ou mais, você não consegue segurar o companheiro e cai junto com ele.
 
 
-<b>Sinergia: </b>Se você tem 5 ou mais ranks em Use Rope, recebe +2 de bônus em testes de Escalada feitos para escalar uma corda, uma corda amarrada ou uma combinação de corda e parede.
+<b>Ação: </b>Escalar faz parte do deslocamento e geralmente integra uma ação de movimento (podendo ser combinada com outros tipos de movimento em uma mesma ação de movimento).
+
+Cada ação de movimento que inclua escalada exige um teste de Escalar separado.
+
+Tentar se segurar ou segurar outro personagem em queda não consome nenhuma ação.
+
+
+<b>Especial: </b>Você pode usar uma corda para içar ou descer um companheiro na força bruta. Dá para erguer até o dobro da sua carga máxima dessa forma.
+
+Halflings têm um bônus racial de +2 em testes de Escalar por serem ágeis e de passos firmes.
+
+O mestre de um lagarto familiar recebe um bônus de +3 em testes de Escalar.
+
+Se você tiver o talento Atlético, recebe um bônus de +2 em testes de Escalar.
+
+
+Uma criatura com deslocamento de escalada recebe um bônus racial de +8 em todos os testes de Escalar.
+
+A criatura precisa fazer testes de Escalar para subir qualquer parede ou encosta com CD maior que 0, mas sempre pode optar por escolher 10, mesmo sob pressa ou ameaça imediata enquanto escala.
+
+Se uma criatura com deslocamento de escalada escolher escalada acelerada (veja acima), ela se move com o dobro do seu deslocamento de escalada (ou seu deslocamento terrestre, o que for menor) e faz um único teste de Escalar com penalidade de -5.
+
+Essa criatura mantém seu bônus de Destreza na Classe de Armadura (se houver) ao escalar e os oponentes não ganham bônus especiais em ataques contra ela.
+
+No entanto, ela não pode usar a ação de correr enquanto escala.
+
+
+<b>Sinergia: </b>Se você tiver 5 ou mais pontos em Usar cordas, recebe um bônus de +2 em testes de Escalar ao subir por cordas, cordas com nós ou cordas apoiadas em paredes.
 ]]},
 
 
 
 
-[skl_swim	]={n="Nadar"	,b="Usando esta perícia, uma criatura terrestre pode nadar, mergulhar, navegar por obstáculos subaquáticos, e assim por diante."
+[skl_swim	]={n="Natação"	,b="Com esta perícia, uma criatura terrestre consegue nadar, mergulhar, desviar de obstáculos subaquáticos e se deslocar na água."
 ,d=[[
 <b>Teste: </b>Faça um teste de Natação uma vez por rodada enquanto estiver na água.
 
-Sucesso significa que você pode nadar até metade da sua velocidade (como ação de rodada completa) ou um quarto da sua velocidade (como ação de movimento).
+Passar no teste significa que você pode nadar com até metade do seu deslocamento (como ação de rodada completa) ou com um quarto do seu deslocamento (como ação de movimento).
 
-Se você falhar por 4 ou menos, não avança na água.
+Se falhar por 4 ou menos, você não sai do lugar na água.
 
-Se você falhar por 5 ou mais, você mergulha.
+Se falhar por 5 ou mais, você afunda e fica submerso.
 
-A cada hora que você nadar, deve fazer um teste de Natação com CD 20 ou receber 1d6 pontos de dano não letal por fadiga.
+A cada hora nadando continuamente, faça um teste de Natação (CD 20) ou sofrerá 1d6 pontos de dano não letal por fadiga.
 
 
-O CD para o teste de Natação depende da água, conforme a tabela abaixo.
+A CD do teste de Natação varia conforme a condição da água, como indicado na tabela abaixo:
 
-<b c=ty7>Natação CD		Água</b>
+<b c=ty7>CD de Natação		Condição da água</b>
 10		Água calma
 15		Água agitada
 20(1)		Água tempestuosa
 
-1. Você não pode usar o valor 10 em um teste de Natação em água tempestuosa, mesmo que não esteja sendo ameaçado ou distraído.
+1. Não é possível escolher 10 em testes de Natação em água tempestuosa, mesmo sem perigo ou distrações imediatas.
 
 
-<b c=ty7>Segurando a Respiração: </b>Se você estiver debaixo d'água, seja porque falhou em um teste de Natação ou porque está nadando debaixo d'água intencionalmente, deve prender a respiração.
+<b c=ty7>Prendendo a respiração: </b>Se estiver debaixo d'água, seja por falhar no teste de Natação ou por mergulhar de propósito, você precisa segurar o fôlego.
 
-Você pode prender a respiração por um número de rodadas igual ao seu valor de Constituição, mas somente se não fizer nada além de ações de movimento ou ações livres.
+Você aguenta prender a respiração por um número de rodadas igual ao seu valor de Constituição, desde que faça apenas ações de movimento ou ações livres.
 
-Se você realizar uma ação padrão ou uma ação de rodada completa (como fazer um ataque), o tempo restante que pode prender a respiração é reduzido em 1 rodada. (Efetivamente, um personagem em combate pode prender a respiração apenas metade do tempo normal.)
+Se fizer uma ação padrão ou de rodada completa (como atacar), o tempo restante que você consegue prender a respiração é reduzido em 1 rodada. (Na prática, em combate você só aguenta prender o fôlego por metade do tempo normal).
 
-Depois desse período, você deve fazer um teste de Constituição com CD 10 a cada rodada para continuar prendendo a respiração.
+Passado esse tempo, faça um teste de Constituição (CD 10) a cada rodada para continuar segurando o ar.
 
-A cada rodada, o CD desse teste aumenta em 1.
+A cada rodada seguinte, a CD desse teste aumenta em +1.
 
-Se você falhar no teste de Constituição, começará a se afogar.
-
-
-<b>Ação: </b>Um teste de Natação bem-sucedido permite que você nade um quarto da sua velocidade como ação de movimento ou metade da sua velocidade como ação de rodada completa.
+Se falhar no teste de Constituição, você começa a se afogar.
 
 
-<b>Especial: </b>Testes de Natação sofrem o dobro da penalidade normal de teste de armadura e da penalidade de sobrecarga.
-
-Se você tem o talento Atlético, recebe +2 de bônus em testes de Natação.
-
-Se você tem o talento Resistência, recebe +4 de bônus em testes de Natação feitos para evitar dano não letal por fadiga.
+<b>Ação: </b>Passar no teste de Natação permite nadar com um quarto do seu deslocamento como ação de movimento ou com metade do seu deslocamento como ação de rodada completa.
 
 
-<b c=ty7>Criatura Aquática: </b>Uma criatura com velocidade de natação pode mover-se na água à sua velocidade indicada sem fazer testes de Natação.
+<b>Especial: </b>Testes de Natação sofrem o dobro da penalidade normal de armadura e de sobrecarga.
 
-Ela ganha +8 de bônus racial em qualquer teste de Natação para realizar uma ação especial ou evitar um perigo.
+Se você tiver o talento Atlético, recebe um bônus de +2 em testes de Natação.
 
-A criatura sempre pode escolher usar 10 em um teste de Natação, mesmo que esteja distraída ou em perigo ao nadar.
+Se você tiver o talento Tolerância, recebe um bônus de +4 em testes de Natação para evitar dano não letal por fadiga.
 
-Tal criatura pode usar a ação correr enquanto nada, desde que nade em linha reta.
+
+<b c=ty7>Criatura aquática: </b>Uma criatura com deslocamento de natação se move na água com sua velocidade indicada sem precisar fazer testes de Natação.
+
+Ela recebe um bônus racial de +8 em qualquer teste de Natação para realizar manobras especiais ou escapar de perigos na água.
+
+A criatura sempre pode optar por escolher 10 em testes de Natação, mesmo sob perigo ou distrações imediatas enquanto nada.
+
+Ela também pode usar a ação de correr ao nadar, desde que nade em linha reta.
 ]]},
 
 
 
 
-[skl_jump	]={n="Pular"	,b="Use esta perícia para saltar sobre fossos, ultrapassar cercas baixas ou alcançar os galhos mais baixos de uma árvore."
+[skl_jump	]={n="Salto"	,b="Use esta perícia para saltar sobre fossos, transpor cercas baixas ou alcançar os galhos mais baixos de uma árvore."
 ,d=[[
-<b>Teste: </b>O CD e a distância que você pode percorrer variam de acordo com o tipo de salto que está tentando (veja abaixo).
+<b>Teste: </b>A CD e a distância alcançada variam conforme o tipo de salto que você tentar fazer (veja abaixo).
 
 
-Seu teste de Salto é modificado pela sua velocidade.
+O teste de Salto é modificado pelo seu deslocamento base.
 
-Se sua velocidade for 30 pés, nenhum modificador baseado na velocidade se aplica ao teste.
+Se o seu deslocamento for de 9 m, nenhum modificador por velocidade é aplicado ao teste.
 
-Se sua velocidade for menor que 30 pés, você recebe uma penalidade de -6 para cada 10 pés de velocidade abaixo de 30 pés.
+Se for menor que 9 m, você sofre uma penalidade de -6 para cada 3 m a menos de 9 m.
 
-Se sua velocidade for maior que 30 pés, você ganha um bônus de +4 para cada 10 pés acima de 30 pés.
-
-
-A distância percorrida ao saltar conta contra o seu movimento máximo normal em um turno.
-
-Se você tem postos em Salto e obtém sucesso em um teste de Salto, você aterrissa em pé (quando apropriado).
-
-Se você tentar um teste de Salto sem treinamento, você cai deitado a menos que supere o CD em 5 ou mais.
+Se for maior que 9 m, você ganha um bônus de +4 para cada 3 m acima de 9 m.
 
 
-Todos os CDs de Salto aqui apresentados assumem que você tem um impulso de corrida, o que requer mover ao menos 20 pés em linha reta antes de tentar o salto. Se você não obtiver um impulso, o CD do salto é dobrado.
+A distância percorrida no salto consome parte do seu deslocamento normal máximo na rodada.
+
+Se você tiver pontos investidos em Salto e passar no teste, você aterrissa de pé (quando apropriado).
+
+Se fizer um teste de Salto sem treinamento, você cai no chão a menos que supere a CD por 5 ou mais.
 
 
-<b c=ty7>Salto Longo: </b>Um salto longo é um salto horizontal, feito atravessando um vão como um abismo ou riacho.
-
-No ponto médio do salto, você atinge uma altura vertical igual a um quarto da distância horizontal.
-
-O CD do salto é igual à distância saltada (em pés).
-
-Se o seu teste for bem-sucedido, você aterrissa em pé no extremo oposto.
-
-Se você falhar no teste por menos de 5, não ultrapassa a distância, mas pode fazer um teste de resistência de Reflexo CD 15 para agarrar a borda distante do vão. Você termina seu movimento segurando a borda distante.
-
-Se isso o deixar pendurado sobre um abismo ou vão, levantar-se requer uma ação de movimento e um teste de Escalada CD 15.
-
-<b c=ty7>Salto CD(1)	Distância do Salto Longo</b>
-5		5 pés
-10		10 pés
-15		15 pés
-20		20 pés
-25		25 pés
-30		30 pés
-
-1. Requer um impulso de corrida de 20 pés. Sem impulso, o CD é dobrado.
+Todas as CDs de Salto aqui pressupõem uma corrida preparatória de pelo menos 6 m em linha reta antes de saltar. Sem essa corrida de impulso, a CD do salto dobra.
 
 
-<b c=ty7>Salto Alto: </b>Um salto alto é um salto vertical feito para alcançar uma saliência alta acima ou para agarrar algo acima da cabeça.
+<b c=ty7>Salto em distância: </b>Um salto horizontal feito para transpor um obstáculo, como um abismo ou riacho.
 
-O CD é igual a 4 vezes a distância a ser superada.
+No ponto mais alto do salto, você alcança uma altura vertical igual a um quarto da distância horizontal percorrida.
 
-Se você saltou para agarrar algo, um teste bem-sucedido indica que atingiu a altura desejada.
+A CD do salto é proporcional à distância (a cada 1,5 m saltado, a CD aumenta em 5).
 
-Se quiser se puxar para cima, pode fazê-lo com uma ação de movimento e um teste de Escalada CD 15.
+Se passar no teste, você aterrissa de pé do outro lado.
 
-Se falhar no teste de Salto, não alcança a altura e aterrissa em pé no mesmo local de onde saltou.
+Se falhar no teste por menos de 5, você não alcança a distância total, mas pode fazer um teste de Reflexos (CD 15) para se agarrar à borda oposta. Você encerra seu movimento segurando-se nela.
 
-Como no salto longo, o CD é dobrado se você não obtiver um impulso de corrida de pelo menos 20 pés.
+Se isso deixar você pendurado sobre um abismo, subir exige uma ação de movimento e um teste de Escalar (CD 15).
 
-<b c=ty7>Salto CD(1)	Distância do Salto Alto(2)</b>
-4		1 pé
-8		2 pés
-12		3 pés
-16		4 pés
-20		5 pés
-24		6 pés
-28		7 pés
-32		8 pés
+<b c=ty7>CD de Salto(1)	Distância do salto em distância</b>
+5		1,5 m
+10		3 m
+15		4,5 m
+20		6 m
+25		7,5 m
+30		9 m
 
-1. Requer um impulso de corrida de 20 pés. Sem impulso, o CD é dobrado.
-
-2. Não inclui alcance vertical; veja abaixo.
+1. Exige uma corrida preparatória de 6 m com impulso. Sem impulso, dobre a CD.
 
 
-Obviamente, a dificuldade de alcançar uma certa altura varia de acordo com o tamanho do personagem ou criatura.
+<b c=ty7>Salto em altura: </b>Um salto vertical feito para alcançar uma saliência alta ou agarrar algo acima da cabeça.
 
-O alcance vertical máximo (altura que a criatura pode alcançar sem saltar) para uma criatura média de determinado tamanho é mostrado na tabela abaixo.
+A CD aumenta em 4 para cada 30 cm de altura a ser alcançada.
 
-Como criatura Média, um humano típico pode alcançar 8 pés sem saltar.
+Se você saltou para agarrar algo, passar no teste indica que você alcançou a altura desejada.
 
-Criaturas quadrúpedes não têm o mesmo alcance vertical que criaturas bípedes; trate-as como uma categoria de tamanho menor.
+Para içar o corpo e subir, é necessária uma ação de movimento e um teste de Escalar (CD 15).
 
-<b c=ty7>Tamanho da Criatura	Alcance Vertical</b>
-Colossal		128 pés
-Gargantuan	64 pés
-Huge		32 pés
-Large		16 pés
-Medium		8 pés
-Small		4 pés
-Tiny		2 pés
-Diminutive	1 pé
-Fine		1/2 pé
+Se falhar no teste de Salto, você não alcança a altura e aterrissa de pé no mesmo local de onde pulou.
 
+Assim como no salto em distância, a CD dobra se você não tiver uma corrida preparatória de pelo menos 6 m.
 
-<b c=ty7>Pular para cima: </b>Você pode saltar para cima de um objeto tão alto quanto sua cintura, como uma mesa ou pequeno pedregulho, com um teste de Salto CD 10.
+<b c=ty7>CD de Salto(1)	Altura do salto(2)</b>
+4		30 cm
+8		60 cm
+12		90 cm
+16		1,2 m
+20		1,5 m
+24		1,8 m
+28		2,1 m
+32		2,4 m
 
-Isso conta como 10 pés de movimento, então se sua velocidade for 30 pés, você pode mover 20 pés e então pular para cima em um balcão.
+1. Exige uma corrida preparatória de 6 m com impulso. Sem impulso, dobre a CD.
 
-Você não precisa de impulso de corrida para pular para cima, portanto o CD não é dobrado se não houver impulso.
-
-
-<b c=ty7>Cair de Salto: </b>Se você intencionalmente saltar de uma altura, receberá menos dano do que se simplesmente caísse.
-
-O CD para cair de salto de uma altura é 15.
-
-Você não precisa de impulso de corrida para cair de salto, portanto o CD não é dobrado se não houver impulso.
-
-Se você obtiver sucesso no teste, recebe dano de queda como se tivesse caído 10 pés a menos do que realmente caiu.
+2. Sem contar o alcance vertical natural, veja abaixo.
 
 
-<b>Ação: </b>Nenhum. Um teste de Salto está incluído no seu movimento, portanto faz parte de uma ação de movimento.
+Obviamente, a facilidade para alcançar determinada altura varia com o tamanho do personagem ou criatura.
 
-Se você ficar sem movimento no meio do salto, sua próxima ação (seja neste turno ou, se necessário, no próximo turno) deve ser uma ação de movimento para completar o salto.
+O alcance vertical máximo (altura que a criatura alcança sem pular) para uma criatura média de cada categoria de tamanho está na tabela abaixo:
+
+Por ser uma criatura de tamanho Médio, um humano comum alcança 2,4 m sem pular.
+
+Criaturas quadrúpedes não têm o mesmo alcance vertical de bípedes, trate-as como se fossem de uma categoria de tamanho menor.
+
+<b c=ty7>Tamanho da criatura	Alcance vertical</b>
+Colossal		38,4 m
+Imenso			19,2 m
+Enorme			9,6 m
+Grande			4,8 m
+Médio			2,4 m
+Pequeno			1,2 m
+Miúdo			60 cm
+Muito pequeno		30 cm
+Minúsculo		15 cm
 
 
-<b>Especial: </b>Efeitos que aumentam seu movimento também aumentam sua distância de salto, já que seu teste é modificado pela sua velocidade.
+<b c=ty7>Pulo sobre obstáculos: </b>Você pode pular sobre um objeto da altura da sua cintura, como uma mesa ou pedra baixa, com um teste de Salto (CD 10).
 
-Se você tem o talento Correr, recebe um bônus de +4 em testes de Salto para quaisquer saltos feitos após um impulso de corrida.
+Fazer isso consome 3 m de deslocamento, assim, se seu deslocamento for de 9 m, você pode andar 6 m e depois pular sobre um balcão.
 
-Um halfling tem um bônus racial de +2 em testes de Salto porque halflings são ágeis e atléticos.
+Não é necessária uma corrida de impulso para este pulo, portanto a CD não dobra sem impulso.
 
-Se você tem o talento Acrobático, recebe um bônus de +2 em testes de Salto.
+
+<b c=ty7>Salto para baixo: </b>Ao pular intencionalmente de uma altura, você sofre menos dano do que se simplesmente caísse.
+
+A CD para saltar de uma altura para baixo é 15.
+
+Não é preciso corrida de impulso para saltar para baixo, portanto a CD não dobra sem impulso.
+
+Em caso de sucesso, você calcula o dano de queda como se tivesse caído de uma altura 3 m menor do que a real.
+
+
+<b>Ação: </b>Nenhuma. O teste de Salto faz parte do seu deslocamento e integra uma ação de movimento.
+
+Se o seu deslocamento acabar no meio do salto, sua próxima ação (neste turno ou no próximo) precisará ser uma ação de movimento para concluir o salto.
+
+
+<b>Especial: </b>Efeitos que aumentam seu deslocamento também aumentam a distância dos seus saltos, já que o teste é modificado pela sua velocidade.
+
+Se você tiver o talento Correr, recebe um bônus de +4 em testes de Salto para qualquer salto feito com corrida de impulso.
+
+Halflings têm um bônus racial de +2 em testes de Salto por serem ágeis e atléticos.
+
+Se você tiver o talento Acrobático, recebe um bônus de +2 em testes de Salto.
 
 
 <b>Sinergia: </b>
 
-Se você tem 5 ou mais postos em Acrobacia, recebe um bônus de +2 em testes de Salto.
+Se você tiver 5 ou mais pontos em Acrobacia, recebe um bônus de +2 em testes de Salto.
 
-Se você tem 5 ou mais postos em Salto, recebe um bônus de +2 em testes de Acrobacia.
+Se você tiver 5 ou mais pontos em Salto, recebe um bônus de +2 em testes de Acrobacia.
 ]]},
 
 
@@ -887,7 +887,7 @@ Os CDs para várias tarefas envolvendo a perícia Rolar são apresentados na tab
 
 <b c=ty7>Rolar CD	Tarefa</b>
 
-15		<min_x=cur_x>Trate uma queda como se fosse 10 pés (3 metros) mais curta ao determinar o dano.<min_x=0>
+15		<min_x=cur_x>Reduz a altura da queda em 3 m ao calcular o dano.<min_x=0>
 
 15		<min_x=cur_x>Rolar a metade da velocidade como parte do movimento normal, sem provocar ataques de oportunidade.
 
@@ -1007,10 +1007,10 @@ Se você receber dano enquanto equilibra, deve fazer outro teste de Equilíbrio 
 
 Se aceitar uma penalidade de -5, pode mover sua velocidade total como ação de mover. (Mover o dobro da velocidade em uma rodada requer dois testes de Equilíbrio, um para cada ação de mover usada.)
 
-Você também pode aceitar essa penalidade para carregar através de uma superfície precária; carregar requer um teste de Equilíbrio para cada múltiplo da sua velocidade (ou fração) que você carregar.
+Você também pode aceitar essa penalidade para carregar através de uma superfície precária, carregar requer um teste de Equilíbrio para cada múltiplo da sua velocidade (ou fração) que você carregar.
 
 
-<b>Ação: </b>Nenhuma. Um teste de Equilíbrio não requer ação; ele é feito como parte de outra ação ou como reação a uma situação.
+<b>Ação: </b>Nenhuma. Um teste de Equilíbrio não requer ação, ele é feito como parte de outra ação ou como reação a uma situação.
 
 
 <b>Especial: </b>Se você tem o talento Ágil, recebe um bônus de +2 nos testes de Equilíbrio.
@@ -1022,519 +1022,519 @@ Você também pode aceitar essa penalidade para carregar através de uma superf�
 
 
 
-[skl_esc	]={n="Artista da Fuga"	,b="Use esta perícia para escapar de algemas ou grilhões, contorcer-se através de espaços apertados ou fugir do aperto de um monstro que o imobiliza."
+[skl_esc	]={n="Arte da fuga"	,b="Use esta perícia para se soltar de amarras ou algemas, esgueirar-se por espaços apertados ou escapar do agarrão de um monstro."
 ,d=[[
-<b>Teste: </b>A tabela abaixo fornece as CDs para escapar de várias formas de restrição.
+<b>Teste: </b>A tabela abaixo indica as CDs para escapar de várias formas de contenção:
 
-<b c=ty7>Escapista CD			Restrição</b>
-Teste Usar Corda com +10		Amarrador de Cordas
-20				<min_x=cur_x>Rede, magia de corda animada, magia de comandar plantas, magia de controlar plantas ou magia de emaranhar<min_x=0>
-23				Magia de armadilha
+<b c=ty7>CD de Arte da fuga			Contenção</b>
+Teste de Usar cordas com +10		Cordas
+20				<min_x=cur_x>Rede, magia animar corda, comandar plantas, controlar plantas ou constrição<min_x=0>
+23				Magia laço
 30				Algemas
 30				Espaço apertado
 35				Algemas de obra-prima
-Resultado do teste de agarrar do Agarrador	Agarrador
+Resultado do teste de agarrar		Inimigo agarrando
 
 
-<b c=ty7>Cordas: </b>Seu teste de Escapista é oposto ao teste de Usar Corda do amarrador.
+<b c=ty7>Cordas: </b>O seu teste de Arte da fuga é resistido pelo teste de Usar cordas de quem amarrou você.
 
-Como é mais fácil amarrar alguém do que escapar de estar amarrado, o amarrador recebe +10 de bônus no seu teste.
-
-
-<b c=ty7>Algemas e Algemas de obra-prima: </b>A CD das algemas é definida pela sua construção.
+Como é mais fácil amarrar alguém do que se soltar das amarras, quem amarra recebe um bônus de +10 no teste dele.
 
 
-<b c=ty7>Espaço apertado: </b>A CD indicada na tabela é para passar por um espaço onde sua cabeça cabe, mas seus ombros não.
-
-Se o espaço for longo, pode ser necessário fazer múltiplos testes.
-
-Você não pode passar por um espaço onde sua cabeça não cabe.
+<b c=ty7>Algemas e algemas de obra-prima: </b>A CD para algemas é definida pela qualidade da sua fabricação.
 
 
-<b c=ty7>Agarrador: </b>Você pode fazer um teste de Escapista oposto ao teste de agarrar do inimigo para sair de um agarrão ou de uma condição de imobilização (de modo que você esteja apenas agarrando).
+<b c=ty7>Espaço apertado: </b>A CD indicada na tabela serve para passar por uma fresta onde a sua cabeça passa, mas os ombros não.
+
+Se a passagem for longa, pode ser necessário realizar múltiplos testes.
+
+Você não consegue passar por um espaço onde a sua cabeça não passe.
 
 
-<b>Ação: </b>Fazer um teste de Escapista para escapar de amarrações de corda, algemas ou outras restrições (exceto um agarrador) requer 1 minuto de trabalho.
+<b c=ty7>Inimigo agarrando: </b>Você pode fazer um teste de Arte da fuga resistido pelo teste de agarrar do inimigo para escapar de um agarrão ou de uma imobilização (passando a estar apenas agarrado).
 
-Escapar de uma rede ou de uma corda animada, magia de comandar plantas, magia de controlar plantas ou magia de emaranhar é uma ação de rodada completa.
+
+<b>Ação: </b>Fazer um teste de Arte da fuga para se soltar de cordas, algemas ou outras amarras (exceto agarrões) exige 1 minuto de esforço.
+
+Escapar de uma rede ou das magias animar corda, comandar plantas, controlar plantas ou constrição é uma ação de rodada completa.
 
 Escapar de um agarrão ou imobilização é uma ação padrão.
 
-Passar por um espaço apertado leva ao menos 1 minuto, talvez mais, dependendo do comprimento do espaço.
+Passar por um espaço apertado leva pelo menos 1 minuto, ou mais tempo dependendo do comprimento da passagem.
 
 
-<b>Tentar novamente: </b>Varia.
+<b>Tentar de novo: </b>Varia.
 
-Você pode fazer outro teste após falhar se estiver passando por um espaço apertado, fazendo múltiplos testes.
+Você pode fazer um novo teste após uma falha ao se espremer por passagens apertadas, realizando testes contínuos.
 
-Se a situação permitir, você pode fazer testes adicionais, ou até usar 20, contanto que não esteja sendo ativamente oposto.
+Se a situação permitir, você pode tentar de novo ou até escolher 20, desde que não haja oposição ativa contra você.
 
 
-<b>Especial: </b>Se você tem o talento Ágil, ganha +2 de bônus em testes de Escapista.
+<b>Especial: </b>Se você tiver o talento Ágil, recebe um bônus de +2 em testes de Arte da fuga.
 
 
 <b>Sinergia: </b>
 
-Se você tem 5 ou mais ranks em Escapista, ganha +2 de bônus em testes de Usar Corda para amarrar alguém.
+Se você tiver 5 ou mais pontos em Arte da fuga, recebe um bônus de +2 em testes de Usar cordas para amarrar alguém.
 
-Se você tem 5 ou mais ranks em Usar Corda, ganha +2 de bônus em testes de Escapista ao escapar de amarras de corda.
+Se você tiver 5 ou mais pontos em Usar cordas, recebe um bônus de +2 em testes de Arte da fuga ao se soltar de amarras de corda.
 ]]},
 
 
 
 
-[skl_rope	]={n="Usar Corda"	,b="Com esta perícia, você pode fazer nós firmes, desfazer nós complicados e amarrar prisioneiros com cordas."
+[skl_rope	]={n="Usar cordas"	,b="Com esta perícia, você pode fazer nós firmes, desatar nós complexos e amarrar prisioneiros com cordas."
 ,d=[[
-<b>Teste: </b>A maioria das tarefas com corda são relativamente simples.
+<b>Teste: </b>A maioria das tarefas com cordas é relativamente simples.
 
 
-As CDs para várias tarefas que utilizam esta perícia são resumidas na tabela abaixo.
+As CDs para várias tarefas utilizando esta perícia estão resumidas na tabela abaixo:
 
-<b c=ty7>Usar Corda CD	Tarefa</b>
-10		Amarrar um nó firme
-10(1)		Fixar um gancho de escalada
-15		<min_x=cur_x>Amarrar um nó especial, como um que escorrega, desliza lentamente ou afrouxa com um puxão<min_x=0>
-15		Amarrar uma corda ao redor de si mesmo com uma mão
-15		Unir duas cordas
+<b c=ty7>CD de Usar cordas	Tarefa</b>
+10		Dar um nó firme
+10(1)		Prender um gancho de escalada
+15		<min_x=cur_x>Dar um nó especial, como um que corra, deslize devagar ou se solte com um puxão<min_x=0>
+15		Amarrar uma corda ao redor de si mesmo com uma única mão
+15		Emendar duas cordas
 Varia		Amarrar um personagem
 
-1. Adicione 2 à CD para cada 10 pés que o gancho for lançado; veja abaixo.
+1. Adicione 2 à CD para cada 3 m que o gancho for arremessado, veja abaixo.
 
 
-<b c=ty7>Fixar um Gancho de Escalada: </b>Fixar um gancho de escalada requer um teste de Usar Corda (CD 10, +2 para cada 10 pés de distância que o gancho for lançado, até um máximo de CD 20 a 50 pés).
+<b c=ty7>Prender um gancho de escalada: </b>Prender um gancho de escalada exige um teste de Usar cordas (CD 10, +2 para cada 3 m de distância em que o gancho for arremessado, até uma CD máxima de 20 a 15 m).
 
-Falha de 4 ou menos indica que o gancho não prende e cai, permitindo que você tente novamente.
+Falhar por 4 ou menos indica que o gancho não prendeu e caiu, permitindo que você tente de novo.
 
-Falha de 5 ou mais indica que o gancho inicialmente segura, mas se solta após 1d4 rodadas de sustentação de peso.
+Falhar por 5 ou mais indica que o gancho de escalada pareceu firme a princípio, mas se solta após 1d4 rodadas sustentando peso.
 
-Este teste é feito secretamente, de modo que você não sabe se a corda suportará seu peso.
+Este teste é feito em segredo pelo mestre, de modo que você não sabe se a corda realmente vai aguentar o seu peso.
 
 
-<b c=ty7>Amarrar um Personagem: </b>Quando você amarra outro personagem com uma corda, qualquer teste de Escapista que o personagem amarrado fizer é oposto ao seu teste de Usar Corda.
+<b c=ty7>Amarrar um personagem: </b>Ao amarrar outro personagem com uma corda, qualquer teste de Arte da fuga feito pelo prisioneiro é resistido pelo seu teste de Usar cordas.
 
-Você recebe +10 de bônus neste teste porque é mais fácil amarrar alguém do que escapar de amarras.
+Você recebe um bônus de +10 neste teste porque é mais fácil amarrar alguém do que se soltar das amarras.
 
-Você nem faz seu teste de Usar Corda até que alguém tente escapar.
+Você só faz o seu teste de Usar cordas no momento em que alguém tenta escapar.
 
 
 <b>Ação: </b>Varia.
 
-Lançar um gancho de escalada é uma ação padrão que provoca um ataque de oportunidade.
+Arremessar um gancho de escalada é uma ação padrão que provoca um ataque de oportunidade.
 
-Amarrar um nó, amarrar um nó especial, ou amarrar uma corda ao redor de si mesmo com uma mão é uma ação de rodada completa que provoca um ataque de oportunidade.
+Dar um nó comum, dar um nó especial ou amarrar uma corda ao redor de si mesmo com uma mão é uma ação de rodada completa que provoca um ataque de oportunidade.
 
-Unir duas cordas leva 5 minutos.
+Emendar duas cordas leva 5 minutos.
 
 Amarrar um personagem leva 1 minuto.
 
 
 <b>Especial: </b>
 
-Uma corda de seda concede +2 de bônus circunstancial em testes de Usar Corda.
+Uma corda de seda concede a você um bônus de circunstância de +2 em testes de Usar cordas.
 
-Se você lançar a magia de corda animada em uma corda, recebe +2 de bônus circunstancial em quaisquer testes de Usar Corda que fizer ao usar aquela corda.
+Se você lançar a magia animar corda em uma corda, recebe um bônus de circunstância de +2 em quaisquer testes de Usar cordas feitos com ela.
 
 Esses bônus se acumulam.
 
-Se você tem o talento Mãos Ágeis, recebe +2 de bônus em testes de Usar Corda.
+Se você tiver o talento Mãos rápidas, recebe um bônus de +2 em testes de Usar cordas.
 
 
 <b>Sinergia: </b>
 
-Se você tem 5 ou mais ranks em Usar Corda, ganha +2 de bônus em testes de Escalar feitos para escalar uma corda, uma corda amarrada ou uma combinação de corda e parede.
+Se você tiver 5 ou mais pontos em Usar cordas, recebe um bônus de +2 em testes de Escalar feitos para subir por cordas, cordas com nós ou cordas apoiadas em paredes.
 
-Se você tem 5 ou mais ranks em Usar Corda, ganha +2 de bônus em testes de Escapista ao escapar de amarras de corda.
+Se você tiver 5 ou mais pontos em Usar cordas, recebe um bônus de +2 em testes de Arte da fuga ao se soltar de amarras de corda.
 
-Se você tem 5 ou mais ranks em Escapista, ganha +2 de bônus em testes feitos para amarrar alguém.
+Se você tiver 5 ou mais pontos em Arte da fuga, recebe um bônus de +2 em testes feitos para amarrar alguém.
 ]]},
 
 
 
 
-[skl_hand	]={n="Prestidigitação"	,b="Você pode cortar ou levantar uma bolsa e escondê-la em sua pessoa, pegar discretamente um objeto desatendido, esconder uma arma leve em sua roupa, ou realizar algum feito de prestidigitação com um objeto não maior que um chapéu ou um pão."
+[skl_hand	]={n="Prestidigitação"	,b="Você pode cortar ou bater uma bolsa e escondê-la em suas vestes, surrupiar um objeto solto na palma da mão, ocultar uma arma leve nas roupas ou fazer truques de mágica com objetos não maiores que um chapéu ou um pão."
 ,d=[[
-<b>Teste: </b>Um teste de Prestidigitação CD 10 permite que você segure na mão um objeto do tamanho de uma moeda, sem vigilância.
+<b>Teste: </b>Um teste de Prestidigitação (CD 10) permite surrupiar e ocultar na palma da mão um objeto solto do tamanho de uma moeda.
 
-Executar um pequeno talento de ilusionismo, como fazer uma moeda desaparecer, também tem CD 10 a menos que um observador esteja determinado a notar onde o item foi.
+Realizar um truque menor de mágica, como fazer uma moeda desaparecer, também tem CD 10, a menos que alguém esteja observando atentamente para descobrir onde o item foi parar.
 
-Quando você usa esta perícia sob observação próxima, seu teste é oposto ao teste de Percepção do observador.
+Quando você usa esta perícia sob observação direta, seu teste é resistido pelo teste de Observar de quem estiver olhando.
 
-O sucesso do observador não impede que você realize a ação, apenas impede que ela passe despercebida.
-
-
-<b c=ty7>Esconder objetos: </b>Você pode esconder um objeto pequeno (incluindo uma arma leve ou uma arma à distância facilmente ocultável, como dardo, funda ou besta de mão) em seu corpo.
-
-Seu teste de Prestidigitação é oposto ao teste de Percepção de quem o observa ou ao teste de Busca de quem revira você.
-
-Nesse último caso, o revistador ganha um bônus de +4 no teste de Busca, já que geralmente é mais fácil encontrar tal objeto do que escondê-lo.
-
-Uma adaga é mais fácil de esconder que a maioria das armas leves, e concede um bônus de +2 no seu teste de Prestidigitação para ocultá-la.
-
-Um objeto extraordinariamente pequeno, como uma moeda, shuriken ou anel, concede um bônus de +4 no seu teste de Prestidigitação para ocultá-lo, e roupas pesadas ou folgadas (como uma capa) concedem um bônus de +2 no teste.
-
-Sacar uma arma oculta é uma ação padrão e não provoca ataque de oportunidade.
+O sucesso do observador não impede que você realize a ação, apenas faz com que ela não passe despercebida.
 
 
-<b c=ty7>Roubo: </b>Se você tentar pegar algo de outra criatura, deve fazer um teste de Prestidigitação CD 20 para obtê-lo.
+<b c=ty7>Ocultando objetos: </b>Você pode esconder um objeto pequeno (incluindo uma arma leve ou uma arma de ataque à distância fácil de ocultar, como um dardo, funda ou besta de mão) no seu corpo.
 
-O oponente faz um teste de Percepção para detectar a tentativa, oposto ao mesmo resultado do seu teste de Prestidigitação que você obteve ao tentar agarrar o item.
+Seu teste de Prestidigitação é resistido pelo teste de Observar de quem estiver vigiando você ou pelo teste de Procurar de quem estiver revistando suas roupas.
 
-Um oponente que obtiver sucesso neste teste percebe a tentativa, independentemente de você ter conseguido o item.
+Ao revistar, quem procura recebe um bônus de +4 no teste de Procurar, pois geralmente é mais fácil achar um objeto escondido do que ocultá-lo.
+
+Uma adaga é mais fácil de esconder do que a maioria das armas leves, concedendo +2 de bônus no teste de Prestidigitação para ocultá-la.
+
+Um objeto extremamente pequeno, como uma moeda, shuriken ou anel, concede +4 de bônus no teste para ocultá-lo, e roupas pesadas ou folgadas (como um manto) concedem +2 de bônus no teste.
+
+Sacar uma arma escondida é uma ação padrão e não provoca ataques de oportunidade.
 
 
-<b c=ty7>Atuar: </b>Você também pode usar Prestidigitação para entreter uma plateia como se estivesse usando a perícia Atuar.
+<b c=ty7>Bater carteira: </b>Se você tentar pegar um item do corpo de outra criatura, precisará passar em um teste de Prestidigitação (CD 20).
 
-Nesse caso, seu "ato" engloba elementos de ilusionismo, malabarismo e afins.
+O oponente realiza um teste de Observar para notar a tentativa, resistido pelo mesmo resultado do seu teste de Prestidigitação obtido ao tentar surrupiar o item.
+
+Um oponente que passe no teste percebe a tentativa, independentemente de você ter conseguido pegar o item ou não.
+
+
+<b c=ty7>Atuação: </b>Você também pode usar Prestidigitação para entreter uma plateia como se estivesse usando a perícia Atuação.
+
+Nesse caso, seu espetáculo envolve truques de mágica rápida, malabarismo e números similares.
 
 <b c=ty7>CD		Tarefa</b>
-10		<min_x=cur_x>Segurar um objeto do tamanho de uma moeda, fazer uma moeda desaparecer<min_x=0>
-20		<min_x=cur_x>Retirar um objeto pequeno de uma pessoa<min_x=0>
+10		<min_x=cur_x>Ocultar na palma um objeto pequeno, fazer uma moeda sumir<min_x=0>
+20		<min_x=cur_x>Bater um objeto pequeno do corpo de alguém<min_x=0>
 
 
 <b>Ação: </b>Qualquer teste de Prestidigitação normalmente é uma ação padrão.
 
-Entretanto, você pode fazer um teste de Prestidigitação como ação livre, recebendo penalidade de -20 no teste.
+No entanto, você pode realizar um teste de Prestidigitação como uma ação livre aceitando uma penalidade de -20 no teste.
 
 
-<b>Tentar novamente: </b>Sim, mas após uma falha inicial, uma segunda tentativa de Prestidigitação contra o mesmo alvo (ou enquanto você está sendo observado pelo mesmo observador que notou sua tentativa anterior) aumenta o CD da tarefa em 10.
+<b>Tentar de novo: </b>Sim, mas após uma primeira falha, uma segunda tentativa de Prestidigitação contra o mesmo alvo (ou sob os olhos do mesmo observador que notou a tentativa anterior) aumenta a CD da tarefa em +10.
 
 
-<b>Especial: </b>Se você tem o talento Mãos Ágeis, recebe +2 de bônus nos testes de Prestidigitação.
+<b>Especial: </b>Se você tiver o talento Mãos rápidas, recebe um bônus de +2 em testes de Prestidigitação.
 
 
-<b>Sinergia: </b>Se você tem 5 ou mais ranks em Enganação, recebe +2 de bônus nos testes de Prestidigitação.
+<b>Sinergia: </b>Se você tiver 5 ou mais pontos em Blefar, recebe um bônus de +2 em testes de Prestidigitação.
 
 
-<b>Não treinado: </b>Um teste de Prestidigitação não treinado é simplesmente um teste de Destreza.
+<b>Sem treinamento: </b>Um teste de Prestidigitação sem treinamento é simplesmente um teste puro de Destreza.
 
-Sem treinamento real, você não pode ter sucesso em nenhum teste de Prestidigitação com CD maior que 10, exceto ao esconder um objeto em seu corpo.
+Sem treino real, você não consegue obter sucesso em nenhum teste de Prestidigitação com CD maior que 10, exceto para esconder um objeto em seu próprio corpo.
 ]]},
 
 
 
 
-[skl_hide	]={n="Esconder"	,b="Use esta perícia para se esconder nas sombras e prosseguir despercebido, para se aproximar da torre de um mago sob a cobertura da vegetação, ou para seguir alguém por uma rua movimentada sem ser notado."
+[skl_hide	]={n="Esconder-se"	,b="Use esta perícia para se mesclar às sombras e avançar sem ser visto, aproximar-se da torre de um mago camuflado na vegetação ou seguir alguém em uma rua movimentada sem chamar atenção."
 ,d=[[
-<b>Teste: </b>Seu teste de Esconder é oposto ao teste de Percepção de quem possa vê-lo.
+<b>Teste: </b>Seu teste de Esconder-se é resistido pelo teste de Observar de qualquer um que possa enxergar você.
 
 
-Você precisa de cobertura ou ocultação para tentar um teste de Esconder.
+Você precisa de cobertura ou camuflagem para poder tentar um teste de Esconder-se.
 
-Cobertura total ou ocultação total geralmente (mas nem sempre; veja Especial, abaixo) elimina a necessidade de um teste de Esconder, já que nada pode vê-lo.
+Cobertura total ou camuflagem total geralmente (mas nem sempre, veja Especial abaixo) elimina a necessidade de fazer testes de Esconder-se, já que ninguém consegue ver você de qualquer forma.
 
-Se as pessoas o observam, mesmo casualmente, você não pode se esconder. Você pode correr ao redor de um canto ou atrás de cobertura para ficar fora de vista e então se esconder, mas os outros então sabem ao menos para onde você foi.
+Se alguém estiver observando você, mesmo que casualmente, você não pode se esconder. Você pode correr para trás de uma esquina ou de uma cobertura para sair da linha de visão e então se esconder, mas os outros saberão ao menos em que direção você foi.
 
-Se seus observadores estiverem momentaneamente distraídos (por exemplo, por um teste de Enganação; veja abaixo), você pode tentar se esconder.
+Se os observadores forem momentaneamente distraídos (como através de um teste de Blefar, veja abaixo), você pode tentar se esconder.
 
-Enquanto os outros desviam a atenção de você, pode fazer um teste de Esconder se conseguir chegar a algum tipo de esconderijo. (Como diretriz geral, o esconderijo deve estar a até 1 pé por rank que você tem em Esconder.) Contudo, esse teste tem penalidade de -10 porque você precisa se mover rápido.
-
-
-<b c=ty7>Modificadores: </b>Você pode mover até metade da sua velocidade normal e se esconder sem penalidade.
-
-Ao mover a uma velocidade maior que metade mas menor que a velocidade total, recebe penalidade de -5.
-
-É praticamente impossível (penalidade -20) se esconder enquanto ataca, corre ou carga.
-
-Uma criatura maior ou menor que Médio recebe bônus ou penalidade de tamanho nos testes de Esconder dependendo da sua categoria de tamanho: Fine +16, Diminutive +12, Tiny +8, Small +4, Large -4, Huge -8, Gargantuan -12, Colossal -16.
+Enquanto desviam a atenção, você pode tentar um teste de Esconder-se se conseguir alcançar algum tipo de esconderijo. (Como regra geral, o esconderijo precisa estar a até 30 cm de distância para cada ponto que você tiver em Esconder-se). Esse teste, no entanto, sofre uma penalidade de -10 por exigir movimentação rápida.
 
 
-<b c=ty7>Atirar à distância e se esconder: </b>Se você já se escondeu com sucesso a pelo menos 10 pés do seu alvo, pode fazer um ataque à distância, então se esconder novamente imediatamente.
+<b c=ty7>Modificadores: </b>Você pode se mover com até metade do seu deslocamento normal e se esconder sem penalidade.
 
-Você recebe penalidade de -20 no seu teste de Esconder para se ocultar após o disparo.
+Ao se mover a uma velocidade superior a metade, mas inferior ao seu deslocamento normal, você sofre uma penalidade de -5.
 
+É praticamente impossível (penalidade de -20) se esconder enquanto ataca, corre ou realiza uma investida.
 
-<b c=ty7>Criando uma distração para se esconder: </b>Você pode usar Enganação para ajudar a se esconder.
-
-Um teste de Enganação bem-sucedido pode lhe dar a distração momentânea necessária para tentar um teste de Esconder enquanto as pessoas estão cientes de sua presença.
-
-
-<b>Ação: </b>Normalmente nenhuma. Normalmente, você faz um teste de Esconder como parte do movimento, então não requer ação separada.
-
-Entretanto, esconder-se imediatamente após um ataque à distância (veja Atirar à distância e se esconder, acima) é uma ação de movimento.
+Uma criatura maior ou menor que o tamanho Médio recebe um bônus ou penalidade de tamanho nos testes de Esconder-se dependendo da sua categoria de tamanho: Minúsculo +16, Muito pequeno +12, Miúdo +8, Pequeno +4, Grande -4, Enorme -8, Imenso -12, Colossal -16.
 
 
-<b>Especial: </b>Se você for invisível, ganha +40 de bônus nos testes de Esconder se estiver imóvel, ou +20 de bônus se estiver se movendo.
+<b c=ty7>Disparar e ocultar-se: </b>Se você já estiver escondido a pelo menos 3 m do seu alvo, pode fazer um ataque à distância e se esconder novamente de imediato.
 
-Se você tem o talento Furtivo, recebe +2 de bônus nos testes de Esconder.
+Você sofre uma penalidade de -20 no seu teste de Esconder-se para se ocultar logo após o disparo.
 
-Um patrulheiro de 13º nível pode tentar um teste de Esconder em qualquer tipo de terreno natural, mesmo que não conceda cobertura ou ocultação. Um patrulheiro de 17º nível pode fazer isso mesmo enquanto está sendo observado.
+
+<b c=ty7>Criando uma distração para se esconder: </b>Você pode usar Blefar para ajudar a se esconder.
+
+Um teste bem-sucedido de Blefar pode criar a distração momentânea necessária para você tentar um teste de Esconder-se enquanto as pessoas estão atentas à sua presença.
+
+
+<b>Ação: </b>Normalmente nenhuma. Em situações comuns, você faz o teste de Esconder-se como parte do deslocamento, sem gastar uma ação separada.
+
+No entanto, esconder-se imediatamente após um ataque à distância (veja Disparar e ocultar-se acima) é uma ação de movimento.
+
+
+<b>Especial: </b>Se você estiver invisível, recebe um bônus de +40 em testes de Esconder-se se estiver imóvel, ou um bônus de +20 se estiver em movimento.
+
+Se você tiver o talento Furtivo, recebe um bônus de +2 em testes de Esconder-se.
+
+Um patrulheiro de nível 13 pode tentar um teste de Esconder-se em qualquer tipo de terreno natural, mesmo que não conceda cobertura ou camuflagem. Um patrulheiro de nível 17 pode fazer isso mesmo sob observação direta.
 ]]},
 
 
 
 
-[skl_mov	]={n="Mover Silenciosamente"	,b="Você pode usar esta perícia para se aproximar sorrateiramente de um inimigo ou para se afastar sem ser notado."
+[skl_mov	]={n="Mover-se silenciosamente"	,b="Você pode usar esta perícia para se aproximar de fininho por trás de um inimigo ou para escapar sem chamar atenção."
 ,d=[[
-<b>Teste: </b>Seu teste de Mover Silenciosamente é oposto ao teste de Escuta de quem possa ouvi-lo.
+<b>Teste: </b>Seu teste de Mover-se silenciosamente é resistido pelo teste de Ouvir de qualquer um que possa escutar você.
 
-Você pode mover até metade da sua velocidade normal sem penalidade.
+Você pode se mover com até metade do seu deslocamento normal sem sofrer penalidades.
 
-Ao mover a uma velocidade maior que metade mas menor que a velocidade total, recebe penalidade de -5.
+Ao se mover a uma velocidade maior que a metade, mas menor que o seu deslocamento total, você sofre uma penalidade de -5.
 
-É praticamente impossível (penalidade -20) mover-se silenciosamente enquanto corre ou carga.
-
-
-Superfícies barulhentas, como pântanos ou vegetação densa, são difíceis de atravessar silenciosamente.
-
-Quando tenta se esgueirar por tal superfície, recebe penalidade no teste de Mover Silenciosamente conforme indicado abaixo.
-
-<b c=ty7>Modificador de teste	Superfície</b>
--2		<min_x=cur_x>Barulhenta (pedregulho, pântano raso ou profundo, vegetação densa, entulho compacto)<min_x=0>
--5		<min_x=cur_x>Muito barulhenta (vegetação densa, neve profunda)<min_x=0>
+É praticamente impossível, com penalidade de -20, mover-se em silêncio enquanto corre ou faz uma investida.
 
 
-<b>Ação: </b>Nenhuma. Um teste de Mover Silenciosamente está incluído no seu movimento ou outra atividade, portanto faz parte de outra ação.
+Superfícies barulhentas, como pântanos ou vegetação rasteira, tornam o avanço silencioso bem mais difícil.
+
+Quando tentar se esgueirar sobre esses terrenos, você sofre uma penalidade no teste de Mover-se silenciosamente, conforme a tabela abaixo
+
+<b c=ty7>Modificador no teste	Superfície</b>
+–2		<min_x=cur_x>Barulhenta (pedregulhos, pântano raso ou profundo, vegetação rasteira, entulho denso)<min_x=0>
+–5		<min_x=cur_x>Muito barulhenta (vegetação densa, neve profunda)<min_x=0>
 
 
-<b>Especial: </b>O mestre de um familiar felino ganha +3 de bônus nos testes de Mover Silenciosamente.
+<b>Ação: </b>Nenhuma. O teste de Mover-se silenciosamente faz parte do seu deslocamento ou atividade, integrando outra ação.
 
-Um halfling tem +2 de bônus racial nos testes de Mover Silenciosamente.
 
-Se você tem o talento Furtivo, recebe +2 de bônus nos testes de Mover Silenciosamente.
+<b>Especial: </b>O mestre de um gato familiar recebe um bônus de +3 em testes de Mover-se silenciosamente.
+
+Halflings têm um bônus racial de +2 em testes de Mover-se silenciosamente.
+
+Se você tiver o talento Furtivo, recebe um bônus de +2 em testes de Mover-se silenciosamente.
 ]]},
 
 
 
 
-[skl_ride	]={n="Montar"	,b="Você pode montar uma montaria, seja um cavalo, cão de montaria, grifo, dragão ou algum outro tipo de criatura adequada para montar."
+[skl_ride	]={n="Cavalgar"	,b="Você pode cavalgar montarias, seja um cavalo, cão de montaria, grifo, dragão ou qualquer outro tipo de criatura própria para ser montada."
 ,d=[[
-Se você tentar montar uma criatura que não é adequada como montaria (como a maioria das criaturas bípedes), você recebe penalidade de -5 nos seus testes de Montaria.
+Se você tentar montar uma criatura inadequada para montaria, como a maioria dos bípedes, sofrerá uma penalidade de -5 nos testes de Cavalgar.
 
-<b>Teste: </b>As ações típicas de montar não exigem testes. Você pode selar, montar, cavalgar e desmontar de uma montaria sem problema.
+<b>Teste: </b>Ações comuns de montaria não exigem testes. Você pode selar, montar, cavalgar e desmontar sem nenhum problema.
 
 
-As tarefas a seguir exigem testes.
+As seguintes tarefas exigem testes
 
-<b c=ty7>Montaria CD		Tarefa</b>
+<b c=ty7>CD de Cavalgar		Tarefa</b>
 5		Guiar com os joelhos
-5		Manter-se na sela
+5		Permanecer na sela
 10		Lutar com cavalo de guerra
 15		Cobertura
 15		Queda suave
 15		Salto
-15		Esporar montaria
+15		Esporear montaria
 20		Controlar montaria em combate
-20(1)		Montar ou desmontar rapidamente
+20(1)		Montar ou desmontar rápido
 
-1. Aplica-se a penalidade de teste de armadura.
-
-
-<b c=ty7>Guiar com os joelhos: </b>Você pode reagir instantaneamente para guiar sua montaria com os joelhos, permitindo usar ambas as mãos em combate.
-
-Faça seu teste de Montaria no início do seu turno.
-
-Se falhar, você pode usar apenas uma mão neste turno, pois precisará usar a outra para controlar sua montaria.
+1. Aplica-se penalidade de armadura.
 
 
-<b c=ty7>Manter-se na sela: </b>Você pode reagir instantaneamente para tentar evitar cair quando sua montaria se ergue ou dispara inesperadamente, ou quando você recebe dano.
+<b c=ty7>Guiar com os joelhos: </b>Você pode reagir na hora para guiar sua montaria usando os joelhos, ficando com as duas mãos livres no combate.
 
-Esse uso não requer ação.
+Faça seu teste de Cavalgar no início do seu turno.
 
-
-<b c=ty7>Lutar com cavalo de guerra: </b>Se você direcionar sua montaria treinada para guerra a atacar em combate, ainda pode fazer seu próprio ataque ou ataques normalmente.
-
-Esse uso é uma ação livre.
+Se falhar, você só poderá usar uma das mãos nesta rodada, pois precisará da outra para segurar as rédeas.
 
 
-<b c=ty7>Cobertura: </b>Você pode reagir instantaneamente para se abaixar e ficar ao lado da sua montaria, usando-a como cobertura.
+<b c=ty7>Permanecer na sela: </b>Você pode reagir na hora para tentar não cair quando sua montaria empinar, disparar de repente ou quando você sofrer dano.
 
-Você não pode atacar ou lançar magias enquanto usa sua montaria como cobertura.
-
-Se falhar no teste de Montaria, não obtém o benefício de cobertura.
-
-Esse uso não requer ação.
+Este uso não consome ação.
 
 
-<b c=ty7>Queda suave: </b>Você pode reagir instantaneamente para tentar não receber dano ao cair de uma montaria - por exemplo, quando ela é morta ou quando cai.
+<b c=ty7>Lutar com cavalo de guerra: </b>Se você comandar sua montaria treinada para a guerra a atacar no combate, você ainda pode realizar seus próprios ataques normalmente.
 
-Se falhar no teste de Montaria, você recebe 1d6 pontos de dano de queda.
-
-Esse uso não requer ação.
+Este uso é uma ação livre.
 
 
-<b c=ty7>Salto: </b>Você pode fazer sua montaria saltar obstáculos como parte de seu movimento.
+<b c=ty7>Cobertura: </b>Você pode reagir na hora para se abaixar e se pendurar na lateral da montaria, usando o corpo dela como cobertura.
 
-Use seu modificador de Montaria ou o modificador de Salto da montaria, o que for menor, para determinar a distância que a criatura pode saltar.
+Você não pode atacar nem lançar magias enquanto estiver usando a montaria como cobertura.
 
-Se falhar no teste de Montaria, você cai da montaria quando ela salta e recebe o dano de queda apropriado (pelo menos 1d6 pontos).
+Se falhar no teste de Cavalgar, você não recebe o benefício da cobertura.
 
-Esse uso não requer ação, mas faz parte do movimento da montaria.
-
-
-<b c=ty7>Esporar montaria: </b>Você pode esporar sua montaria para maior velocidade com uma ação de movimento.
-
-Um teste de Montaria bem-sucedido aumenta a velocidade da montaria em 10 pés por 1 rodada, mas causa 1 ponto de dano à criatura.
-
-Você pode usar essa habilidade a cada rodada, mas cada rodada consecutiva de velocidade adicional causa o dobro de dano à montaria comparado à rodada anterior (2 pontos, 4 pontos, 8 pontos, etc.).
+Este uso não consome ação.
 
 
-<b c=ty7>Controlar montaria em combate: </b>Como ação de movimento, você pode tentar controlar um cavalo leve, pônei, cavalo pesado ou outra montaria não treinada para combate enquanto está em batalha.
+<b c=ty7>Queda suave: </b>Você pode reagir na hora para tentar não sofrer dano ao cair da montaria, como quando ela é abatida ou cai no chão, por exemplo.
 
-Se falhar no teste de Montaria, não pode fazer nada mais neste turno.
+Se falhar no teste de Cavalgar, você sofre 1d6 pontos de dano de queda.
 
-Você não precisa rolar para cavalos de guerra ou pôneis de guerra.
+Este uso não consome ação.
 
 
-<b c=ty7>Montar ou desmontar rapidamente: </b>Você pode tentar montar ou desmontar de uma montaria até uma categoria de tamanho maior que a sua como ação livre, desde que ainda tenha uma ação de movimento disponível naquele turno.
+<b c=ty7>Salto: </b>Você pode fazer sua montaria saltar sobre obstáculos como parte do movimento dela.
 
-Se falhar no teste de Montaria, montar ou desmontar torna-se uma ação de movimento.
+Use o seu modificador de Cavalgar ou o modificador de Salto da montaria, o que for menor, para ver a distância que a criatura consegue saltar.
 
-Você não pode usar montar ou desmontar rapidamente em uma montaria com mais de uma categoria de tamanho maior que a sua.
+Se falhar no teste de Cavalgar, você cai da sela no momento do salto e sofre o dano de queda correspondente, de pelo menos 1d6 pontos.
+
+Este uso não consome ação separada, fazendo parte do deslocamento da montaria.
+
+
+<b c=ty7>Esporear montaria: </b>Você pode esporear sua montaria para ganhar mais velocidade usando uma ação de movimento.
+
+Passar no teste de Cavalgar aumenta o deslocamento da montaria em 3 m por 1 rodada, mas causa 1 ponto de dano à criatura.
+
+Você pode usar esta manobra a cada rodada, mas cada rodada seguida de velocidade extra causa o dobro de dano à montaria em relação à rodada anterior, como 2 pontos, 4 pontos, 8 pontos e assim por diante.
+
+
+<b c=ty7>Controlar montaria em combate: </b>Como uma ação de movimento, você pode tentar controlar um cavalo comum, pônei, cavalo de carga ou outra montaria não treinada para a guerra durante uma batalha.
+
+Se falhar no teste de Cavalgar, você não pode fazer mais nada naquela rodada.
+
+Você não precisa rolar testes para cavalos de guerra ou pôneis de guerra.
+
+
+<b c=ty7>Montar ou desmontar rápido: </b>Você pode tentar montar ou desmontar de uma criatura de até uma categoria de tamanho maior que a sua como uma ação livre, desde que ainda tenha uma ação de movimento disponível na rodada.
+
+Se falhar no teste de Cavalgar, montar ou desmontar consumirá uma ação de movimento normal.
+
+Você não pode usar esta manobra em montarias duas ou mais categorias de tamanho maiores que a sua.
 
 
 <b>Ação: </b>Varia.
 
 Montar ou desmontar normalmente é uma ação de movimento.
 
-Outros testes são uma ação de movimento, uma ação livre ou nenhuma ação, conforme observado acima.
+Os outros testes contam como ação de movimento, ação livre ou nenhuma ação, conforme explicado acima.
 
 
-<b>Especial: </b>Se você estiver montando a cavalo nu, recebe penalidade de -5 nos testes de Montaria.
+<b>Especial: </b>Se você cavalgar sem sela, sofre uma penalidade de -5 nos testes de Cavalgar.
 
-Se sua montaria tem sela militar, você recebe bônus circunstancial de +2 nos testes de Montaria relacionados a permanecer na sela.
+Se a sua montaria estiver com uma sela militar, você recebe um bônus de circunstância de +2 em testes de Cavalgar para se manter na sela.
 
-Se você tem o talento Afinidade Animal, recebe bônus de +2 nos testes de Montaria.
+Se você tiver o talento Afinidade com animais, recebe um bônus de +2 em testes de Cavalgar.
 
-A perícia Montaria é pré-requisito para os talentos Arco Montado, Combate Montado, Ataque de Passagem, Carga Espontânea, Atropelar.
+A perícia Cavalgar é pré-requisito para os talentos Combate montado com arco, Combate montado, Ataque em sela, Investida montada e Pisotear.
 
 
-<b>Sinergia: </b>Se você tem 5 ou mais ranks em Domar Animais, recebe bônus de +2 nos testes de Montaria.
+<b>Sinergia: </b>Se você tiver 5 ou mais pontos em Adestrar animais, recebe um bônus de +2 em testes de Cavalgar.
 ]]},
 
 
 
 
-[skl_lock	]={n="Abrir Fechadura"	,b="Você pode arrombar cadeados, destrancar fechaduras de combinação com destreza e resolver fechaduras-enigma."
+[skl_lock	]={n="Abrir fechadura"	,b="Você pode arrombar cadeados com gazuas, decifrar fechaduras de combinação e resolver trancas de enigma."
 ,d=[[
-O esforço requer ao menos uma ferramenta simples do tipo adequado (um pé de cabra, alavanca, chave em branco, arame ou similar).
+A tentativa exige pelo menos uma ferramenta simples apropriada, como gazua, pé de cabra, chave virgem, arame ou similar.
 
-Tentar um teste de Abrir Fechadura sem um conjunto de ferramentas de ladrão impõe penalidade circunstancial de -2 no teste, mesmo que uma ferramenta simples seja usada.
+Tentar um teste de Abrir fechadura sem um conjunto de ferramentas de ladrão impõe uma penalidade de circunstância de -2 no teste, mesmo se uma ferramenta simples for usada.
 
-Se você usar ferramentas de ladrão de obra-prima, ganha bônus circunstancial de +2 no teste.
+Se você usar ferramentas de ladrão de obra-prima, recebe um bônus de circunstância de +2 no teste.
 
 
-<b>Teste: </b>O CD para abrir uma fechadura varia de 20 a 40, dependendo da qualidade da fechadura, conforme a tabela abaixo.
+<b>Teste: </b>A CD para abrir uma fechadura varia de 20 a 40, dependendo da qualidade da tranca, conforme a tabela abaixo
 
-<b c=ty7>CD	Fechadura</b>
-20	Fechadura muito simples
-25	Fechadura média
-30	Fechadura boa
-40	Fechadura incrível
+<b c=ty7>CD	Tranca</b>
+20	Tranca muito simples
+25	Tranca comum
+30	Tranca boa
+40	Tranca formidável
 
 
 <b>Ação: </b>Abrir uma fechadura é uma ação de rodada completa.
 
 
-<b>Especial: </b>Se você tem o talento Dedos Ágeis, recebe bônus de +2 nos testes de Abrir Fechadura.
+<b>Especial: </b>Se você tiver o talento Dedos ágeis, recebe um bônus de +2 em testes de Abrir fechadura.
 
 
-<b>Não treinado: </b>Você não pode arrombar fechaduras sem treinamento, mas pode forçá-las a abrir com sucesso.
+<b>Sem treinamento: </b>Você não pode abrir fechaduras sem treinamento, mas pode tentar forçá-las com força bruta.
 ]]},
 
 
 
 
-[skl_disdev	]={n="Desativar Dispositivo"	,b="Use esta perícia para desarmar uma armadilha, travar uma fechadura (na posição aberta ou fechada) ou armar a roda de uma carroça para cair."
+[skl_disdev	]={n="Operar mecanismo"	,b="Use esta perícia para desarmar uma armadilha, emperrar uma fechadura, aberta ou trancada, ou sabotar a roda de uma carroça para que ela se solte."
 ,hr=[[
 Você pode usar esta perícia para desarmar várias armadilhas.
 ]]
 ,d=[[
-Você pode examinar um dispositivo mecânico razoavelmente simples ou pequeno e desativá-lo.
+Você pode analisar um dispositivo mecânico simples ou pequeno e desativá-lo.
 
-O esforço requer ao menos uma ferramenta simples do tipo adequado (um picareta, alavanca, serra, lima, etc.).
+A tentativa exige pelo menos uma ferramenta simples apropriada, como gazua, pé de cabra, serra, lima ou similar.
 
-Tentar um teste de Desativar Dispositivo sem um conjunto de ferramentas de ladrão impõe uma penalidade de circunstância -2, mesmo que uma ferramenta simples seja usada.
+Tentar um teste de Operar mecanismo sem um conjunto de ferramentas de ladrão impõe uma penalidade de circunstância de -2, mesmo se uma ferramenta simples for usada.
 
-O uso de ferramentas de ladrão de obra-prima permite que você faça o teste com um bônus de circunstância +2.
-
-
-<b>Teste: </b>O teste de Desativar Dispositivo é feito secretamente, de modo que você não sabe necessariamente se teve sucesso.
-
-O CD depende de quão complicada é a engenhoca. Desativar (ou armar ou travar) um dispositivo razoavelmente simples tem CD 10; dispositivos mais intrincados e complexos têm CDs mais altos.
-
-Se o teste for bem-sucedido, você desativa o dispositivo.
-
-Se falhar por 4 ou menos, você falhou mas pode tentar novamente.
-
-Se falhar por 5 ou mais, algo dá errado. Se o dispositivo for uma armadilha, você a aciona. Se estiver tentando algum tipo de sabotagem, você pensa que o dispositivo está desativado, mas ele ainda funciona normalmente.
-
-Você também pode armar dispositivos simples como selas ou rodas de carroça para funcionarem normalmente por um tempo e então falharem ou caírem algum tempo depois (geralmente após 1d4 rodadas ou minutos de uso).
+O uso de ferramentas de ladrão de obra-prima permite realizar o teste com um bônus de circunstância de +2.
 
 
-<b c=ty7>CD(1)	Dispositivo	Tempo(2)	Exemplo</b>
-10	Simples	1	Travar uma fechadura
-15	Complicado	1d4	Sabotar a roda de uma carroça
-20	Difícil	2d4	Desarmar uma armadilha, redefinir uma armadilha
-25	Maligno	2d4	<min_x=cur_x>Desarmar uma armadilha complexa, sabotar astutamente um dispositivo mecânico<min_x=0>
+<b>Teste: </b>O teste de Operar mecanismo é feito em segredo pelo mestre, de modo que você não sabe necessariamente se teve sucesso.
 
-1. Se você tentar deixar nenhum vestígio da sua manipulação, adicione +5 ao CD de Desativar Dispositivo.
+A CD varia conforme a complexidade do mecanismo. Desativar, sabotar ou emperrar um dispositivo simples tem CD 10, enquanto mecanismos mais elaborados exigem CDs maiores.
+
+Se passar no teste, você desativa o dispositivo.
+
+Se falhar por 4 ou menos, você não consegue, mas pode tentar de novo.
+
+Se falhar por 5 ou mais, algo dá errado. Se for uma armadilha, ela dispara na hora. Se for uma sabotagem, você pensa que deu certo, mas o mecanismo continuará funcionando normalmente.
+
+Você também pode sabotar mecanismos simples, como selas ou rodas de carroça, para funcionarem por um tempo e quebrarem mais tarde, geralmente após 1d4 rodadas ou minutos de uso.
+
+
+<b c=ty7>CD(1)	Mecanismo	Tempo(2)	Exemplo</b>
+10	Simples	1	Emperrar uma fechadura
+15	Engenhoso	1d4	Sabotar a roda de uma carroça
+20	Difícil	2d4	Desarmar armadilha, rearmar armadilha
+25	Complexo	2d4	<min_x=cur_x>Desarmar armadilha avançada, sabotar com astúcia um mecanismo de engrenagens<min_x=0>
+
+1. Se você tentar não deixar rastros da sua sabotagem, adicione 5 à CD de Operar mecanismo.
 
 2. Em rodadas.
 
 
-<b>Ação: </b>A quantidade de tempo necessária para fazer um teste de Desativar Dispositivo depende da tarefa, como indicado acima.
+<b>Ação: </b>O tempo necessário para fazer um teste de Operar mecanismo depende da tarefa, conforme indicado acima.
 
-Desativar um dispositivo simples leva 1 rodada e é uma ação de rodada completa.
+Desativar um dispositivo simples leva 1 rodada e conta como uma ação de rodada completa.
 
-Um dispositivo intrincado ou complexo requer 1d4 ou 2d4 rodadas.
-
-
-<b>Tentar Novamente: </b>Varia. Você pode tentar novamente se falhou por 4 ou menos, embora precise estar ciente de que falhou para tentar novamente.
+Um dispositivo elaborado ou complexo exige 1d4 ou 2d4 rodadas.
 
 
-<b>Especial: </b>Se você tem o talento Dedos Ágeis, recebe +2 no teste de Desativar Dispositivo.
-
-Um ladino que supera o CD de uma armadilha em 10 ou mais pode estudar a armadilha, descobrir como funciona e contorná-la (junto com seus companheiros) sem desarmá-la.
+<b>Tentar de novo: </b>Varia. Você pode tentar de novo se errar o teste por 4 ou menos, desde que perceba que falhou para poder recomeçar.
 
 
-<b>Restrição: </b>Ladinos (e outros personagens com a característica de detecção de armadilhas) podem desarmar armadilhas mágicas.
+<b>Especial: </b>Se você tiver o talento Dedos ágeis, recebe um bônus de +2 em testes de Operar mecanismo.
 
-Uma armadilha mágica geralmente tem CD 25 + o nível da magia usada para criá-la.
-
-As magias armadilha de fogo, glifo de proteção, símbolo e círculo de teletransporte também criam armadilhas que um ladino pode desarmar com um teste bem-sucedido de Desativar Dispositivo.
-
-Crescimento de espinhos e pedras de espinho, porém, criam armadilhas mágicas contra as quais testes de Desativar Dispositivo não têm sucesso. Veja as descrições individuais das magias para detalhes.
+Um ladino que superar a CD de uma armadilha por 10 ou mais pode estudar o mecanismo, entender como funciona e passar por ele junto com seus companheiros sem precisar desarmá-lo.
 
 
-<b>Outras Formas de Vencer uma Armadilha: </b>É possível arruinar muitas armadilhas sem fazer um teste de Desativar Dispositivo.
+<b>Restrição: </b>Ladinos, e outros personagens com a habilidade de encontrar armadilhas, conseguem desarmar armadilhas mágicas.
+
+Uma armadilha mágica geralmente tem CD igual a 25 + o nível da magia usada para criá-la.
+
+As magias armadilha de fogo, glifo de vigilância, símbolo e círculo de teletransporte criam armadilhas que um ladino pode desarmar ao passar no teste de Operar mecanismo.
+
+Por outro lado, crescimento de espinhos e pedras pontiagudas criam armadilhas mágicas que não podem ser desarmadas com Operar mecanismo. Consulte a descrição de cada magia para mais detalhes.
 
 
-<b c=ty7>Armadilhas de Ataque à Distância: </b>Uma vez que a localização da armadilha é conhecida, a maneira óbvia de arruiná-la é destruir o mecanismo - assumindo que o mecanismo possa ser acessado.
-
-Falhando isso, é possível tampar os furos de onde os projéteis emergem. Isso impede que a armadilha dispare a menos que sua munição cause dano suficiente para romper os tampões.
+<b>Outras formas de superar armadilhas: </b>É possível inutilizar muitas armadilhas sem precisar fazer um teste de Operar mecanismo.
 
 
-<b c=ty7>Armadilhas de Ataque Corpo a Corpo: </b>Esses dispositivos podem ser frustrados ao destruir o mecanismo ou bloquear as armas, como mencionado acima.
+<b c=ty7>Armadilhas de ataque à distância: </b>Assim que a localização da armadilha for descoberta, a forma mais óbvia de inutilizá-la é quebrar o mecanismo, desde que seja possível alcançá-lo.
 
-Alternativamente, se um personagem estuda a armadilha enquanto ela se ativa, ele pode cronometrar seus desvios no momento certo para evitar dano.
-
-Um personagem que nada faz além de estudar uma armadilha quando ela dispara pela primeira vez ganha +4 de bônus de esquiva contra seus ataques se ela for acionada novamente dentro do próximo minuto.
+Se isso não for possível, dá para tapar os orifícios de onde saem os projéteis. Isso impede o disparo, a menos que a munição cause dano suficiente para romper os tampões.
 
 
-<b c=ty7>Fossos: </b>Desativar uma armadilha de fosso geralmente arruína apenas a porta da armadilha, tornando-a um fosso descoberto.
+<b c=ty7>Armadilhas de ataque corpo a corpo: </b>Esses mecanismos podem ser neutralizados destruindo as engrenagens ou travando as lâminas, como mencionado acima.
 
-Preencher o fosso ou construir uma ponte improvisada sobre ele é uma aplicação de trabalho manual, não da perícia Desativar Dispositivo.
+Além disso, se um personagem observar a armadilha no momento do disparo, ele pode calcular o tempo da esquiva para evitar o dano.
 
-Personagens podem neutralizar quaisquer espinhos no fundo de um fosso atacando-os - eles se quebram como facas.
+Um personagem focado apenas em estudar a armadilha quando ela dispara pela primeira vez ganha um bônus de esquiva de +4 contra os ataques dela caso ela seja acionada de novo no minuto seguinte.
 
 
-<b c=ty7>Armadilhas Mágicas: </b>Dispersar magia ajuda aqui. Alguém que tenha sucesso em um teste de nível de conjurador contra o nível do criador da armadilha suprime a armadilha por 1d4 rodadas.
+<b c=ty7>Fossos: </b>Desativar um fosso geralmente apenas estraga o alçapão, transformando-o em um buraco aberto.
 
-Isso funciona apenas com dispersar magia direcionado, não com a versão de área (veja a descrição da magia).
+Aterrar o fosso ou construir uma ponte improvisada sobre ele é trabalho braçal, e não uso da perícia Operar mecanismo.
+
+Os aventureiros podem quebrar as estacas pontiagudas no fundo do fosso atacando-as, pois elas quebram como punhais comuns.
+
+
+<b c=ty7>Armadilhas mágicas: </b>Dissipar magia ajuda muito nesses casos. Passar em um teste de nível de conjurador contra o nível do criador da armadilha desativa o mecanismo mágico por 1d4 rodadas.
+
+Isso só funciona com a versão direcionada de dissipar magia, e não com a versão em área, conforme a descrição da magia.
 ]]},
 
 
 
 
-[skl_appraise	]={n="Avaliar"	,b="Use esta perícia para distinguir um antigo de um lixo velho."
+[skl_appraise	]={n="Avaliação"	,b="Use esta perícia para diferenciar uma antiguidade valiosa de uma velharia sem valor."
 ,d=[[
-<b>Teste: </b>Você pode avaliar objetos comuns ou bem-conhecidos com um teste de Avaliar CD 12. Falhar significa que você estima o valor entre 50% e 150% (2d6+3 vezes 10%) do seu valor real.
+<b>Teste: </b>Você pode avaliar objetos comuns ou conhecidos com um teste de Avaliação (CD 12). Falhar significa que você estima o valor entre 50% e 150% (2d6+3 vezes 10%) do seu valor real.
 
-Avaliar um item raro ou exótico requer um teste bem-sucedido contra CD 15, 20 ou superior. Se o teste for bem-sucedido, você estima o valor corretamente; falhar significa que não pode estimar o valor do item.
+Avaliar um item raro ou exótico exige um teste bem-sucedido contra CD 15, 20 ou superior. Se passar, você avalia o valor corretamente, mas se falhar, você não consegue estimar o valor do item.
 
-Uma lupa concede +2 de bônus de circunstância em testes de Avaliar envolvendo qualquer item pequeno ou altamente detalhado, como uma gema.
+Uma lente de aumento concede um bônus de circunstância de +2 em testes de Avaliação envolvendo itens pequenos ou muito detalhados, como gemas preciosas.
 
-Uma balança de mercador concede +2 de bônus de circunstância em testes de Avaliar envolvendo itens avaliados por peso, incluindo tudo feito de metais preciosos.
+Uma balança de mercador concede um bônus de circunstância de +2 em testes de Avaliação para itens cujo valor dependa do peso, incluindo qualquer objeto feito de metais preciosos.
 
 Esses bônus se acumulam.
 
@@ -1542,1378 +1542,1378 @@ Esses bônus se acumulam.
 <b>Ação: </b>Avaliar um item leva 1 minuto (dez ações de rodada completa consecutivas).
 
 
-<b>Tentar Novamente: </b>Não. Você não pode tentar novamente no mesmo objeto, independentemente do sucesso.
+<b>Tentar de novo: </b>Não. Você não pode tentar de novo no mesmo objeto, quer tenha tido sucesso ou não.
 
 
-<b>Especial: </b>Um anão recebe +2 de bônus racial em testes de Avaliar relacionados a itens de pedra ou metal porque anões estão familiarizados com itens valiosos de todos os tipos (especialmente os feitos de pedra ou metal).
+<b>Especial: </b>Anões recebem um bônus racial de +2 em testes de Avaliação relacionados a itens de pedra ou metal, pois são familiarizados com objetos valiosos de todos os tipos, especialmente feitos de pedra ou metal.
 
-O mestre de um familiar corvo ganha +3 de bônus em testes de Avaliar.
+O mestre de um corvo familiar recebe um bônus de +3 em testes de Avaliação.
 
-Um personagem com o talento Diligente recebe +2 de bônus em testes de Avaliar.
-
-
-<b>Sinergia: </b>Se você tem 5 níveis em qualquer perícia de Artesanato, ganha +2 de bônus em testes de Avaliar relacionados a itens feitos com essa perícia de Artesanato.
+Um personagem com o talento Diligente recebe um bônus de +2 em testes de Avaliação.
 
 
-<b>Não treinado: </b>Para itens comuns, falhar em um teste não treinado significa nenhuma estimativa. Para itens raros, sucesso significa uma estimativa de 50% a 150% (2d6+3 vezes 10%).
+<b>Sinergia: </b>Se você tiver 5 pontos em qualquer perícia de Ofício, recebe um bônus de +2 em testes de Avaliação relacionados a itens criados com esse Ofício.
+
+
+<b>Sem treinamento: </b>Para itens comuns, falhar em um teste sem treinamento significa não obter nenhuma estimativa. Para itens raros, ter sucesso gera uma estimativa de 50% a 150% (2d6+3 vezes 10%).
 ]]},
 
 
 
 
-[skl_decipher	]={n="Decifrar Escrita"	,b="Use esta perícia para montar o significado de runas antigas gravadas na parede de um templo abandonado, para entender o sentido de uma carta interceptada escrita na língua Infernal, para seguir as direções de um mapa do tesouro escrito em um alfabeto esquecido, ou para interpretar os misteriosos glifos pintados na parede de uma caverna."
+[skl_decipher	]={n="Decifrar escrita"	,b="Use esta perícia para entender o significado de runas antigas esculpidas na parede de um templo abandonado, compreender o sentido geral de uma carta interceptada em idioma Infernal, seguir orientações em um mapa do tesouro escrito em um alfabeto esquecido ou interpretar glifos misteriosos pintados em uma caverna."
 ,d=[[
-<b>Teste: </b>Você pode decifrar escrita em um idioma desconhecido ou uma mensagem escrita de forma incompleta ou arcaica.
+<b>Teste: </b>Você pode decifrar textos em línguas desconhecidas ou mensagens escritas de forma incompleta ou arcaica.
 
-O CD base é 20 para as mensagens mais simples, 25 para textos padrão, e 30 ou mais para escrita intrincada, exótica ou muito antiga.
+A CD base é 20 para as mensagens mais simples, 25 para textos comuns e 30 ou mais para escritas intrincadas, exóticas ou muito antigas.
 
-Se o teste for bem-sucedido, você entende o conteúdo geral de um texto de aproximadamente uma página (ou equivalente).
+Se passar no teste, você compreende o conteúdo geral de um texto de cerca de uma página (ou equivalente).
 
-Se o teste falhar, faça um teste de Sabedoria CD 5 para ver se evita tirar uma conclusão falsa sobre o texto. (Sucesso significa que você não tira uma conclusão falsa; falha significa que tira.)
+Se falhar, faça um teste de Sabedoria (CD 5) para ver se evita tirar uma conclusão falsa sobre o texto. (Passar no teste significa não tirar conclusões falsas, e falhar significa interpretar de forma errada).
 
-Ambos os testes de Decifrar Escrita e (se necessário) o teste de Sabedoria são feitos secretamente, de modo que você não pode saber se a conclusão que tirou é verdadeira ou falsa.
-
-
-<b>Ação: </b>Decifrar o equivalente a uma página de escrita leva 1 minuto (dez ações de rodada completa consecutivas).
+Tanto o teste de Decifrar escrita quanto o teste de Sabedoria, se necessário, são feitos em segredo pelo mestre, para que você não saiba se a conclusão tirada é verdadeira ou falsa.
 
 
-<b>Tentar novamente: </b>Não.
+<b>Ação: </b>Decifrar o equivalente a uma única página de texto leva 1 minuto (dez ações de rodada completa consecutivas).
 
 
-<b>Especial: </b>Um personagem com o talento Diligente recebe +2 de bônus em testes de Decifrar Escrita.
+<b>Tentar de novo: </b>Não.
 
 
-<b>Sinergia: </b>Se você tem 5 ou mais ranks em Decifrar Escrita, recebe +2 de bônus em testes de Usar Dispositivo Mágico envolvendo pergaminhos.
+<b>Especial: </b>Um personagem com o talento Diligente recebe um bônus de +2 em testes de Decifrar escrita.
+
+
+<b>Sinergia: </b>Se você tiver 5 ou mais pontos em Decifrar escrita, recebe um bônus de +2 em testes de Usar instrumento mágico envolvendo pergaminhos.
 ]]},
 
 
 
 
-[skl_forgery	]={n="Falsificação"	,b="Use esta perícia para falsificar uma ordem escrita da duquesa instruindo um carcereiro a libertar prisioneiros, criar um mapa do tesouro com aparência autêntica ou detectar falsificações que outros tentam passar como verdadeiras."
+[skl_forgery	]={n="Falsificação"	,b="Use esta perícia para falsificar ordens escritas de uma duquesa mandando soltar prisioneiros, criar um mapa do tesouro com aparência autêntica ou identificar documentos falsificados que tentem passar para você."
 ,d=[[
-<b>Teste: </b>Falsificação requer materiais de escrita adequados ao documento a ser falsificado, luz suficiente ou acuidade visual para ver os detalhes do que você está escrevendo, cera para selos (se apropriado) e algum tempo.
+<b>Teste: </b>Falsificar exige materiais de escrita adequados ao documento forjado, iluminação suficiente ou boa acuidade visual para enxergar detalhes do que escreve, cera para selos, quando apropriado, e algum tempo livre.
 
-Para falsificar um documento cuja caligrafia não é específica de uma pessoa (ordens militares, um decreto governamental, um livro-razão comercial ou similar), basta ter visto um documento semelhante antes, e você ganha +8 de bônus no seu teste.
+Para falsificar um documento cuja caligrafia não seja específica de uma pessoa, como ordens militares, decretos do governo, livros contábeis ou similares, você só precisa já ter visto um documento parecido antes e recebe um bônus de +8 no teste.
 
-Para falsificar uma assinatura, você precisa de um autógrafo da pessoa para copiar, e ganha +4 de bônus no teste.
+Para falsificar uma assinatura, você precisa de um autógrafo da pessoa para copiar e recebe um bônus de +4 no teste.
 
-Para falsificar um documento mais longo escrito à mão de uma pessoa específica, é necessário um grande exemplar da caligrafia dessa pessoa.
+Para falsificar um documento longo escrito com a letra de uma pessoa específica, é necessária uma amostra ampla da caligrafia dela.
 
-O teste de Falsificação é feito secretamente, de modo que você não sabe quão boa está sua falsificação.
+O teste de Falsificação é feito em segredo pelo mestre, para que você não tenha certeza de quão perfeita ficou a sua falsificação.
 
-Como com Disfarce, você nem precisa fazer um teste até que alguém examine o trabalho.
+Assim como em Disfarce, você nem precisa fazer um teste até que alguém examine o seu trabalho.
 
-Seu teste de Falsificação é oposto ao teste de Falsificação da pessoa que examina o documento para verificar sua autenticidade. O examinador recebe modificadores em seu teste se alguma das condições da tabela abaixo existir.
+Seu teste de Falsificação é resistido pelo teste de Falsificação de quem examinar o documento para verificar sua autenticidade. O examinador recebe modificadores no teste dele caso ocorra qualquer uma das condições da tabela abaixo
 
 <b c=ty7>Modificador(1)	Condição</b>
--2		<min_x=cur_x>Tipo de documento desconhecido ao leitor<min_x=0>
-+0		<min_x=cur_x>Tipo de documento parcialmente conhecido ao leitor<min_x=0>
-+2		<min_x=cur_x>Tipo de documento bem conhecido ao leitor<min_x=0>
--2		<min_x=cur_x>Caligrafia desconhecida ao leitor<min_x=0>
-+0		<min_x=cur_x>Caligrafia parcialmente conhecida ao leitor<min_x=0>
-+2		<min_x=cur_x>Caligrafia intimamente conhecida ao leitor<min_x=0>
--2		<min_x=cur_x>Leitor apenas revisa o documento casualmente<min_x=0>
+–2		<min_x=cur_x>Tipo de documento desconhecido pelo leitor<min_x=0>
++0		<min_x=cur_x>Tipo de documento pouco conhecido pelo leitor<min_x=0>
++2		<min_x=cur_x>Tipo de documento bem conhecido pelo leitor<min_x=0>
+–2		<min_x=cur_x>Caligrafia desconhecida pelo leitor<min_x=0>
++0		<min_x=cur_x>Caligrafia pouco conhecida pelo leitor<min_x=0>
++2		<min_x=cur_x>Caligrafia intimamente conhecida pelo leitor<min_x=0>
+–2		<min_x=cur_x>Leitor apenas passa os olhos casualmente pelo documento<min_x=0>
 
-1. Modificador de teste de Falsificação do leitor.
+1. Modificador do teste de Falsificação do leitor.
 
-Um documento que contradiz procedimentos, ordens ou conhecimentos prévios, ou que exige sacrifício por parte da pessoa que verifica o documento, pode aumentar a suspeita desse personagem (e assim criar circunstâncias favoráveis ao teste oposto de Falsificação do verificador).
+Um documento que contrarie procedimentos, ordens ou fatos conhecidos, ou que exija sacrifícios por parte de quem examina, pode aumentar as suspeitas dessa pessoa, criando circunstâncias favoráveis para o teste resistido de Falsificação dela.
 
 
 <b>Ação: </b>Falsificar um documento muito curto e simples leva cerca de 1 minuto.
 
-Um documento mais longo ou mais complexo leva 1d4 minutos por página.
+Um documento mais longo ou complexo leva 1d4 minutos por página.
 
 
-<b>Tentar novamente: </b>Normalmente, não. Uma nova tentativa nunca é possível depois que um leitor específico detecta uma falsificação específica. Mas o documento criado pelo falsificador ainda pode enganar outra pessoa.
+<b>Tentar de novo: </b>Normalmente não. Uma nova tentativa nunca é permitida após um determinado leitor descobrir a falsificação, embora o documento falsificado ainda possa enganar outras pessoas.
 
-O resultado de um teste de Falsificação para um documento específico deve ser usado para cada instância de um leitor diferente examinando o documento.
+O resultado do teste de Falsificação para um documento específico deve ser usado para cada leitor diferente que examinar a peça.
 
-Nenhum leitor pode tentar detectar uma falsificação particular mais de uma vez; se aquele teste oposto favorecer o falsificador, o leitor não pode tentar usar sua própria perícia novamente, mesmo que esteja suspeito do documento.
-
-
-<b>Especial: </b>Se você tem o talento Enganoso, recebe +2 de bônus em testes de Falsificação.
+Nenhum leitor pode tentar detectar uma falsificação específica mais de uma vez, pois se o teste resistido for favorável ao falsificador, o leitor não pode tentar de novo usando sua própria perícia, mesmo que desconfie do documento.
 
 
-<b>Restrição: </b>Falsificação depende da língua; portanto, para falsificar documentos e detectar falsificações, você deve ser capaz de ler e escrever a língua em questão.
+<b>Especial: </b>Se você tiver o talento Dissimulado, recebe um bônus de +2 em testes de Falsificação.
 
-Um bárbaro não pode aprender a perícia de Falsificação a menos que tenha aprendido a ler e escrever.
+
+<b>Restrição: </b>Falsificação depende do idioma, portanto, para forjar documentos e identificar falsificações, você precisa saber ler e escrever na língua em questão.
+
+Um bárbaro não pode aprender a perícia Falsificação a menos que tenha aprendido a ler e escrever.
 ]]},
 
 
 
 
-[skl_splcft	]={n="Conhecimento de Magia"	,b="Use esta perícia para identificar magias enquanto são lançadas ou magias já em efeito."
+[skl_splcft	]={n="Identificar magia"	,b="Use esta perícia para identificar magias enquanto são lançadas ou magias já ativas no local."
 ,d=[[
-<b c=ty7>Artes da Magia CD	Tarefa</b>
+<b c=ty7>CD de Identificar magia	Tarefa</b>
 
-13		<min_x=cur_x>Ao usar ler magia, identifique um glifo de proteção. Nenhuma ação necessária.<min_x=0>
+13		<min_x=cur_x>Ao usar ler magia, identificar um glifo de vigilância. Não requer ação.<min_x=0>
 
-15 + nível da magia	<min_x=cur_x>Identifique uma magia sendo lançada. (Você deve ver ou ouvir os componentes verbais ou somáticos da magia.) Nenhuma ação necessária. Sem nova tentativa.<min_x=0>
+15 + nível da magia	<min_x=cur_x>Identificar uma magia sendo lançada. (Você precisa ver ou ouvir os componentes verbais ou gestuais da magia). Não requer ação. Sem nova tentativa.<min_x=0>
 
-15 + nível da magia	<min_x=cur_x>Aprenda uma magia a partir de um livro de magias ou pergaminho (apenas feiticeiro). Não tente novamente essa magia até obter ao menos 1 rank em Artes da Magia (mesmo que encontre outra fonte para tentar aprender a magia). Requer 8 horas.<min_x=0>
+15 + nível da magia	<min_x=cur_x>Aprender uma magia a partir de um grimório ou pergaminho (apenas magos). Sem nova tentativa para essa magia até você obter ao menos 1 ponto em Identificar magia (mesmo se encontrar outra fonte para aprender). Requer 8 horas.<min_x=0>
 
-15 + nível da magia	<min_x=cur_x>Prepare uma magia a partir de um livro de magias emprestado (apenas feiticeiro). Uma tentativa por dia. Nenhum tempo extra necessário.<min_x=0>
+15 + nível da magia	<min_x=cur_x>Preparar uma magia a partir de um grimório emprestado (apenas magos). Uma tentativa por dia. Não requer tempo extra.<min_x=0>
 
-15 + nível da magia	<min_x=cur_x>Ao lançar detectar magia, determine a escola de magia envolvida na aura de um único item ou criatura que você pode ver. (Se a aura não for um efeito de magia, o CD é 15 + metade do nível do conjurador.) Nenhuma ação necessária.<min_x=0>
+15 + nível da magia	<min_x=cur_x>Ao lançar detectar magia, determinar a escola de magia da aura de um item ou criatura que você possa ver. (Se a aura não for efeito de magia, a CD é 15 + metade do nível de conjurador). Não requer ação.<min_x=0>
 
-19		<min_x=cur_x>Ao usar ler magia, identifique um símbolo. Nenhuma ação necessária.<min_x=0>
+19		<min_x=cur_x>Ao usar ler magia, identificar um símbolo. Não requer ação.<min_x=0>
 
-20 + nível da magia	<min_x=cur_x>Identifique uma magia que já está em vigor e em efeito. Você deve ser capaz de ver ou detectar os efeitos da magia. Nenhuma ação necessária. Sem nova tentativa.<min_x=0>
+20 + nível da magia	<min_x=cur_x>Identificar uma magia já ativa e em vigor. Você precisa ser capaz de ver ou detectar os efeitos da magia. Não requer ação. Sem nova tentativa.<min_x=0>
 
-20 + nível da magia	<min_x=cur_x>Identifique materiais criados ou moldados por magia, como notar que uma parede de ferro é resultado de uma magia parede de ferro. Nenhuma ação necessária. Sem nova tentativa.<min_x=0>
+20 + nível da magia	<min_x=cur_x>Identificar materiais criados ou moldados por magia, como notar que uma parede de ferro é fruto da magia muralha de ferro. Não requer ação. Sem nova tentativa.<min_x=0>
 
-20 + nível da magia	<min_x=cur_x>Decifre uma magia escrita (como um pergaminho) sem usar ler magia. Uma tentativa por dia. Requer ação de rodada completa.<min_x=0>
+20 + nível da magia	<min_x=cur_x>Decifrar uma magia escrita (como em pergaminho) sem usar ler magia. Uma tentativa por dia. Requer uma ação de rodada completa.<min_x=0>
 
-25 + nível da magia	<min_x=cur_x>Depois de rolar um teste de resistência contra uma magia que lhe tem como alvo, determine qual era essa magia. Nenhuma ação necessária. Sem nova tentativa.<min_x=0>
+25 + nível da magia	<min_x=cur_x>Após rolar um teste de resistência contra uma magia direcionada a você, determinar qual era essa magia. Não requer ação. Sem nova tentativa.<min_x=0>
 
-25		<min_x=cur_x>Identifique uma poção. Requer 1 minuto. Sem nova tentativa.<min_x=0>
+25		<min_x=cur_x>Identificar uma poção. Requer 1 minuto. Sem nova tentativa.<min_x=0>
 
-20		<min_x=cur_x>Desenhe um diagrama para permitir que âncora dimensional seja lançada sobre uma magia círculo mágico. Requer 10 minutos. Sem nova tentativa. Este teste é feito secretamente, de modo que você não conhece o resultado.<min_x=0>
+20		<min_x=cur_x>Desenhar um diagrama para permitir que âncora dimensional seja lançada junto com um círculo mágico. Requer 10 minutos. Sem nova tentativa. Este teste é feito em segredo pelo mestre para que você não saiba o resultado.<min_x=0>
 
-30 ou superior	<min_x=cur_x>Compreenda um efeito mágico estranho ou único, como os efeitos de uma corrente mágica. O tempo necessário varia. Sem nova tentativa.<min_x=0>
-
-
-<b>Teste: </b>Você pode identificar magias e efeitos mágicos. Os CDs para testes de Artes da Magia relacionados a várias tarefas estão resumidos na tabela acima.
+30 ou mais	<min_x=cur_x>Compreender um efeito mágico estranho ou único, como os efeitos de um riacho mágico. O tempo necessário varia. Sem nova tentativa.<min_x=0>
 
 
-<b>Ação: </b>Varia, conforme observado acima.
+<b>Teste: </b>Você pode identificar magias e efeitos mágicos. As CDs para testes de Identificar magia relacionados a várias tarefas estão resumidas na tabela acima.
 
 
-<b>Tentar novamente: </b>Veja acima.
+<b>Ação: </b>Varia, conforme indicado acima.
 
 
-<b>Especial: </b>Se você for um feiticeiro especialista, recebe +2 de bônus em testes de Artes da Magia ao lidar com uma magia ou efeito da sua escola de especialização.
+<b>Tentar de novo: </b>Veja acima.
 
-Você recebe penalidade de -5 ao lidar com uma magia ou efeito de uma escola proibida (e algumas tarefas, como aprender uma magia proibida, são simplesmente impossíveis).
 
-Se você tem o talento Aptidão Mágica, recebe +2 de bônus em testes de Artes da Magia.
+<b>Especial: </b>Se você for um mago especialista, recebe um bônus de +2 em testes de Identificar magia ao lidar com magias ou efeitos da sua escola de especialização.
+
+Você sofre uma penalidade de -5 ao lidar com magias ou efeitos de uma escola proibida, e certas tarefas, como aprender uma magia proibida, são simplesmente impossíveis.
+
+Se você tiver o talento Aptidão mágica, recebe um bônus de +2 em testes de Identificar magia.
 
 
 <b>Sinergia: </b>
 
-Se você tem 5 ou mais ranks em Conhecimento (arcana), recebe +2 de bônus em testes de Artes da Magia.
+Se você tiver 5 ou mais pontos em Conhecimento (arcano), recebe um bônus de +2 em testes de Identificar magia.
 
-Se você tem 5 ou mais ranks em Usar Dispositivo Mágico, recebe +2 de bônus em testes de Artes da Magia para decifrar magias em pergaminhos.
+Se você tiver 5 ou mais pontos em Usar instrumento mágico, recebe um bônus de +2 em testes de Identificar magia para decifrar magias em pergaminhos.
 
-Se você tem 5 ou mais ranks em Artes da Magia, recebe +2 de bônus em testes de Usar Dispositivo Mágico relacionados a pergaminhos.
+Se você tiver 5 ou mais pontos em Identificar magia, recebe um bônus de +2 em testes de Usar instrumento mágico relacionados a pergaminhos.
 
-Além disso, certas magias permitem que você obtenha informações sobre magia, desde que faça um teste de Artes da Magia bem-sucedido conforme detalhado na descrição da magia.
+Além disso, certas magias permitem obter informações sobre magia, desde que você passe em um teste de Identificar magia conforme detalhado na descrição da magia.
 ]]},
 
 
 
 
-[skl_search	]={n="Buscar"	,b="Você pode encontrar portas secretas, armadilhas simples, compartimentos ocultos e outros detalhes que não são imediatamente aparentes."
+[skl_search	]={n="Procurar"	,b="Você pode encontrar portas secretas, armadilhas simples, compartimentos ocultos e outros detalhes não perceptíveis de imediato."
 ,hr=[[
-Você pode usar esta perícia para encontrar tesouros ocultos e armadilhas.
+Você pode usar esta perícia para encontrar tesouros escondidos e armadilhas.
 ]]
 ,d=[[
-A perícia Percepção permite que você note algo, como um ladino se escondendo.
+A perícia Observar permite notar algo à vista, como um ladino escondido.
 
-A perícia Busca permite que um personagem perceba algum pequeno detalhe ou irregularidade mediante esforço ativo.
+A perícia Procurar permite que o personagem descubra pequenos detalhes ou irregularidades através de esforço ativo.
 
-Busca não permite que você encontre armadilhas complexas a menos que seja um ladino (veja Restrição, abaixo).
-
-
-<b>Teste: </b>Você geralmente deve estar a até 3 metros (10 pés) do objeto ou superfície a ser pesquisado.
+Procurar não permite encontrar armadilhas complexas a menos que você seja um ladino (veja Restrição abaixo).
 
 
-A tabela abaixo fornece CDs para tarefas típicas envolvendo a perícia Busca.
-
-<b c=ty7>Busca CD			Tarefa</b>
-
-10				<min_x=cur_x>Revire um baú cheio de tralha para encontrar um determinado item<min_x=0>
-
-20				<min_x=cur_x>Observe uma porta secreta típica ou uma armadilha simples<min_x=0>
-
-21 ou superior			<min_x=cur_x>Encontre uma armadilha não mágica difícil (apenas ladino)(1)<min_x=0>
-
-25 + nível da magia usada para criar a armadilha	<min_x=cur_x>Encontre uma armadilha mágica (apenas ladino)(1)<min_x=0>
-
-30				<min_x=cur_x>Observe uma porta secreta bem escondida<min_x=0>
-
-Varia(2)				<min_x=cur_x>Encontre uma pegada<min_x=0>
-
-1. Anões (mesmo que não sejam ladinos) podem usar Busca para encontrar armadilhas construídas em ou de pedra.
-
-2. Um teste de Busca bem-sucedido pode encontrar uma pegada ou sinal semelhante da passagem de uma criatura, mas não permitirá que você encontre ou siga um rastro. Veja o talento Rastrear para o CD apropriado.
+<b>Teste: </b>Em geral, você precisa estar a até 3 m do objeto ou superfície a ser revistada.
 
 
-<b>Ação: </b>Requer uma ação de rodada completa para buscar uma área de 1,5m x 1,5m ou um volume de mercadorias de 1,5m de lado.
+A tabela abaixo indica as CDs para tarefas típicas envolvendo a perícia Procurar
+
+<b c=ty7>CD de Procurar			Tarefa</b>
+
+10				<min_x=cur_x>Revirar um baú cheio de velharias para encontrar um item específico<min_x=0>
+
+20				<min_x=cur_x>Notar uma porta secreta comum ou uma armadilha simples<min_x=0>
+
+21 ou mais			<min_x=cur_x>Encontrar uma armadilha não mágica difícil (apenas ladinos)(1)<min_x=0>
+
+25 + nível da magia usada para criar a armadilha	<min_x=cur_x>Encontrar uma armadilha mágica (apenas ladinos)(1)<min_x=0>
+
+30				<min_x=cur_x>Notar uma porta secreta muito bem escondida<min_x=0>
+
+Varia(2)				<min_x=cur_x>Encontrar uma pegada<min_x=0>
+
+1. Anões, mesmo que não sejam ladinos, podem usar Procurar para encontrar armadilhas embutidas em pedra ou feitas de pedra.
+
+2. Um teste bem-sucedido de Procurar pode achar uma pegada ou sinal similar da passagem de uma criatura, mas não permite encontrar ou seguir uma trilha. Veja o talento Rastrear para a CD correspondente.
 
 
-<b>Especial: </b>Um elfo tem +2 de bônus racial em testes de Busca, e um meio-elfo tem +1 de bônus racial. Um elfo (mas não um meio-elfo) que simplesmente passe a até 1,5m de uma porta secreta ou oculta pode fazer um teste de Busca para encontrar essa porta.
+<b>Ação: </b>Leva uma ação de rodada completa para vasculhar uma área de 1,5 m por 1,5 m ou um volume de carga de 1,5 m de lado.
 
-Se você tem o talento Investigador, recebe +2 de bônus em testes de Busca.
 
-As magias runas explosivas, armadilha de fogo, glifo de proteção, símbolo e círculo de teletransporte criam armadilhas mágicas que um ladino pode encontrar ao fazer um teste de Busca bem-sucedido e então pode tentar desarmar usando Desativar Dispositivo.
+<b>Especial: </b>Um elfo tem um bônus racial de +2 em testes de Procurar, e um meio-elfo tem um bônus racial de +1. Um elfo, mas não um meio-elfo, que simplesmente passe a até 1,5 m de uma porta secreta ou oculta pode fazer um teste de Procurar para encontrá-la.
 
-Identificar a localização de uma magia armadilha tem CD 23.
+Se você tiver o talento Investigador, recebe um bônus de +2 em testes de Procurar.
 
-Crescimento de espinhos e pedras de espinho criam armadilhas mágicas que podem ser encontradas usando Busca, mas contra as quais testes de Desativar Dispositivo não têm sucesso. Veja as descrições individuais das magias para detalhes.
+As magias runas explosivas, armadilha de fogo, glifo de vigilância, símbolo e círculo de teletransporte criam armadilhas mágicas que um ladino pode encontrar com um teste bem-sucedido de Procurar e depois tentar desarmar usando Operar mecanismo.
 
-Magias de abjuração ativas a até 3 metros (10 pés) uma da outra por 24 horas ou mais criam flutuações de energia quase invisíveis. Essas flutuações concedem +4 de bônus em testes de Busca para localizar tais magias de abjuração.
+Identificar a localização da magia laço tem CD 23.
+
+Crescimento de espinhos e pedras pontiagudas criam armadilhas mágicas que podem ser encontradas com Procurar, mas contra as quais testes de Operar mecanismo não funcionam. Consulte as descrições de cada magia para mais detalhes.
+
+Magias de abjuração ativas a até 3 m umas das outras por 24 horas ou mais criam flutuações de energia levemente visíveis. Essas flutuações concedem um bônus de +4 em testes de Procurar para localizar tais magias de abjuração.
 
 
 <b>Sinergia: </b>
 
-Se você tem 5 ou mais ranks em Busca, recebe +2 de bônus em testes de Sobrevivência para encontrar ou seguir rastros.
+Se você tiver 5 ou mais pontos em Procurar, recebe um bônus de +2 em testes de Sobrevivência para encontrar ou seguir rastros.
 
-Se você tem 5 ou mais ranks em Conhecimento (arquitetura e engenharia), recebe +2 de bônus em testes de Busca para encontrar portas secretas ou compartimentos ocultos.
+Se você tiver 5 ou mais pontos em Conhecimento (arquitetura e engenharia), recebe um bônus de +2 em testes de Procurar para encontrar portas secretas ou compartimentos ocultos.
 
 
-<b>Restrição: </b>Embora qualquer pessoa possa usar Busca para encontrar uma armadilha cujo CD seja 20 ou inferior, apenas um ladino pode usar Busca para localizar armadilhas com CDs mais altos. (Exceção: A magia encontrar armadilhas permite temporariamente que um clérigo use a perícia Busca como se fosse um ladino.)
+<b>Restrição: </b>Embora qualquer um possa usar Procurar para achar armadilhas com CD 20 ou menor, apenas um ladino pode usar Procurar para localizar armadilhas com CDs maiores. (Exceção, a magia encontrar armadilhas permite temporariamente que um clérigo use a perícia Procurar como se fosse um ladino).
 
-Um anão, mesmo que não seja ladino, pode usar a perícia Busca para encontrar uma armadilha difícil (com CD superior a 20) se a armadilha for construída em ou de pedra. Ele ganha +2 de bônus racial no teste de Busca graças à sua habilidade de percepção de pedra.
+Um anão, mesmo não sendo ladino, pode usar a perícia Procurar para encontrar armadilhas difíceis, com CD maior que 20, se a armadilha for feita de pedra ou construída na rocha. Ele recebe um bônus racial de +2 no teste de Procurar pela sua habilidade de sexto sentido para rochas.
 ]]},
 
 
 
 
-[skl_spot	]={n="Percepção"	,b="Use esta perícia para notar bandidos à espera de emboscada, para ver um ladino espreitando nas sombras, para ver através de um disfarce, para ler lábios, ou para ver a centopéia monstruosa na pilha de lixo."
+[skl_spot	]={n="Observar"	,b="Use esta perícia para notar bandidos esperando em emboscada, avistar um ladino escondido nas sombras, enxergar através de um disfarce, ler lábios ou notar uma centopeia monstruosa em uma pilha de lixo."
 ,d=[[
-<b>Teste: </b>A perícia de Percepção é usada principalmente para detectar personagens ou criaturas que estejam se escondendo.
+<b>Teste: </b>A perícia Observar serve principalmente para detectar personagens ou criaturas que estejam escondidos.
 
-Normalmente, seu teste de Percepção é oposto ao teste de Esconder da criatura que tenta não ser vista.
+Normalmente, seu teste de Observar é resistido pelo teste de Esconder-se da criatura que tenta não ser vista.
 
-Às vezes, uma criatura não está se escondendo intencionalmente, mas ainda assim é difícil de ver, portanto um teste de Percepção bem-sucedido é necessário para percebê-la.
+Às vezes, uma criatura não está se escondendo de propósito, mas ainda é difícil de enxergar, tornando necessário um teste bem-sucedido de Observar para notá-la.
 
-Um resultado de teste de Percepção maior que 20 geralmente permite que você perceba uma criatura invisível próxima, embora não possa realmente vê-la.
+Um resultado no teste de Observar maior que 20 geralmente permite que você perceba a presença de uma criatura invisível perto de você, embora não possa enxergá-la diretamente.
 
-Percepção também é usada para detectar alguém disfarçado (veja a perícia de Disfarce) e para ler lábios quando você não pode ouvir ou entender o que alguém está dizendo.
+Observar também é usada para detectar alguém disfarçado (veja a perícia Disfarce) e para ler lábios quando você não consegue ouvir ou entender o que alguém está falando.
 
 
-<b c=ty7>Distância de Início: </b>Testes de Percepção podem ser solicitados para determinar a distância em que um encontro começa.
+<b c=ty7>Distância inicial: </b>Testes de Observar podem ser solicitados para determinar a distância na qual um encontro se inicia.
 
-Aplica-se uma penalidade a esses testes, dependendo da distância entre os dois indivíduos ou grupos.
+Uma penalidade se aplica nesses testes dependendo da distância entre os dois indivíduos ou grupos.
 
-Uma penalidade adicional pode ser aplicada se o personagem que faz o teste de Percepção estiver distraído (não concentrado em observar).
+Uma penalidade adicional pode ser aplicada se o personagem que faz o teste de Observar estiver distraído, sem prestar atenção plena aos arredores.
 
 <b c=ty7>Penalidade	Condição</b>
--1	Por cada 10 pés de distância
--5	Observador distraído
+–1	A cada 3 m de distância
+–5	Observador distraído
 
 
-<b c=ty7>Ler Lábios: </b>Para entender o que alguém está dizendo lendo os lábios, você deve estar a até 30 pés do falante, ser capaz de vê-lo falar e compreender a língua do falante. (Este uso da perícia depende da língua.)
+<b c=ty7>Ler lábios: </b>Para entender o que alguém está dizendo através da leitura labial, você precisa estar a até 9 m do interlocutor, conseguir vê-lo falar e compreender o idioma falado. (Este uso da perícia depende do idioma).
 
-O CD base é 15, mas aumenta para fala complexa ou falante inarticulado.
+A CD base é 15, mas aumenta para falas complexas ou para oradores que falem de forma enrolada.
 
-Você deve manter linha de visão para os lábios que está lendo.
+Você precisa manter linha de visão direta com os lábios da pessoa observada.
 
-Se seu teste de Percepção for bem-sucedido, você pode entender o conteúdo geral de um minuto de fala, mas normalmente ainda perde alguns detalhes.
+Se passar no teste de Observar, você consegue entender o conteúdo geral de um minuto de fala, mas ainda pode deixar passar certos detalhes.
 
-Se o teste falhar por 4 ou menos, você não consegue ler os lábios do falante.
+Se falhar por 4 ou menos, você não consegue ler os lábios do orador.
 
-Se o teste falhar por 5 ou mais, você tira uma conclusão incorreta sobre a fala.
+Se falhar por 5 ou mais, você tira uma conclusão incorreta sobre o que foi dito.
 
-O teste é rolado secretamente neste caso, de modo que você não sabe se teve sucesso ou errou por 5.
-
-
-<b>Ação: </b>Variável.
-
-Sempre que você tem a chance de perceber algo de forma reativa, pode fazer um teste de Percepção sem usar uma ação.
-
-Tentar perceber algo que você não viu antes é uma ação de movimento.
-
-Para ler lábios, você deve se concentrar por um minuto completo antes de fazer o teste de Percepção, e não pode realizar nenhuma outra ação (exceto mover-se até metade da velocidade) durante esse minuto.
+O teste é rolado em segredo pelo mestre neste caso, para que você não saiba se teve sucesso ou se errou por 5.
 
 
-<b>Tentar Novamente: </b>Sim.
+<b>Ação: </b>Varia.
 
-Você pode tentar perceber algo que não viu antes sem penalidade.
+Sempre que você tiver a chance de notar algo de forma reativa, pode fazer um teste de Observar sem gastar ações.
+
+Tentar notar algo que você não conseguiu ver antes é uma ação de movimento.
+
+Para ler lábios, você precisa se concentrar por um minuto inteiro antes de fazer o teste de Observar, não podendo realizar nenhuma outra ação além de se mover com até metade do deslocamento durante esse minuto.
+
+
+<b>Tentar de novo: </b>Sim.
+
+Você pode tentar observar algo que não conseguiu ver antes sem sofrer penalidades.
 
 Você pode tentar ler lábios uma vez por minuto.
 
 
-<b>Especial: </b>Uma criatura fascinada recebe penalidade de -4 em testes de Percepção feitos como reações.
+<b>Especial: </b>Uma criatura fascinada sofre uma penalidade de -4 em testes de Observar feitos como reações.
 
-Se você tem o talento Alerta, recebe bônus de +2 em testes de Percepção.
+Se você tiver o talento Prontidão, recebe um bônus de +2 em testes de Observar.
 
-Um patrulheiro ganha bônus em testes de Percepção ao usar esta perícia contra um inimigo favorecido.
+Um patrulheiro recebe bônus em testes de Observar ao usar esta perícia contra um inimigo predileto.
 
-Um elfo tem bônus racial de +2 em testes de Percepção.
+Um elfo tem um bônus racial de +2 em testes de Observar.
 
-Um meio-elfo tem bônus racial de +1 em testes de Percepção.
+Um meio-elfo tem um bônus racial de +1 em testes de Observar.
 
-O mestre de um familiar falcão ganha bônus de +3 em testes de Percepção em áreas iluminadas ou com luz do dia.
+O mestre de um falcão familiar recebe um bônus de +3 em testes de Observar sob a luz do dia ou em áreas iluminadas.
 
-O mestre de um familiar coruja ganha bônus de +3 em testes de Percepção em áreas sombreadas ou escuras.
+O mestre de uma coruja familiar recebe um bônus de +3 em testes de Observar na penumbra ou em áreas escuras.
 ]]},
 
 
 
 
-[skl_listen	]={n="Escutar"	,b="Use esta perícia para ouvir inimigos que se aproximam, detectar alguém que se esgueira por trás de você ou escutar a conversa de outra pessoa."
+[skl_listen	]={n="Ouvir"	,b="Use esta perícia para escutar inimigos se aproximando, detectar alguém se esgueirando por trás ou ouvir conversas alheias às escondidas."
 ,hr=[[
-Você pode usar esta perícia para detectar monstros ocultos em masmorras.
+Você pode usar esta perícia para detectar monstros escondidos em masmorras.
 ]]
 ,d=[[
-<b>Teste: </b>Seu teste de Ouvir é feito contra um CD que reflete o quão silencioso é o som que você pode ouvir, ou é oposto ao teste de Mover Silenciosamente do alvo.
+<b>Teste: </b>Seu teste de Ouvir é feito contra uma CD que reflete o quão baixo é o som que você pode escutar, ou é resistido pelo teste de Mover-se silenciosamente do seu alvo.
 
 <b c=ty7>CD		Som</b>
 
--10		Uma batalha
+–10		Uma batalha
 
 0		Pessoas conversando(1)
 
-5		<min_x=cur_x>Uma pessoa em armadura média caminhando em passo lento (10 pés/rodada) tentando não fazer barulho<min_x=0>
+5		<min_x=cur_x>Uma pessoa com armadura média andando devagar (3 m por rodada) tentando não fazer barulho<min_x=0>
 
-10		<min_x=cur_x>Uma pessoa sem armadura caminhando em passo lento (15 pés/rodada) tentando não fazer barulho<min_x=0>
+10		<min_x=cur_x>Uma pessoa sem armadura andando devagar (4,5 m por rodada) tentando não fazer barulho<min_x=0>
 
-15		<min_x=cur_x>Um ladino de 1º nível usando Mover Silenciosamente para se esgueirar diante do ouvinte<min_x=0>
+15		<min_x=cur_x>Um ladino de nível 1 usando Mover-se silenciosamente para passar pelo ouvinte<min_x=0>
 
 15		Pessoas sussurrando(1)
 
 19		Um gato espreitando
 
-30		Uma coruja deslizando para atacar
+30		Uma coruja voando silenciosamente para dar o bote
 
-1. Se você superar o CD em 10 ou mais, consegue entender o que está sendo dito, assumindo que compreende a língua.
+1. Se superar a CD por 10 ou mais, você consegue entender o que está sendo dito, desde que compreenda o idioma.
 
 
 <b c=ty7>Modificador de CD	Condição</b>
 +5		Através de uma porta
 +15		Através de uma parede de pedra
-+1		Por cada 10 pés de distância
++1		A cada 3 m de distância
 +5		Ouvinte distraído
 
-No caso de pessoas tentando ficar em silêncio, os CDs da tabela podem ser substituídos por testes de Mover Silenciosamente, onde o CD indicado seria a média dos resultados desses testes.
-
-
-<b>Ação: </b>Variável.
-
-Sempre que você tem a chance de ouvir algo de forma reativa (como quando alguém faz barulho ou você entra em uma nova área), pode fazer um teste de Ouvir sem usar uma ação.
-
-Tentar ouvir algo que você não ouviu antes é uma ação de movimento.
-
-
-<b>Tentar Novamente: </b>Sim. Você pode tentar ouvir algo que não ouviu anteriormente sem penalidade.
-
-
-<b>Especial: </b>Quando vários personagens escutam a mesma coisa, um único rolamento de 1d20 pode ser usado para todos os testes de Ouvir individuais.
-
-Uma criatura fascinada recebe penalidade de -4 em testes de Ouvir feitos como reações.
-
-Se você tem o talento Alerta, recebe bônus de +2 em testes de Ouvir.
-
-Um patrulheiro recebe bônus em testes de Ouvir ao usar esta perícia contra um inimigo favorecido.
-
-Um elfo, gnomo ou halfling tem bônus racial de +2 em testes de Ouvir.
-
-Um meio-elfo tem bônus racial de +1 em testes de Ouvir.
-
-Um personagem dormindo pode fazer testes de Ouvir com penalidade de -10. Um teste bem-sucedido desperta o dorminhoco.
-]]},
-
-
-
-
-[skl_heal	]={n="Cura"	,b="Use esta perícia para impedir que um amigo gravemente ferido morra, ajudar outros a se recuperarem mais rápido de ferimentos, impedir que seu amigo sucumba ao veneno de uma wyvern, ou tratar doenças."
-,hr=[[
-Use esta perícia para ajudar outros a se recuperarem mais rápido de ferimentos, sangramentos ou envenenamento.
-
-<b>Primeiros Socorros: </b>Faça um teste de Cura CD 15. Se obtiver sucesso, o alvo recupera 1/4 dos pontos de vida máximos.
-
-Se exceder o CD em 5 ou mais, adicione seu bônus de Sabedoria a essa quantidade.
-
-Uma criatura pode se beneficiar desta habilidade apenas uma vez por combate.
-
-<b>Tratar Sangramento: </b>Faça um teste de Cura CD 15. Se obtiver sucesso, os efeitos de sangramento são removidos do alvo.
-
-<b>Tratar Veneno: </b>Faça um teste de Cura CD 15. Se obtiver sucesso, os efeitos de veneno são removidos do alvo.
-]]
-,d=[[
-<b>Teste: </b>O CD e o efeito dependem da tarefa que você tenta.
-
-<b c=ty7>CD\t\tTask Heal</b>
-15\t\tPrimeiros Socorros
-15\t\tCuidados de Longo Prazo
-15\t\t<min_x=cur_x>Tratar ferimento de caltrop, crescimento de espinhos ou pedras de espinhos<min_x=0>
-CD de teste de resistência ao veneno\tTratar veneno
-CD de teste de resistência à doença\tTratar doença
-
-
-<b c=ty7>Primeiros Socorros: </b>Você normalmente usa primeiros socorros para salvar um personagem moribundo.
-
-Se um personagem tem pontos de vida negativos e está perdendo pontos de vida (na taxa de 1 por rodada, 1 por hora ou 1 por dia), você pode estabilizá-lo.
-
-Um personagem estabilizado não recupera pontos de vida, mas deixa de perdê-los.
-
-
-<b c=ty7>Cuidados de Longo Prazo: </b>Fornecer cuidados de longo prazo significa tratar uma pessoa ferida por um dia ou mais.
-
-Se o seu teste de Cura for bem-sucedido, o paciente recupera pontos de vida ou pontos de atributo (perdidos por dano de atributo) ao dobro da taxa normal:
-
-2 pontos de vida por nível por 8 horas completas de descanso em um dia, ou 4 pontos de vida por nível para cada dia completo de descanso;
-
-2 pontos de atributo por 8 horas completas de descanso em um dia, ou 4 pontos de atributo para cada dia completo de descanso.
-
-Você pode atender até seis pacientes ao mesmo tempo.
-
-Você precisa de alguns itens e suprimentos (curativos, pomadas etc.) que são fáceis de encontrar em terras civilizadas.
-
-Fornecer cuidados de longo prazo conta como atividade leve para o curandeiro.
-
-Você não pode dar cuidados de longo prazo a si mesmo.
-
-
-<b c=ty7>Tratar Ferimento de Caltrop, Crescimento de Espinhos ou Pedras de Espinhos: </b>Uma criatura ferida ao pisar em um caltrop move-se a metade da velocidade normal.
-
-Um teste de Cura bem-sucedido remove essa penalidade de movimento.
-
-Uma criatura ferida por uma magia de crescimento de espinhos ou pedras de espinhos deve ter sucesso em um teste de Reflexo ou sofrerá ferimentos que reduzem sua velocidade em um terço.
-
-Outro personagem pode remover essa penalidade gastando 10 minutos para curar os ferimentos da vítima e obtendo sucesso em um teste de Cura contra o CD da magia.
-
-
-<b c=ty7>Tratar Veneno: </b>Tratar veneno significa cuidar de um único personagem que foi envenenado e que ainda receberá mais dano do veneno (ou sofrerá algum outro efeito).
-
-Cada vez que o personagem envenenado faz um teste de resistência contra o veneno, você faz um teste de Cura.
-
-O personagem envenenado usa o seu resultado de teste ou seu próprio teste de resistência, o que for maior.
-
-
-<b c=ty7>Tratar Doença: </b>Tratar uma doença significa cuidar de um único personagem doente.
-
-Cada vez que ele ou ela faz um teste de resistência contra os efeitos da doença, você faz um teste de Cura.
-
-O personagem doente usa o seu resultado de teste ou seu próprio teste de resistência, o que for maior.
-
-
-<b>Ação: </b>Fornecer primeiros socorros, tratar um ferimento ou tratar veneno é uma ação padrão.
-
-Tratar uma doença ou cuidar de uma criatura ferida por uma magia de crescimento de espinhos ou pedras de espinhos leva 10 minutos de trabalho.
-
-Fornecer cuidados de longo prazo requer 8 horas de atividade leve.
-
-
-<b>Tentar Novamente: </b>Varia.
-
-De modo geral, você não pode tentar um teste de Cura novamente sem prova da falha do teste original.
-
-Você sempre pode refazer um teste para fornecer primeiros socorros, assumindo que o alvo da tentativa anterior ainda está vivo.
-
-
-<b>Especial: </b>Um personagem com o talento Autossuficiente recebe +2 de bônus em testes de Cura.
-
-Um kit de curandeiro concede +2 de bônus circunstancial em testes de Cura.
-]]},
-
-
-
-
-[skl_survival	]={n="Sobrevivência"	,b="Use esta perícia para seguir rastros, caçar caça selvagem, guiar um grupo com segurança através de terras geladas, identificar sinais de que ursos coruja vivem nas proximidades, prever o tempo ou evitar areia movediça e outros perigos naturais."
-,d=[[
-<b>Teste: </b>Você pode manter a si mesmo e aos outros seguros e alimentados na selva.
-
-
-A tabela abaixo fornece os CDs para várias tarefas que requerem testes de Sobrevivência.
-
-<b c=ty7>Sobrevivência CD	Tarefa</b>
-
-10		<min_x=cur_x>Sobreviver na selva. Mova até metade da sua velocidade de deslocamento enquanto caça e coleta (não são necessários suprimentos de comida ou água). Você pode prover comida e água para uma pessoa adicional a cada 2 pontos que seu resultado de teste exceder 10.<min_x=0>
-
-15		<min_x=cur_x>Ganhe um bônus de +2 em todos os testes de resistência de Fortitude contra clima severo enquanto se move até metade da sua velocidade de deslocamento, ou ganhe um bônus de +4 se permanecer imóvel. Você pode conceder o mesmo bônus a outro personagem a cada 1 ponto que seu resultado de teste de Sobrevivência exceder 15.<min_x=0>
-
-15		<min_x=cur_x>Evite se perder ou evitar perigos naturais, como areia movediça.<min_x=0>
-
-15		<min_x=cur_x>Preveja o clima até 24 horas antes. A cada 5 pontos que seu resultado de teste de Sobrevivência exceder 15, você pode prever o clima para um dia adicional.<min_x=0>
-
-Variável		<min_x=cur_x>Siga rastros (veja o talento Rastrear).<min_x=0>
-
-
-Sobrevivência não permite que você siga rastros difíceis a menos que seja um ranger ou possua o talento Rastrear (veja a seção Restrição abaixo).
-
-
-<b>Ação: </b>Variável.
-
-Um único teste de Sobrevivência pode representar atividade ao longo de horas ou de um dia inteiro.
-
-Um teste de Sobrevivência feito para encontrar rastros é pelo menos uma ação de rodada completa, e pode levar ainda mais tempo.
-
-
-<b>Tentar novamente: </b>Variável.
-
-Para sobreviver na selva ou para ganhar o bônus de teste de resistência de Fortitude mencionado na tabela acima, você faz um teste de Sobrevivência a cada 24 horas. O resultado desse teste vale até que o próximo teste seja feito.
-
-Para evitar se perder ou evitar perigos naturais, você faz um teste de Sobrevivência sempre que a situação exigir. Repetir o teste para evitar se perder em uma situação específica ou evitar um perigo natural específico não é permitido.
-
-Para encontrar rastros, você pode refazer um teste falhado após 1 hora (ao ar livre) ou 10 minutos (em ambientes fechados) de busca.
-
-
-<b>Restrição: </b>Enquanto qualquer pessoa pode usar Sobrevivência para encontrar rastros (independentemente do CD), ou para seguir rastros quando o CD da tarefa é 10 ou menor.
-
-Apenas um ranger (ou um personagem com o talento Rastrear) pode usar Sobrevivência para seguir rastros quando a tarefa tem um CD maior.
-
-
-<b>Especial: </b>Se você tem 5 ou mais ranks em Sobrevivência, pode determinar automaticamente onde está o verdadeiro norte em relação a você.
-
-Um ranger ganha um bônus em testes de Sobrevivência ao usar esta perícia para encontrar ou seguir os rastros de um inimigo favorecido.
-
-Se você possui o talento Autossuficiente, recebe um bônus de +2 em testes de Sobrevivência.
-
-
-<b>Sinergia: </b>
-
-Se você tem 5 ou mais ranks em Sobrevivência, recebe um bônus de +2 em testes de Conhecimento (natureza).
-
-Se você tem 5 ou mais ranks em Conhecimento (masmorras), recebe um bônus de +2 em testes de Sobrevivência feitos enquanto subterrâneo.
-
-Se você tem 5 ou mais ranks em Conhecimento (natureza), recebe um bônus de +2 em testes de Sobrevivência em ambientes naturais acima do solo (aquático, deserto, floresta, colina, pântano, montanhas e planícies).
-
-Se você tem 5 ou mais ranks em Conhecimento (geografia), recebe um bônus de +2 em testes de Sobrevivência para evitar se perder ou evitar perigos naturais.
-
-Se você tem 5 ou mais ranks em Conhecimento (os planos), recebe um bônus de +2 em testes de Sobrevivência feitos em outros planos.
-
-Se você tem 5 ou mais ranks em Busca, recebe um bônus de +2 em testes de Sobrevivência para encontrar ou seguir rastros.
-]]},
-
-
-
-
-[skl_sense	]={n="Intuição"	,b="Use esta perícia para perceber quando alguém está lhe enganando, para discernir mensagens ocultas em conversas, ou para sentir quando alguém está sendo influenciado magicamente."
-,hr=[[
-Um teste bem-sucedido de Intuição permite que você evite ser enganado (veja a perícia Enganação)
-]]
-,d=[[
-Esta perícia representa sensibilidade à linguagem corporal, hábitos de fala e maneirismos dos outros.
-
-<b>Teste: </b>Um teste bem-sucedido permite que você evite ser enganado (veja a perícia Enganação).
-
-Você também pode usar esta perícia para determinar quando "algo está estranho" (ou seja, algo fora do normal está acontecendo) ou para avaliar a confiabilidade de alguém.
-
-<b c=ty7>Intuição CD	Tarefa</b>
-20		Pressentimento
-25 ou 15		Sentir encantamento
-Variável		Discernir mensagem secreta
-
-
-<b c=ty7>Pressentimento: </b>Este uso da perícia envolve fazer uma avaliação intuitiva da situação social.
-
-Você pode sentir, pelo comportamento de outro, que algo está errado, como ao conversar com um impostor.
-
-Alternativamente, pode sentir que alguém é confiável.
-
-
-<b c=ty7>Encantamento: </b>Você pode perceber que o comportamento de alguém está sendo influenciado por um efeito de encantamento (por definição, um efeito que afeta a mente), mesmo que a pessoa não esteja ciente disso.
-
-O CD usual é 25, mas se o alvo estiver dominado (veja dominar pessoa), o CD é apenas 15 devido ao alcance limitado das atividades do alvo.
-
-
-<b c=ty7>Discernir Mensagem Secreta: </b>Você pode usar Intuição para detectar que uma mensagem oculta está sendo transmitida via a perícia Enganação.
-
-Nesse caso, seu teste de Intuição é oposto ao teste de Enganação do personagem que transmite a mensagem.
-
-Para cada parte da informação da mensagem que falta, você recebe penalidade de -2 no seu teste de Intuição.
-
-Se você obtiver sucesso por 4 ou menos, sabe que algo oculto está sendo comunicado, mas não aprende nada específico sobre o conteúdo.
-
-Se superar o CD por 5 ou mais, intercepta e entende a mensagem.
-
-Se falhar por 4 ou menos, não detecta nenhuma comunicação oculta.
-
-Se falhar por 5 ou mais, infere alguma informação falsa.
-
-
-<b>Ação: </b>Tentar obter informação com Intuição geralmente leva ao menos 1 minuto, e você pode passar a noite inteira tentando entender as pessoas ao seu redor.
-
-
-<b>Tentar novamente: </b>Não, embora você possa fazer um teste de Intuição para cada teste de Enganação feito contra você.
-
-
-<b>Especial: </b>Um ranger ganha um bônus em testes de Intuição ao usar esta perícia contra um inimigo favorecido.
-
-Se você possui o talento Negociador, recebe um bônus de +2 em testes de Intuição.
-
-
-<b>Sinergia: </b>Se você tem 5 ou mais ranks em Intuição, recebe um bônus de +2 em testes de Diplomacia.
-]]},
-
-
-
-
-[skl_diplomacy	]={n="Diplomacia"	,b="Esta perícia representa a habilidade de causar a impressão correta nos outros, negociar efetivamente e influenciar as pessoas."
-,d=[[
-Use esta perícia para persuadir o chambelão a deixá-lo ver o rei, negociar a paz entre tribos bárbaras em guerra, ou convencer os magos ogros que o capturaram a resgatá-lo para seus amigos ao invés de torcer seus membros um a um.
-
-Diplomacia inclui etiqueta, graça social, tato, sutileza e habilidade com as palavras.
-
-Um personagem habilidoso conhece as regras formais e informais de conduta, expectativas sociais, formas corretas de tratamento, etc.
-
-
-<b>Teste: </b>Você pode mudar a atitude de outros (personagens não-jogadores) com um teste de Diplomacia bem-sucedido; veja a barra lateral Influenciando Atitudes de NPCs, abaixo, para CD básicos.
-
-Em negociações, os participantes rolam testes de Diplomacia opostos, e o vencedor ganha a vantagem.
-
-Testes opostos também resolvem situações quando dois defensores ou diplomatas defendem casos opostos em uma audiência perante um terceiro.
-
-
-<b>Ação: </b>Mudar a atitude de outros com Diplomacia geralmente leva ao menos 1 minuto completo (10 ações de rodada completa consecutivas).
-
-Em algumas situações, esse requisito de tempo pode aumentar consideravelmente.
-
-Um teste de Diplomacia apressado pode ser feito como ação de rodada completa, mas você recebe penalidade de -10 no teste.
-
-
-<b>Tentar novamente: </b>Opcional, mas não recomendado porque tentativas geralmente não funcionam.
-
-Mesmo que o teste inicial de Diplomacia tenha sucesso, o outro personagem pode ser persuadido apenas até certo ponto, e uma nova tentativa pode causar mais dano que benefício.
-
-Se o teste inicial falhar, o outro personagem provavelmente ficará ainda mais firme em sua posição, e uma nova tentativa será inútil.
-
-
-<b>Especial: </b>Um elfo-mestiço tem bônus racial de +2 em testes de Diplomacia.
-
-Se você possui o talento Negociador, ganha bônus de +2 em testes de Diplomacia.
-
-
-<b>Sinergia: </b>Se você tem 5 ou mais ranks em Blefar, Conhecimento (nobreza e realeza) ou Intuição, ganha bônus de +2 em testes de Diplomacia.
-
-
-<b>Influenciando Atitudes de NPCs: </b>Use a tabela abaixo para determinar a eficácia dos testes de Diplomacia (ou testes de Carisma) feitos para influenciar a atitude de um personagem não-jogador, ou testes de empatia selvagem feitos para influenciar a atitude de um animal ou besta mágica.
-
-<b c=ty7>Atitude Inicial	Nova Atitude (CD para alcançar)</b>
-
-		Hostil	Desfavorável	Indiferente	Amigável	Prestativo
-
-Hostil		<< 20	20	25	35	50
-
-Desfavorável	<< 5	5	15	25	40
-
-Indiferente	-	<< 1	1	15	30
-
-Amigável		-	-	<< 1	1	20
-
-Prestativo		-	-	-	<< 1	1
-
-
-<b c=ty7>Atitude		Significado			Ações Possíveis</b>
-
-Hostil		Tomará riscos para feri-lo	<min_x=cur_x>Atacar, interferir, insultar, fugir<min_x=0>
-
-Desfavorável	Deseja-lhe o mal		<min_x=cur_x>Enganar, fofocar, evitar, observar suspeitosamente, insultar<min_x=0>
-
-Indiferente	Não se importa muito		<min_x=cur_x>Interação social esperada<min_x=0>
-
-Amigável		Deseja-lhe bem		<min_x=cur_x>Conversar, aconselhar, oferecer ajuda limitada, defender<min_x=0>
-
-Prestativo		Tomará riscos para ajudá-lo	<min_x=cur_x>Proteger, apoiar, curar, auxiliar<min_x=0>
-]]},
-
-
-
-
-[skl_intimidate	]={n="Intimidação"	,b="Use esta perícia para fazer um valentão recuar, assustar um oponente, ou fazer um prisioneiro lhe dar a informação que deseja."
-,hr=[[
-Você pode usar esta perícia para enfraquecer a determinação de um oponente em combate.
-
-Faça um teste de Intimidação oposto ao teste de nível do alvo (1d20 + nível do personagem + bônus de Sabedoria + modificadores nos testes de resistência contra medo). Se vencer, o alvo fica abalado por 1 rodada. Essa duração aumenta 1 rodada a cada 5 pontos que você superar o teste do alvo.
-
-Um personagem abalado recebe penalidade de -2 em rolagens de ataque e testes de resistência.
-
-Você pode intimidar apenas um oponente que esteja a até 6 quadrados e que possa vê-lo e ouvi-lo.
-
-Usar Intimidação na mesma criatura apenas prolonga a duração; não cria uma condição de medo mais forte.
-]]
-,d=[[
-Intimidação inclui ameaças verbais e linguagem corporal.
-
-<b>Teste: </b>Você pode mudar o comportamento de outro com um teste bem-sucedido.
-
-Seu teste de Intimidação é oposto ao teste de nível modificado do alvo (1d20 + nível do personagem ou Dados de Vida + bônus de Sabedoria do alvo [se houver] + modificadores nos testes de resistência contra medo).
-
-
-Se você superar o resultado do teste do alvo, pode tratar o alvo como amigável, mas apenas para as ações realizadas enquanto ele permanecer intimidado.
-
-Ou seja, o alvo mantém sua atitude normal, mas conversará, aconselhará, oferecerá ajuda limitada ou defenderá você enquanto intimidado. Veja a perícia Diplomacia, acima, para detalhes adicionais.
-
-O efeito dura enquanto o alvo permanecer em sua presença, e por 1d6×10 minutos depois.
-
-Após esse tempo, a atitude padrão do alvo em relação a você muda para hostil (ou, se normalmente hostil, para desfavorável).
-
-
-Se você falhar no teste por 5 ou mais, o alvo lhe fornece informações incorretas ou inúteis, ou de outra forma frustra seus esforços.
-
-
-<b c=ty7>Demoralizar Oponente: </b>Você também pode usar Intimidação para enfraquecer a determinação de um oponente em combate.
-
-Para isso, faça um teste de Intimidação oposto ao teste de nível modificado do alvo (veja acima).
-
-Se vencer, o alvo fica abalado por 1 rodada.
-
-Um personagem abalado recebe penalidade de -2 em rolagens de ataque, testes de habilidade e testes de resistência.
-
-Você pode intimidar apenas um oponente que você ameaça em combate corpo a corpo e que possa vê-lo.
-
-
-<b>Ação: </b>Variável.
-
-Mudar o comportamento de outro requer 1 minuto de interação.
-
-Intimidar um oponente em combate é uma ação padrão.
-
-
-<b>Tentar novamente: </b>Opcional, mas não recomendado porque tentativas geralmente não funcionam.
-
-Mesmo que o teste inicial tenha sucesso, o outro personagem pode ser intimidado apenas até certo ponto, e uma nova tentativa não ajuda.
-
-Se o teste inicial falhar, o outro personagem provavelmente ficará ainda mais resoluto em resistir ao intimidador, e uma nova tentativa será inútil.
-
-
-<b>Especial: </b>Você ganha bônus de +4 no seu teste de Intimidação para cada categoria de tamanho que for maior que o alvo.
-
-Por outro lado, recebe penalidade de -4 no teste de Intimidação para cada categoria de tamanho que for menor que o alvo.
-
-Um personagem imune ao medo não pode ser intimidado, nem criaturas não inteligentes.
-
-Se você tem o talento Persuasivo, ganha bônus de +2 em testes de Intimidação.
-
-
-<b>Sinergia: </b>Se você tem 5 ou mais ranks em Blefar, ganha bônus de +2 em testes de Intimidação.
-]]},
-
-
-
-
-[skl_bluff	]={n="Blefar"	,b="Você pode tornar o escandaloso ou o falso plausível, ou usar linguagem ambígua ou insinuação para transmitir uma mensagem secreta a outro personagem."
-,hr=[[
-Você pode usar Blefar para enganar um oponente em combate corpo a corpo (de modo que ele não consiga desviar efetivamente do seu próximo ataque). Esse tipo de ação é chamado de Finta.
-
-Faça um teste de Blefar oposto ao teste de Intuição do seu alvo. Se vencer, o alvo perde seu bônus de Destreza à classe de armadura (se houver) para o próximo ataque corpo a corpo que você fizer contra ele.
-
-Esse ataque deve ser realizado até o final do seu próximo turno.
-]]
-,d=[[
-A perícia abrange atuação, enganação, conversa rápida, desvio, prevaricação e linguagem corporal enganosa.
-
-Use um blefe para semear confusão temporária, fazer alguém virar e olhar onde você aponta, ou simplesmente parecer inocente.
-
-
-<b>Teste: </b>Um teste de Bluff é oposto ao teste de Sense Motive do alvo. Veja a tabela anexa para exemplos de diferentes tipos de blefes e o modificador ao teste de Sense Motive do alvo para cada um.
-
-Circunstâncias favoráveis e desfavoráveis pesam muito no resultado de um blefe.
-
-Dois fatores podem pesar contra você: o blefe é difícil de acreditar, ou a ação que o alvo é solicitado a fazer vai contra seus interesses, natureza, personalidade, ordens ou similares.
-
-Se for importante, você pode distinguir entre um blefe que falha porque o alvo não acredita nele e um que falha porque pede demais ao alvo.
-
-Por exemplo, se o alvo recebe um bônus de +10 no seu teste de Sense Motive porque o blefe exige algo arriscado, e o teste de Sense Motive tem sucesso por 10 ou menos, então o alvo não viu tanto o blefe, mas mostrou relutância em aceitá-lo.
-
-Um alvo que obtém sucesso por 11 ou mais viu através do blefe.
-
-Um teste de Bluff bem-sucedido indica que o alvo reage como você deseja, pelo menos por um curto período (geralmente 1 rodada ou menos) ou acredita em algo que você quer que ele acredite. Contudo, Bluff não é uma magia de sugestão.
-
-Um blefe requer interação entre você e o alvo. Criaturas que não o conhecem não podem ser enganadas.
-
-
-<b c=ty7>Fintar em Combate: </b>Você também pode usar Bluff para enganar um oponente em combate corpo a corpo (de modo que ele não consiga desviar eficazmente do seu próximo ataque).
-
-Para fintar, faça um teste de Bluff oposto ao teste de Sense Motive do seu alvo, mas neste caso o alvo pode adicionar seu bônus de ataque base ao rolamento, junto com quaisquer outros modificadores aplicáveis.
-
-Se o resultado do seu teste de Bluff exceder o resultado desse teste especial de Sense Motive, o alvo perde seu bônus de Destreza na CA (se houver) para o próximo ataque corpo a corpo que você fizer contra ele.
-
-Este ataque deve ser realizado até o seu próximo turno.
-
-Fintar dessa forma contra um não-humanoide é difícil, pois é mais complicado ler a linguagem corporal de uma criatura estranha; você recebe penalidade de -4 no seu teste de Bluff.
-
-Contra uma criatura com Inteligência animal (1 ou 2) é ainda mais difícil; você recebe penalidade de -8.
-
-Contra uma criatura não inteligente, é impossível.
-
-Fintar em combate não provoca ataque de oportunidade.
-
-
-<b c=ty7>Criando uma Distração para Esconder-se: </b>Você pode usar a perícia Bluff para ajudar a se esconder.
-
-Um teste de Bluff bem-sucedido lhe dá a distração momentânea necessária para tentar um teste de Esconder enquanto as pessoas estão cientes de sua presença.
-
-
-
-
-<b c=ty7>Entregando uma Mensagem Secreta: </b>Você pode usar Bluff para transmitir uma mensagem a outro personagem sem que os demais a compreendam.
-
-A CD é 15 para mensagens simples, ou 20 para mensagens complexas, especialmente aquelas que dependem de transmitir novas informações.
-
-Falha de 4 ou menos significa que você não consegue transmitir a mensagem.
-
-Falha de 5 ou mais significa que alguma informação falsa foi implícita ou inferida.
-
-Qualquer pessoa ouvindo a troca pode fazer um teste de Sense Motive oposto ao teste de Bluff que você fez para transmitir, a fim de interceptar sua mensagem (veja Sense Motive).
+No caso de pessoas tentando ficar em silêncio, as CDs da tabela podem ser substituídas por testes de Mover-se silenciosamente, caso em que a CD indicada seria a média dos resultados.
 
 
 <b>Ação: </b>Varia.
 
-Um teste de Bluff feito como parte de interação geral sempre leva ao menos 1 rodada (e é ao menos uma ação de rodada completa), mas pode demorar muito mais se você tentar algo elaborado.
+Sempre que você tiver a chance de ouvir algo de forma reativa, como quando alguém faz barulho ou quando você entra em uma nova área, pode fazer um teste de Ouvir sem gastar ações.
 
-Um teste de Bluff feito para fintar em combate ou criar uma distração para se esconder é uma ação padrão.
-
-Um teste de Bluff feito para entregar uma mensagem secreta não requer ação; faz parte da comunicação normal.
+Tentar escutar algo que você não conseguiu ouvir antes é uma ação de movimento.
 
 
-<b>Tentar Novamente: </b>Varia.
-
-Geralmente, um teste de Bluff falho em interação social deixa o alvo muito desconfiado para que você tente novamente nas mesmas circunstâncias, mas você pode tentar novamente livremente em testes de Bluff feitos para fintar em combate.
-
-Repetições também são permitidas ao tentar enviar uma mensagem, mas você pode tentar tal repetição apenas uma vez por rodada. Cada repetição tem a mesma chance de falha de comunicação.
+<b>Tentar de novo: </b>Sim. Você pode tentar ouvir algo que não conseguiu escutar antes sem sofrer penalidades.
 
 
-<b>Especial: </b>Um patrulheiro ganha bônus em testes de Bluff ao usar esta perícia contra um inimigo favorito.
+<b>Especial: </b>Quando vários personagens estão escutando a mesma coisa, uma única rolagem de 1d20 pode ser usada para os testes de Ouvir de todos os indivíduos.
 
-O mestre de um familiar serpente ganha bônus de +3 em testes de Bluff.
+Uma criatura fascinada sofre uma penalidade de -4 em testes de Ouvir feitos como reações.
 
-Se você tem a façanha Persuasivo, recebe bônus de +2 em testes de Bluff.
+Se você tiver o talento Prontidão, recebe um bônus de +2 em testes de Ouvir.
+
+Um patrulheiro recebe bônus em testes de Ouvir ao usar esta perícia contra um inimigo predileto.
+
+Um elfo, gnomo ou halfling tem um bônus racial de +2 em testes de Ouvir.
+
+Um meio-elfo tem um bônus racial de +1 em testes de Ouvir.
+
+Um personagem adormecido pode fazer testes de Ouvir com penalidade de -10. Um teste bem-sucedido acorda quem está dormindo.
+]]},
 
 
-Sinergia: <b>Se você tem 5 ou mais ranks em Bluff, recebe bônus de +2 em testes de Diplomacia, Intimidação e Prestidigitação, bem como em testes de Disfarce feitos quando sabe que está sendo observado e tenta agir em personagem.</b>
 
-Exemplos de Bluff: 
-<b></b>
 
-<b c=ty7>Sense Motive Modifier	Example Circumstances</b>
+[skl_heal	]={n="Cura"	,b="Use esta perícia para impedir que um companheiro gravemente ferido morra, ajudar outros a se recuperarem mais rápido de ferimentos, evitar que um amigo sucumba ao ferrão de uma serpe ou tratar doenças."
+,hr=[[
+Use esta perícia para ajudar outros a se recuperarem mais rápido de ferimentos, sangramento ou envenenamento.
 
--5			<min_x=cur_x>O alvo quer acreditar em você.<min_x=0>
+<b>Primeiros socorros: </b>Faça um teste de Cura (CD 15). Se passar, o alvo recupera 1/4 dos seus PV máximos.
+
+Se superar a CD por 5 ou mais, adicione seu bônus de Sabedoria a essa quantidade.
+
+Uma criatura só pode se beneficiar desta habilidade uma vez por batalha.
+
+<b>Tratar sangramento: </b>Faça um teste de Cura (CD 15). Se passar, os efeitos de sangramento são removidos do alvo.
+
+<b>Curar veneno: </b>Faça um teste de Cura (CD 15). Se passar, os efeitos de veneno são removidos do alvo.
+]]
+,d=[[
+<b>Teste: </b>A CD e o efeito dependem da tarefa que você tentar realizar.
+
+<b c=ty7>CD		Tarefa de Cura</b>
+15		Primeiros socorros
+15		Cuidados prolongados
+15		<min_x=cur_x>Tratar ferimentos de abrolhos, crescimento de espinhos ou pedras pontiagudas<min_x=0>
+CD do teste de veneno	Curar veneno
+CD do teste de doença	Tratar doença
+
+
+<b c=ty7>Primeiros socorros: </b>Você costuma usar primeiros socorros para salvar um personagem à beira da morte.
+
+Se um personagem estiver com pontos de vida negativos e perdendo vida, na proporção de 1 por rodada, 1 por hora ou 1 por dia, você pode estabilizá-lo.
+
+Um personagem estabilizado não recupera pontos de vida na hora, mas para de perdê-los.
+
+
+<b c=ty7>Cuidados prolongados: </b>Prestar cuidados prolongados significa tratar de uma pessoa ferida por um dia ou mais.
+
+Se o seu teste de Cura for bem-sucedido, o paciente recupera pontos de vida ou pontos de atributo perdidos por dano temporário com o dobro da taxa normal,
+
+sendo 2 pontos de vida por nível para 8 horas completas de descanso no dia, ou 4 pontos de vida por nível para cada dia inteiro de repouso absoluto,
+
+e 2 pontos de atributo para 8 horas completas de descanso no dia, ou 4 pontos de atributo para cada dia inteiro de repouso absoluto.
+
+Você pode cuidar de até seis pacientes ao mesmo tempo.
+
+Você precisa de alguns suprimentos médicos, como ataduras e pomadas, fáceis de encontrar em terras civilizadas.
+
+Prestar cuidados prolongados conta como atividade leve para o curramenteiro.
+
+Você não pode prestar cuidados prolongados a si mesmo.
+
+
+<b c=ty7>Tratar ferimento de abrolhos, crescimento de espinhos ou pedras pontiagudas: </b>Uma criatura ferida ao pisar em abrolhos se move com metade do deslocamento normal.
+
+Um teste bem-sucedido de Cura remove essa penalidade de movimento.
+
+Uma criatura ferida pelas magias crescimento de espinhos ou pedras pontiagudas precisa passar em um teste de Reflexos ou sofrerá lesões que reduzem seu deslocamento em um terço.
+
+Outro personagem pode remover essa penalidade gastando 10 minutos para tratar os ferimentos da vítima e passando em um teste de Cura contra a CD da magia.
+
+
+<b c=ty7>Tratar veneno: </b>Tratar veneno significa cuidar de um personagem que foi envenenado e que ainda sofrerá mais dano ou outros efeitos da toxina.
+
+Cada vez que o personagem envenenado fizer um teste de resistência contra o veneno, você faz um teste de Cura.
+
+O personagem envenenado usa o resultado do seu teste ou a própria rolagem de resistência dele, o que for maior.
+
+
+<b c=ty7>Tratar doença: </b>Tratar uma doença significa cuidar de um personagem doente.
+
+Cada vez que ele fizer um teste de resistência contra os efeitos da enfermidade, você faz um teste de Cura.
+
+O personagem doente usa o resultado do seu teste ou a própria rolagem de resistência dele, o que for maior.
+
+
+<b>Ação: </b>Prestar primeiros socorros, tratar um ferimento ou tratar veneno é uma ação padrão.
+
+Tratar uma doença ou cuidar de uma criatura ferida por crescimento de espinhos ou pedras pontiagudas exige 10 minutos de trabalho.
+
+Prestar cuidados prolongados exige 8 horas de atividade leve.
+
+
+<b>Tentar de novo: </b>Varia.
+
+De modo geral, você não pode tentar um teste de Cura de novo sem uma evidência clara de que o teste anterior falhou.
+
+Você sempre pode tentar novamente prestar primeiros socorros, desde que o alvo da tentativa anterior ainda esteja vivo.
+
+
+<b>Especial: </b>Um personagem com o talento Autossuficiente recebe um bônus de +2 em testes de Cura.
+
+Um kit de primeiros socorros concede a você um bônus de circunstância de +2 em testes de Cura.
+]]},
+
+
+
+
+[skl_survival	]={n="Sobrevivência"	,b="Use esta perícia para seguir rastros, caçar animais selvagens, guiar um grupo em segurança por terras ermas congeladas, identificar sinais de que ursos-coruja habitam por perto, prever o clima ou evitar areia movediça e outros perigos naturais."
+,d=[[
+<b>Teste: </b>Você pode manter a si mesmo e aos seus companheiros alimentados e protegidos na natureza.
+
+
+A tabela abaixo apresenta as CDs para várias tarefas da perícia Sobrevivência
+
+<b c=ty7>CD de Sobrevivência	Tarefa</b>
+
+10		<min_x=cur_x>Viver da terra na natureza. Mover-se com até metade do seu deslocamento de viagem enquanto caça e coleta recursos, sem precisar de suprimentos de comida ou água. Você pode prover comida e água para mais uma pessoa a cada 2 pontos pelos quais o seu teste superar 10.<min_x=0>
+
+15		<min_x=cur_x>Receber +2 de bônus em todos os testes de Fortitude contra clima severo movendo-se com até metade do seu deslocamento de viagem, ou +4 de bônus se permanecer parado. Você pode conceder esse mesmo bônus a mais um personagem para cada 1 ponto pelo qual o seu teste superar 15.<min_x=0>
+
+15		<min_x=cur_x>Evitar se perder ou escapar de perigos naturais, como areia movediça.<min_x=0>
+
+15		<min_x=cur_x>Prever o tempo com até 24 horas de antecedência. Para cada 5 pontos pelos quais o seu teste superar 15, você prevê o clima com mais um dia de antecedência.<min_x=0>
+
+Varia		<min_x=cur_x>Seguir rastros (veja o talento Rastrear).<min_x=0>
+
+
+Sobrevivência não permite seguir rastros difíceis a menos que você seja um patrulheiro ou possua o talento Rastrear, conforme a seção Restrição abaixo.
+
+
+<b>Ação: </b>Varia.
+
+Um único teste de Sobrevivência pode representar atividades ao longo de várias horas ou de um dia inteiro.
+
+Um teste de Sobrevivência feito para encontrar rastros é pelo menos uma ação de rodada completa, podendo levar ainda mais tempo.
+
+
+<b>Tentar de novo: </b>Varia.
+
+Para viver da terra ou ganhar bônus em testes de Fortitude conforme a tabela acima, você faz um teste de Sobrevivência a cada 24 horas. O resultado desse teste permanece válido até o próximo teste ser feito.
+
+Para evitar se perder ou escapar de perigos naturais, você faz um teste sempre que a situação exigir. Novas tentativas para evitar se perder em uma situação específica ou escapar de um perigo imediato não são permitidas.
+
+Para encontrar rastros, você pode tentar de novo após 1 hora de buscas a céu aberto ou após 10 minutos em ambientes fechados.
+
+
+<b>Restrição: </b>Qualquer personagem pode usar Sobrevivência para encontrar rastros, independentemente da CD, ou para seguir pegadas quando a CD da tarefa for 10 ou menor.
+
+Apenas um patrulheiro, ou alguém com o talento Rastrear, consegue usar Sobrevivência para seguir rastros quando a tarefa tiver uma CD mais alta.
+
+
+<b>Especial: </b>Se você tiver 5 ou mais pontos em Sobrevivência, consegue determinar automaticamente onde fica o norte verdadeiro em relação à sua posição.
+
+Um patrulheiro recebe bônus em testes de Sobrevivência ao usar esta perícia para encontrar ou seguir rastros de um inimigo predileto.
+
+Se você tiver o talento Autossuficiente, recebe um bônus de +2 em testes de Sobrevivência.
+
+
+<b>Sinergia: </b>
+
+Se você tiver 5 ou mais pontos em Sobrevivência, recebe um bônus de +2 em testes de Conhecimento (natureza).
+
+Se você tiver 5 ou mais pontos em Conhecimento (masmorras), recebe um bônus de +2 em testes de Sobrevivência realizados no subterrâneo.
+
+Se você tiver 5 ou mais pontos em Conhecimento (natureza), recebe um bônus de +2 em testes de Sobrevivência em ambientes naturais na superfície, como aquático, deserto, floresta, colina, pântano, montanhas e planícies.
+
+Se você tiver 5 ou mais pontos em Conhecimento (geografia), recebe um bônus de +2 em testes de Sobrevivência para evitar se perder ou escapar de perigos naturais.
+
+Se você tiver 5 ou mais pontos em Conhecimento (os planos), recebe um bônus de +2 em testes de Sobrevivência feitos em outros planos.
+
+Se você tiver 5 ou mais pontos em Procurar, recebe um bônus de +2 em testes de Sobrevivência para encontrar ou seguir rastros.
+]]},
+
+
+
+
+[skl_sense	]={n="Sentir motivação"	,b="Use esta perícia para perceber quando alguém está blefando com você, identificar mensagens secretas em conversas ou pressentir quando alguém está sob controle mágico."
+,hr=[[
+Um teste bem-sucedido de Sentir motivação permite evitar ser enganado por um blefe (veja a perícia Blefar).
+]]
+,d=[[
+Esta perícia representa a sensibilidade à linguagem corporal, hábitos de fala e maneirismos das outras pessoas.
+
+<b>Teste: </b>Um teste bem-sucedido permite evitar ser enganado por um blefe (veja a perícia Blefar).
+
+Você também pode usar esta perícia para pressentir algo suspeito no ar ou avaliar a confiabilidade de alguém.
+
+<b c=ty7>CD de Sentir motivação	Tarefa</b>
+20		Intuição
+25 ou 15		Sentir encantamento
+Varia		Discernir mensagem secreta
+
+
+<b c=ty7>Intuição: </b>O uso dessa perícia envolve uma avaliação instintiva da situação social.
+
+Você pode sentir pela atitude da outra pessoa que há algo de errado, como quando está conversando com um impostor.
+
+Da mesma forma, você pode sentir que alguém é realmente de confiança.
+
+
+<b c=ty7>Sentir encantamento: </b>Você consegue perceber que o comportamento de alguém está sendo manipulado por um efeito de encantamento, mesmo que a própria pessoa não perceba isso.
+
+A CD comum é 25, mas se o alvo estiver dominado, conforme a magia dominar pessoa, a CD cai para 15 devido ao repertório limitado de ações da vítima.
+
+
+<b c=ty7>Discernir mensagem secreta: </b>Você pode usar Sentir motivação para notar que uma mensagem oculta está sendo transmitida através da perícia Blefar.
+
+Nesse caso, seu teste de Sentir motivação é resistido pelo teste de Blefar do personagem que transmite a mensagem.
+
+Para cada informação importante sobre a mensagem que você não souber, sofre uma penalidade de -2 no teste de Sentir motivação.
+
+Se passar por 4 ou menos, você percebe que algo secreto está sendo comunicado, mas não descobre o conteúdo exato.
+
+Se superar a CD por 5 ou mais, você intercepta e compreende a mensagem por completo.
+
+Se falhar por 4 ou menos, você não percebe nenhuma comunicação oculta.
+
+Se falhar por 5 ou mais, você tira uma conclusão falsa sobre a conversa.
+
+
+<b>Ação: </b>Tentar obter informações com Sentir motivação geralmente leva pelo menos 1 minuto, e você pode passar uma noite inteira observando para entender as pessoas ao seu redor.
+
+
+<b>Tentar de novo: </b>Não, embora você possa fazer um teste de Sentir motivação para cada teste de Blefar feito contra você.
+
+
+<b>Especial: </b>Um patrulheiro recebe bônus em testes de Sentir motivação ao usar esta perícia contra um inimigo predileto.
+
+Se você tiver o talento Negociador, recebe um bônus de +2 em testes de Sentir motivação.
+
+
+<b>Sinergia: </b>Se você tiver 5 ou mais pontos em Sentir motivação, recebe um bônus de +2 em testes de Diplomacia.
+]]},
+
+
+
+
+[skl_diplomacy	]={n="Diplomacia"	,b="Esta perícia representa a capacidade de causar uma boa impressão, negociar com eficiência e influenciar as pessoas."
+,d=[[
+Use esta perícia para convencer o camareiro a deixá-lo ver o rei, negociar a paz entre tribos bárbaras rivais ou persuadir ogros magos captores a pedir resgate aos seus amigos em vez de arrancar seus membros um por um.
+
+Diplomacia engloba etiqueta, elegância social, tato, sutileza e o dom com as palavras.
+
+Um personagem hábil conhece as regras formais e informais de conduta, expectativas sociais, formas corretas de tratamento e assim por diante.
+
+
+<b>Teste: </b>Você pode mudar a atitude de personagens do mestre com um teste bem-sucedido de Diplomacia, conforme a tabela de Influenciando a Atitude de PdMs abaixo para as CDs básicas.
+
+Em negociações, os participantes rolam testes resistidos de Diplomacia, e quem vencer assume a vantagem.
+
+Testes resistidos também resolvem situações em que dois defensores ou diplomatas apresentam argumentos opostos em uma audiência perante um terceiro.
+
+
+<b>Ação: </b>Mudar a atitude de alguém com Diplomacia geralmente leva pelo menos 1 minuto completo (10 ações de rodada completa consecutivas).
+
+Em algumas situações, esse tempo necessário pode ser bem maior.
+
+Um teste apressado de Diplomacia pode ser feito como uma ação de rodada completa, mas você sofre uma penalidade de -10 no teste.
+
+
+<b>Tentar de novo: </b>Opcional, mas não recomendado porque novas tentativas geralmente não funcionam.
+
+Mesmo se o primeiro teste for bem-sucedido, o outro personagem só pode ser persuadido até certo ponto, e insistir pode fazer mais mal do que bem.
+
+Se o teste inicial falhar, o outro personagem provavelmente se tornará ainda mais firme em sua posição, tornando nova tentativa inútil.
+
+
+<b>Especial: </b>Um meio-elfo tem um bônus racial de +2 em testes de Diplomacia.
+
+Se você tiver o talento Negociador, recebe um bônus de +2 em testes de Diplomacia.
+
+
+<b>Sinergia: </b>Se você tiver 5 ou mais pontos em Blefar, Conhecimento (nobreza e realeza) ou Sentir motivação, recebe um bônus de +2 em testes de Diplomacia.
+
+
+<b>Influenciando a atitude de PdMs: </b>Consulte a tabela abaixo para determinar a eficácia dos testes de Diplomacia, ou de Carisma, feitos para influenciar a atitude de um personagem do mestre, ou testes de empatia selvagem feitos para acalmar um animal ou besta mágica.
+
+<b c=ty7>Atitude inicial	Nova atitude (CD para alcançar)</b>
+
+		Hostil	Pouco amig.	Indiferente	Amigável	Prestativo
+
+Hostil		<< 20	20	25	35	50
+
+Pouco amigável	<< 5	5	15	25	40
+
+Indiferente	-	<< 1	1	15	30
+
+Amigável	-	—	<< 1	1	20
+
+Prestativo	-	—	-	<< 1	1
+
+
+<b c=ty7>Atitude		Significado			Ações possíveis</b>
+
+Hostil		Assume riscos para ferir você	<min_x=cur_x>Atacar, interferir, xingar, fugir<min_x=0>
+
+Pouco amigável	Deseja o seu mal		<min_x=cur_x>Enganar, fofocar, evitar, vigiar com desconfiança, insultar<min_x=0>
+
+Indiferente	Não se importa muito		<min_x=cur_x>Interação socialmente esperada<min_x=0>
+
+Amigável	Deseja o seu bem		<min_x=cur_x>Conversar, aconselhar, oferecer ajuda limitada, defender você<min_x=0>
+
+Prestativo	Assume riscos para ajudar você	<min_x=cur_x>Proteger, dar cobertura, curar, socorrer<min_x=0>
+]]},
+
+
+
+
+[skl_intimidate	]={n="Intimidação"	,b="Use esta perícia para fazer um valentão recuar, apavorar um oponente ou fazer um prisioneiro confessar as informações que você quer."
+,hr=[[
+Você pode usar esta perícia para abalar a determinação de um oponente em combate.
+
+Faça um teste de Intimidação resistido pelo teste de nível do alvo (1d20 + nível de personagem + bônus de Sabedoria + modificadores em testes contra medo). Se vencer, o alvo fica abalado por 1 rodada. Essa duração aumenta em 1 rodada para cada 5 pontos pelos quais você superar o teste do alvo.
+
+Um personagem abalado sofre uma penalidade de -2 nas jogadas de ataque e testes de resistência.
+
+Você só pode intimidar um oponente que esteja a até 6 quadrados de distância e consiga ver e ouvir você.
+
+Usar Intimidação na mesma criatura apenas estende a duração do efeito, sem criar uma condição de medo mais forte.
+]]
+,d=[[
+Intimidação inclui ameaças verbais e postura corporal imponente.
+
+<b>Teste: </b>Você pode mudar o comportamento de outra pessoa com um teste bem-sucedido.
+
+Seu teste de Intimidação é resistido pelo teste modificado de nível do alvo (1d20 + nível de personagem ou Dados de Vida + bônus de Sabedoria do alvo, se houver, + modificadores do alvo contra medo).
+
+
+Se você superar o resultado do teste do alvo, pode tratá-lo como amigável, mas apenas para ações realizadas enquanto ele permanecer intimidado.
+
+Isto é, o alvo mantém sua atitude original por dentro, mas conversará, dará conselhos, oferecerá ajuda limitada ou falará a seu favor enquanto estiver intimidado. Veja a perícia Diplomacia acima para detalhes adicionais.
+
+O efeito dura enquanto o alvo permanecer na sua presença e por mais 1d6×10 minutos depois disso.
+
+Passado esse tempo, a atitude padrão do alvo em relação a você se torna pouco amigável, ou hostil se já era pouco amigável antes.
+
+
+Se você falhar no teste por 5 ou mais, o alvo fornece informações falsas ou inúteis, ou atrapalha os seus esforços de alguma outra forma.
+
+
+<b c=ty7>Desmoralizar oponente: </b>Você também pode usar Intimidação para abalar a coragem de um adversário no combate.
+
+Para fazer isso, realize um teste de Intimidação resistido pelo teste de nível do alvo, como explicado acima.
+
+Se vencer, o alvo fica abalado por 1 rodada.
+
+Um personagem abalado sofre uma penalidade de -2 nas jogadas de ataque, testes de atributo e testes de resistência.
+
+Você só pode intimidar um oponente que ameace em combate corpo a corpo e que consiga enxergar você.
+
+
+<b>Ação: </b>Varia.
+
+Mudar o comportamento de alguém exige 1 minuto de conversa.
+
+Intimidar um oponente no combate é uma ação padrão.
+
+
+<b>Tentar de novo: </b>Opcional, mas não recomendado porque novas tentativas geralmente não funcionam.
+
+Mesmo se o teste inicial for bem-sucedido, o outro personagem só pode ser intimidado até certo ponto, e insistir não ajuda.
+
+Se o teste inicial falhar, o outro personagem provavelmente se tornará ainda mais firme em resistir ao intimidador, tornando nova tentativa inútil.
+
+
+<b>Especial: </b>Você recebe um bônus de +4 no seu teste de Intimidação para cada categoria de tamanho que for maior do que o seu alvo.
+
+Por outro lado, sofre uma penalidade de -4 no teste para cada categoria de tamanho que for menor do que o seu alvo.
+
+Personagens imunes a medo não podem ser intimidados, assim como criaturas sem Inteligência.
+
+Se você tiver o talento Persuasivo, recebe um bônus de +2 em testes de Intimidação.
+
+
+<b>Sinergia: </b>Se você tiver 5 ou mais pontos em Blefar, recebe um bônus de +2 em testes de Intimidação.
+]]},
+
+
+
+
+[skl_bluff	]={n="Blefar"	,b="Você pode fazer o absurdo ou o falso parecer plausível, ou usar duplo sentido e insinuações para passar uma mensagem secreta a outro personagem."
+,hr=[[
+Você pode usar Blefar para enganar um oponente em combate corpo a corpo, de modo que ele não consiga se esquivar do seu próximo ataque com eficiência. Essa ação é chamada de Finta.
+
+Faça um teste de Blefar resistido pelo teste de Sentir motivação do alvo. Se vencer, o alvo perde o bônus de Destreza na CA, se houver, para o próximo ataque corpo a corpo que você fizer contra ele.
+
+Esse ataque deve ser feito até o final do seu próximo turno.
+]]
+,d=[[
+A perícia engloba encenação, trapaça, lábia rápida, dissimulação, meias-verdades e linguagem corporal enganosa.
+
+Use um blefe para semear confusão temporária, fazer alguém olhar para onde você aponta ou simplesmente parecer inofensivo.
+
+
+<b>Teste: </b>Um teste de Blefar é resistido pelo teste de Sentir motivação do alvo. Veja a tabela abaixo com exemplos de blefes e os modificadores aplicados ao teste de Sentir motivação do alvo.
+
+Circunstâncias favoráveis e desfavoráveis pesam bastante no resultado de um blefe.
+
+Duas situações pesam contra você, quando o blefe é difícil de acreditar ou quando a ação exigida vai contra os interesses, natureza, personalidade ou ordens do alvo.
+
+Se for importante, você pode distinguir entre um blefe que falha porque o alvo não acreditou e outro que falha porque exigia demais dele.
+
+Por exemplo, se o alvo recebe um bônus de +10 no teste de Sentir motivação por se tratar de algo arriscado e o teste dele tiver sucesso por 10 ou menos, ele não necessariamente descobriu a mentira, mas relutou em aceitar o risco.
+
+Um alvo que passe por 11 ou mais descobre a farsa.
+
+Passar no teste de Blefar indica que o alvo reage como você deseja por um breve período, geralmente 1 rodada ou menos, ou acredita no que você disse. No entanto, Blefar não funciona como a magia sugestão.
+
+Um blefe exige interação direta entre você e o alvo. Criaturas que não estejam cientes da sua presença não podem ser enganadas.
+
+
+<b c=ty7>Fintar em combate: </b>Você também pode usar Blefar para enganar um oponente em combate corpo a corpo, impedindo que ele se esquive do seu próximo ataque com eficiência.
+
+Para fintar, faça um teste de Blefar resistido pelo teste de Sentir motivação do alvo, mas neste caso o oponente soma o bônus de ataque base dele à rolagem, além de quaisquer outros modificadores aplicáveis.
+
+Se o seu resultado em Blefar superar esse teste especial de Sentir motivação, o alvo perde o bônus de Destreza na CA, se houver, para o próximo ataque corpo a corpo que você fizer contra ele.
+
+Esse ataque deve ser realizado até o final do seu próximo turno.
+
+Fintar dessa forma contra um não humanoide é difícil, pois é mais complicado ler a linguagem corporal de criaturas estranhas, aplicando uma penalidade de -4 no seu teste de Blefar.
+
+Contra criaturas de Inteligência animal (1 ou 2), fica ainda mais difícil, impondo uma penalidade de -8.
+
+Contra criaturas sem Inteligência, fintar é impossível.
+
+Fintar em combate não provoca ataques de oportunidade.
+
+
+<b c=ty7>Criando uma distração para se esconder: </b>Você pode usar a perícia Blefar para ajudar a se esconder.
+
+Um teste bem-sucedido de Blefar cria a distração momentânea de que você precisa para tentar um teste de Esconder-se enquanto as pessoas estão atentas à sua presença.
+
+Este uso não provoca ataques de oportunidade.
+
+
+<b c=ty7>Transmitir mensagem secreta: </b>Você pode usar Blefar para passar uma mensagem a outro personagem sem que os demais compreendam o conteúdo.
+
+A CD é 15 para mensagens simples, ou 20 para mensagens complexas, especialmente as que trazem informações inéditas.
+
+Falhar por 4 ou menos significa que você não conseguiu transmitir a mensagem.
+
+Falhar por 5 ou mais significa que alguma informação errada foi sugerida ou deduzida.
+
+Qualquer um que escutar a conversa pode fazer um teste de Sentir motivação resistido pelo seu teste de Blefar para interceptar a mensagem (veja Sentir motivação).
+
+
+<b>Ação: </b>Varia.
+
+Um teste de Blefar em interações sociais normais sempre leva pelo menos 1 rodada e conta como uma ação de rodada completa, podendo levar muito mais tempo em esquemas elaborados.
+
+Um teste de Blefar para fintar em combate ou criar uma distração para se esconder é uma ação padrão.
+
+Um teste de Blefar para transmitir uma mensagem secreta não gasta ações separadas, fazendo parte da comunicação normal.
+
+
+<b>Tentar de novo: </b>Varia.
+
+De modo geral, falhar em um teste de Blefar social deixa o alvo desconfiado demais para novas tentativas nas mesmas condições, mas você pode tentar de novo livremente em testes de Finta no combate.
+
+Novas tentativas também são permitidas para enviar mensagens secretas, podendo tentar uma vez por rodada. Cada nova tentativa traz a mesma chance de falha na comunicação.
+
+
+<b>Especial: </b>Um patrulheiro recebe bônus em testes de Blefar ao usar esta perícia contra um inimigo predileto.
+
+O mestre de uma serpente familiar recebe um bônus de +3 em testes de Blefar.
+
+Se você tiver o talento Persuasivo, recebe um bônus de +2 em testes de Blefar.
+
+
+<b>Sinergia: </b>Se você tiver 5 ou mais pontos em Blefar, recebe um bônus de +2 em testes de Diplomacia, Intimidação e Prestidigitação, além de testes de Disfarce quando souber que está sob observação e tentar interpretar o papel com convicção.
+
+
+<b>Exemplos de blefe: </b>
+
+<b c=ty7>Modificador em Sentir motivação	Circunstância de exemplo</b>
+
+–5			<min_x=cur_x>O alvo quer acreditar em você.<min_x=0>
 
 +0			<min_x=cur_x>O blefe é crível e não afeta muito o alvo.<min_x=0>
 
 +5			<min_x=cur_x>O blefe é um pouco difícil de acreditar ou coloca o alvo em algum risco.<min_x=0>
 
-+10			<min_x=cur_x>O blefe é difícil de acreditar ou coloca o alvo em risco significativo.<min_x=0>
++10			<min_x=cur_x>O blefe é difícil de engolir ou coloca o alvo em grande risco.<min_x=0>
 
-+20			<min_x=cur_x>O blefe é extremamente improvável, quase<min_x=0>
++20			<min_x=cur_x>O blefe é absurdo, beirando o inacreditável.<min_x=0>
 ]]},
 
 
 
 
-[skl_disguise	]={n="Disfarce"	,b="Use esta perícia para mudar sua aparência ou a de outra pessoa."
+[skl_disguise	]={n="Disfarce"	,b="Use esta perícia para alterar a sua própria aparência ou a de outra pessoa."
 ,d=[[
-O esforço requer ao menos alguns adereços, maquiagem e tempo.
+A tentativa exige pelo menos alguns adereços, maquiagem e um pouco de tempo.
 
-O uso de um kit de disfarce concede um bônus circunstancial de +2 em um teste de Disfarce.
+O uso de um kit de disfarce concede um bônus de circunstância de +2 no teste de Disfarce.
 
-Um disfarce pode incluir uma mudança aparente de altura ou peso de no máximo um décimo do original.
-
-
-Você também pode usar Disfarce para personificar pessoas, sejam indivíduos ou tipos.
-
-Por exemplo, com pouco ou nenhum disfarce real, você pode fazer-se passar por um viajante mesmo sendo um local.
+Um disfarce pode incluir uma aparente mudança de altura ou peso de no máximo um décimo do porte original.
 
 
-<b>Teste: </b>O resultado do seu teste de Disfarce determina a qualidade do disfarce, e ele é oposto pelos resultados dos testes de Percepção dos outros.
+Você também pode usar Disfarce para se passar por outras pessoas, sejam indivíduos específicos ou tipos de personagens.
 
-Se você não chamar atenção, os outros não podem fazer testes de Percepção.
-
-Se chamar a atenção de pessoas suspeitas (como um guarda que vigia plebeus na porta da cidade), pode-se assumir que esses observadores estão usando 10 em seus testes de Percepção.
-
-Você faz apenas um teste de Disfarce por uso da perícia, mesmo que várias pessoas façam testes de Percepção contra ele.
-
-O teste de Disfarce é feito secretamente, de modo que você não sabe quão bom foi o resultado.
+Por exemplo, mesmo com pouco ou nenhum disfarce real, você pode se fazer passar por um forasteiro mesmo sendo um morador local.
 
 
-A eficácia do seu disfarce depende em parte de quanto você está tentando mudar sua aparência.
+<b>Teste: </b>O resultado do seu teste de Disfarce define a perfeição da caracterização, sendo resistido pelo teste de Observar de quem estiver olhando.
 
-<b c=ty7>Modificador do Teste de Disfarce	Disfarce</b>
+Se você não chamar nenhuma atenção para si, os outros não chegam a rolar testes de Observar.
+
+Se você chamar a atenção de pessoas atentas ou desconfiadas, como guardas vigiando um portão da cidade, presume-se que esses observadores estejam escolhendo 10 em seus testes de Observar.
+
+Você rola apenas um teste de Disfarce por caracterização, mesmo que várias pessoas façam testes de Observar contra ela.
+
+O teste de Disfarce é feito em segredo pelo mestre, para que você não saiba exatamente quão convincente ficou.
+
+
+A eficácia do disfarce depende em parte de quanto você tenta mudar a aparência física.
+
+<b c=ty7>Modificador no teste de Disfarce	Disfarce</b>
 +5			Apenas detalhes menores
--2			Disfarçado como gênero diferente(1)
--2			Disfarçado como raça diferente(1)
--2(2)			Disfarçado como categoria etária diferente(1)
+–2			Disfarçado de outro gênero(1)
+–2			Disfarçado de outra raça(1)
+–2(2)			Disfarçado de outra faixa etária(1)
 
-1. Esses modificadores são cumulativos; use os que se aplicam.
+1. Estes modificadores são cumulativos, aplique todos os que forem pertinentes.
 
-2. Por passo de diferença entre sua categoria etária real e a disfarçada. Os passos são: jovem (menor que a idade adulta), adulto, meia-idade, idoso e venerável.
-
-
-Se você está personificando um indivíduo específico, aqueles que conhecem a aparência dessa pessoa recebem um bônus em seus testes de Percepção conforme a tabela abaixo.
-
-Além disso, eles são automaticamente considerados suspeitos de você, de modo que testes opostos são sempre exigidos.
-
-<b c=ty7>Bônus de Teste de Percepção do Observador	Familiaridade</b>
-+4			Reconhece à primeira vista
-+6			Amigos ou associados
-+8			Amigos íntimos
-+10			Intimidade
-
-Normalmente, um indivíduo faz um teste de Percepção para ver através do seu disfarce imediatamente ao encontrá-lo e a cada hora depois disso.
-
-Se você encontra casualmente muitas criaturas diferentes, cada uma por pouco tempo, faça o teste uma vez por dia ou por hora, usando um modificador médio de Percepção para o grupo.
+2. Por grau de diferença entre a sua faixa etária real e a do disfarce. As faixas são jovem (abaixo da idade adulta), adulto, meia-idade, idoso e ancião.
 
 
-<b>Ação: </b>Criar um disfarce requer 1d3×10 minutos de trabalho.
+Se você estiver se passando por um indivíduo específico, aqueles que conhecem a pessoa recebem um bônus nos testes de Observar conforme a tabela abaixo.
+
+Além disso, essas pessoas ficam desconfiadas automaticamente, exigindo sempre testes resistidos.
+
+<b c=ty7>Bônus em Observar do observador	Familiaridade</b>
++4			Reconhece de vista
++6			Amigos ou conhecidos
++8			Amigos próximos
++10			Íntimo
+
+Normalmente, alguém faz um teste de Observar para reconhecer o disfarce logo ao encontrar você e a cada hora seguinte.
+
+Se você cruzar rapidamente com muitas pessoas diferentes, faça um teste por dia ou por hora usando o modificador médio do grupo.
 
 
-<b>Tentar Novamente: </b>Sim. Você pode tentar refazer um disfarce falho, mas uma vez que os outros saibam que um disfarce foi tentado, ficarão mais suspeitos.
+<b>Ação: </b>Criar um disfarce leva 1d3×10 minutos de trabalho.
 
 
-<b>Especial: </b>Magia que altera sua forma, como alterar eu mesmo, disfarçar eu mesmo, polimorfia ou mudança de forma, concede um bônus de +10 em testes de Disfarce (veja as descrições individuais das magias).
-
-Você deve ter sucesso em um teste de Disfarce com bônus de +10 para duplicar a aparência de um indivíduo específico usando a magia Véu.
-
-Magia de adivinhação que permite ver através de ilusões (como visão verdadeira) não penetra um disfarce mundano, mas pode negar o componente mágico de um disfarce magicamente aprimorado.
-
-Você deve fazer um teste de Disfarce ao conjurar a magia simulacro para determinar quão boa é a semelhança.
-
-Se você tem o talento Enganoso, recebe um bônus de +2 em testes de Disfarce.
+<b>Tentar de novo: </b>Sim. Você pode tentar refazer um disfarce fracassado, mas depois que os outros perceberem a tentativa, ficarão muito mais desconfiados.
 
 
-<b>Sinergia: </b>Se você tem 5 ou mais ranks em Enganação, recebe um bônus de +2 em testes de Disfarce quando sabe que está sendo observado e tenta agir em personagem.
+<b>Especial: </b>Magias que alteram a forma, como alterar-se, disfarce ilusório, metamorfose ou metamorfose divina, concedem um bônus de +10 em testes de Disfarce (veja as descrições de cada magia).
+
+Você precisa passar em um teste de Disfarce com bônus de +10 para duplicar a aparência de um indivíduo específico com a magia véu.
+
+Magias de adivinhação que permitem ver através de ilusões, como visão da verdade, não anulam um disfarce comum, mas cancelam a parte mágica de um disfarce aprimorado por feitiços.
+
+Você deve fazer um teste de Disfarce ao lançar a magia simulacro para determinar a fidelidade da cópia.
+
+Se você tiver o talento Dissimulado, recebe um bônus de +2 em testes de Disfarce.
+
+
+<b>Sinergia: </b>Se você tiver 5 ou mais pontos em Blefar, recebe um bônus de +2 em testes de Disfarce quando souber que está sob observação e tentar interpretar o papel com convicção.
 ]]},
 
 
 
 
-[skl_info	]={n="Coletar Informação"	,b="Use esta perícia para fazer contatos em uma área, descobrir fofocas locais, espalhar rumores e coletar informações gerais."
+[skl_info	]={n="Obter informação"	,b="Use esta perícia para fazer contatos em uma região, descobrir fofocas locais, espalhar boatos e coletar informações gerais."
 ,d=[[
-<b>Teste: </b>Uma noite, algumas peças de ouro para comprar bebidas e fazer amigos, e um teste de CD 10 em Coletar Informação lhe dão uma ideia geral das principais notícias de uma cidade, assumindo que não haja razões óbvias para que a informação seja retida. Quanto maior o resultado do seu teste, melhor a informação.
+<b>Teste: </b>Uma noite de conversa, algumas peças de ouro pagando bebidas para fazer amizades e um teste de Obter informação (CD 10) dão a você um panorama geral dos principais acontecimentos da cidade, desde que não haja motivos claros para ocultarem os fatos. Quanto maior o resultado no teste, melhores serão as informações.
 
-Se quiser descobrir um rumor específico, ou um item específico, ou obter um mapa, ou fazer algo semelhante, o CD para o teste varia de 15 a 25, ou até mais.
-
-
-<b>Ação: </b>Um teste típico de Coletar Informação leva 1d4+1 horas.
+Se quiser descobrir boatos específicos, saber de um item raro, conseguir um mapa ou algo parecido, a CD do teste varia de 15 a 25 ou mais.
 
 
-<b>Tentar Novamente: </b>Sim, mas cada teste leva tempo. Além disso, você pode chamar a atenção se perseguir repetidamente um determinado tipo de informação.
+<b>Ação: </b>Um teste comum de Obter informação leva 1d4+1 horas.
 
 
-<b>Especial: </b>Um meio-elfo tem um bônus racial de +2 em testes de Coletar Informação.
-
-Se você tem o talento Investigador, recebe um bônus de +2 em testes de Coletar Informação.
+<b>Tentar de novo: </b>Sim, mas cada tentativa consome tempo. Além disso, você pode chamar atenção indesejada ao insistir em buscar um determinado tipo de informação.
 
 
-<b>Sinergia: </b>Se você tem 5 ou mais ranks em Conhecimento (local), recebe um bônus de +2 em testes de Coletar Informação.
+<b>Especial: </b>Um meio-elfo tem um bônus racial de +2 em testes de Obter informação.
+
+Se você tiver o talento Investigador, recebe um bônus de +2 em testes de Obter informação.
+
+
+<b>Sinergia: </b>Se você tiver 5 ou mais pontos em Conhecimento (local), recebe um bônus de +2 em testes de Obter informação.
 ]]},
 
 
 
 
-[skl_anim	]={n="Domar Animal"	,b="Use esta perícia para conduzir uma equipe de cavalos puxando uma carroça por terreno acidentado, para treinar um cão a guardar, ou para ensinar um tiranossauro a \"falar\" sob seu comando."
+[skl_anim	]={n="Adestrar animais"	,b="Use esta perícia para guiar uma parelha de cavalos puxando uma carroça em terreno acidentado, ensinar um cão a vigiar ou treinar um tiranossauro para falar ao seu comando."
 ,d=[[
-<b>Teste: </b>O CD depende do que você está tentando fazer.
+<b>Teste: </b>A CD varia de acordo com o que você está tentando fazer.
 
-<b c=ty7>Handle Animal CD	Tarefa</b>
-10		Manipular um animal
-25		"Empurrar" um animal
-15 ou 20(1)	Ensinar um truque a um animal
-15 ou 20(1)	Treinar um animal para um propósito geral
-15 + HD do animal	Criar um animal selvagem
+<b c=ty7>CD de Adestrar animais	Tarefa</b>
+10		Comandar um animal
+25		Forçar um animal
+15 ou 20(1)	Ensinar um truque ao animal
+15 ou 20(1)	Treinar um animal para uma função geral
+15 + DV do animal	Criar um animal selvagem
 
-1. Veja o truque ou propósito específico abaixo.
+1. Veja o truque específico ou a função abaixo.
 
 
-<b c=ty7>CD	Propósito Geral</b>
+<b c=ty7>CD	Função geral</b>
 15	Montaria
-15	Performance
-15	Trabalho Pesado
-20	Montaria de Combate
+15	Apresentação
+15	Trabalho pesado
+20	Montaria de combate
 20	Combate
 20	Guarda
 20	Caça
 
 
-<b c=ty7>Manipular um Animal: </b>Esta tarefa envolve comandar um animal para executar uma tarefa ou truque que ele conhece.
+<b c=ty7>Comandar um animal: </b>Envolve ordenar que um animal realize uma tarefa ou truque que ele já conhece.
 
-Se o animal estiver ferido ou tiver recebido qualquer dano não letal ou dano de atributo, o CD aumenta em 2.
+Se o animal estiver ferido ou tiver sofrido dano não letal ou dano de atributo, a CD aumenta em +2.
 
-Se o seu teste for bem-sucedido, o animal executa a tarefa ou truque na sua próxima ação.
-
-
-<b c=ty7>"Empurrar" um Animal: </b>Empurrar um animal significa fazê-lo executar uma tarefa ou truque que ele não conhece, mas que é fisicamente capaz de realizar.
-
-Esta categoria também cobre fazer um animal realizar uma marcha forçada ou forçá-lo a se movimentar por mais de 1 hora entre ciclos de sono.
-
-Se o animal estiver ferido ou tiver recebido qualquer dano não letal ou dano de atributo, o CD aumenta em 2.
-
-Se o seu teste for bem-sucedido, o animal executa a tarefa ou truque na sua próxima ação.
+Se passar no teste, o animal executa a tarefa ou truque na próxima ação dele.
 
 
-<b c=ty7>Ensinar um Animal um Truque: </b>Você pode ensinar a um animal um truque específico com uma semana de trabalho e um teste de Handle Animal bem-sucedido contra o CD indicado.
+<b c=ty7>Forçar um animal: </b>Significa fazer um animal realizar uma tarefa ou truque que ele não conhece, mas é fisicamente capaz de fazer.
 
-Um animal com pontuação de Inteligência 1 pode aprender no máximo três truques, enquanto um animal com pontuação de Inteligência 2 pode aprender no máximo seis truques.
+Essa manobra também serve para forçar um animal a fazer marcha forçada ou andar em ritmo acelerado por mais de 1 hora entre períodos de descanso.
 
-Possíveis truques (e seus CDs associados) incluem, mas não estão necessariamente limitados a, os seguintes.
+Se o animal estiver ferido ou tiver sofrido dano não letal ou dano de atributo, a CD aumenta em +2.
 
-Vir (CD 15): O animal vem até você, mesmo que normalmente não o faça.
-
-Obedecer (CD 15): O animal segue você de perto, até em lugares onde normalmente não iria.
-
-Ficar (CD 15): O animal permanece no local, aguardando seu retorno. Não confronta outras criaturas que passam, embora ainda se defenda se necessário.
-
-Buscar (CD 15): O animal se move para uma área e procura por qualquer coisa que seja obviamente viva ou animada.
-
-Buscar objeto (CD 15): O animal vai buscar algo. Se você não indicar um item específico, o animal traz um objeto aleatório.
-
-Executar (CD 15): O animal realiza uma variedade de truques simples, como sentar, rolar, rugir ou latir, etc.
-
-Trabalhar (CD 15): O animal puxa ou empurra uma carga média ou pesada.
-
-Desistir (CD 15): O animal sai do combate ou recua. Um animal que não conhece este truque continua a lutar até precisar fugir (por ferimento, efeito de medo, etc.) ou seu oponente ser derrotado.
-
-Guarda (CD 20): O animal permanece no local e impede que outros se aproximem.
-
-Rastrear (CD 20): O animal segue o cheiro apresentado a ele. (Isso requer que o animal possua a habilidade de farejar).
-
-Atacar (CD 20): O animal ataca inimigos aparentes. Você pode apontar para uma criatura específica que deseja que o animal ataque, e ele obedecerá se puder.
-
-Normalmente, um animal atacará apenas humanoides, humanoides monstruosos, gigantes ou outros animais.
-
-Ensinar um animal a atacar todas as criaturas (incluindo criaturas não naturais como mortos-vivos e aberrações) conta como dois truques.
-
-Defender (CD 20): O animal defende você (ou está pronto para defendê-lo se nenhuma ameaça estiver presente), mesmo sem nenhum comando. Alternativamente, você pode comandar o animal a defender um outro personagem específico.
+Se passar no teste, o animal executa a tarefa ou truque na próxima ação dele.
 
 
-<b c=ty7>Treinar um Animal para um Propósito: </b>Em vez de ensinar truques individuais a um animal, você pode simplesmente treiná-lo para um propósito geral.
+<b c=ty7>Ensinar um truque ao animal: </b>Você pode ensinar um truque específico a um animal com uma semana de trabalho e um teste bem-sucedido de Adestrar animais contra a CD indicada.
 
-Essencialmente, o propósito de um animal representa um conjunto pré-selecionado de truques conhecidos que se encaixam em um esquema comum, como guarda ou trabalho pesado.
+Um animal com Inteligência 1 pode aprender no máximo três truques, enquanto um animal com Inteligência 2 pode aprender até seis truques.
 
-O animal deve atender a todos os pré-requisitos normais para todos os truques incluídos no pacote de treinamento.
+Truques possíveis e suas respectivas CDs incluem, entre outros, os seguintes exemplos.
 
-Se o pacote incluir mais de três truques, o animal deve ter pontuação de Inteligência 2.
+Vem (CD 15), o animal vem até você, mesmo quando normalmente não viria.
 
-Um animal pode ser treinado para apenas um propósito geral, embora se a criatura for capaz de aprender truques adicionais (além dos incluídos no seu propósito geral), ela possa fazê-lo.
+Junto (CD 15), o animal acompanha você de perto, inclusive em lugares aonde não costuma ir.
 
-Treinar um animal para um propósito requer menos testes do que ensinar truques individuais, mas não menos tempo.
+Fica (CD 15), o animal permanece no lugar, esperando você voltar. Ele não ataca outras criaturas que passem por perto, embora ainda se defenda se atacado.
 
-Montaria (CD 15): Um animal treinado para carregar um cavaleiro conhece os truques vir, obedecer e ficar. Treinar um animal para montaria leva três semanas.
+Busca (CD 15), o animal avança pela área e procura por qualquer coisa viva ou animada.
 
-Performance (CD 15): Um animal treinado para performance conhece os truques vir, buscar objeto, obedecer, executar e ficar. Treinar um animal para performance leva cinco semanas.
+Pega (CD 15), o animal vai buscar algo. Se você não apontar um item específico, ele trará um objeto qualquer.
 
-Trabalho Pesado (CD 15): Um animal treinado para trabalho pesado conhece os truques vir e trabalhar. Treinar um animal para trabalho pesado leva duas semanas.
+Apresenta (CD 15), o animal faz truques simples, como sentar, rolar no chão, rosnar ou latir ao comando.
 
-Montaria de Combate (CD 20): Um animal treinado para carregar um cavaleiro em combate conhece os truques atacar, vir, defender, desistir, guarda e obedecer.
+Trabalha (CD 15), o animal puxa ou empurra cargas médias ou pesadas.
 
-Treinar um animal para montaria de combate leva seis semanas.
+Larga (CD 15), o animal interrompe o combate ou recua. Um animal sem este truque continua lutando até ter que fugir por ferimentos graves ou medo, ou até o oponente ser derrotado.
 
-Você também pode "upgrade" um animal treinado para montaria para um treinado para montaria de combate gastando três semanas e fazendo um teste de Handle Animal bem-sucedido contra CD 20.
+Guarda (CD 20), o animal protege o local e impede a aproximação de estranhos.
 
-O novo propósito geral e os truques substituem completamente o propósito anterior do animal e quaisquer truques que ele conhecia.
+Rastreia (CD 20), o animal segue o rastro do odor apresentado. (Exige que o animal possua faro).
 
-Corcéis e cães de montaria já estão treinados para levar cavaleiros ao combate, e não requerem treinamento adicional para esse propósito.
+Ataca (CD 20), o animal ataca inimigos aparentes. Você pode apontar uma criatura específica e ele obedecerá se puder.
 
-Combate (CD 20): Um animal treinado para engajar em combate conhece os truques atacar, desistir e ficar. Treinar um animal para combate leva três semanas.
+Normalmente, um animal só ataca humanoides, humanoides monstruosos, gigantes ou outros animais.
 
-Guarda (CD 20): Um animal treinado para guardar conhece os truques atacar, defender, desistir e guarda. Treinar um animal para guarda leva quatro semanas.
+Ensinar um animal a atacar qualquer tipo de criatura, incluindo mortos-vivos e aberrações, conta como dois truques.
 
-Caça (CD 20): Um animal treinado para caça conhece os truques atacar, desistir, buscar objeto, obedecer, buscar e rastrear. Treinar um animal para caça leva seis semanas.
+Defende (CD 20), o animal protege você ou fica de prontidão para defendê-lo caso surja perigo, mesmo sem ordem direta. Você também pode ordenar que ele defenda outro personagem específico.
 
 
-<b c=ty7>Criar um Animal Selvagem: </b>Criar um animal significa criar uma criatura selvagem desde a infância até que ela se torne domesticada. Um tratador pode criar até três criaturas do mesmo tipo ao mesmo tempo.
+<b c=ty7>Treinar um animal para uma função: </b>Em vez de ensinar truques avulsos, você pode treinar o animal para uma função geral.
 
-Um animal domesticado com sucesso pode ser ensinado truques ao mesmo tempo em que está sendo criado, ou pode ser ensinado como animal domesticado posteriormente.
+Na prática, uma função representa um pacote pronto de truques que atendem a um objetivo comum, como guarda ou tração pesada.
+
+O animal deve cumprir todos os pré-requisitos normais dos truques incluídos no pacote.
+
+Se o pacote incluir mais de três truques, o animal precisa ter Inteligência 2.
+
+Um animal só pode ser treinado para uma única função geral por vez, embora possa aprender truques avulsos adicionais caso sua capacidade permita.
+
+Treinar para uma função geral exige menos testes do que ensinar truques separados, mas consome o mesmo tempo total.
+
+Montaria (CD 15), o animal aprende os truques vem, junto e fica. O treino leva três semanas.
+
+Apresentação (CD 15), o animal aprende vem, pega, junto, apresenta e fica. O treino leva cinco semanas.
+
+Trabalho pesado (CD 15), o animal aprende vem e trabalha. O treino leva duas semanas.
+
+Montaria de combate (CD 20), o animal aprende ataca, vem, defende, larga, guarda e junto.
+
+O treino para montaria de combate leva seis semanas.
+
+Você também pode aprimorar um animal treinado para montaria comum para montaria de combate investindo três semanas e passando em um teste de Adestrar animais (CD 20).
+
+A nova função e truques substituem por completo a função anterior e os truques que o animal conhecia.
+
+Cavalos de guerra e cães de montaria já vêm treinados de nascença para o combate, dispensando treino extra.
+
+Combate (CD 20), o animal aprende ataca, larga e fica. O treino leva três semanas.
+
+Guarda (CD 20), o animal aprende ataca, defende, larga e guarda. O treino leva quatro semanas.
+
+Caça (CD 20), o animal aprende ataca, larga, pega, junto, busca e rastreia. O treino leva seis semanas.
+
+
+<b c=ty7>Criar um animal selvagem: </b>Significa criar um filhote selvagem desde pequeno para domesticá-lo. Um treinador pode criar até três filhotes da mesma espécie ao mesmo tempo.
+
+A domesticada animal com sucesso pode aprender truques enquanto cresce ou ser treinado mais tarde como animal doméstico.
 
 
 <b>Ação: </b>Variável.
 
-Manipular um animal é uma ação de movimento, enquanto empurrar um animal é uma ação de rodada completa. (Um druida ou patrulheiro pode manipular seu companheiro animal como ação livre ou empurrá-lo como ação de movimento.)
+Comandar um animal é uma ação de movimento, enquanto forçar um animal é uma ação de rodada completa. (Druidas e patrulheiros podem comandar seus companheiros animais como ação livre ou forçá-los como ação de movimento).
 
-Para tarefas com prazos específicos indicados acima, você deve gastar metade desse tempo (na taxa de 3 horas por dia por animal sendo manipulado) trabalhando na conclusão da tarefa antes de tentar o teste de Handle Animal.
+Para tarefas com tempo determinado, você deve gastar metade do prazo trabalhando no adestramento (na base de 3 horas por dia para cada animal) antes de rolar o teste de Adestrar animais.
 
-Se o teste falhar, sua tentativa de ensinar, criar ou treinar o animal falha e você não precisa completar o tempo de ensino, criação ou treinamento.
+Se o teste falhar, o treino fracassa e você não precisa cumprir o restante do prazo.
 
-Se o teste for bem-sucedido, você deve investir o restante do tempo para completar o ensino, criação ou treinamento.
+Se o teste passar, você cumpre o restante do tempo para concluir o adestramento.
 
-Se o tempo for interrompido ou a tarefa não for concluída, a tentativa de ensinar, criar ou treinar o animal falha automaticamente.
-
-
-<b>Tentar Novamente: </b>Sim, exceto ao criar um animal.
+Se o processo for interrompido ou abandonado antes do fim, a tentativa falha automaticamente.
 
 
-<b>Especial: </b>Você pode usar esta perícia em uma criatura com pontuação de Inteligência 1 ou 2 que não seja um animal, mas o CD de qualquer teste desse tipo aumenta em 5. Essas criaturas têm o mesmo limite de truques conhecidos que os animais.
-
-Um druida ou patrulheiro recebe um bônus de circunstância +4 em testes de Handle Animal envolvendo seu companheiro animal.
-
-Além disso, o companheiro animal de um druida ou patrulheiro conhece um ou mais truques bônus, que não contam contra o limite normal de truques e não requerem tempo de treinamento nem testes de Handle Animal para serem ensinados.
-
-Se você possui o talento Afinidade Animal, recebe um bônus de +2 em testes de Handle Animal.
+<b>Tentar de novo: </b>Sim, exceto para criar filhotes selvagens.
 
 
-<b>Sinergia: </b>Se você tem 5 ou mais ranks em Handle Animal, recebe um bônus de +2 em testes de Montaria e testes de empatia selvagem.
+<b>Especial: </b>Você pode usar esta perícia em criaturas de Inteligência 1 ou 2 que não sejam animais, mas a CD dos testes aumenta em +5. Essas criaturas têm o mesmo limite de truques que os animais.
+
+Druidas e patrulheiros recebem um bônus de circunstância de +4 em testes de Adestrar animais com seus companheiros animais.
+
+Além disso, o companheiro animal de um druida ou patrulheiro conhece truques bônus que não contam no limite máximo e não exigem tempo de treino nem testes para serem aprendidos.
+
+Se você tiver o talento Afinidade com animais, recebe um bônus de +2 em testes de Adestrar animais.
 
 
-<b>Não treinado: </b>Se você não tem ranks em Handle Animal, pode usar um teste de Carisma para manipular e empurrar animais domésticos, mas não pode ensinar, criar ou treinar animais.
+<b>Sinergia: </b>Se você tiver 5 ou mais pontos em Adestrar animais, recebe um bônus de +2 em testes de Cavalgar e em testes de empatia selvagem.
 
-Um druida ou patrulheiro sem ranks em Handle Animal pode usar um teste de Carisma para manipular e empurrar seu companheiro animal, mas não pode ensinar, criar ou treinar outros animais não domésticos.
+
+<b>Sem treinamento: </b>Sem pontos em Adestrar animais, você pode fazer um teste de Carisma para comandar e forçar animais domésticos, mas não pode ensinar truques, criar filhotes nem treinar animais para funções.
+
+Um druida ou patrulheiro sem pontos nesta perícia pode usar um teste de Carisma para comandar e forçar seu companheiro animal, mas não pode ensinar, criar ou treinar animais selvagens.
 ]]},
 
 
 
 
-[skl_umd	]={n="Usar Dispositivo Mágico"	,b="Use esta perícia para ativar dispositivos mágicos, incluindo pergaminhos e varinhas, que você não poderia ativar de outra forma."
+[skl_umd	]={n="Usar instrumento mágico"	,b="Use esta perícia para ativar itens mágicos, incluindo pergaminhos e varinhas, que você normalmente não seria capaz de ativar."
 ,d=[[
-<b>Teste: </b>Você pode usar esta perícia para ler uma magia ou para ativar um item mágico.
+<b>Teste: </b>Você pode usar esta perícia para ler uma magia ou ativar um item mágico.
 
-Usar Dispositivo Mágico permite que você use um item mágico como se tivesse a habilidade de magia ou características de classe de outra classe, como se fosse de outra raça, ou como se fosse de um alinhamento diferente.
+Usar instrumento mágico permite utilizar itens mágicos como se você possuísse a capacidade mágica ou habilidades de outra classe, pertencesse a outra raça ou tivesse uma tendência diferente.
 
-Você faz um teste de Usar Dispositivo Mágico cada vez que ativa um dispositivo como uma varinha.
+Você faz um teste de Usar instrumento mágico a cada vez que ativa um dispositivo como uma varinha.
 
-Se você está usando o teste para emular um alinhamento ou outra qualidade de forma contínua, precisa fazer o teste de Usar Dispositivo Mágico relevante uma vez por hora.
+Se estiver usando o teste para emular uma tendência ou outra característica de forma contínua, precisará fazer o teste uma vez por hora.
 
-Você deve escolher conscientemente qual requisito emular. Ou seja, deve saber o que está tentando emular ao fazer um teste de Usar Dispositivo Mágico para esse fim.
+Você precisa escolher conscientemente qual requisito deseja emular ao fazer o teste.
 
 
-Os CDs para várias tarefas envolvendo testes de Usar Dispositivo Mágico são resumidos na tabela abaixo.
+As CDs para várias tarefas envolvendo a perícia Usar instrumento mágico estão resumidas na tabela abaixo
 
-<b c=ty7>CD Usar Dispositivo Mágico	Tarefa</b>
+<b c=ty7>CD de Usar instrumento mágico	Tarefa</b>
 25			Ativar às cegas
 25 + nível da magia		Decifrar uma magia escrita
-20 + nível do conjurador		Usar um pergaminho
+20 + nível de conjurador	Usar um pergaminho
 20			Usar uma varinha
-20			Emular uma característica de classe
-Consulte o texto			Emular um atributo
+20			Emular uma habilidade de classe
+Veja o texto			Emular um valor de atributo
 25			Emular uma raça
-30			Emular um alinhamento
+30			Emular uma tendência
 
 
-<b c=ty7>Ativar às cegas: </b>Alguns itens mágicos são ativados por palavras especiais, pensamentos ou ações.
+<b c=ty7>Ativar às cegas: </b>Alguns itens mágicos são ativados por palavras, pensamentos ou gestos especiais.
 
-Você pode ativar tal item como se estivesse usando a palavra, pensamento ou ação de ativação, mesmo que não esteja e mesmo que não a conheça.
+Você pode ativar o item como se conhecesse a palavra, pensamento ou gesto correto, mesmo sem saber qual é.
 
-Você precisa realizar alguma atividade equivalente para fazer o teste. Ou seja, deve falar, agitar o item ou de outra forma tentar ativá-lo.
+Você precisa realizar alguma ação equivalente para fazer o teste, como falar em voz alta, brandir o item ou gesticular tentando ativá-lo.
 
-Você recebe um bônus especial de +2 no seu teste de Usar Dispositivo Mágico se já ativou o item em questão pelo menos uma vez antes.
+Você recebe um bônus especial de +2 no teste de Usar instrumento mágico se já tiver ativado aquele mesmo item com sucesso pelo menos uma vez antes.
 
-Se falhar por 9 ou menos, não pode ativar o dispositivo.
+Se falhar por 9 ou menos, o item simplesmente não ativa.
 
-Se falhar por 10 ou mais, sofre um infortúnio.
+Se falhar por 10 ou mais, você sofre um acidente mágico.
 
-Um infortúnio significa que energia mágica é liberada, mas não faz o que você pretendia.
+Um acidente mágico significa que energia mágica é liberada, mas não produz o efeito desejado.
 
-Os infortúnios padrão são que o item afeta o alvo errado ou que energia mágica descontrolada é liberada, causando 2d6 pontos de dano a você.
+Os acidentes padrão fazem com que o item afete o alvo errado ou que energia mágica descontrolada seja liberada, causando 2d6 pontos de dano.
 
-Este infortúnio se soma à chance de infortúnio que você normalmente tem ao lançar uma magia de um pergaminho que não poderia lançar de outra forma.
-
-
-<b c=ty7>Decifrar uma Magia Escrita: </b>Este uso funciona como decifrar uma magia escrita com a perícia Artes da Magia, exceto que o CD é 5 pontos maior.
-
-Decifrar uma magia escrita requer 1 minuto de concentração.
+Esse acidente é somado à chance normal de falha que ocorre ao lançar magias de pergaminhos que não pertencem à sua classe.
 
 
-<b c=ty7>Emular um Atributo: </b>Para lançar uma magia de um pergaminho, você precisa de um alto valor no atributo apropriado (Inteligência para magias de mago, Sabedoria para magias divinas, ou Carisma para magias de feiticeiro ou bardo).
+<b c=ty7>Decifrar uma magia escrita: </b>Funciona exatamente como decifrar uma magia com a perícia Identificar magia, exceto que a CD é 5 pontos maior.
 
-Seu atributo efetivo (apropriado à classe que você está emulando ao tentar lançar a magia do pergaminho) é o resultado do seu teste de Usar Dispositivo Mágico menos 15.
-
-Se já possui um valor suficientemente alto no atributo apropriado, não precisa fazer este teste.
+Decifrar uma magia escrita exige 1 minuto de concentração.
 
 
-<b c=ty7>Emular um Alinhamento: </b>Alguns itens mágicos têm efeitos positivos ou negativos baseados no alinhamento do usuário.
+<b c=ty7>Emular um valor de atributo: </b>Para lançar uma magia de pergaminho, você precisa de um valor alto no atributo correspondente, como Inteligência para magos, Sabedoria para clérigos e druidas, ou Carisma para feiticeiros e bardos.
 
-Usar Dispositivo Mágico permite que você use esses itens como se fosse de um alinhamento de sua escolha.
+Seu valor efetivo no atributo emulado é o resultado do seu teste de Usar instrumento mágico menos 15.
 
-Você pode emular apenas um alinhamento por vez.
-
-
-<b c=ty7>Emular uma Característica de Classe: </b>Às vezes você precisa usar uma característica de classe para ativar um item mágico.
-
-Nesse caso, seu nível efetivo na classe emulada equivale ao resultado do seu teste de Usar Dispositivo Mágico menos 20.
-
-Esta perícia não permite que você realmente use a característica de classe de outra classe. Ela apenas permite que você ative itens como se tivesse essa característica.
-
-Se a classe cuja característica você está emulando tem requisito de alinhamento, você deve cumpri-lo, seja honestamente ou emulando um alinhamento apropriado com um teste separado de Usar Dispositivo Mágico (veja acima).
+Se você já tiver um valor alto o bastante no atributo, não precisa fazer este teste.
 
 
-<b c=ty7>Emular uma Raça: </b>Alguns itens mágicos funcionam apenas para membros de certas raças, ou funcionam melhor para membros dessas raças.
+<b c=ty7>Emular uma tendência: </b>Certos itens mágicos produzem efeitos positivos ou negativos dependendo da tendência do usuário.
 
-Você pode usar tal item como se fosse da raça de sua escolha.
+Usar instrumento mágico permite usar esses itens como se você tivesse a tendência escolhida.
 
-Você pode emular apenas uma raça por vez.
-
-
-<b c=ty7>Usar um Pergaminho: </b>Se você está lançando uma magia de um pergaminho, precisa decifrá-lo primeiro.
-
-Normalmente, para lançar uma magia de um pergaminho, você deve ter a magia do pergaminho em sua lista de magias de classe.
-
-Usar Dispositivo Mágico permite que você use um pergaminho como se tivesse uma magia específica em sua lista de magias de classe.
-
-O CD é igual a 20 + o nível do conjurador da magia que você está tentando lançar do pergaminho.
-
-Além disso, lançar uma magia de um pergaminho requer um valor mínimo (10 + nível da magia) no atributo apropriado.
-
-Se você não tem um valor suficiente nesse atributo, deve emular o atributo com um teste separado de Usar Dispositivo Mágico (veja acima).
-
-Este uso da perícia também se aplica a outros itens mágicos de conclusão de magia.
+Você só pode emular uma tendência por vez.
 
 
-<b c=ty7>Usar uma Varinha: </b>Normalmente, para usar uma varinha, você deve ter a magia da varinha em sua lista de magias de classe.
+<b c=ty7>Emular uma habilidade de classe: </b>Às vezes você precisa de uma habilidade de classe para ativar um item mágico.
 
-Este uso da perícia permite que você use uma varinha como se tivesse uma magia específica em sua lista de magias de classe.
+Nesse caso, seu nível efetivo na classe emulada é igual ao resultado do teste de Usar instrumento mágico menos 20.
 
-Este uso da perícia também se aplica a outros itens mágicos de disparo de magia, como cajados.
+Esta perícia não concede o uso real da habilidade de classe, apenas permite ativar itens como se você a possuísse.
 
-
-<b>Ação: </b>Nenhuma. O teste de Usar Dispositivo Mágico é feito como parte da ação (se houver) necessária para ativar o item mágico.
-
-
-<b>Tentar novamente: </b>Sim, mas se você rolar um natural 1 ao tentar ativar um item e falhar, não poderá tentar ativar esse item novamente por 24 horas.
+Se a classe emulada exigir uma tendência específica, você precisará cumpri-la honestamente ou emulá-la com outro teste separado de Usar instrumento mágico, conforme explicado acima.
 
 
-<b>Especial: </b>Você não pode usar a regra de tirar 10 com esta perícia.
+<b c=ty7>Emular uma raça: </b>Alguns itens mágicos só funcionam para membros de certas raças, ou funcionam melhor nas mãos deles.
 
-Você não pode ajudar outro nos testes de Usar Dispositivo Mágico. Apenas o usuário do item pode tentar esse teste.
+Você pode usar o item como se pertencesse à raça escolhida.
 
-Se você tem o talento Aptidão Mágica, recebe um bônus de +2 nos testes de Usar Dispositivo Mágico.
+Você só pode emular uma raça por vez.
+
+
+<b c=ty7>Usar um pergaminho: </b>Para lançar uma magia de um pergaminho, você precisa decifrá-la primeiro.
+
+Normalmente, para lançar magias de pergaminhos, a magia deve constar na lista da sua classe.
+
+Usar instrumento mágico permite usar o pergaminho como se a magia fizesse parte da sua lista de classe.
+
+A CD é igual a 20 + o nível de conjurador da magia que você tenta lançar do pergaminho.
+
+Além disso, lançar uma magia de pergaminho exige um valor mínimo no atributo correspondente (10 + nível da magia).
+
+Se não tiver esse valor, você deve emular o atributo com um teste separado de Usar instrumento mágico, conforme visto acima.
+
+Este uso também se aplica a outros itens de conclusão de magia.
+
+
+<b c=ty7>Usar uma varinha: </b>Normalmente, para usar uma varinha, a magia deve constar na lista da sua classe.
+
+Esta perícia permite usar a varinha como se você tivesse aquela magia na sua lista de classe.
+
+Este uso também se aplica a outros itens de ativação por gatilho, como cajados.
+
+
+<b>Ação: </b>Nenhuma. O teste de Usar instrumento mágico é feito como parte da ação exigida para ativar o item mágico.
+
+
+<b>Tentar de novo: </b>Sim, mas se você tirar um 1 natural no dado durante a tentativa e falhar, não poderá tentar ativar aquele mesmo item pelas próximas 24 horas.
+
+
+<b>Especial: </b>Você não pode escolher 10 com esta perícia.
+
+Você não pode prestar auxílio em testes de Usar instrumento mágico, apenas o usuário do item pode tentar o teste.
+
+Se você tiver o talento Aptidão mágica, recebe um bônus de +2 em testes de Usar instrumento mágico.
 
 
 <b>Sinergia: </b>
 
-Se você tem 5 ou mais ranks em Artes da Magia, recebe um bônus de +2 nos testes de Usar Dispositivo Mágico relacionados a pergaminhos.
+Se você tiver 5 ou mais pontos em Identificar magia, recebe um bônus de +2 em testes de Usar instrumento mágico relacionados a pergaminhos.
 
-Se você tem 5 ou mais ranks em Decifrar Escrita, recebe um bônus de +2 nos testes de Usar Dispositivo Mágico relacionados a pergaminhos.
+Se você tiver 5 ou mais pontos em Decifrar escrita, recebe um bônus de +2 em testes de Usar instrumento mágico relacionados a pergaminhos.
 
-Se você tem 5 ou mais ranks em Usar Dispositivo Mágico, recebe um bônus de +2 nos testes de Artes da Magia feitos para decifrar magias em pergaminhos.
+Se você tiver 5 ou mais pontos em Usar instrumento mágico, recebe um bônus de +2 em testes de Identificar magia para decifrar magias em pergaminhos.
 ]]},
 
 
 
 
-[skl_conc	]={n="Concentração"	,b="Você é particularmente bom em focar sua mente."
+[skl_conc	]={n="Concentração"	,b="Você é especialmente talentoso em focar sua mente."
 ,hr=[[
-Você deve fazer um teste de Concentração sempre que provocar um ataque de oportunidade enquanto lança uma magia ou usa a perícia Curar.
+Você deve fazer um teste de Concentração sempre que provocar um ataque de oportunidade ao lançar uma magia ou usar a perícia Cura.
 
-Se o teste de Concentração for bem-sucedido, a ação continua normalmente. Se o teste falhar, a ação falha automaticamente e é desperdiçada.
+Se o teste de Concentração for bem-sucedido, a ação continua normalmente. Se falhar, a ação falha automaticamente e é perdida.
 ]]
 ,d=[[
-<b>Teste: </b>Você deve fazer um teste de Concentração sempre que puder ser distraído (recebendo dano, por clima severo, etc.) enquanto estiver realizando alguma ação que requer sua total atenção.
+<b>Teste: </b>Você deve fazer um teste de Concentração sempre que puder sofrer distrações, como sofrer dano ou enfrentar clima severo, enquanto realiza uma ação que exige atenção total.
 
-Essas ações incluem conjurar uma magia, concentrar-se em uma magia ativa, direcionar uma magia, usar uma habilidade semelhante a magia ou usar uma perícia que provocaria um ataque de oportunidade.
+Essas ações incluem lançar uma magia, concentrar-se em uma magia ativa, direcionar uma magia, usar uma habilidade similar a magia ou usar uma perícia que provoque ataques de oportunidade.
 
-Em geral, se uma ação normalmente não provocaria um ataque de oportunidade, você não precisa fazer um teste de Concentração para evitar ser distraído.
+De modo geral, se uma ação normalmente não provoca ataques de oportunidade, você não precisa fazer testes de Concentração para evitar distrações.
 
-Se o teste de Concentração for bem-sucedido, você pode continuar a ação normalmente.
+Se o teste de Concentração for bem-sucedido, você continua com a ação normalmente.
 
 Se o teste falhar, a ação falha automaticamente e é desperdiçada.
 
-Se você estava no processo de conjurar uma magia, a magia se perde.
+Se você estava no processo de lançar uma magia, a magia é perdida.
 
-Se você estava concentrado em uma magia ativa, a magia termina como se você tivesse deixado de se concentrar nela.
+Se você estava se concentrando em uma magia ativa, a magia se encerra como se você tivesse parado de se concentrar nela.
 
-Se você estava direcionando uma magia, a direção falha, mas a magia permanece ativa.
+Se você estava direcionando uma magia, o redirecionamento falha, mas a magia permanece ativa.
 
-Se você estava usando uma habilidade semelhante a magia, esse uso da habilidade se perde.
+Se você estava usando uma habilidade similar a magia, o uso daquela habilidade é perdido.
 
-Um uso de perícia também falha, e em alguns casos um teste de perícia falhado pode ter outras ramificações.
+O uso de uma perícia também falha, podendo acarretar outras consequências conforme a perícia tentada.
 
 
-A tabela abaixo resume os vários tipos de distrações que exigem um teste de Concentração.
+A tabela abaixo resume vários tipos de distração que exigem testes de Concentração.
 
-Se a distração ocorrer enquanto você está tentando conjurar uma magia, você deve adicionar o nível da magia ao CD de Concentração apropriado.
+Se a distração ocorrer enquanto você tenta lançar uma magia, você deve somar o nível da magia que está tentando lançar à CD de Concentração correspondente.
 
-Se houver mais de um tipo de distração presente, faça um teste para cada uma; qualquer teste de Concentração falhado indica que a tarefa não foi concluída.
+Se houver mais de um tipo de distração ao mesmo tempo, faça um teste para cada uma delas, e qualquer falha em Concentração indica que a tarefa foi perdida.
 
 <b c=ty7>CD de Concentração(1)	Distração</b>
 
-10 + dano causado		<min_x=cur_x>Dano durante a ação.(2)<min_x=0>
+10 + dano sofrido		<min_x=cur_x>Sofrer dano durante a ação.(2)<min_x=0>
 
-10 + metade do dano contínuo	<min_x=cur_x>Sofrendo dano contínuo durante a ação de dano último causado.(3)<min_x=0>
+10 + metade do dano contínuo	<min_x=cur_x>Sofrer dano contínuo durante a ação.(3)<min_x=0>
 
-CD do teste de resistência da magia que distrai	<min_x=cur_x>Distraído por magia que não causa dano.(4)<min_x=0>
+CD da magia causadora		<min_x=cur_x>Distraído por magia que não causa dano.(4)<min_x=0>
 
-10			<min_x=cur_x>Movimento vigoroso (em montaria em movimento, viagem em carroça balançante, em barco pequeno em água agitada, por baixo do convés em navio em tempestade).<min_x=0>
+10			<min_x=cur_x>Movimento vigoroso (montaria em movimento, carroça aos solavancos, barco em água agitada, sob o convés em navio na tempestade).<min_x=0>
 
-15			<min_x=cur_x>Movimento violento (em cavalo galopante, viagem em carroça muito agitada, em barco pequeno em corredeiras, no convés de um navio em tempestade).<min_x=0>
+15			<min_x=cur_x>Movimento violento (cavalo a galope, carroça em terreno muito acidentado, barco em corredeiras, no convés de navio na tempestade).<min_x=0>
 
-20			<min_x=cur_x>Movimento extraordinariamente violento (terremoto).<min_x=0>
+20			<min_x=cur_x>Movimento extremamente violento (terremoto).<min_x=0>
 
 15			<min_x=cur_x>Enredado.<min_x=0>
 
-20			<min_x=cur_x>Grappling ou imobilizado. (Você pode conjurar apenas magias sem componentes somáticos para as quais tenha o componente material necessário em mãos.)<min_x=0>
+20			<min_x=cur_x>Agarrado ou imobilizado. (Você só pode lançar magias sem componentes gestuais e cujos componentes materiais estejam na sua mão).<min_x=0>
 
-5			<min_x=cur_x>Clima com vento forte carregando chuva ou granizo cegante.<min_x=0>
+5			<min_x=cur_x>Clima com vento forte trazendo chuva ou granizo cegante.<min_x=0>
 
-10			<min_x=cur_x>Clima com granizo, poeira ou detritos impulsionados pelo vento.<min_x=0>
+10			<min_x=cur_x>Clima com granizo, poeira ou detritos soprados pelo vendaval.<min_x=0>
 
-CD do teste de resistência da magia que distrai	<min_x=cur_x>Clima causado por uma magia, como Tempestade de Vingança.(4)<min_x=0>
+CD da magia climática		<min_x=cur_x>Clima gerado por magias, como tempestade da vingança.(4)<min_x=0>
 
-1. Se você está tentando conjurar, concentrar ou direcionar uma magia quando a distração ocorre, adicione o nível da magia ao CD indicado.
+1. Se você estiver tentando lançar, concentrar-se ou direcionar uma magia quando a distração ocorrer, some o nível da magia à CD indicada.
 
-2. Por exemplo, durante o lançamento de uma magia com tempo de conjuração de 1 rodada ou mais, ou a execução de uma atividade que leva mais de uma ação de rodada completa (como Desativar Dispositivo).
+2. Como durante a conjuração de magias com tempo de execução de 1 rodada ou mais, ou atividades que levam mais de uma ação de rodada completa (como Operar mecanismo).
 
-Além disso, dano proveniente de um ataque de oportunidade ou ataque preparado feito em resposta à magia sendo lançada (para magias com tempo de conjuração de 1 ação) ou à ação sendo realizada (para atividades que exigem no máximo uma ação de rodada completa).
+Também inclui dano decorrente de ataques de oportunidade ou ações preparadas contra a magia lançada (para magias de 1 ação) ou contra a tarefa realizada (para atividades de até uma rodada completa).
 
-3. Por exemplo, da flecha de ácido.
+3. Como o dano contínuo de flecha ácida.
 
-4. Se a magia não permite teste de resistência, use o CD de teste de resistência que ela teria se permitisse.
-
-
-<b>Ação: </b>Nenhuma. Fazer um teste de Concentração não consome ação; é uma ação livre (quando tentado de forma reativa) ou parte de outra ação (quando tentado ativamente).
+4. Se a magia não permitir teste de resistência, use a CD que ela teria caso permitisse.
 
 
-<b>Tentar novamente: </b>Sim, embora um sucesso não cancele o efeito de uma falha anterior, como a perda de uma magia que você estava conjurando ou a interrupção de uma magia que você estava concentrando.
+<b>Ação: </b>Nenhuma. Fazer um teste de Concentração não gasta ações, sendo uma ação livre (quando feita de forma reativa) ou parte de outra ação (quando feita de forma ativa).
 
 
-<b>Especial: </b>Você pode usar Concentração para conjurar uma magia, usar uma habilidade semelhante a magia ou usar uma perícia defensivamente, a fim de evitar ataques de oportunidade completamente.
+<b>Tentar de novo: </b>Sim, embora o sucesso não anule o efeito de uma falha anterior, como a perda de uma magia que estava sendo lançada ou a interrupção de uma magia sustentada.
+
+
+<b>Especial: </b>Você pode usar Concentração para lançar magias, usar habilidades similares a magia ou usar perícias na defensiva, evitando provocar ataques de oportunidade por completo.
 
 Isso não se aplica a outras ações que possam provocar ataques de oportunidade.
 
-O CD do teste é 15 (mais o nível da magia, se estiver conjurando uma magia ou usando uma habilidade semelhante a magia defensivamente).
+A CD do teste é 15 (mais o nível da magia, caso esteja conjurando ou usando uma habilidade similar a magia na defensiva).
 
-Se o teste de Concentração for bem-sucedido, você pode tentar a ação normalmente sem provocar ataques de oportunidade.
+Se o teste de Concentração for bem-sucedido, você realiza a ação normalmente sem provocar nenhum ataque de oportunidade.
 
-Um teste de Concentração bem-sucedido ainda não permite que você faça 10 em outro teste se estiver em situação estressante; você deve fazer o teste normalmente.
+Um teste bem-sucedido de Concentração não permite escolher 10 em outro teste se você estiver em uma situação de perigo ou estresse, você precisa rolar o teste normalmente.
 
-Se o teste de Concentração falhar, a ação relacionada também falha automaticamente (com quaisquer ramificações apropriadas), e a ação é desperdiçada, como se sua concentração tivesse sido interrompida por uma distração.
+Se o teste de Concentração falhar, a ação relacionada falha automaticamente (com as devidas consequências) e é desperdiçada, exatamente como se sua concentração tivesse sido interrompida por uma distração.
 
-Um personagem com o talento Conjuração em Combate recebe +4 de bônus em testes de Concentração feitos para conjurar uma magia ou usar uma habilidade semelhante a magia enquanto está na defensiva ou agarrado ou imobilizado.
+Um personagem com o talento Conjuração em combate recebe um bônus de +4 em testes de Concentração para lançar magias ou usar habilidades similares a magia na defensiva ou enquanto estiver agarrado ou imobilizado.
 ]]},
 
 
 
 
-[skl_lang	]={n="Falar Língua"	,b="Use esta perícia para aprender mais idiomas."
+[skl_lang	]={n="Falar idioma"	,b="Use esta perícia para aprender novos idiomas."
 ,d=[[
-A perícia Falar Língua não funciona como as outras perícias. As línguas funcionam da seguinte forma.
+A perícia Falar idioma não funciona como as outras perícias, operando pelas regras a seguir.
 
-• Você começa no 1º nível conhecendo uma ou duas línguas (de acordo com sua raça), mais um número adicional de línguas igual ao seu bônus inicial de Inteligência.
+• Você começa no nível 1 sabendo um ou dois idiomas (com base na sua raça), além de idiomas adicionais iguais ao seu bônus inicial de Inteligência.
 
-• Você pode comprar Falar Língua como qualquer outra perícia, mas em vez de comprar um grau nela, escolhe uma nova língua que pode falar.
+• Você pode adquirir Falar idioma como qualquer outra perícia, mas em vez de pontos numéricos, você escolhe um novo idioma para falar.
 
-• Você não faz testes de Falar Língua. Você ou conhece uma língua ou não.
+• Você não faz testes de Falar idioma, pois você simplesmente sabe a língua ou não sabe.
 
-• Um personagem letrado (qualquer um exceto um bárbaro que não gastou pontos de perícia para se tornar letrado) pode ler e escrever qualquer língua que fala. Cada língua tem um alfabeto, embora às vezes várias línguas faladas compartilhem um único alfabeto.
-
-
-Línguas comuns e seus alfabetos são resumidos na tabela abaixo.
-
-<b c=ty7>Language		Alphabet		Typical Speakers</b>
-Abyssal		Infernal		<min_x=cur_x>Demônios, forasteiros caóticos malignos<min_x=0>
-Aquan		Elven		<min_x=cur_x>Criaturas aquáticas<min_x=0>
-Auran		Draconic		<min_x=cur_x>Criaturas aéreas<min_x=0>
-Celestial		Celestial		<min_x=cur_x>Forasteiros bons<min_x=0>
-Common		Common		<min_x=cur_x>Humanos, halflings, meio-elfos, meio-orcs<min_x=0>
-Draconic		Draconic		<min_x=cur_x>Kobolds, trogloditas, lagartos, dragões<min_x=0>
-Druidic		Druidic		<min_x=cur_x>Druidas (apenas)<min_x=0>
-Dwarven		Dwarven		<min_x=cur_x>Anões<min_x=0>
-Elven		Elven		<min_x=cur_x>Elfos<min_x=0>
-Giant		Dwarven		<min_x=cur_x>Ogres, gigantes<min_x=0>
-Gnome		Dwarven		<min_x=cur_x>Gnomos<min_x=0>
-Goblin		Dwarven		<min_x=cur_x>Goblins, hobgoblins, bugbears<min_x=0>
-Gnoll		Common		<min_x=cur_x>Gnolls<min_x=0>
-Halfling		Common		<min_x=cur_x>Halflings<min_x=0>
-Ignan		Draconic		<min_x=cur_x>Criaturas de fogo<min_x=0>
-Infernal		Infernal		<min_x=cur_x>Diabos, forasteiros malignos legais<min_x=0>
-Orc		Dwarven		<min_x=cur_x>Orcs<min_x=0>
-Sylvan		Elven		<min_x=cur_x>Dríades, brownies, leprechauns<min_x=0>
-Terran		Dwarven		<min_x=cur_x>Xorns e outras criaturas terrestres<min_x=0>
-Undercommon	Elven		<min_x=cur_x>Drow<min_x=0>
+• Um personagem alfabetizado, qualquer um exceto um bárbaro que não tenha gasto pontos para se alfabetizar, pode ler e escrever em qualquer língua que saiba falar. Cada idioma tem seu próprio alfabeto, embora línguas diferentes possam compartilhar o mesmo alfabeto.
 
 
-<b>Ação: </b>Não aplicável.
+Os idiomas mais comuns e seus alfabetos estão resumidos na tabela abaixo
+
+<b c=ty7>Idioma		Alfabeto		Falantes típicos</b>
+Abissal		Infernal		<min_x=cur_x>Demônios, extraplanares caóticos e maus<min_x=0>
+Aquan		Élfico		<min_x=cur_x>Criaturas aquáticas<min_x=0>
+Auran		Dracônico		<min_x=cur_x>Criaturas do ar<min_x=0>
+Celestial	Celestial		<min_x=cur_x>Extraplanares bondosos<min_x=0>
+Comum		Comum		<min_x=cur_x>Humanos, halflings, meio-elfos, meio-orcs<min_x=0>
+Dracônico	Dracônico		<min_x=cur_x>Kobolds, trogloditas, povo-lagarto, dragões<min_x=0>
+Druídico	Druídico		<min_x=cur_x>Druidas (apenas)<min_x=0>
+Anão		Anão		<min_x=cur_x>Anões<min_x=0>
+Élfico		Élfico		<min_x=cur_x>Elfos<min_x=0>
+Gigante		Anão		<min_x=cur_x>Ogros, gigantes<min_x=0>
+Gnômico		Anão		<min_x=cur_x>Gnomos<min_x=0>
+Goblin		Anão		<min_x=cur_x>Goblins, hobgoblins, bugbears<min_x=0>
+Gnoll		Comum		<min_x=cur_x>Gnolls<min_x=0>
+Halfling	Comum		<min_x=cur_x>Halflings<min_x=0>
+Ignan		Dracônico		<min_x=cur_x>Criaturas do fogo<min_x=0>
+Infernal	Infernal		<min_x=cur_x>Diabos, extraplanares leais e maus<min_x=0>
+Orc			Anão		<min_x=cur_x>Orcs<min_x=0>
+Silvestre	Élfico		<min_x=cur_x>Dríades, brownies, leprechauns<min_x=0>
+Terran		Anão		<min_x=cur_x>Xorns e outras criaturas da terra<min_x=0>
+Subcomum	Élfico		<min_x=cur_x>Drows<min_x=0>
 
 
-<b>Tente novamente: </b>Não aplicável. Não há testes de Falar Língua para falhar.
+<b>Ação: </b>Não se aplica.
+
+
+<b>Tentar de novo: </b>Não se aplica, pois não existem testes de Falar idioma para falhar.
 ]]},
 
 
 
 
-[skl_knowledge	]={n="Conhecimento"	,b="Conhecimento representa o estudo de um conjunto de saberes, possivelmente uma disciplina acadêmica ou até científica."
+[skl_knowledge	]={n="Conhecimento"	,b="Conhecimento representa o estudo aprofundado de um saber, podendo ser uma disciplina acadêmica ou científica."
 ,d=[[
-Como as perícias Artesanato e Profissão, Conhecimento realmente abrange várias perícias não relacionadas.
+Assim como as perícias Ofício e Profissão, Conhecimento engloba na verdade várias perícias distintas.
 
-A seguir, são listados campos típicos de estudo.
+Abaixo estão listados os principais campos de estudo.
 
-• Natureza (animais, fadas, gigantes, humanoides monstruosos, plantas, estações e ciclos, clima, vermes)
+• Natureza (animais, criaturas feéricas, gigantes, humanoides monstruosos, plantas, estações e ciclos, clima, insetos e vermes)
 
-• Exploração de Masmorras (aberrações, cavernas, gosmas, espeleologia)
+• Masmorras (aberrações, cavernas, gosmas, espeleologia)
 
-• Geografia (terras, terreno, clima, povos)
+• Geografia (terras, relevo, clima, povos)
 
 • Local (lendas, personalidades, habitantes, leis, costumes, tradições, humanoides)
 
@@ -2925,297 +2925,297 @@ A seguir, são listados campos típicos de estudo.
 
 • Religião (deuses e deusas, história mítica, tradição eclesiástica, símbolos sagrados, mortos-vivos)
 
-• Arcana (mistérios antigos, tradições mágicas, símbolos arcanos, frases crípticas, construtos, dragões, bestas mágicas)
+• Arcano (mistérios antigos, tradições mágicas, símbolos arcanos, frases enigmáticas, criaturas forjadas, dragões, bestas mágicas)
 
-• Os planos (Planos Interiores, Planos Exteriores, Plano Astral, Plano Etéreo, forasteiros, elementais, magia relacionada aos planos)
-
-
-<b>Teste: </b>Responder a uma pergunta dentro do seu campo de estudo tem CD 10 (para perguntas muito fáceis), 15 (para perguntas básicas), ou 20 a 30 (para perguntas realmente difíceis).
-
-Em muitos casos, você pode usar esta perícia para identificar monstros e seus poderes ou vulnerabilidades especiais.
-
-Em geral, o CD de tal teste equivale a 10 + os ND do monstro.
-
-Um teste bem-sucedido permite que você lembre um pouco de informação útil sobre aquele monstro.
-
-Para cada 5 pontos que seu resultado de teste exceder o CD, você recorda outra peça de informação útil.
+• Os planos (os Planos Interiores, os Planos Exteriores, o Plano Astral, o Plano Etéreo, extraplanares, elementais, magia ligada aos planos)
 
 
-<b>Ação: </b>Normalmente nenhuma. Na maioria dos casos, fazer um teste de Conhecimento não requer ação - você simplesmente sabe a resposta ou não.
+<b>Teste: </b>Responder a uma pergunta dentro do seu campo de estudo tem CD 10 para perguntas muito fáceis, 15 para perguntas básicas, ou de 20 a 30 para questões realmente difíceis.
+
+Em muitos casos, você pode usar esta perícia para identificar monstros e descobrir seus poderes especiais ou vulnerabilidades.
+
+De modo geral, a CD desse teste é igual a 10 + os DV do monstro.
+
+Passar no teste permite que você se lembre de uma informação útil sobre aquela criatura.
+
+Para cada 5 pontos pelos quais o resultado do teste superar a CD, você recorda outro detalhe importante.
 
 
-<b>Tente novamente: </b>Não. O teste representa o que você sabe, e pensar sobre um tópico uma segunda vez não lhe permite saber algo que nunca aprendeu inicialmente.
+<b>Ação: </b>Normalmente nenhuma. Na maioria dos casos, fazer um teste de Conhecimento não gasta ações, pois você simplesmente sabe a resposta ou não sabe.
+
+
+<b>Tentar de novo: </b>Não. O teste representa o que você já sabe, e pensar no assunto uma segunda vez não fará você saber algo que nunca aprendeu antes.
 
 
 <b>Sinergia: </b>
 
-Se você tem 5 ou mais graus em Conhecimento (natureza), ganha +2 em testes de Sobrevivência feitos em ambientes naturais acima do solo (aquático, deserto, floresta, colina, pântano, montanhas ou planícies).
+Se você tiver 5 ou mais pontos em Conhecimento (natureza), recebe um bônus de +2 em testes de Sobrevivência em ambientes naturais na superfície, como aquático, deserto, floresta, colina, pântano, montanhas ou planícies.
 
-Se você tem 5 ou mais graus em Conhecimento (exploração de masmorras), ganha +2 em testes de Sobrevivência feitos enquanto subterrâneo.
+Se você tiver 5 ou mais pontos em Conhecimento (masmorras), recebe um bônus de +2 em testes de Sobrevivência realizados no subterrâneo.
 
-Se você tem 5 ou mais graus em Conhecimento (geografia), ganha +2 em testes de Sobrevivência para não se perder ou evitar perigos naturais.
+Se você tiver 5 ou mais pontos em Conhecimento (geografia), recebe um bônus de +2 em testes de Sobrevivência para evitar se perder ou escapar de perigos naturais.
 
-Se você tem 5 ou mais graus em Conhecimento (local), ganha +2 em testes de Obter Informação.
+Se você tiver 5 ou mais pontos em Conhecimento (local), recebe um bônus de +2 em testes de Obter informação.
 
-Se você tem 5 ou mais graus em Conhecimento (arquitetura e engenharia), ganha +2 em testes de Busca para encontrar portas secretas ou compartimentos ocultos.
+Se você tiver 5 ou mais pontos em Conhecimento (arquitetura e engenharia), recebe um bônus de +2 em testes de Procurar para encontrar portas secretas ou compartimentos ocultos.
 
-Se você tem 5 ou mais graus em Conhecimento (nobreza e realeza), ganha +2 em testes de Diplomacia.
+Se você tiver 5 ou mais pontos em Conhecimento (nobreza e realeza), recebe um bônus de +2 em testes de Diplomacia.
 
-Se você tem 5 ou mais graus em Conhecimento (história), ganha +2 em testes de conhecimento bardico.
+Se você tiver 5 ou mais pontos em Conhecimento (história), recebe um bônus de +2 em testes de conhecimento de bardo.
 
-Se você tem 5 ou mais graus em Conhecimento (religião), ganha +2 em testes de expulsão contra mortos-vivos.
+Se você tiver 5 ou mais pontos em Conhecimento (religião), recebe um bônus de +2 em testes de expulsão de mortos-vivos.
 
-Se você tem 5 ou mais graus em Conhecimento (arcana), ganha +2 em testes de Artes da Magia.
+Se você tiver 5 ou mais pontos em Conhecimento (arcano), recebe um bônus de +2 em testes de Identificar magia.
 
-Se você tem 5 ou mais graus em Conhecimento (os planos), ganha +2 em testes de Sobrevivência feitos em outros planos.
+Se você tiver 5 ou mais pontos em Conhecimento (os planos), recebe um bônus de +2 em testes de Sobrevivência realizados em outros planos.
 
-Se você tem 5 ou mais graus em Sobrevivência, ganha +2 em testes de Conhecimento (natureza).
+Se você tiver 5 ou mais pontos em Sobrevivência, recebe um bônus de +2 em testes de Conhecimento (natureza).
 
 
-<b>Não treinado: </b>Um teste de Conhecimento não treinado é simplesmente um teste de Inteligência. Sem treinamento real, você conhece apenas conhecimento comum (CD 10 ou menor).
+<b>Sem treinamento: </b>Um teste de Conhecimento sem treinamento é simplesmente um teste puro de Inteligência. Sem estudo real, você só conhece informações do senso comum (CD 10 ou menor).
 ]]},
 
 
 
 
-[skl_craft	]={n="Artesanato"	,b="Você é treinado em um artesanato, comércio ou arte."
+[skl_craft	]={n="Ofício"	,b="Você possui treinamento em um ofício, comércio ou arte manual."
 ,hr=s_skl_hour
 ,d=[[
-Assim como Conhecimento, Atuação e Profissão, Artesanato é na verdade um conjunto de perícias distintas.
+Assim como Conhecimento, Atuação e Profissão, Ofício engloba na verdade várias perícias distintas.
 
-Como alquimia, ferraria de armaduras, cestaria, encadernação, fabricação de arcos, forja, caligrafia, carpintaria, sapataria, lapidação de gemas, couro, serralheria, pintura, cerâmica, escultura, construção naval, alvenaria, fabricação de armadilhas, ferraria de armas ou tecelagem.
+Como alquimia, forja de armaduras, cestaria, encadernação, arquearia, ferraria, caligrafia, carpintaria, sapataria, lapidação, couro, chaveiro, pintura, olaria, escultura, construção naval, cantaria, armeiro de armadilhas, forja de armas ou tecelagem.
 
-Você pode ter várias perícias de Artesanato, cada uma com seus próprios níveis, cada uma adquirida como uma perícia separada.
+Você pode ter várias perícias de Ofício, cada uma com seus próprios pontos investidos e adquirida individualmente.
 
-Uma perícia de Artesanato é especificamente focada em criar algo. Se nada for criado pelo esforço, provavelmente se enquadra na perícia de Profissão.
-
-
-<b>Teste: </b>
-Você pode praticar seu ofício e ganhar a vida decentemente, recebendo cerca de metade do resultado do seu teste em peças de ouro por semana de trabalho dedicado.
-
-Você sabe usar as ferramentas do seu ofício, como executar as tarefas diárias da perícia, como supervisionar ajudantes não treinados e como lidar com problemas comuns. (Trabalhadores e assistentes não treinados recebem em média 1 peça de prata por dia.)
-
-A função básica da perícia de Artesanato, porém, é permitir que você fabrique um item do tipo adequado.
-
-A CD depende da complexidade do item a ser criado.
-
-A CD, os resultados dos seus testes e o preço do item determinam quanto tempo leva para fabricar um item específico.
-
-O preço final do item também determina o custo das matérias-primas.
+Uma perícia de Ofício é voltada especificamente para criar algo, pois se o trabalho não produzir um item concreto, ele provavelmente pertence a uma perícia de Profissão.
 
 
-Em alguns casos, a magia fabricar pode ser usada para obter os resultados de um teste de Artesanato sem um teste real.
+<b>Teste: </b>Você pode exercer o seu ofício e ganhar um sustento digno, recebendo cerca de metade do resultado do seu teste em peças de ouro por semana de trabalho dedicado.
 
-Entretanto, você deve fazer um teste de Artesanato apropriado ao usar a magia para criar artigos que exigem alto grau de artesanato.
-
-
-Um teste de Artesanato bem-sucedido relacionado à carpintaria em conjunto com a magia madeira de ferro permite que você fabrique itens de madeira com a resistência do aço.
-
-Ao lançar a magia criação menor, você deve ter sucesso em um teste de Artesanato apropriado para criar um item complexo.
+Você sabe usar as ferramentas do seu ofício, cumprir as tarefas diárias, supervisionar ajudantes sem treino e resolver problemas comuns. (Trabalhadores e ajudantes sem treinamento ganham em média 1 peça de prata por dia).
 
 
-Todas as artes requerem ferramentas de artesão para oferecer a melhor chance de sucesso.
+A função principal da perícia Ofício, porém, é permitir a fabricação de um item correspondente.
 
-Se ferramentas improvisadas forem usadas, o teste é feito com penalidade de circunstância -2.
+A CD depende da complexidade do item que você deseja criar.
 
-Por outro lado, ferramentas de artesão obra-prima concedem bônus de circunstância +2 no teste.
+A CD, o resultado do seu teste e o preço do item determinam quanto tempo leva para fabricar a peça.
+
+O preço do item pronto também determina o custo das matérias-primas.
 
 
-Para determinar quanto tempo e dinheiro são necessários para fabricar um item, siga estes passos.
+Em certos casos, a magia fabricação pode ser usada para alcançar os resultados de um teste de Ofício sem exigir uma rolagem real.
 
-1. Descubra o preço do item. Converta o preço para peças de prata (1 po = 10 ps).
+No entanto, você precisa fazer um teste adequado de Ofício ao usar a magia para criar artigos que exijam alto padrão artesanal.
 
-2. Encontre a CD na tabela abaixo.
 
-3. Pague um terço do preço do item para o custo das matérias-primas.
+Um teste bem-sucedido de Ofício em carpintaria combinado com o lançamento da magia madeira de ferro permite fabricar itens de madeira tão resistentes quanto o aço.
 
-4. Faça um teste de Artesanato apropriado representando uma semana de trabalho.
+Ao lançar a magia criação menor, você precisa passar em um teste de Ofício correspondente para criar itens complexos.
 
-Se o teste for bem-sucedido, multiplique o resultado do teste pela CD.
 
-Se o resultado × a CD for igual ao preço do item em ps, então você completou o item.
+Todos os ofícios exigem ferramentas de artesão para oferecer as melhores chances de sucesso.
 
-Se o resultado × a CD for igual ao dobro ou triplo do preço do item em peças de prata, então você completou a tarefa em metade ou um terço do tempo.
+Ao usar ferramentas improvisadas, o teste sofre uma penalidade de circunstância de -2.
+
+Por outro lado, ferramentas de artesão de obra-prima concedem um bônus de circunstância de +2 no teste.
+
+
+Para calcular quanto tempo e dinheiro leva para fabricar um item, siga estes passos.
+
+1. Veja o preço do item e converta esse valor para peças de prata (1 po = 10 pp).
+
+2. Encontre a CD correspondente na tabela abaixo.
+
+3. Pague um terço do preço total do item pelo custo das matérias-primas.
+
+4. Faça um teste apropriado de Ofício representando o trabalho de uma semana.
+
+Se passar no teste, multiplique o resultado da rolagem pela CD.
+
+Se o resultado × a CD for igual ao preço do item em pp, você concluiu a fabricação.
+
+Se o resultado × a CD for igual ao dobro ou triplo do preço do item em peças de prata, você concluiu o trabalho na metade ou em um terço do tempo.
 
 Outros múltiplos da CD reduzem o tempo da mesma forma.
 
-Se o resultado × a CD não for igual ao preço, ele representa o progresso que você fez nesta semana. Registre o resultado e faça um novo teste de Artesanato na semana seguinte. Cada semana, você avança até que o total alcance o preço do item em peças de prata.
+Se o resultado × a CD não atingir o preço, ele representa o progresso feito nesta semana. Anote o valor e faça um novo teste na semana seguinte, acumulando o progresso até atingir o preço do item em peças de prata.
 
-Se você falhar no teste por 4 ou menos, não faz nenhum progresso nesta semana.
+Se falhar por 4 ou menos, você não avança nada no trabalho nesta semana.
 
-Se falhar por 5 ou mais, você estraga metade das matérias-primas e precisa pagar novamente metade do custo original das matérias-primas.
-
-
-<b c=ty7>Progresso por Dia: </b>Você pode fazer testes por dia ao invés de por semana.
-
-Neste caso, seu progresso (resultado do teste × CD) está em peças de cobre ao invés de peças de prata.
+Se falhar por 5 ou mais, você estraga metade das matérias-primas e precisa pagar metade do custo original dos materiais de novo.
 
 
-<b c=ty7>Criando Itens Obra-Prima: </b>Você pode criar um item obra-prima - uma arma, armadura, escudo ou ferramenta que concede um bônus em seu uso graças ao artesanato excepcional, não por ser mágico.
+<b c=ty7>Progresso diário: </b>Você pode fazer testes por dia em vez de testes por semana.
 
-Para criar um item obra-prima, você cria o componente obra-prima como se fosse um item separado além do item padrão.
-
-O componente obra-prima tem seu próprio preço (300 po para uma arma ou 150 po para uma armadura ou escudo) e uma CD de Artesanato 20.
-
-Quando ambos, o componente padrão e o componente obra-prima, são concluídos, o item obra-prima está finalizado.
-
-Observação: O custo que você paga pelo componente obra-prima é um terço do valor indicado, assim como ocorre com o custo das matérias-primas.
+Neste caso, o seu progresso (resultado do teste × CD) é medido em peças de cobre em vez de peças de prata.
 
 
-<b c=ty7>Reparando Itens: </b>Geralmente, você pode reparar um item fazendo testes contra a mesma CD que foi necessária para fabricá-lo originalmente.
+<b c=ty7>Criando itens de obra-prima: </b>Você pode criar um item de obra-prima, uma arma, armadura, escudo ou ferramenta que concede bônus no uso devido ao acabamento excepcional, e não por magia.
 
-O custo para reparar um item é um quinto do preço do item.
+Para criar um item de obra-prima, você fabrica o componente de obra-prima como se fosse um item separado além da peça padrão.
+
+O componente de obra-prima tem preço próprio (300 po para armas ou 150 po para armaduras ou escudos) e CD 20 em Ofício.
+
+Assim que o componente padrão e o de obra-prima forem concluídos, o item de obra-prima estará finalizado.
+
+Nota, o custo pago pelo componente de obra-prima é um terço do valor indicado, assim como no custo comum de matérias-primas.
 
 
-Quando você usa a perícia de Artesanato para fabricar um determinado tipo de item, a CD para os testes relacionados à criação desse item normalmente segue a tabela a seguir.
+<b c=ty7>Reparando itens: </b>Geralmente, você pode consertar um item fazendo testes contra a mesma CD exigida para fabricá-lo originalmente.
 
-<b c=ty7>Perícia de Artesanato		CD de Artesanato		Item</b>
+O custo de reparo de um item é de um quinto do preço total dele.
+
+
+Ao usar a perícia Ofício para fabricar determinado item, as CDs típicas para a criação são apresentadas na tabela abaixo
+
+<b c=ty7>Perícia de Ofício	CD de Ofício	Item</b>
 Alquimia(1)	15		<min_x=cur_x>Ácido<min_x=0>
-Alquimia(1)	20		<min_x=cur_x>Fogo de alquimista, bastão de fumaça ou graveto de faísca<min_x=0>
-Alquimia(1)	25		<min_x=cur_x>Antitoxina, bastão solar, bolsa de emaranhamento ou pedra do trovão<min_x=0>
-Ferraria de armaduras	10 + bônus de CA	<min_x=cur_x>Armadura ou escudo<min_x=0>
-Fabricação de arcos	12		<min_x=cur_x>Arco longo ou arco curto<min_x=0>
-Fabricação de arcos	15		<min_x=cur_x>Arco longo composto ou arco curto composto<min_x=0>
-Fabricação de arcos	15 + (2 × classificação)	<min_x=cur_x>Arco longo composto ou arco curto composto com alta classificação de força<min_x=0>
-Ferraria de armas	15		<min_x=cur_x>Besta<min_x=0>
-Ferraria de armas	12		<min_x=cur_x>Arma simples corpo a corpo ou arremessável<min_x=0>
-Ferraria de armas	15		<min_x=cur_x>Arma marcial corpo a corpo ou arremessável<min_x=0>
-Ferraria de armas	18		<min_x=cur_x>Arma exótica corpo a corpo ou arremessável<min_x=0>
-Fabricação de armadilhas	Varia(2)		<min_x=cur_x>Armadilha mecânica<min_x=0>
-Varia		5		<min_x=cur_x>Item muito simples (colher de madeira)<min_x=0>
-Varia		10		<min_x=cur_x>Item típico (panela de ferro)<min_x=0>
+Alquimia(1)	20		<min_x=cur_x>Fogo alquímico, bastão de fumaça ou fósforo<min_x=0>
+Alquimia(1)	25		<min_x=cur_x>Antídoto, bastão solar, saco de cola ou pedra do trovão<min_x=0>
+Forja de armaduras	10 + bônus na CA	<min_x=cur_x>Armadura ou escudo<min_x=0>
+Arquearia	12		<min_x=cur_x>Arco longo ou arco curto<min_x=0>`
+Arquearia	15		<min_x=cur_x>Arco longo composto ou arco curto composto<min_x=0>`
+Arquearia	15 + (2 × bônus)	<min_x=cur_x>Arco longo composto ou arco curto composto com bônus alto de Força<min_x=0>`
+Forja de armas	15		<min_x=cur_x>Besta<min_x=0>
+Forja de armas	12		<min_x=cur_x>Arma simples corpo a corpo ou de arremesso<min_x=0>
+Forja de armas	15		<min_x=cur_x>Arma comum corpo a corpo ou de arremesso<min_x=0>
+Forja de armas	18		<min_x=cur_x>Arma exótica corpo a corpo ou de arremesso<min_x=0>
+Armeiro de armadilhas	Varia(2)		<min_x=cur_x>Armadilha mecânica<min_x=0>
+Varia		5		<min_x=cur_x>Item muito simples (colher de pau)<min_x=0>
+Varia		10		<min_x=cur_x>Item comum (panela de ferro)<min_x=0>
 Varia		15		<min_x=cur_x>Item de alta qualidade (sino)<min_x=0>
-Varia		20		<min_x=cur_x>Item complexo ou superior (tranca)<min_x=0>
+Varia		20		<min_x=cur_x>Item complexo ou superior (fechadura)<min_x=0>
 
-1. Você deve ser um conjurador para fabricar qualquer um desses itens.
+1. Você precisa ser um conjurador para fabricar qualquer um desses itens.
 
-2. Armadilhas têm suas próprias regras de construção.
-
-
-<b>Ação: </b>Não se aplica. Testes de Artesanato são feitos por dia ou por semana (veja acima).
+2. Armadilhas possuem regras próprias de construção.
 
 
-<b>Tentar Novamente: </b>Sim, mas cada vez que você falhar por 5 ou mais, estraga metade das matérias-primas e precisa pagar novamente metade do custo original das matérias-primas.
+<b>Ação: </b>Não se aplica. Testes de Ofício são feitos por dia ou por semana (veja acima).
 
 
-<b>Especial: </b>Um anão tem um bônus racial de +2 em testes de Artesanato relacionados a pedra ou metal, porque anões são especialmente capazes em trabalhos de pedra e metal.
-
-Um gnomo tem um bônus racial de +2 em testes de Artesanato (alquimia) porque gnomos têm narizes sensíveis.
+<b>Tentar de novo: </b>Sim, mas a cada vez que errar por 5 ou mais, você estraga metade das matérias-primas e precisa pagar metade do custo original de novo.
 
 
-Você pode voluntariamente adicionar +10 à CD indicada para fabricar um item.
+<b>Especial: </b>Anões recebem um bônus racial de +2 em testes de Ofício relacionados a pedra ou metal, pois possuem grande talento para cantaria e metalurgia.
 
-Isso permite que você crie o item mais rapidamente (já que você multiplicará essa CD maior pelo resultado do seu teste de Artesanato para determinar o progresso).
-
-Você deve decidir se aumenta a CD antes de fazer cada teste semanal ou diário.
+Gnomos recebem um bônus racial de +2 em testes de Ofício (alquimia) por possuírem olfato muito sensível.
 
 
-Para fabricar um item usando Artesanato (alquimia), você deve ter equipamento alquímico e ser um conjurador.
+Você pode aumentar voluntariamente a CD indicada em +10 para fabricar um item.
 
-Se você estiver trabalhando em uma cidade, pode comprar o que precisa como parte do custo das matérias-primas para fabricar o item, mas equipamento alquímico é difícil ou impossível de encontrar em alguns lugares.
+Isso permite criar o item mais rápido, já que você multiplicará essa CD maior pelo resultado do seu teste de Ofício para medir o progresso.
 
-Comprar e manter um laboratório de alquimista concede bônus de circunstância +2 em testes de Artesanato (alquimia) porque você tem as ferramentas perfeitas para o trabalho, mas não afeta o custo de nenhum item fabricado usando a perícia.
+Você precisa decidir se vai aumentar a CD antes de fazer cada teste diário ou semanal.
 
 
-<b>Sinergia: </b>Se você tem 5 níveis em uma perícia de Artesanato, recebe bônus de +2 em testes de Avaliar relacionados a itens feitos com essa perícia.
+Para criar um item usando Ofício (alquimia), você precisa de equipamento alquímico e ser um conjurador.
+
+Se trabalhar em uma cidade, você pode comprar o que precisa como parte do custo de matérias-primas, mas equipamentos alquímicos são difíceis ou impossíveis de achar em certos lugares.
+
+Montar e manter um laboratório de alquimia concede um bônus de circunstância de +2 em testes de Ofício (alquimia) por oferecer as ferramentas ideais, sem alterar o custo dos itens fabricados.
+
+
+<b>Sinergia: </b>Se você tiver 5 pontos em uma perícia de Ofício, recebe um bônus de +2 em testes de Avaliação relacionados a itens feitos com esse Ofício.
 ]]},
 
 
 
 
-[skl_profession	]={n="Profissão"	,b="Você é treinado em um ofício ou em um papel profissional."
+[skl_profession	]={n="Profissão"	,b="Você possui treinamento em um meio de sustento ou função profissional."
 ,hr=s_skl_hour
 ,d=[[
-Como as perícias Artesanato, Conhecimento e Atuação, Profissão na verdade consiste em várias perícias distintas.
+Assim como Ofício, Conhecimento e Atuação, Profissão engloba na verdade várias perícias distintas.
 
-Como farmacêutico, barqueiro, escriturário, cervejeiro, cozinheiro, motorista, fazendeiro, pescador, guia, herbalista, pastor, caçador, estalajadeiro, lenhador, moleiro, minerador, carregador, criador de gado, marinheiro, escriba, engenheiro de cerco, tratador de estábulo, curtidor, cocheiro, lenhador, ou similares.
+Como boticário, barqueiro, guarda-livros, cervejeiro, cozinheiro, cocheiro, fazendeiro, pescador, guia, herborista, pastor, caçador, estalajadeiro, lenhador, moleiro, minerador, carregador, criador de gado, marinheiro, escriba, engenheiro de cerco, tratador de cavalos, curtidor, tropeiro ou similares.
 
-Você pode ter várias perícias de Profissão, cada uma com seus próprios ranks, compradas como perícias separadas.
+Você pode ter várias perícias de Profissão, cada uma com seus próprios pontos investidos e adquirida individualmente.
 
-Enquanto a perícia de Artesanato representa a habilidade de criar ou fabricar um item, a perícia de Profissão representa aptidão em uma vocação que requer um leque mais amplo de conhecimentos menos específicos.
+Enquanto Ofício representa a habilidade de fabricar ou consertar itens, Profissão representa a aptidão em uma vocação prática que exige conhecimentos gerais menos específicos.
 
-Para fazer uma analogia moderna, se a ocupação está no setor de serviços, provavelmente é uma perícia de Profissão. Se está no setor de manufatura, provavelmente é uma perícia de Artesanato.
-
-
-<b>Teste: </b>Você pode praticar seu ofício e ganhar a vida decentemente, recebendo cerca de metade do resultado do seu teste de Profissão em peças de ouro por semana de trabalho dedicado.
-
-Você sabe usar as ferramentas do seu ofício, como executar as tarefas diárias da profissão, como supervisionar ajudantes e como lidar com problemas comuns.
+Em termos simples, se a ocupação faz parte do setor de serviços, é uma Profissão, enquanto se envolve manufatura de peças, é um Ofício.
 
 
-<b>Ação: </b>Não se aplica. Um único teste geralmente representa uma semana de trabalho.
+<b>Teste: </b>Você pode exercer a sua profissão e garantir um sustento digno, recebendo cerca de metade do resultado do seu teste de Profissão em peças de ouro por semana de trabalho dedicado.
+
+Você sabe manusear as ferramentas da sua área, cumprir as rotinas da profissão, supervisionar ajudantes e lidar com problemas comuns.
 
 
-<b>Tentar novamente: </b>Varia.
-
-Uma tentativa de usar a perícia de Profissão para ganhar renda não pode ser repetida.
-
-Você fica preso ao salário semanal que o resultado do seu teste lhe deu.
-
-Outro teste pode ser feito após uma semana para determinar uma nova renda para o próximo período de tempo.
-
-Uma tentativa de realizar alguma tarefa específica geralmente pode ser repetida.
+<b>Ação: </b>Não se aplica. Um único teste geralmente representa uma semana inteira de trabalho.
 
 
-<b>Não treinado: </b>Trabalhadores e assistentes não treinados (ou seja, personagens sem nenhum rank em Profissão) recebem em média 1 peça de prata por dia.
+<b>Tentar de novo: </b>Varia.
+
+Uma tentativa de usar a perícia Profissão para obter renda não pode ser repetida na mesma semana.
+
+Você recebe o rendimento semanal definido pelo resultado do teste que rolou.
+
+Um novo teste pode ser feito após uma semana para definir o rendimento do próximo período.
+
+Tentativas para realizar tarefas pontuais e específicas geralmente podem ser repetidas.
+
+
+<b>Sem treinamento: </b>Trabalhadores e ajudantes braçais sem treino, ou seja, sem pontos investidos em Profissão, ganham em média 1 peça de prata por dia.
 ]]},
 
 
 
 
-[skl_perform	]={n="Atuação"	,b="Você tem habilidade em um tipo de expressão artística, que pode englobar uma variedade de métodos específicos, e sabe como montar um espetáculo."
+[skl_perform	]={n="Atuação"	,b="Você domina uma forma de expressão artística com várias técnicas possíveis e sabe como dar um verdadeiro espetáculo."
 ,d=[[
-Como Artesanato, Conhecimento e Profissão, Atuação na verdade consiste em várias perícias distintas.
+Assim como Ofício, Conhecimento e Profissão, Atuação engloba na verdade várias perícias distintas.
 
-Você pode ter várias perícias de Atuação, cada uma com seus próprios ranks, compradas como perícias separadas.
+Você pode ter várias perícias de Atuação, cada uma com seus próprios pontos investidos e adquirida individualmente.
 
-Cada uma das nove categorias da perícia Atuação inclui uma variedade de métodos, instrumentos ou técnicas, uma pequena lista das quais é fornecida abaixo para cada categoria.
+Cada uma das nove categorias da perícia Atuação reúne uma variedade de métodos, instrumentos ou técnicas, conforme a lista abaixo
 
-• Cantar (balada, canto, melodia)
-• Dança (balé, valsa, jig)
-• Oratória (épico, ode, narração de histórias)
-• Instrumentos de cordas (violino, harpa, alaúde, bandolim)
-• Instrumentos de sopro (flauta, flautas de pan, flautim, chirimia, trombeta)
-• Instrumentos de percussão (sinos, carrilhões, tambores, gong)
+• Canto (balada, cântico, melodia)
+• Dança (balé, valsa, giga)
+• Oratória (épica, ode, contação de histórias)
+• Instrumentos de corda (rabeca, harpa, alaúde, bandolim)
+• Instrumentos de sopro (flauta, flauta de pã, flauta doce, charamela, trompete)
+• Instrumentos de percussão (sinos, carrilhões, tambores, gongo)
 • Instrumentos de teclado (cravo, piano, órgão de tubos)
-• Atuação (comédia, drama, mímica)
-• Comédia (palhaçaria, limeriques, contação de piadas)
+• Interpretação (comédia, drama, mímica)
+• Comédia (bufonaria, versos cômicos, piadas)
 
 
-<b>Teste: </b>Você pode impressionar o público com seu talento e perícia.
+<b>Teste: </b>Você pode impressionar o público com seu talento e carisma.
 
-<b c=ty7>Teste de Atuação	Performance		Renda</b>
+<b c=ty7>CD de Atuação	Apresentação		Rendimento</b>
 
-10		Performance rotineira	<min_x=cur_x>Tentar ganhar dinheiro tocando em público é essencialmente mendigar. Você pode ganhar 1d10 pc/dia.<min_x=0>
-15		Performance agradável	
-Em uma cidade próspera, você pode ganhar 1d10 po/dia.<min_x=cur_x><min_x=0>
-20		Performance excelente	
-Em uma cidade próspera, você pode ganhar 3d10 po/dia. Com o tempo, pode ser convidado a integrar uma trupe profissional e desenvolver uma reputação regional.<min_x=cur_x><min_x=0>
-25		Performance memorável	
-Em uma cidade próspera, você pode ganhar 1d6 po/dia. Com o tempo, pode chamar a atenção de patronos nobres e desenvolver uma reputação nacional.<min_x=cur_x><min_x=0>
-30		Performance extraordinária	
-Em uma cidade próspera, você pode ganhar 3d6 po/dia. Com o tempo, pode atrair a atenção de patronos distantes ou até de seres extraplanares.<min_x=cur_x><min_x=0>
-Um instrumento musical de obra-prima concede um bônus circunstancial de +2 em testes de Atuação que envolvem seu uso.
+10		Apresentação rotineira	<min_x=cur_x>Tentar ganhar a vida tocando em público funciona como pedir esmolas. Você pode ganhar 1d10 pc/dia.<min_x=0>
 
+15		Apresentação agradável	<min_x=cur_x>Em uma cidade próspera, você pode ganhar 1d10 pp/dia.<min_x=0>
+
+20		Ótima apresentação	<min_x=cur_x>Em uma cidade próspera, você pode ganhar 3d10 pp/dia. Com o tempo, pode ser convidado a integrar uma trupe profissional e construir fama regional.<min_x=0>
+
+25		Apresentação memorável	<min_x=cur_x>Em uma cidade próspera, você pode ganhar 1d6 po/dia. Com o tempo, você pode chamar a atenção de nobres patronos e construir fama nacional.<min_x=0>
+
+30		Apresentação extraordinária	<min_x=cur_x>Em uma cidade próspera, você pode ganhar 3d6 po/dia. Com o tempo, pode atrair o interesse de patronos distantes e até seres extraplanares.<min_x=0>
+
+Um instrumento musical de obra-prima concede um bônus de circunstância de +2 em testes de Atuação que envolvam o seu uso.
 
 
 <b>Ação: </b>Varia.
 
-Tentar ganhar dinheiro tocando em público pode exigir desde uma noite de trabalho até uma apresentação de dia inteiro.
+Tentar ganhar dinheiro se apresentando em público pode levar desde uma noite inteira até um dia inteiro de espetáculo.
 
-As habilidades especiais de Atuação do bardo são descritas na descrição da classe.
-
-
-<b>Tentar novamente: </b>Sim. Repetições são permitidas, mas não anulam falhas anteriores, e um público que já ficou desapontado tende a ser preconceituoso contra futuras apresentações. (Aumente a CD em 2 para cada falha anterior.)
+As habilidades especiais do bardo baseadas em Atuação estão detalhadas na descrição da classe bardo.
 
 
-<b>Especial: </b>Um bardo deve ter pelo menos 3 ranks na perícia Atuação para inspirar coragem em seus aliados, ou para usar sua canção de contra-ataque ou sua habilidade fascinar.
-
-Um bardo precisa de 6 ranks na perícia Atuação para inspirar competência, 9 ranks para usar sua habilidade de sugestão, 12 ranks para inspirar grandeza, 15 ranks para usar sua habilidade canção da liberdade, 18 ranks para inspirar heroísmo, e 21 ranks para usar sua habilidade de sugestão em massa.
-
-Veja Música Bardica na descrição da classe de bardo.
+<b>Tentar de novo: </b>Sim. Novas tentativas são permitidas, mas não apagam fracassos anteriores, e uma plateia decepcionada no passado tende a ficar predisposta contra novas apresentações, aumentando a CD em +2 para cada falha anterior.
 
 
-Além de usar a perícia Atuação, você pode entreter as pessoas com prestidigitação, acrobacias, andar na corda bamba e magias (especialmente ilusões).
+<b>Especial: </b>Um bardo precisa ter pelo menos 3 pontos em uma perícia de Atuação para inspirar coragem em seus aliados, usar contramúsica ou usar sua habilidade de fascinar.
+
+Um bardo precisa de 6 pontos em Atuação para inspirar competência, 9 pontos para usar sugestão, 12 pontos para inspirar grandiosidade, 15 pontos para usar canção de liberdade, 18 pontos para inspirar heroísmo e 21 pontos para usar sugestão em massa.
+
+Consulte Música bárdica na descrição da classe bardo.
+
+
+Além da perícia Atuação, você pode entreter as pessoas com prestidigitação, acrobacias, caminhada na corda bamba e magias, especialmente ilusões.
 ]]},
 
 [skl_k_nature		]={n="Natureza						"},
@@ -3239,46 +3239,46 @@ Além de usar a perícia Atuação, você pode entreter as pessoas com prestidig
 [skl_f_act			]={n="Atuação					"},
 [skl_f_comedy		]={n="Comédia				"},
 
-[skl_p_wood			]={n="Lenhador			"},
-[skl_p_mine			]={n="Minerador					"},
-[skl_p_rock			]={n="Pedreiro de pedra				"},
-[skl_p_hunt			]={n="Caçador				"},
-[skl_p_fish			]={n="Pescador				"},
-[skl_p_anim			]={n="Criador de gado				"},
-[skl_p_farm			]={n="Agricultor				"},
-[skl_p_herb			]={n="Herbalista				"},
-[skl_p_cook			]={n="Cozinheiro					"},
-[skl_p_lumb			]={n="Lenhador			"},
-[skl_p_tanner		]={n="Curtidor				"},
-[skl_p_apo			]={n="Boticário"},
-[skl_p_miller		]={n="Moleiro"},
-[skl_p_baker		]={n="Padeiro"},
-[skl_p_brewer		]={n="Cervejeiro"},
-[skl_p_arch			]={n="Arquiteto"},
-[skl_p_engineer		]={n="Engenheiro"},
-[skl_p_siege		]={n="Engenheiro de Cerco"},
-[skl_p_merchant		]={n="Mercador"},
-[skl_p_barr			]={n="Advogado"},
-[skl_p_cour			]={n="Cortesã"},
-[skl_p_clerk		]={n="Escrivão"},
-[skl_p_bkkpr		]={n="Contador"},
-[skl_p_scribe		]={n="Escriba"},
-[skl_p_lib			]={n="Bibliotecário"},
-[skl_p_boater		]={n="Barqueiro"},
-[skl_p_driver		]={n="Motorista"},
-[skl_p_teamster		]={n="Carreteiro"},
-[skl_p_stbhnd		]={n="Estábulo"},
-[skl_p_stbmst		]={n="Mestre de Estábulo"},
-[skl_p_porter		]={n="Carregador",td="Carregadores podem carregar mais itens e mercadorias para o seu grupo."},
-[skl_p_butcher		]={n="Açougueiro"},
-[skl_p_gambler		]={n="Apostador"},
-[skl_p_gardener		]={n="Jardineiro"},
-[skl_p_guide		]={n="Guia",td="Guias podem ajudar seu grupo a mover-se rapidamente por terrenos difíceis, e também podem coletar suprimentos."},
-[skl_p_herder		]={n="Pastoreiro"},
-[skl_p_innkpr		]={n="Estalajadeiro"},
-[skl_p_midwife		]={n="Parteira"},
-[skl_p_sailor		]={n="Marinheiro"},
-[skl_p_soldier		]={n="Soldado"},
+[skl_p_wood			]={n="Lenhador"						},
+[skl_p_mine			]={n="Minerador"					},
+[skl_p_rock			]={n="Canteiro"						},
+[skl_p_hunt			]={n="Caçador"						},
+[skl_p_fish			]={n="Pescador"						},
+[skl_p_anim			]={n="Criador de animais"			},
+[skl_p_farm			]={n="Fazendeiro"					},
+[skl_p_herb			]={n="Herborista"					},
+[skl_p_cook			]={n="Cozinheiro"					},
+[skl_p_lumb			]={n="Madeireiro"					},
+[skl_p_tanner		]={n="Curtidor"						},
+[skl_p_apo			]={n="Boticário"					},
+[skl_p_miller		]={n="Moleiro"						},
+[skl_p_baker		]={n="Padeiro"						},
+[skl_p_brewer		]={n="Cervejeiro"					},
+[skl_p_arch			]={n="Arquiteto"					},
+[skl_p_engineer		]={n="Engenheiro"					},
+[skl_p_siege		]={n="Engenheiro de cerco"			},
+[skl_p_merchant		]={n="Mercador"						},
+[skl_p_barr			]={n="Advogado"						},
+[skl_p_cour			]={n="Cortesã"						},
+[skl_p_clerk		]={n="Escrituário"					},
+[skl_p_bkkpr		]={n="Guarda-livros"				},
+[skl_p_scribe		]={n="Escriba"						},
+[skl_p_lib			]={n="Bibliotecário"				},
+[skl_p_boater		]={n="Barqueiro"					},
+[skl_p_driver		]={n="Cocheiro"						},
+[skl_p_teamster		]={n="Tropeiro"						},
+[skl_p_stbhnd		]={n="Tratador de cavalos"			},
+[skl_p_stbmst		]={n="Mestre dos estábulos"			},
+[skl_p_porter		]={n="Carregador"					,td="Carregadores aumentam a capacidade de carregar itens e mercadorias para o seu grupo."},
+[skl_p_butcher		]={n="Açougueiro"					},
+[skl_p_gambler		]={n="Apostador"					},
+[skl_p_gardener		]={n="Jardineiro"					},
+[skl_p_guide		]={n="Guia"							,td="Guias ajudam o seu grupo a se mover com rapidez por terrenos difíceis e também podem coletar suprimentos."},
+[skl_p_herder		]={n="Pastor"						},
+[skl_p_innkpr		]={n="Estalajadeiro"				},
+[skl_p_midwife		]={n="Parteira"						},
+[skl_p_sailor		]={n="Marinheiro"					},
+[skl_p_soldier		]={n="Soldado"						},
 [skl_p_ass			]={n="Assassino"},
 [skl_p_lab			]={n="Operário"},
 [skl_p_msg			]={n="Mensageiro"},
@@ -3288,32 +3288,32 @@ Além de usar a perícia Atuação, você pode entreter as pessoas com prestidig
 [skl_p_thf			]={n="Ladrão					"},
 [skl_p_tchr			]={n="Professor				"},
 
-[skl_c_bs			]={n="Ferraria			",t="Ferreiro				"},-- z_add_skl
-[skl_c_wpn			]={n="Armeiro		",t="Armeiro			"},
-[skl_c_amr			]={n="Armadureiro			",t="Armadureiro				"},
-[skl_c_maa			]={n="Fabricar Equipamento Mágico	",t="Fabricante de Equipamento Mágico	"},
-[skl_c_wond			]={n="Fabricar Item Maravilhoso	",t="Fabricante de Item Maravilhoso	"},
-[skl_c_tailor		]={n="Alfaiataria				",t="Alfaiate					"},
-[skl_c_lthr			]={n="Courosaria		",t="Coureiro			"},
-[skl_c_carp			]={n="Carpintaria				",t="Carpinteiro				"},
-[skl_c_bow			]={n="Fabricação de Arcos				",t="Fabricante de Arcos				"},
-[skl_c_trap			]={n="Fabricação de Armadilhas			",t="Fabricante de Armadilhas				"},
-[skl_c_lock			]={n="Chaveiro			",t="Chaveiro				",td="Chaveiros fornecem serviços como abrir fechaduras e desarmar armadilhas, além de fabricar gazuas."},
-[skl_c_stone		]={n="Alvenaria			",t="Pedreiro				"},
-[skl_c_gem			]={n="Lapidação de Gemas			",t="Lapidador de Gemas				"},
-[skl_c_jewel		]={n="Joalheria				",t="Joalheiro				"},
-[skl_c_alchemy		]={n="Alquimia				",t="Alquimista				",td="Alquimistas criam todo tipo de poções."},
-[skl_c_cal			]={n="Calligraphy			",t="Calligrapher			"},
-[skl_c_paint		]={n="Painting				",t="Painter				"},
-[skl_c_sculpt		]={n="Sculpting				",t="Sculptor				"},
-[skl_c_pottery		]={n="Pottery				",t="Potter					"},
-[skl_c_ship			]={n="Shipmaking			",t="Shipbuilder			"},
-[skl_c_shoe			]={n="Shoemaking			",t="Shoemaker				"},
-[skl_c_weave		]={n="Weaving				",t="Weaver					"},
-[skl_c_bskt			]={n="Basketweaving			",t="Basketweaver			"},
-[skl_c_bkbnd		]={n="Bookbinding			",t="Bookbinder				"},
-[skl_c_cloth		]={n="Cloth					",t="Clother				"},
-[skl_c_clothing		]={n="Clothing				",t="Clothier				"},
-[skl_c_cob			]={n="Cobbling				",t="Cobbler				"},
-[skl_c_gls			]={n="Glassblowing			",t="Glassblower			"},
+[skl_c_bs			]={n="Ferraria"						,t="Ferreiro"				},-- z_add_skl
+[skl_c_wpn			]={n="Forja de armas"				,t="Armeiro"				},
+[skl_c_amr			]={n="Forja de armaduras"			,t="Fabricante de armaduras"},
+[skl_c_maa			]={n="Fabricar equipamento mágico"	,t="Criador de equipamentos mágicos"},
+[skl_c_wond			]={n="Fabricar item maravilhoso"	,t="Criador de itens maravilhosos"},
+[skl_c_tailor		]={n="Alfaiataria"					,t="Alfaiate"				},
+[skl_c_lthr			]={n="Trabalho em couro"			,t="Coureiro"				},
+[skl_c_carp			]={n="Carpintaria"					,t="Carpinteiro"			},
+[skl_c_bow			]={n="Arquearia"					,t="Fabricante de arcos"	},
+[skl_c_trap			]={n="Armeiro de armadilhas"		,t="Fabricante de armadilhas"},
+[skl_c_lock			]={n="Serralheria"					,t="Chaveiro"				,td="Chaveiros prestam serviços como abrir fechaduras e desarmar armadilhas, além de fabricar gazuas."},
+[skl_c_stone		]={n="Cantaria"						,t="Canteiro"				},
+[skl_c_gem			]={n="Lapidação"					,t="Lapidário"				},
+[skl_c_jewel		]={n="Joalheria"					,t="Joalheiro"				},
+[skl_c_alchemy		]={n="Alquimia"						,t="Alquimista"				,td="Alquimistas fabricam todos os tipos de poções."},
+[skl_c_cal			]={n="Caligrafia"					,t="Calígrafo"				},
+[skl_c_paint		]={n="Pintura"						,t="Pintor"					},
+[skl_c_sculpt		]={n="Escultura"					,t="Escultor"				},
+[skl_c_pottery		]={n="Olaria"						,t="Oleiro"					},
+[skl_c_ship			]={n="Construção naval"				,t="Construtor naval"		},
+[skl_c_shoe			]={n="Sapataria"					,t="Sapateiro"				},
+[skl_c_weave		]={n="Tecelagem"					,t="Tecelão"				},
+[skl_c_bskt			]={n="Cestaria"						,t="Cesteiro"				},
+[skl_c_bkbnd		]={n="Encadernação"					,t="Encadernador"			},
+[skl_c_cloth		]={n="Tecelagem de panos"			,t="Fabricante de tecidos"	},
+[skl_c_clothing		]={n="Confecção de roupas"			,t="Costureiro"				},
+[skl_c_cob			]={n="Sapataria remendona"			,t="Remendão"				},
+[skl_c_gls			]={n="Vidraria"						,t="Vidreiro"				},
 }

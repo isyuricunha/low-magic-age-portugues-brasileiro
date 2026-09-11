@@ -1,472 +1,472 @@
 -- z_race_pwr
-local s_race_fey		= "<b>Imunidades Élficas: </b>Imunidade a efeitos de sono mágico, e um bônus racial de +2 em teste de resistência contra magias ou efeitos de encantamento.\n<c=twd>Elfos têm resistência especial a magias ou efeitos de encantamento.</c>"
-local s_elf_blood		= "<b>Sangue Élfico: </b>Para todos os efeitos relacionados à raça, um meio-elfo é considerado um elfo.\n<c=twd>Meio-elfos, por exemplo, são tão vulneráveis a efeitos especiais que afetam elfos quanto seus ancestrais elfos, e podem usar itens mágicos que só podem ser usados por elfos.</c>"
-local s_orc_blood		= "<b>Sangue Orc: </b>Para todos os efeitos relacionados à raça, um meio-orc é considerado um orc.\n<c=twd>Meio-orcs, por exemplo, são tão vulneráveis a efeitos especiais que afetam orcs quanto seus ancestrais orcs, e podem usar itens mágicos que só podem ser usados por orcs.</c>"
+local s_race_fey		= "<b>Imunidades élficas: </b>Imunidade a efeitos mágicos de sono e +2 de bônus racial em testes de resistência contra magias ou efeitos de encantamento.\n<c=twd>Elfos possuem resistência especial a magias e efeitos de encantamento.</c>"
+local s_elf_blood		= "<b>Sangue élfico: </b>Para todos os efeitos relacionados a raça, um meio-elfo é considerado um elfo.\n<c=twd>Meio-elfos, por exemplo, são tão vulneráveis a efeitos especiais que afetam elfos quanto seus ancestrais élficos, além de poderem usar itens mágicos exclusivos para elfos.</c>"
+local s_orc_blood		= "<b>Sangue orc: </b>Para todos os efeitos relacionados a raça, um meio-orc é considerado um orc.\n<c=twd>Meio-orcs, por exemplo, são tão vulneráveis a efeitos especiais que afetam orcs quanto seus ancestrais orcs, além de poderem usar itens mágicos exclusivos para orcs.</c>"
 
 -- z_race
 races_text={
-[race_0			]={n="Raça Pendente"	,d="Nenhuma raça foi escolhida ainda."},
+[race_0			]={n="Raça pendente"	,d="Nenhuma raça foi escolhida ainda."},
 
 [race_hum		]={n=s_hum	,d=s_hum_d
 ,d_fav_cls=[[
-Humanos são a raça mais adaptável e flexível. Eles são capazes de qualquer classe.
+Humanos são a raça mais adaptável e flexível de todas, capazes de seguir qualquer classe.
 ]]
 ,d_traits=[[
-<b>Talento Bônus: </b>Um talento extra no 1º nível.
-<c=twd>Humanos são rápidos em dominar tarefas especializadas e variados em seus talentos.</c>
+<b>Talento adicional: </b>Um talento extra no nível 1.
+<c=twd>Humanos dominam rapidamente tarefas especializadas e possuem talentos variados.</c>
 
-<b>Perícias Bônus: </b>4 pontos de perícia extra no 1º nível e 1 ponto de perícia extra a cada nível adicional.
-<c=twd>Humanos são versáteis e capazes.</c>
+<b>Perícias adicionais: </b>4 pontos de perícia extras no nível 1 e 1 ponto de perícia extra a cada nível seguinte.
+<c=twd>Humanos são versáteis e engenhosos.</c>
 ]]
 ,d_langs=[[
-<b>Língua Automática: </b>Comum.
-<b>Línguas Bônus: </b>Qualquer (exceto línguas secretas, como Druídica).
+<b>Idioma automático: </b>Comum.
+<b>Idiomas adicionais: </b>Qualquer um (exceto idiomas secretos, como o Druídico).
 
-<c=twd>Humanos se misturam com todo tipo de gente e assim podem aprender qualquer língua encontrada em uma região.</c>
+<c=twd>Humanos convivem com todos os tipos de povos e, por isso, podem aprender qualquer idioma encontrado na região.</c>
 <hr>
-Humanos falam Comum. Eles tipicamente aprendem outras línguas também, incluindo as obscuras.
+Humanos falam o idioma Comum. Costumam aprender outras línguas também, inclusive as mais obscuras.
 
-Eles gostam de temperar seu discurso com palavras emprestadas de outras línguas: maldições Orc, expressões musicais Élficas, frases militares Anãs, e assim por diante.
+Eles adoram utilizar palavras emprestadas de outros idiomas como pragas em orc, expressões musicais em élfico, jargões militares em anão e assim por diante.
 ]]
 },
 
 [race_elf		]={n=s_elf	,d=s_elf_d
-,n_sub="Elfo Alto"
-,d_sub="A informação acima descreve o elfo alto, a variedade mais comum. Existem outras sub-raças principais de elfo, além dos meio-elfos, que compartilham características élficas suficientes para serem mencionadas aqui."
-,d_fav_cls="A magia vem naturalmente aos elfos - de fato, eles às vezes alegam tê-la inventado, e lutadores/magos são especialmente comuns entre eles."
+,n_sub="Alto elfo"
+,d_sub="As informações acima descrevem o alto elfo, a variedade mais comum. Existem outras sub-raças principais de elfos, além dos meio-elfos, que compartilham características élficas suficientes para serem mencionadas aqui."
+,d_fav_cls="A magia arcana surge naturalmente para os elfos, que costumam afirmar tê-la inventado, e guerreiros/magos são especialmente comuns entre seu povo."
 ,d_traits=[[
-<b c=tg>+2 Destreza, <c=tr>-2 Constituição: </c></b>Elfos são graciosos mas frágeis. A graça de um elfo o torna naturalmente melhor em furtividade e arco.
+<b c=tg>+2 Des, <c=tr>–2 Con: </c></b>Elfos são graciosos, porém frágeis. A elegância natural de um elfo o torna naturalmente superior em furtividade e arquearia.
 
 ]]..s_race_fey.."\n"..[[
 
-<b>Magia Élfica: </b>+2 bônus racial em penetração de magia.
-<c=twd>Elfos têm domínio inato da magia.</c>]]
-.."\n\n"..xs_lbl_2("s_keen_senses_door"	,"Os sentidos de um elfo são tão aguçados que ele praticamente tem um sexto sentido para portais ocultos.")
-.."\n\n"..[[<b></b>Proficiência em Armas: 
-Elfos são proficientes em espada longa, rapier, arco longo e arco curto.<c=twd></c>Elfos valorizam as artes da esgrima e da arqueria, portanto todos os elfos estão familiarizados com essas armas.
+<b>Magia élfica: </b>+2 de bônus racial em penetração de magia.
+<c=twd>Elfos possuem uma maestria inata com a magia.</c>]]
+.."\n\n"..xs_lbl_2("s_keen_senses_door"	,"Os sentidos de um elfo são tão aguçados que ele praticamente possui um sexto sentido para portas secretas e passagens ocultas.")
+.."\n\n"..[[<b>Proficiência com armas: </b>Elfos são proficientes com espada longa, rapieira, arco longo e arco curto.
+<c=twd>Elfos valorizam as artes da esgrima e do arco e flecha, sendo familiarizados desde cedo com essas armas.</c>
 ]]
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum e Élfico.
-<b>Línguas Bônus: </b>Dracônico, Gnoll, Gnomo, Goblin, Orc e Silvano.
+<b>Idiomas automáticos: </b>Comum e Élfico.
+<b>Idiomas adicionais: </b>Dracônico, Gnoll, Gnômico, Goblin, Orc e Silvestre.
 
-<c=twd>Elfos geralmente conhecem as línguas de seus inimigos e de seus amigos, bem como o Dracônico, a língua comumente encontrada em tomos antigos de conhecimento secreto.</c>
+<c=twd>Elfos geralmente conhecem os idiomas de seus inimigos e amigos, além do Dracônico, a língua comumente encontrada em tomos antigos de conhecimento secreto.</c>
 <hr>
-Elfos falam uma língua fluida de sutis entonações e gramática intrincada. Enquanto a literatura élfica é rica e variada, são as canções e poemas da língua que são mais famosos.
+Elfos falam uma língua fluida, de entonações sutis e gramática complexa. Embora a literatura élfica seja rica e variada, são os poemas e as canções desse idioma que alcançam maior renome.
 
-Muitos bardos aprendem Élfico para poder acrescentar baladas élficas aos seus repertórios. Outros simplesmente memorizam canções élficas de ouvido.
+Muitos bardos aprendem o Élfico para adicionar baladas élficas ao seu repertório. Outros apenas memorizam as canções de ouvido.
 
-A escrita élfica, tão fluida quanto a palavra falada, também serve como escrita para Silvano, a língua das dríades e pixies, para Aquano, a língua de criaturas aquáticas, e para Subcomum, a língua dos drow e outras criaturas subterrâneas.
+O alfabeto élfico, tão fluido quanto a língua falada, também serve como escrita para o Silvestre (o idioma de dríades e fadas), para o Aquan (a língua das criaturas aquáticas) e para o Subcomum (o idioma dos drows e de outros seres subterrâneos).
 ]]
 },
 
-[race_elf_g		]={n="Elfo Cinza"		,d=[[
-Elfos cinzas são os mais nobres e regais de todos os elfos. Mais altos e grandiosos em aparência física que outros de sua raça, os elfos cinzas têm reputação de serem distantes e arrogantes (mesmo pelos padrões élficos).
+[race_elf_g		]={n="Elfo cinzento"		,d=[[
+Elfos cinzentos são os mais nobres e régios de todos os elfos. Mais altos e imponentes na aparência física do que outros de sua raça, têm a reputação de serem arrogantes e distantes (mesmo para os padrões élficos).
 
-Eles certamente são mais reclusos que os elfos altos, vivendo em cidadelas montanhosas isoladas e permitindo a entrada apenas a poucos forasteiros selecionados.
+Eles certamente são mais reclusos do que os altos elfos, vivendo em cidadelas isoladas nas montanhas e permitindo a entrada de poucos forasteiros escolhidos a dedo.
 
-Elfos cinzas têm pele pálida, com cabelo prata e olhos âmbar ou cabelo dourado pálido e olhos violetas. Preferem vestes brancas, prateadas, amarelas ou douradas, com capas de azul profundo ou roxo.
+Elfos cinzentos têm pele pálida, com cabelos prateados e olhos cor de âmbar, ou cabelos dourados claros e olhos violeta. Eles preferem trajes brancos, prateados, amarelos ou dourados, com capas em tons de azul-escuro ou púrpura.
 ]]
 ,d_traits=[[
-<b c=tg>+2 Destreza, +2 Inteligência, <c=tr>-2 Força, -2 Constituição: </c></b>Elfos cinzas dão mais ênfase ao pensamento do que à força bruta.
+<b c=tg>+2 Des, +2 Int, <c=tr>-2 For, -2 Con: </c></b>Elfos cinzentos valorizam mais o intelecto do que a força bruta.
 ]]
 },
 
-[race_elf_i		]={n="Elfo Selvagem"		,d=[[
-Elfos selvagens, também conhecidos como grugach ou elfos verdes, são bárbaros e tribais. Vivem nas profundezas de florestas densas e são muito bons em se esconder, raramente vistos por outras raças.
+[race_elf_i		]={n="Elfo selvagem"		,d=[[
+Elfos selvagens, também conhecidos como grugach ou elfos verdes, são tribais e ferozes. Vivem no interior de florestas densas e são mestres em se ocultar, sendo raramente vistos por outras raças.
 
-Embora outros elfos os considerem selvagens, eles defendem que são os verdadeiros elfos, pois os demais perderam sua essência primal ao precisar construir.
+Embora outros elfos os considerem selvagens, eles afirmam ser os verdadeiros elfos, dizendo que os demais perderam a essência primordial ao sentirem a necessidade de construir cidades.
 
-Nômades e rústicos, elfos selvagens preferem a classe de feiticeiro ao invés de mago, embora muitos também sejam bárbaros.
+Nômades e resistentes, os elfos selvagens preferem a classe feiticeiro em vez de mago, embora muitos também se tornem bárbaros.
 
-Elfos selvagens têm pele marrom escura, a cor do cabelo varia de preto a castanho claro, clareando para branco prateado com a idade. Vestem roupas simples de peles de animais e tecidos vegetais básicos.
+Eles têm pele marrom-escura e cabelos que variam do preto ao castanho-claro, tornando-se branco-prateados com a idade. Vestem-se com roupas simples de peles de animais e tecidos vegetais rústicos.
 ]]
 ,d_fav_cls=[[
-Nômades e rústicos, elfos selvagens preferem a classe de feiticeiro ao invés de mago, embora muitos também sejam bárbaros.
+Nômades e resistentes, os elfos selvagens preferem a classe feiticeiro em vez de mago, embora muitos também se tornem bárbaros.
 ]]
 ,d_traits=[[
-<b c=tg>+2 Destreza, <c=tr>-2 Inteligência: </c></b>Elfos selvagens são mais ousados que outros elfos, mas preferem agir fisicamente ao invés de usar a mente para resolver problemas.
+<b c=tg>+2 Des, <c=tr>–2 Int: </c></b>Elfos selvagens são mais audaciosos que outros elfos, mas preferem a ação física ao intelecto para resolver problemas.
 ]]
 },
 
-[race_elf_w		]={n="Elfo da Floresta"		,d=[[
-Também chamados de elfos silvanos ou elfos cobre, membros desta sub-raça vivem nas profundezas de florestas primordiais. Elfos da floresta também gostam de evitar o mundo, mas não são tão selvagens quanto elfos selvagens.
+[race_elf_w		]={n="Elfo da floresta"		,d=[[
+Também chamados de elfos silvestres ou elfos de cobre, os membros desta sub-raça habitam as profundezas de florestas primordiais. Elfos da floresta também evitam o contato com o mundo exterior, mas não são tão rústicos quanto os elfos selvagens.
 
-As casas dos elfos da floresta às vezes são guardadas por corujas gigantes ou leopardos. Sua classe favorita é patrulheiro.
+Os lares dos elfos da floresta às vezes são guardados por corujas gigantes ou leopardos. Sua classe favorecida é patrulheiro.
 
-A cor do cabelo varia de amarelo a vermelho cobre, e são mais musculosos que outros elfos. Suas vestes são em tons escuros de verde e cores terrosas para melhor se camuflar no ambiente natural.
+A cor de seus cabelos varia do loiro ao vermelho-acobreado, e eles são mais musculosos que os outros elfos. Suas roupas usam tons de verde-escuro e cores terrosas para se mesclarem perfeitamente ao ambiente natural.
 ]]
 ,d_fav_cls=[[
-As casas dos elfos da floresta às vezes são guardadas por corujas gigantes ou leopardos. Sua classe favorita é patrulheiro.]]
+Os lares dos elfos da floresta às vezes são guardados por corujas gigantes ou leopardos. Sua classe favorecida é patrulheiro.]]
 ,d_traits=[[
-<b c=tg>+2 Força, +2 Destreza, <c=tr>-2 Constituição, -2 Inteligência: </c></b>Elfos da floresta são fortes mas não reflexivos e não confiam na intuição como outros elfos.
+<b c=tg>+2 For, +2 Des, <c=tr>-2 Con, -2 Int: </c></b>Elfos da floresta são fortes, mas menos apegados à erudição e à razão pura que outros elfos.
 ]]
 },
 
-[race_elf_a		]={n="Elfo Aquático"		,d=[[
-Também chamados de elfos marinhos, essas criaturas são primos respiráveis de água dos elfos terrestres. Eles brincam entre as ondas e as profundezas do oceano com aliados como golfinhos e baleias. Elfos aquáticos lutam debaixo d'água com tridentes, lanças e redes.
+[race_elf_a		]={n="Elfo aquático"		,d=[[
+Também chamados de elfos do mar, estas criaturas são primas dos elfos terrestres adaptadas para respirar debaixo d'água. Eles nadam entre as ondas e as profundezas oceânicas ao lado de aliados como golfinhos e baleias. Em combate submarino, utilizam tridentes, lanças e redes.
 
-Elfos aquáticos têm pele pálida, prateada esverdeada; a cor do cabelo varia de verde esmeralda a azul profundo; e seus dedos das mãos e pés são parcialmente palmados.
+Elfos aquáticos possuem pele prateada com reflexos esverdeados, cabelos que variam do verde-esmeralda ao azul-profundo e membranas parciais entre os dedos das mãos e dos pés.
 ]]
 ,d_fav_cls=[[
 Elfos aquáticos lutam debaixo d'água com tridentes, lanças e redes.
 ]]
 ,d_traits=[[
-<b c=tg>+2 Destreza, <c=tr>-2 Inteligência: </c></b>Elfos aquáticos são flexíveis mas menos reflexivos.
+<b c=tg>+2 Des, <c=tr>-2 Int: </c></b>Elfos aquáticos são ágeis, mas menos focados em estudos teóricos.
 
-<b>Subtipo Aquático: </b>Essas criaturas sempre têm velocidade de nado e podem se mover na água sem fazer testes de Nado. Uma criatura aquática pode respirar debaixo d'água. Não pode respirar ar a menos que possua a qualidade especial anfíbia.
+<b>Subtipo aquático: </b>Estas criaturas sempre possuem deslocamento de natação e podem se mover na água sem realizar testes de Natação. Uma criatura aquática pode respirar debaixo d'água, mas não pode respirar ar a menos que possua a característica especial Anfíbio.
 
-<b>Velocidade de Nado: </b>Elfos aquáticos têm velocidade de nado de 40 pés.
+<b>Deslocamento de natação: </b>Elfos aquáticos têm deslocamento de natação de 12 m.
 
-<b c=tr>Brânquias: </b>Elfos aquáticos podem sobreviver fora da água por 1 hora por ponto de Constituição.
+<b c=tr>Guelras: </b>Elfos aquáticos podem sobreviver fora d'água por 1 hora para cada ponto de Constituição.
 ]]
-,d_hr=add_hr("Elfos aquáticos podem viver normalmente em terra.")
+,d_hr=add_hr("Elfos aquáticos podem viver em terra firme normalmente.")
 },
 
-[race_elf_s		]={n="Elfo Solar"		,d=[[
-Elfos do Sol, também conhecidos como elfos dourados, são os elfos mais civilizados e arrogantes. Eles geralmente evitam interações com raças não élficas.
+[race_elf_s		]={n="Elfo do sol"		,d=[[
+Elfos do sol, também conhecidos como elfos dourados, são os mais civilizados e altivos entre os elfos. Costumam evitar qualquer interação com raças não élficas.
 
-Elfos do Sol têm pele bronzeada, cabelos dourados brilhantes, de latão ou pretos, e pupilas douradas ou verdes.
+Eles têm pele bronzeada, cabelos em tons de ouro brilhante, latão ou preto, e olhos com pupilas douradas ou esverdeadas.
 ]]
 ,d_traits=[[
-<b c=tg>+2 Int, <c=tr>-2 Con: </c></b>Elfos do Sol valorizam o aprendizado e o pensamento mais do que outros elfos.
+<b c=tg>+2 Int, <c=tr>-2 Con: </c></b>Elfos do sol valorizam o estudo e o raciocínio mais do que outros elfos.
 ]]
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum e Élfico.
-<b>Línguas Bônus: </b>Auran, Celestial, Gnomo, Halfling e Silvano.
+<b>Idiomas automáticos: </b>Comum e Élfico.
+<b>Idiomas adicionais: </b>Auran, Celestial, Gnômico, Halfling e Silvestre.
 
-<c=twd>Elfos do Sol e elfos da Lua vêm de um continente distante e exótico, e as línguas que usam são um pouco diferentes das de outros elfos.</c>
+<c=twd>Elfos do sol e elfos da lua são originários de um continente distante e exótico, e os idiomas que utilizam diferem um pouco dos falados por outros elfos.</c>
 ]]
 },
 
-[race_elf_m		]={n="Elfo da Lua"		,d=[[
-Elfos da Lua, também conhecidos como elfos prateados, são a subraça de elfos mais semelhante aos elfos superiores, diferindo apenas em sua área de residência, línguas e aparência.
+[race_elf_m		]={n="Elfo da lua"		,d=[[
+Elfos da lua, também conhecidos como elfos prateados, são a sub-raça élfica mais parecida com os altos elfos, diferindo apenas em suas regiões de moradia, idiomas e aparência.
 
-Eles também são a subraça de elfos mais tolerante aos humanos. A maioria dos meio-elfos descende de elfos da Lua.
+Eles também são a sub-raça mais tolerante com humanos. A maioria dos meio-elfos descende de elfos da lua.
 
-A pele dos elfos da Lua é lisa e clara, às vezes ligeiramente azul; seus cabelos são geralmente prateados, brancos, pretos ou azuis, raramente semelhantes à cor de cabelo humana; e suas pupilas são azuis ou verdes, com leves manchas douradas.
+A pele dos elfos da lua é clara e lisa, às vezes levemente azulada, seus cabelos são geralmente branco-prateados, pretos ou azuis, raramente lembrando tons humanos. Suas pupilas são azuis ou verdes, salpicadas de minúsculos pontos dourados.
 ]]
 ,d_traits=[[
-Exceto pelas diferenças de aparência e língua, os traços raciais dos elfos da Lua são exatamente os mesmos dos elfos superiores.
+Com exceção das diferenças de aparência e idioma, os traços raciais dos elfos da lua são exatamente idênticos aos dos altos elfos.
 ]]
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum e Élfico.
-<b>Línguas Bônus: </b>Auran, Gnoll, Gnomo, Halfling e Silvano.
+<b>Idiomas automáticos: </b>Comum e Élfico.
+<b>Idiomas adicionais: </b>Auran, Gnoll, Gnômico, Halfling e Silvestre.
 
-<c=twd>Elfos do Sol e elfos da Lua vêm de um continente distante e exótico, e as línguas que usam são um pouco diferentes das de outros elfos.</c>
+<c=twd>Elfos do sol e elfos da lua são originários de um continente distante e exótico, e os idiomas que utilizam diferem um pouco dos falados por outros elfos.</c>
 ]]
 },
 
 [race_hfe		]={n=s_hfe	,d=s_hfe_d
-,d_sub="Meio-elfos não são realmente uma subraça de elfo, mas frequentemente são confundidos com elfos.\n\nMeio-elfos geralmente herdam uma boa combinação das características físicas de seus pais, então um meio-elfo aquático tem pele esverdeada, um meio-drow tem pele escura e cabelo claro, e assim por diante."
-,d_fav_cls="Meio-elfos são incrivelmente adaptáveis, capazes de ajustar suas mentalidades e talentos a qualquer classe."
+,d_sub="Meio-elfos não são exatamente uma sub-raça élfica, mas são frequentemente confundidos com elfos.\n\nMeio-elfos costumam herdar uma combinação equilibrada das características físicas de seus pais: um meio-elfo aquático tem pele esverdeada, um meio-drow tem pele escura e cabelos claros, e assim por diante."
+,d_fav_cls="Meio-elfos possuem uma adaptabilidade notável, conseguindo moldar seus talentos e mentalidade a qualquer classe."
 ,d_traits=s_race_fey
 .."\n\n"..s_elf_blood
 .."\n\n"..[[
-<b>Sentidos Aguçados: </b>+1 bônus racial em testes de Busca, Observação e Escuta. <c=tr>Um meio-elfo não tem a habilidade dos elfos de notar portas secretas simplesmente ao passar perto delas.</c>
-<c=twd>Meio-elfos têm sentidos aguçados, mas não tão aguçados quanto os de um elfo.</c>
+<b>Sentidos aguçados: </b>+1 de bônus racial em testes de Procurar, Observar e Ouvir. <c=tr>Um meio-elfo não possui a capacidade élfica de notar portas secretas simplesmente ao passar perto delas.</c>
+<c=twd>Meio-elfos têm sentidos aguçados, embora não tanto quanto os de um elfo.</c>
 
-<b>Integrado: </b>+2 bônus racial em testes de Diplomacia e Recolher Informação.
-<c=twd>Meio-elfos se dão bem naturalmente com todas as pessoas.</c>
+<b>Integrado: </b>+2 de bônus racial em testes de Diplomacia e Obter informação.
+<c=twd>Meio-elfos têm facilidade natural para conviver com todos os povos.</c>
 ]]
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum e Élfico.
-<b>Línguas Bônus: </b>Qualquer (exceto línguas secretas, como Druídica).
+<b>Idiomas automáticos: </b>Comum e Élfico.
+<b>Idiomas adicionais: </b>Qualquer um (exceto idiomas secretos, como o Druídico).
 
-<c=twd>Meio-elfos têm toda a versatilidade e experiência ampla (mesmo que superficial) que os humanos têm.</c>
+<c=twd>Meio-elfos possuem toda a versatilidade e a ampla experiência social típica dos humanos.</c>
 <hr>
-Meio-elfos falam as línguas nas quais nascem, Comum e Élfico. Meio-elfos são ligeiramente desajeitados com a intrincada língua Élfica, embora apenas elfos percebam, e mesmo assim meio-elfos se saem melhor que os não-elfos.
+Meio-elfos falam os idiomas de seus progenitores: Comum e Élfico. Eles podem soar ligeiramente desajeitados com as sutilezas do Élfico, embora apenas elfos percebam isso, mas meio-elfos o dominam muito melhor que qualquer não elfo.
 ]]
 },
 
-[race_hhe		]={n="Elfo Meio-Humano"		,d=[[
-Elfos meio-humanos são meio-elfos criados por elfos ao invés da sociedade humana.
+[race_hhe		]={n="Meio-humano"		,d=[[
+Meio-humanos são meio-elfos criados entre a sociedade élfica em vez de serem criados entre humanos.
 ]]
 ,d_fav_cls=[[
-Elfos meio-humanos carecem de parte da flexibilidade dos meio-elfos criados por humanos.
+Meio-humanos não possuem parte da flexibilidade dos meio-elfos criados entre humanos.
 ]]
 ,d_traits=[[
-<b>Proficiência em Armas: </b>Como os elfos, elfos meio-humanos são proficientes em espada longa, rapière, arco longo e arco curto.
-<c=twd>Vivendo entre pessoas que valorizam as artes da esgrima e da arqueria, quase todos os elfos meio-humanos estão familiarizados com essas armas.</c>
+<b>Proficiência com armas: </b>Assim como os elfos, meio-humanos são proficientes com espada longa, rapieira, arco longo e arco curto.
+<c=twd>Vivendo entre um povo que preza a arte da esgrima e do arco e flecha, quase todos os meio-humanos são familiarizados com essas armas.</c>
 
-<b c=tr>-Integrado: </b>Sem bônus racial em testes de Diplomacia e Recolher Informação.
-<c=twd>Ao contrário de outros meio-elfos, elfos meio-humanos não têm afinidade particular.</c>
+<b c=tr>-Integrado: </b>Sem bônus racial em testes de Diplomacia e Obter informação.
+<c=twd>Ao contrário de outros meio-elfos, os criados entre elfos não possuem afinidade social generalizada.</c>
 ]]
 },
 
-[race_hde		]={n="Meio-Drow"		,d=[[
-Meio-drows não são muito diferentes dos outros meio-elfos. Meio-drows geralmente têm pele escura e cabelo claro, bem como cor de pupila humana. Eles têm 60 pés de visão no escuro, mas não ganham outras características drow.
+[race_hde		]={n="Meio-drow"		,d=[[
+Meio-drows não são muito diferentes de outros meio-elfos. Costumam ter pele escura, cabelos claros e olhos com cores comuns a humanos. Possuem visão no escuro com alcance de 18 m, mas não herdam outros traços dos drows.
 ]]
 ,d_traits=[[
-<b>Sentidos: </b><t=@pwr_darkvision_60 c=fc_b>Visão no Escuro.</t> <c=tr>Esta característica substitui a visão de pouca luz do meio-elfo.</c>
-<c=twd>Meio-drows herdaram a habilidade de visão no escuro dos drows, embora com metade do alcance. Infelizmente esses descendentes não ganharam outras características drow.</c>
+<b>Sentidos: </b><t=@pwr_darkvision_60 c=fc_b>Visão no escuro</t>. <c=tr>Este traço substitui a visão na penumbra do meio-elfo.</c>
+<c=twd>Meio-drows herdam a visão no escuro dos drows, embora com metade do alcance original. Infelizmente, esses descendentes não recebem outros traços dos drows.</c>
 ]]
 },
 
 [race_dwf		]={n=s_dwf	,d=s_dwf_d
-,n_sub="Anão das Colinas"
-,d_sub="A informação acima é para anões das colinas, a variedade mais comum, também conhecidos como anões escudeiros em alguns reinos. Existem outras subraças anãs importantes."
-,d_fav_cls="A cultura anã exalta as virtudes da batalha, e a vocação vem facilmente aos anões."
+,n_sub="Anão da colina"
+,d_sub="As informações acima referem-se aos anões da colina, a variedade mais comum, também conhecidos como anões do escudo em alguns reinos. Existem outras sub-raças principais de anões."
+,d_fav_cls="A cultura anã exalta as virtudes da guerra, e a vocação para o combate surge naturalmente entre eles."
 ,d_traits=[[
-<b c=tg>+2 Con, <c=tr>-2 Cha: </c></b>Anões são corpulentos e resistentes, mas tendem a ser rudes e reservados.
+<b c=tg>+2 Con, <c=tr>–2 Car: </c></b>Anões são robustos e resistentes, mas tendem a ser rudes e reservados.
 
-<b>Lento e Constante: </b>Velocidade lenta, mas nunca modificada por armadura ou carga. +4 bônus racial contra investida, arrasto ou derrubada quando está em pé.
-<c=twd>Anões são excepcionalmente estáveis em seus pés.</c>]]
-.."\n\n"..xs_lbl_2("s_race_res_spl_2"	,"Anões têm resistência inata a magias.")
-.."\n\n"..xs_lbl_2("s_race_res_tox_2"	,"Anões são robustos e resistentes a toxinas.")
-.."\n\n"..xs_lbl_2("s_race_atk_gob_orc"	,"Anões são treinados em técnicas de combate especiais que lhes permitem lutar contra seus inimigos comuns de forma mais eficaz.")
-.."\n\n"..xs_lbl_2("s_race_def_gnt"		,"Este bônus representa o treinamento especial que os anões recebem, durante o qual aprendem truques que gerações anteriores desenvolveram em suas batalhas contra gigantes.")
-.."\n\n"..xs_lbl_2("s_stonecunning"		,"Anões têm um sexto sentido para trabalhos em pedra, uma habilidade inata que têm muitas oportunidades de praticar e aperfeiçoar em suas casas subterrâneas.")
-.."\n\n"..xs_lbl_2("s_craftsman"		,"Anões estão familiarizados com itens valiosos de todos os tipos, especialmente aqueles feitos de pedra ou metal. Além disso, anões são especialmente habilidosos em trabalhos de pedra e metal.")
-.."\n\n".."<b>Familiaridade com Armas: </b>Anões podem tratar machados de guerra anões e urgroshes anões como armas marciais, em vez de armas exóticas."
+<b>Lento e constante: </b>Deslocamento base reduzido, mas nunca modificado pelo uso de armadura ou excesso de carga. +4 de bônus racial contra manobras de empurrar, arrastar ou derrubar quando apoiado no chão.
+<c=twd>Anões possuem uma estabilidade excepcional sobre os pés.</c>]]
+.."\n\n"..xs_lbl_2("s_race_res_spl_2"	,"Anões possuem resistência inata contra magias.")
+.."\n\n"..xs_lbl_2("s_race_res_tox_2"	,"Anões são vigorosos e resistentes a toxinas e venenos.")
+.."\n\n"..xs_lbl_2("s_race_atk_gob_orc"	,"Anões são treinados em técnicas de combate especiais para lutar com mais eficiência contra seus inimigos tradicionais.")
+.."\n\n"..xs_lbl_2("s_race_def_gnt"		,"Este bônus representa o treinamento militar rigoroso dos anões, que ensina táticas desenvolvidas por gerações passadas na guerra contra gigantes.")
+.."\n\n"..xs_lbl_2("s_stonecunning"		,"Anões possuem um sexto sentido para alvenaria e rochas, uma habilidade inata aperfeiçoada em seus lares subterrâneos.")
+.."\n\n"..xs_lbl_2("s_craftsman"		,"Anões conhecem bem itens valiosos de todos os tipos, especialmente feitos de pedra ou metal. Além disso, são artesãos excepcionais em cantaria e forja.")
+.."\n\n".."<b>Familiaridade com armas: </b>Anões podem tratar machados de guerra anões e urgroshes anões como armas comuns, e não como armas exóticas."
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum e Anão.
-<b>Línguas Bônus: </b>Gigante, Gnomo, Goblin, Orc, Terrano e Subcomum.
+<b>Idiomas automáticos: </b>Comum e Anão.
+<b>Idiomas adicionais: </b>Gigante, Gnômico, Goblin, Orc, Terran e Subcomum.
 
-<c=twd>Anões estão familiarizados com as línguas de seus inimigos e de seus aliados subterrâneos.</c>
+<c=twd>Anões são familiarizados com os idiomas de seus inimigos e de seus aliados subterrâneos.</c>
 <hr>
-Anões falam Anão, que possui seu próprio alfabeto rúnico. A literatura anã é marcada por extensas histórias de reinos e guerras ao longo dos milênios.
+Anões falam o idioma Anão, que possui seu próprio alfabeto rúnico. A literatura anã é marcada por crônicas detalhadas sobre reinos e guerras ao longo dos milênios.
 
-O alfabeto Anão também é usado (com pequenas variações) para as línguas Gnomo, Gigante, Goblin, Orc e Terrano.
+O alfabeto anão também é utilizado (com pequenas variações) para os idiomas Gnômico, Gigante, Goblin, Orc e Terran.
 
-Anões frequentemente falam as línguas de seus amigos (humanos e gnomos) e inimigos. Alguns também aprendem Terrano, a estranha língua das criaturas terrestres como os xorn.
+Anões costumam falar os idiomas de seus amigos (humanos e gnomos) e de seus inimigos. Alguns também aprendem o Terran, a estranha língua dos seres elementais da terra, como os xorns.
 ]]
 },
 
-[race_dwf_m		]={n="Anão da Montanha"		,d=[[
-Anões da montanha vivem mais fundo sob as montanhas do que anões das colinas, mas geralmente não tão profundamente quanto os anões profundos.
+[race_dwf_m		]={n="Anão da montanha"		,d=[[
+Anões da montanha vivem em profundidades maiores sob as cordilheiras do que os anões da colina, mas geralmente não tão fundo quanto os anões das profundezas.
 
-Eles têm, em média, cerca de 4 pés e meio de altura e pele e cabelo mais claros que os anões das colinas, mas a mesma aparência geral.
+Têm em média cerca de 1,35 m de altura, com pele e cabelos mais claros que os anões da colina, mas compartilham a mesma compleição física geral.
 
-Afirmam ser a primeira raça anã e que todos os outros anões descendem deles, uma atitude que contribui para seu isolacionismo.
+Eles afirmam ter sido a primeira estirpe anã e que todos os outros anões descendem deles, postura que reforça que reforça seu forte isolacionismo.
 ]]
 ,d_traits=[[
-Exceto pelas diferenças de aparência, os traços raciais dos anões da montanha são exatamente os mesmos dos anões das colinas.
+Com exceção das diferenças de aparência, os traços raciais dos anões da montanha são exatamente idênticos aos dos anões da colina.
 ]]
 },
 
-[race_dwf_d		]={n="Anão Profundo"		,d=[[
-Esses anões vivem muito abaixo da superfície e tendem a ser mais reservados com não-anões. Eles têm pouco contato com habitantes da superfície, dependendo dos anões das colinas ou da montanha para trocar mercadorias.
+[race_dwf_d		]={n="Anão das profundezas"		,d=[[
+Estes anões vivem no subsolo profundo e tendem a ser ainda mais desconfiados com não anões. Eles mantêm pouco contato com os povos da superfície, dependendo dos anões da colina ou da montanha para comercializar seus produtos.
 
-Anões profundos têm a mesma altura que outros anões, mas são mais magros. Sua pele às vezes tem um tom avermelhado, e seus grandes olhos carecem do brilho dos de seus semelhantes, sendo um azul desbotado. A cor do cabelo varia de vermelho vivo a loiro palha.
+Possuem a mesma estatura dos outros anões, mas são mais esguios. Sua pele às vezes tem um tom avermelhado e seus olhos grandes não têm o mesmo brilho de seus parentes, exibindo um azul desbotado. Os cabelos variam do ruivo vivo ao loiro-palha.
 
-Anões profundos falam Anão e Goblin, e ocasionalmente Dracônico ou Subcomum.
+Anões das profundezas falam o idioma Anão e Goblin, e ocasionalmente Dracônico ou Subcomum.
 ]]
-,d_traits=xs_lbl_2("s_race_res_spl_3"	,"Anões profundos são mais resistentes a magias do que outros anões.")
-.."\n\n"..xs_lbl_2("s_race_res_tox_3"	,"Anões profundos são mais resistentes a toxinas do que outros anões.")
-.."\n\n".."<b>Sentidos: </b><t=@pwr_darkvision_90 c=fc_b>Visão no Escuro 90 pés.</t> <c=tr>Esta característica substitui a visão no escuro de 60 pés dos anões das colinas.</c>"
+,d_traits=xs_lbl_2("s_race_res_spl_3"	,"Anões das profundezas são mais resistentes a magias do que outros anões.")
+.."\n\n"..xs_lbl_2("s_race_res_tox_3"	,"Anões das profundezas são mais resistentes a toxinas do que outros anões.")
+.."\n\n".."<b>Sentidos: </b><t=@pwr_darkvision_90 c=fc_b>Visão no escuro 27 m</t>. <c=tr>Este traço substitui a visão no escuro de 18 m do anão da colina.</c>"
 .."\n\n"..xs_lbl_r("s_light_sensitivity")
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum, Anão, Goblin e Subcomum.
-<b>Línguas Bônus: </b>Dracônico, Gigante, Gnomo, Orc e Terrano.
+<b>Idiomas automáticos: </b>Comum, Anão, Goblin e Subcomum.
+<b>Idiomas adicionais: </b>Dracônico, Gigante, Gnômico, Orc e Terran.
 
-<c=twd>Anões profundos vivem muito abaixo da superfície, e as línguas que usam são bastante diferentes das de outros anões.</c>
+<c=twd>Anões das profundezas habitam regiões muito profundas do subsolo, e os idiomas que utilizam diferem bastante dos de outros anões.</c>
 ]]
 },
 
-[race_dwf_g		]={n="Anão Dourado"		,d=[[
-Arrogantes e orgulhosos, os anões dourados têm uma civilização que se aproxima do auge de seu poder. Embora alguns sejam distantes e desconfiados, na maior parte são guerreiros francos e comerciantes astutos.
+[race_dwf_g		]={n="Anão dourado"		,d=[[
+Altivos e orgulhosos, os anões dourados possuem uma civilização próxima do auge do seu poder. Embora alguns sejam desconfiados e distantes, na maioria das vezes são guerreiros honrados e mercadores perspicazes.
 ]]
-,d_traits="<b c=tg>+2 Con, <c=tr>-2 Des: </c></b>Anões dourados são robustos e resistentes, mas não tão rápidos ou ágeis quanto outras raças."
-.."\n\n"..xs_lbl_nd_2(s_race_atk_abr		,s_race_atk_abr_d		.." <c=tr>Esta característica substitui o bônus de ataque do anão das colinas contra orcs e goblinoides.</c>"	,"Anões dourados são treinados em técnicas de combate especiais contra essas criaturas bizarras.")
+,d_traits="<b c=tg>+2 Con, <c=tr>-2 Des: </c></b>Anões dourados são corpulentos e resistentes, mas não tão rápidos ou ágeis quanto outras raças."
+.."\n\n"..xs_lbl_nd_2(s_race_atk_abr		,s_race_atk_abr_d		.." <c=tr>Este traço substitui o bônus de ataque do anão da colina contra orcs e goblinoides.</c>"	,"Anões dourados são treinados em técnicas especiais de combate contra essas criaturas bizarras.")
 .."\n\n"..[[
-<b>Sentidos: </b><t=@pwr_low_light_vision c=fc_b>Visão em Baixa Luz</t>. <c=tr>Esta característica substitui a visão no escuro do anão das colinas.</c>
-<c=twd>Anões dourados raramente realizam atividades subterrâneas e perderam a habilidade de visão no escuro.</c>
+<b>Sentidos: </b><t=@pwr_low_light_vision c=fc_b>Visão na penumbra</t>. <c=tr>Este traço substitui a visão no escuro do anão da colina.</c>
+<c=twd>Anões dourados raramente realizam atividades no subterrâneo e perderam a capacidade de visão no escuro.</c>
 ]]
 },
 
 [race_gnm		]={n=s_gnm	,d=s_gnm_d
-,n_sub="Gnomo da Rocha"
-,d_sub="As informações acima são para gnomos da rocha, a variedade mais comum. Existem outras sub-raças principais de gnomos."
-,d_fav_cls="Gnomos são curiosos e impulsivos. Eles podem se tornar aventureiros como forma de conhecer o mundo ou por amor à exploração, e com seu talento natural para ilusões, muitos gnomos preferem a classe bardo."--..add_hr("Changed gnomes' favored class from Bard to Sorcerer temporarily.")
+,n_sub="Gnomo das rochas"
+,d_sub="As informações acima descrevem os gnomos das rochas, a variedade mais comum. Existem outras sub-raças principais de gnomos."
+,d_fav_cls="Gnomos são curiosos e impulsivos. Podem abraçar a vida de aventureiro para conhecer o mundo ou pelo puro amor à exploração, e com seu talento natural para ilusões, muitos preferem a classe bardo."--..add_hr("Changed gnomes' favored class from Bard to Sorcerer temporarily.")
 ,d_traits=[[
-<b c=tg>+2 Con, <c=tr>-2 For: </c></b>Como os anões, gnomos são resistentes, mas são pequenos e, portanto, não tão fortes quanto humanoides maiores.
+<b c=tg>+2 Con, <c=tr>–2 For: </c></b>Assim como os anões, gnomos são resistentes, mas por serem pequenos não possuem a mesma força física de humanoides maiores.
 
-<b>Resistência a Ilusões: </b>+2 bônus racial em testes de resistência contra ilusões.
-<c=twd>Gnomos são intrinsecamente familiarizados com ilusões de todos os tipos.</c>
+<b>Resistência a ilusões: </b>+2 de bônus racial em testes de resistência contra ilusões.
+<c=twd>Gnomos são naturalmente familiarizados com todos os tipos de ilusões.</c>
 
-<b>Magia Gnômica: </b>+1 CD para todos os testes de resistência contra magias de ilusão lançadas por gnomos.
-<c=twd>A familiaridade inata dos gnomos com esses efeitos torna suas ilusões mais difíceis de serem percebidas.</c>]]
-.."\n\n"..xs_lbl_2("s_race_atk_gob_kob"	,"Gnomos lutam contra essas criaturas com frequência e praticam técnicas especiais para combatê-las.")
-.."\n\n"..xs_lbl_2("s_race_def_gnt"		,"Este bônus representa o treinamento especial que os gnomos recebem, durante o qual aprendem truques desenvolvidos pelas gerações anteriores em suas batalhas contra gigantes.")
-.."\n\n"..[[<b>Sentidos Aguçados: </b>+2 de bônus racial em testes de Ouvir.
-<c=twd>Gnomos têm ouvidos aguçados.</c>
+<b>Magia dos gnomos: </b>+1 na CD de todos os testes de resistência contra magias de ilusão lançadas por gnomos.
+<c=twd>A familiaridade inata dos gnomos com esses efeitos torna suas ilusões muito mais difíceis de serem descobertas.</c>]]
+.."\n\n"..xs_lbl_2("s_race_atk_gob_kob"	,"Gnomos combatem essas criaturas com frequência e praticam técnicas especiais contra elas.")
+.."\n\n"..xs_lbl_2("s_race_def_gnt"		,"Este bônus representa o treinamento especial dos gnomos, aplicando táticas desenvolvidas por gerações passadas na luta contra gigantes.")
+.."\n\n"..[[<b>Sentidos aguçados: </b>+2 de bônus racial em testes de Ouvir.
+<c=twd>Gnomos têm ouvidos muito atentos.</c>
 
-<b>Nariz Aguçado: </b>+2 de bônus racial em testes de Artesanato (alquimia).
-<c=twd>O nariz sensível de um gnomo permite que ele monitore processos alquímicos pelo cheiro.</c>
+<b>Olfato apurado: </b>+2 de bônus racial em testes de Ofício (alquimia).
+<c=twd>O olfato sensível do gnomo permite monitorar reações alquímicas pelo cheiro.</c>
 
-<b>Familiaridade com Armas: </b>Gnomos podem tratar martelos de gancho gnômicos como armas marciais ao invés de armas exóticas.
+<b>Familiaridade com armas: </b>Gnomos podem tratar martelos gancho gnômicos como armas comuns, e não como armas exóticas.
 ]]
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum e Gnomo.
-<b>Línguas Bônus: </b>Dracônico, Anão, Élfico, Gigante, Goblin e Orc.
+<b>Idiomas automáticos: </b>Comum e Gnômico.
+<b>Idiomas adicionais: </b>Dracônico, Anão, Élfico, Gigante, Goblin e Orc.
 
-<c=twd>Gnomos aprendem as línguas de seus inimigos.</c>
+<c=twd>Gnomos aprendem com facilidade os idiomas de seus inimigos.</c>
 <hr>
-Gnomos interagem mais com elfos e anões do que elfos e anões interagem entre si, e também aprendem as línguas de seus inimigos (kobolds, gigantes, goblins e orcs) como também.
+Gnomos interagem mais com elfos e anões do que elfos e anões entre si, e também aprendem os idiomas de seus rivais (kobolds, gigantes, goblins e orcs).
 
-A língua Gnômica, que usa a escrita Anã, é famosa por seus tratados técnicos e catálogos de conhecimento sobre o mundo natural. Herbalistas, naturalistas e engenheiros humanos costumam aprender Gnômico para ler os melhores livros sobre seus campos de estudo.
+O idioma Gnômico, que utiliza o alfabeto anão, é famoso por seus tratados técnicos e enciclopédias sobre o mundo natural. Herboristas, naturalistas e engenheiros humanos costumam aprender Gnômico para ler os melhores compêndios de suas áreas.
 
-Além disso, um gnomo pode usar falar com um mamífero escavador (um texugo, raposa, coelho ou similar). Essa habilidade é inata aos gnomos.
+Além disso, um gnomo pode se comunicar com mamíferos escavadores (texugos, raposas, coelhos, etc.). Esta é uma habilidade inata dos gnomos.
 ]]
 },
 
-[race_gnm_f		]={n="Gnomo da Floresta"		,d=[[
-Tímidos e elusivos, gnomos da floresta evitam contato com outras raças, exceto quando emergências graves ameaçam seus amados lares.
+[race_gnm_f		]={n="Gnomo da floresta"		,d=[[
+Tímidos e esquivos, os gnomos da floresta evitam o contato com outras raças, exceto quando emergências graves ameaçam seus amados bosques.
 
-São os menores de todos os gnomos, medindo em média de 2 a 2-1/2 pés de altura, mas parecem gnomos regulares, exceto pela pele cor de casca ou verde-acinzentada, e olhos que podem ser castanhos, verdes ou azuis. Um povo muito longevo, gnomos da floresta têm expectativa de vida média de 500 anos.
+São os menores entre todos os gnomos, medindo em média entre 60 cm e 75 cm de altura, mas são muito parecidos com os gnomos comuns, com pele cor de casca de árvore ou verde-acinzentada e olhos castanhos, verdes ou azuis. Com longevidade invejável, possuem uma expectativa de vida média de 500 anos.
 ]]
-,d_traits=xs_lbl_nd_2(s_race_atk_gob_orc_rep, s_race_atk_gob_orc_rep_d.." <c=tr>Esta característica substitui o bônus de ataque do gnomo das rochas contra kobolds e goblinoides.</c>", "Gnomos da floresta lutam contra essas criaturas com frequência e praticam técnicas especiais para combatê-las.")
+,d_traits=xs_lbl_nd_2(s_race_atk_gob_orc_rep, s_race_atk_gob_orc_rep_d.." <c=tr>Este traço substitui o bônus de ataque do gnomo das rochas contra kobolds e goblinoides.</c>", "Gnomos da floresta combatem essas criaturas com frequência e praticam técnicas especiais contra elas.")
 .."\n\n"..[[
-<b>Secreto: </b>+4 de bônus racial em testes de Esconder, que melhora para +8 em área florestal.
+<b>Furtividade: </b>+4 de bônus racial em testes de Esconder-se, aumentando para +8 em áreas arborizadas.
 
-<b>Passar sem Rastro (Su): </b>Um gnomo da floresta tem a habilidade inata de usar <t=$s_pass_without_trace_nd c=fc_b>Passar sem Rastro</t> (apenas em si mesmo, como ação livre) como a magia lançada por um druida dos níveis de classe do gnomo da floresta.
+<b>Passos sem pegadas (Sob): </b>Um gnomo da floresta possui a habilidade inata de usar <t=$s_pass_without_trace_nd c=fc_b>Passos sem pegadas</t> (apenas em si mesmo, como ação livre) como a magia lançada por um druida de nível igual aos níveis de classe do gnomo.
 ]]
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Gnômico, Élfico, Silvano, e uma linguagem simples que lhes permite comunicar em nível muito básico com animais da floresta <c=tr>(isso substitui a habilidade de falar com animais do gnomo das rochas)</c>.
-<b>Línguas Bônus: </b>Comum, Dracônico, Anão, Gigante, Goblin, Orc.
+<b>Idiomas automáticos: </b>Gnômico, Élfico, Silvestre e uma linguagem simples que lhes permite se comunicar de forma básica com animais da floresta <c=tr>(isto substitui a habilidade de falar com animais do gnomo das rochas)</c>.
+<b>Idiomas adicionais: </b>Comum, Dracônico, Anão, Gigante, Goblin, Orc.
 
-<c=twd>Gnomos da floresta raramente entram em contato com outras raças, e alguns gnomos da floresta nem sequer falam Comum.</c>
+<c=twd>Gnomos da floresta raramente têm contato com outros povos, e alguns nem chegam a falar o idioma Comum.</c>
 ]]
 },
 
 [race_hfl		]={n=s_hfl	,d=s_hfl_d
-,n_sub="Halfling Pé-Leve"
-,d_sub="As informações acima são para halflings pé-leve, a variedade mais comum. Existem outras sub-raças importantes de halflings."
-,d_fav_cls="Halflings há muito dependem de furtividade, esperteza e perícia, e a vocação de ladino vem naturalmente a eles."
+,n_sub="Halfling pés-leves"
+,d_sub="As informações acima referem-se aos halflings pés-leves, a variedade mais comum. Existem outras sub-raças principais de halflings."
+,d_fav_cls="Halflings sempre precisaram contar com a furtividade, a inteligência e a agilidade, e a vocação de ladino surge naturalmente entre eles."
 ,d_traits=[[
-<b c=tg>+2 Destreza, <c=tr>-2 Força: </c></b>Halflings são rápidos, ágeis e bons com armas à distância, mas são pequenos e, portanto, não tão fortes quanto outros humanoides.]]
+<b c=tg>+2 Des, <c=tr>–2 For: </c></b>Halflings são rápidos, ágeis e excelentes com armas de ataque à distância, mas por serem pequenos não são tão fortes quanto outros humanoides.]]
 
-.."\n\n"..xs_lbl_2("s_hfl_luck"	,"Halflings são surpreendentemente capazes de evitar contratempos.")
+.."\n\n"..xs_lbl_2("s_hfl_luck"	,"Halflings são surpreendentemente hábeis em escapar de enrascadas.")
 
-.."\n\n"..[[<b>Destemido: </b>+2 de bônus de moral em testes de resistência contra medo. Este bônus se acumula com o bônus concedido pela sorte dos halflings em geral.
-<c=twd>Halflings compensam sua baixa estatura com abundância de bravura e curiosidade.</c>
+.."\n\n"..[[<b>Destemido: </b>+2 de bônus de moral em testes de resistência contra medo. Este bônus se acumula com a sorte dos halflings.
+<c=twd>Halflings compensam a baixa estatura com muita audácia e curiosidade.</c>
 
-<b>Guerreiro de Guerra: </b>+1 de bônus racial em rolagens de ataque com armas arremessáveis e fundas.
-<c=twd>Arremessar e lançar pedras é um esporte universal entre halflings, e eles desenvolvem pontaria especialmente boa.</c>
+<b>Fundibulário de guerra: </b>+1 de bônus racial nas jogadas de ataque com armas de arremesso e fundas.
+<c=twd>Arremessar pedras e disparar com fundas é um passatempo universal entre halflings, que desenvolvem uma pontaria formidável.</c>
 
-<b>Pés Firmes: </b>+2 de bônus racial em testes de Escalar, Saltar e Mover Silenciosamente.
-<c=twd>Halflings são ágeis, de pés firmes e atléticos.</c>
+<b>Pés firmes: </b>+2 de bônus racial em testes de Escalar, Salto e Mover-se silenciosamente.
+<c=twd>Halflings são ágeis, atléticos e de passos firmes.</c>
 
-<b>Sentidos Aguçados: </b>+2 de bônus racial em testes de Ouvir.
-<c=twd>Halflings têm ouvidos aguçados.</c>
+<b>Sentidos aguçados: </b>+2 de bônus racial em testes de Ouvir.
+<c=twd>Halflings têm ouvidos muito atentos.</c>
 ]]
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum e Halfling.
-<b>Línguas Bônus: </b>Anão, Élfico, Gnômico, Goblin, e Orc.
+<b>Idiomas automáticos: </b>Comum e Halfling.
+<b>Idiomas adicionais: </b>Anão, Élfico, Gnômico, Goblin e Orc.
 
-<c=twd>Halflings inteligentes aprendem as línguas de seus amigos e inimigos.</c>
+<c=twd>Halflings espertos aprendem os idiomas de seus amigos e inimigos.</c>
 <hr>
-Halflings falam sua própria língua, que usa a escrita Comum. Eles escrevem muito pouco em sua própria língua, portanto, ao contrário de anões, elfos e gnomos, não possuem um rico acervo escrito.
+Halflings falam seu próprio idioma, que utiliza a escrita do Comum. Eles escrevem muito pouco em sua própria língua e, por isso, ao contrário de anões, elfos e gnomos, não possuem uma vasta literatura escrita.
 
-A tradição oral dos halflings, porém, é muito forte. Embora a língua Halfling não seja secreta, os halflings relutam em compartilhá-la com outros. Quase todos os halflings falam Comum, pois a utilizam para lidar com as pessoas nas terras onde vivem ou pelas quais viajam.
+A tradição oral dos halflings, no entanto, é fortíssima. Embora a língua halfling não seja secreta, eles evitam compartilhá-la com outros povos. Quase todos os halflings falam o Comum para negociar com os habitantes das terras onde vivem ou por onde viajam.
 ]]
 },
 
-[race_hfl_t		]={n="Alto-Companheiro"		,d=[[
-Alto-Companheiros são um tanto raros entre os halflings. Alto-Companheiros têm 4 pés de altura ou mais, um pouco mais da metade da altura de um humano, e pesam entre 30 e 35 libras.
+[race_hfl_t		]={n="Halfling alto"		,d=[[
+Halflings altos são relativamente raros entre o povo halfling. Eles têm 1,20 m ou mais de altura (pouco mais da metade da altura de um humano) e pesam entre 14 kg e 16 kg.
 
-Alto-Companheiros têm constituição esguia porém atlética, pele clara e cabelos claros. Geralmente falam Élfico além de Comum e Halfling, e apreciam muito a companhia dos elfos.
+Possuem porte físico esguio e atlético, pele clara e cabelos claros. Geralmente falam Élfico além de Comum e Halfling, apreciando imensamente a companhia dos elfos.
 ]]
-,d_traits=xs_lbl_nd_2(s_keen_senses_door	,s_keen_senses_door_d.." <c=tr>Esta característica substitui o bônus de +2 do pé-leve em testes de Ouvir.</c>"	,"Como um elfo, os sentidos de um alto-companheiro são tão aguçados que ela praticamente tem um sexto sentido para portais ocultos.")
+,d_traits=xs_lbl_nd_2(s_keen_senses_door	,s_keen_senses_door_d.." <c=tr>Este traço substitui o bônus de +2 em Ouvir do halfling pés-leves.</c>"	,"Assim como um elfo, os sentidos de um halfling alto são tão aguçados que ele praticamente possui um sexto sentido para portas secretas e passagens ocultas.")
 .."\n\n"..[[
-<b c=tr>-Pés Firmes: </b>Sem bônus racial em testes de Escalar, Saltar e Mover Silenciosamente.
-<c=twd>Alto-Companheiros são menos atléticos que halflings pé-leve.</c>
+<b c=tr>-Pés firmes: </b>Sem bônus racial em testes de Escalar, Salto e Mover-se silenciosamente.
+<c=twd>Halflings altos são menos atléticos do que os halflings pés-leves.</c>
 ]]
 },
 
-[race_hfl_d		]={n="Halfling Profundo"		,d=[[
-Esses halflings são mais baixos e corpulentos que os mais comuns pé-leve. Halflings profundos têm cerca de 2-1/2 de altura e pesam entre 30 e 35 libras.
+[race_hfl_d		]={n="Halfling das profundezas"		,d=[[
+Estes halflings são mais baixos e corpulentos do que os pés-leves comuns. Têm cerca de 75 cm de altura e pesam entre 14 kg e 16 kg.
 
-Halflings profundos apreciam muito gemas e alvenaria fina, frequentemente trabalhando como joalheiros ou pedreiros. Raramente se misturam com humanos e elfos, mas gostam da companhia dos anões e falam Anão fluentemente.
+Halflings das profundezas têm paixão por gemas e cantaria fina, trabalhando com frequência como joalheiros ou lapidários. Raramente se misturam com humanos e elfos, mas desfrutam da companhia de anões e falam o idioma Anão fluentemente.
 ]]
 ,d_traits=xs_lbl_nd(s_darkvision_60, s_darkvision_b)
-.."\n\n"..xs_lbl_2("s_stonecunning"		,"Como os anões, os halflings profundos também têm um sexto sentido para trabalhos em pedra.")
-.."\n\n"..xs_lbl_2("s_craftsman"		,"Como os anões, os halflings profundos estão familiarizados com itens valiosos de todos os tipos, especialmente os feitos de pedra ou metal. Além disso, os halflings profundos são especialmente habilidosos em trabalhos de pedra e metal.")
+.."\n\n"..xs_lbl_2("s_stonecunning"		,"Assim como os anões, halflings das profundezas também possuem um sexto sentido para rochas e alvenaria.")
+.."\n\n"..xs_lbl_2("s_craftsman"		,"Assim como os anões, halflings das profundezas conhecem bem itens valiosos de todos os tipos, especialmente feitos de pedra ou metal, e são habilidosos em cantaria e metalurgia.")
 .."\n\n"..[[
-<b c=tr>-Sure-Footed: </b>Nenhum bônus racial em testes de Escalar, Saltar e Mover Silenciosamente.
-<c=twd>Halflings profundos são menos atléticos que halflings de pés leves.</c>
+<b c=tr>-Pés firmes: </b>Sem bônus racial em testes de Escalar, Salto e Mover-se silenciosamente.
+<c=twd>Halflings das profundezas são menos atléticos do que os halflings pés-leves.</c>
 ]]
 },
 
-[race_hfl_s		]={n="Halfling de Mente Forte"		,d=[[
-Halflings de Mente Forte são menos comuns, estabelecendo-se apenas em certas áreas. Em comparação com os halflings de pés leves, que preferem viver indefinidamente e buscar novos assentamentos, os halflings de Mente Forte são uma raça mais organizada, disciplinada e industriosa, com um sistema social claro.
+[race_hfl_s		]={n="Halfling mente-forte"		,d=[[
+Halflings mente-forte são menos comuns, fixando-se apenas em determinadas regiões. Ao contrário dos pés-leves, que preferem o nomadismo e a busca por novos assentamentos, os mente-forte são um povo mais organizado, disciplinado e operoso, dotado de uma estrutura social clara.
 
-Esses halflings de coração forte constroem sua própria terra natal. Quando a terra natal é ameaçada, eles estão determinados a lutar e viver ou morrer junto com ela, enquanto seus primos de pés leves tendem a fugir nessas situações.
+Esses halflings obstinados constroem sua própria pátria. Quando seu território é ameaçado, lutam com determinação para defender sua terra até o fim, enquanto seus parentes pés-leves costumam fugir em situações semelhantes.
 
-As raças que passam muito tempo com halflings de pés leves ficam surpresas ao descobrir que existe tal subraça: eles têm um legado guerreiro e nunca temem mostrar sua confiança e orgulho, que provêm de suas habilidades e força. Halhalings de Mente Forte apreciam competições atléticas e valorizam todo tipo de habilidades incomuns.
+Povos acostumados aos pés-leves se surpreendem com esta sub-raça: eles possuem tradição guerreira e jamais hesitam em demonstrar a confiança e o orgulho que brotam de sua força e habilidade. Halflings mente-forte adoram competições atléticas e valorizam talentos incomuns.
 
-Halflings de Mente Forte são ligeiramente mais altos e mais robustos que halflings comuns. Possuem pele bronzeada pelo sol, cabelos pretos ou dourados brilhantes, ocasionalmente castanhos ou avermelhados como cobre.
+São ligeiramente mais altos e robustos que os halflings comuns. Têm pele bronzeada de sol, cabelos pretos ou dourados brilhantes, e ocasionalmente castanhos ou ruivo-acobreados.
 
-Halflings de Mente Forte falam Halfling, Comum e um dialeto local que só eles entendem, e ocasionalmente Anão.
+Eles falam o idioma Halfling, Comum e um dialeto regional compreendido apenas por eles, além de ocasionalmente o Anão.
 ]]
 ,d_traits=[[
-<b>Mestre Rápido: </b>Um talento extra no 1º nível.<c=tr>Este traço substitui a Sorte dos Halflings de pés leves.</c>
-<c=twd>Halflings de Mente Forte têm um forte desejo de competir e muitas oportunidades para exercitar suas habilidades. Contudo, não possuem a mesma boa sorte de evitar contratempos que os halflings de pés leves.</c>
+<b>Aprendizado rápido: </b>Um talento extra no nível 1. <c=tr>Este traço substitui a Sorte dos halflings dos pés-leves.</c>
+<c=twd>Halflings mente-forte têm espírito competitivo e exercitam suas habilidades constantemente. No entanto, não contam com a mesma sorte providencial para evitar infortúnios que os pés-leves.</c>
 ]]
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum, Halfling e uma língua local.
-<b>Línguas Bônus: </b>Anão, Gnoll e Goblin.
+<b>Idiomas automáticos: </b>Comum, Halfling e um idioma regional.
+<b>Idiomas adicionais: </b>Anão, Gnoll e Goblin.
 
-<c=twd>Halflings de Mente Forte vivem em locais fixos e são afastados de outras raças.</c>
+<c=twd>Halflings mente-forte vivem em comunidades fixas e mantêm certo distanciamento de outras raças.</c>
 ]]
 },
 
-[race_hfl_f		]={n="Halfling Syl"		,d=[[
-Em comparação com os halflings de Mente Forte, os halflings Syl são muito mais raros. Esses halflings selvagens preferem viver nas profundezas de florestas densas. São isolados e cloistrais, incapazes de se adaptar a conviver com outras raças por causa de seu talento, e tendem a construir pequenas colônias unidas por conta própria.
+[race_hfl_f		]={n="Halfling silvestre"		,d=[[
+Comparados aos halflings mente-forte, os halflings silvestres são ainda mais raros. Esses halflings selvagens preferem habitar as profundezas de florestas densas. São isolados e reclusos, com dificuldades para se integrar a outros povos devido a seus dons naturais, preferindo formar pequenas colônias muito unidas.
 
-Eles não têm um nome específico para sua subraça, pois sua cultura está quase totalmente cortada do mundo exterior. O nome syl halfling também surge do rumor de que outras raças sabem muito pouco sobre essa subraça de halfling. Eles também têm pouco conhecimento de outras raças, interagindo ocasionalmente apenas com elfos selvagens ou elfos da floresta que vivem nas áreas vizinhas.
+Eles não possuem um nome próprio para sua sub-raça, já que sua cultura é quase completamente isolada do mundo exterior. O termo halfling silvestre vem dos rumores de povos vizinhos, que sabem muito pouco sobre eles. Eles também têm pouco conhecimento sobre outras raças, interagindo apenas esporadicamente com elfos selvagens ou da floresta que vivem por perto.
 
-Halflings Syl têm a mesma altura que halflings comuns, mas são mais fortes e mais rústicos. Possuem pele marrom escura ou cor de casca, e a cor do cabelo varia de preto a castanho claro.
+Têm a mesma estatura dos halflings comuns, mas são mais fortes e rústicos. Possuem pele marrom-escura ou cor de casca de árvore e cabelos que variam do preto ao castanho-claro.
 
-Halflings Syl falam Halfling, Comum e um dialeto local que só eles entendem, e ocasionalmente Élfico ou Silvano.
+Falam o idioma Halfling, Comum e um dialeto regional que apenas eles entendem, e ocasionalmente Élfico ou Silvestre.
 ]]
 ,d_fav_cls=[[
-Halflings Syl são mais fortes e mais rústicos. Eles preferem combate frontal a truques atrás das costas do inimigo.
+Halflings silvestres são fortes e vigorosos. Eles preferem o combate direto a armadilhas pelas costas.
 ]]
 ,d_traits=[[
-<b>Palavras Silenciosas (Su): </b>Um halfling Syl pode se comunicar silenciosamente com qualquer criatura dentro de 3 metros, como se estivesse falando. Contudo, só pode se comunicar com uma criatura de cada vez, e ambas devem compartilhar a mesma língua.<c=tr>Este traço substitui a Sorte dos Halflings de pés leves.</c>
-<c=twd>Para halflings Syl, esse talento é um dom da natureza, embora também atraia olhares estranhos de outras raças. Halflings Syl não são tão sortudos quanto halflings de pés leves.</c>
+<b>Palavras silenciosas (Sob): </b>Um halfling silvestre pode se comunicar silenciosamente com qualquer criatura a até 3 m, como se estivesse falando. No entanto, só pode se comunicar com uma única criatura por vez, e ambas devem compartilhar o mesmo idioma. <c=tr>Este traço substitui a Sorte dos halflings dos pés-leves.</c>
+<c=twd>Para os halflings silvestres, esse dom é uma dádiva da natureza, embora cause estranheza em outras raças. Eles não compartilham da mesma sorte dos halflings pés-leves.</c>
 ]]
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum, Halfling e uma língua local.
-<b>Línguas Bônus: </b>Élfico, Silvano e Gnoll.
+<b>Idiomas automáticos: </b>Comum, Halfling e um idioma regional.
+<b>Idiomas adicionais: </b>Élfico, Silvestre e Gnoll.
 
-<c=twd>Halflings Syl são isolados e apenas ocasionalmente têm algum contato com elfos selvagens ou elfos da floresta que vivem adjacentes aos seus assentamentos.</c>
+<c=twd>Halflings silvestres vivem isolados e mantêm contato apenas ocasional com elfos selvagens ou da floresta que habitam as redondezas.</c>
 ]]
 },
 
 [race_hfo		]={n=s_hfo	,d=s_hfo_d
 ,d_fav_cls=[[
-A ferocidade corre nas veias de um meio-orco.
+A ferocidade corre nas veias de um meio-orc.
 ]]
 ,d_traits=[[
-<b c=tg>+2 For, <c=tr>-2 Int, -2 Car: </c></b>Meio-orcs são fortes, mas sua linhagem orc os torna obtusos e rústicos.
+<b c=tg>+2 For, <c=tr>–2 Int, –2 Car: </c></b>Meio-orcs são fortes, mas sua linhagem orc os torna rudes e pouco refinados.
 
 ]]..s_orc_blood
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum e Orc.
-<b>Línguas Bônus: </b>Dracônico, Gigante, Gnoll, Goblin e Abissal.
+<b>Idiomas automáticos: </b>Comum e Orc.
+<b>Idiomas adicionais: </b>Dracônico, Gigante, Gnoll, Goblin e Abissal.
 
-<c=twd>Meio-orcs inteligentes (que são raros) podem conhecer as línguas de seus aliados ou rivais.</c>
+<c=twd>Meio-orcs inteligentes (que são raros) podem aprender os idiomas de seus aliados ou rivais.</c>
 <hr>
-Orc, que não possui alfabeto próprio, usa a escrita Anã nas raras ocasiões em que alguém escreve algo. A escrita Orc aparece com mais frequência em grafites.
+O idioma Orc não possui alfabeto próprio e utiliza a escrita do Anão nas raras ocasiões em que algo é redigido. A escrita orc costuma aparecer com mais frequência em pichações e marcações territoriais.
 ]]
 },
 
 [race_orc		]={n=s_orc	,d=s_orc_d
 ,d_fav_cls=[[
-Muitos orcs tornam-se bárbaros temíveis, pois são musculosos e propensos a fúrias sangrentas.
+Muitos orcs se tornam bárbaros temíveis, já que são corpulentos e propensos a surtos sanguinolentos de fúria.
 ]]
 ,d_traits=[[
-<b c=tg>+4 For, <c=tr>-2 Int, -2 Sab, -2 Car: </c></b>Orcs são brutais e selvagens.]]
+<b c=tg>+4 For, <c=tr>–2 Int, –2 Sab, –2 Car: </c></b>Orcs são brutais e selvagens.]]
 .."\n\n"..xs_lbl_r("s_light_sensitivity")
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum e Orc.
-<b>Línguas Bônus: </b>Anão, Gigante, Gnoll, Goblin e Subcomum.
+<b>Idiomas automáticos: </b>Comum e Orc.
+<b>Idiomas adicionais: </b>Anão, Gigante, Gnoll, Goblin e Subcomum.
 
-<c=twd>A língua que um orc fala varia ligeiramente de tribo para tribo, mas qualquer orc é compreensível por outro que fale Orc. Alguns orcs também sabem Goblin ou Gigante.</c>
+<c=twd>O dialeto falado pelos orcs varia um pouco de tribo para tribo, mas qualquer orc consegue compreender outro orc. Alguns também aprendem Goblin ou Gigante.</c>
 <hr>
-Orc, que não possui alfabeto próprio, usa a escrita Anã nas raras ocasiões em que alguém escreve algo. A escrita Orc aparece com mais frequência em grafites.
+O idioma Orc não possui alfabeto próprio e utiliza a escrita do Anão nas raras ocasiões em que algo é redigido. A escrita orc costuma aparecer com mais frequência em pichações e marcações territoriais.
 ]]
 },
 
@@ -474,118 +474,118 @@ Orc, que não possui alfabeto próprio, usa a escrita Anã nas raras ocasiões e
 
 [race_gob		]={n=s_gob	,d=s_gob_d
 ,d_fav_cls=[[
-O conceito de luta justa é sem sentido na sociedade goblin. Eles favorecem emboscadas, truques sujos e qualquer outra vantagem que possam criar.
+O conceito de luta justa não tem sentido na sociedade goblin. Eles preferem emboscadas, truques sujos e qualquer vantagem que puderem arquitetar.
 ]]
 ,d_traits=[[
-<b c=tg>+2 Des, <c=tr>-2 For, -2 Car: </c></b>Goblins são rápidos, mas fracos e desagradáveis de se conviver.
+<b c=tg>+2 Des, <c=tr>–2 For, –2 Car: </c></b>Goblins são rápidos, mas fracos e desagradáveis no trato social.
 
-<b>Habilidoso: </b>+4 bônus racial em testes de Mover Silenciosamente e Montar.
+<b>Perito: </b>+4 de bônus racial em testes de Mover-se silenciosamente e Cavalgar.
 ]]
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum e Goblin.
-<b>Línguas Bônus: </b>Dracônico, Élfico, Gigante, Gnoll e Orc.
+<b>Idiomas automáticos: </b>Comum e Goblin.
+<b>Idiomas adicionais: </b>Dracônico, Élfico, Gigante, Gnoll e Orc.
 
-<c=twd>Goblins falam Goblin; aqueles com Inteligência 12 ou superior também falam Comum.</c>
+<c=twd>Goblins falam Goblin, mas aqueles com Inteligência 12 ou superior também falam o idioma Comum.</c>
 ]]
 },
 
 [race_gob_h		]={n=s_gob_h	,d=s_gob_h_d
 ,d_fav_cls=[[
-Hobgoblins têm forte compreensão de estratégia e tática e são capazes de executar planos de batalha sofisticados. Sob a liderança de um estrategista ou tático habilidoso, sua disciplina pode ser decisiva.
+Hobgoblins possuem ampla compreensão de estratégia e tática, sendo capazes de executar planos de batalha sofisticados. Sob a liderança de um bom estrategista, sua rígida disciplina pode ser o fator decisivo para a vitória.
 
-A maioria dos hobgoblins encontrados fora de seus lares são guerreiros ou combatentes. Seu armamento é mantido polido e em bom estado.
+A maioria dos hobgoblins encontrados fora de suas fortalezas são guerreiros ou combatentes. Suas armas e armaduras são sempre mantidas limpas e em excelente estado de conservação.
 ]]
 ,d_traits=[[
-<b c=tg>+2 Des, +2 Con: </b>Hobgoblins são rápidos e resistentes.
+<b c=tg>+2 Des, +2 Con: </b>Hobgoblins são rápidos e vigorosos.
 
-<b>Furtivo: </b>+4 bônus racial em testes de Mover Silenciosamente.
+<b>Furtivo: </b>+4 de bônus racial em testes de Mover-se silenciosamente.
 ]]
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum e Goblin.
-<b>Línguas Bônus: </b>Dracônico, Anão, Infernal, Gigante e Orc.
+<b>Idiomas automáticos: </b>Comum e Goblin.
+<b>Idiomas adicionais: </b>Dracônico, Anão, Infernal, Gigante e Orc.
 
-<c=twd>Hobgoblins falam Goblin e Comum.</c>
+<c=twd>Hobgoblins falam o idioma Goblin e Comum.</c>
 ]]
 },
 
 [race_kobold	]={n=s_kobold	,d=s_kobold_d
 ,d_fav_cls=[[
-Kobolds veneram fervorosamente dragões verdadeiros e afirmam ser descendentes ou parentes distantes dos dragões, o que torna a classe feiticeiro bastante popular entre os poucos kobolds cuja suposta linhagem dracônica é mais evidente.
+Kobolds veneram fervorosamente os dragões verdadeiros e afirmam ser seus descendentes diretos, o que torna a classe feiticeiro muito popular entre os poucos kobolds cujo sangue draconiano é mais evidente.
 ]]
 ,d_traits=[[
-<b c=tg>+2 Dex, <c=tr>-4 Str, -2 Con: </c></b>Kobolds são rápidos, mas fracos.
+<b c=tg>+2 Des, <c=tr>–4 For, –2 Con: </c></b>Kobolds são ágeis, porém franzinos e fracos.
 
-<b>Armadura: </b>+1 de bônus de armadura natural.
-<c=twd>As escamas grossas dos kobolds lhes concedem uma defesa natural.</c>
+<b>Armadura natural: </b>+1 de bônus de armadura natural.
+<c=twd>As escamas grossas dos kobolds lhes conferem proteção natural.</c>
 
-<b>Astuto: </b>+2 de bônus racial em testes de Percepção, Profissão (minerador) e Artes (criação de armadilhas).
-<c=twd>Kobolds são inteligentes e abençoados com um talento natural para dispositivos mecânicos e mineração.</c>]]
+<b>Engenhoso: </b>+2 de bônus racial em testes de Procurar, Profissão (minerador) e Ofício (armeiro de armadilhas).
+<c=twd>Kobolds são astutos e dotados de um talento nato para mecanismos, armadilhas e mineração.</c>]]
 .."\n\n"..xs_lbl_r("s_light_sensitivity")
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Dracônica.
-<b>Línguas Bônus: </b>Comum e Subcomum.
+<b>Idioma automático: </b>Dracônico.
+<b>Idiomas adicionais: </b>Comum e Subcomum.
 
-<c=twd>Kobolds falam Dracônica com uma voz que soa como a de um cachorro latindo.</c>
+<c=twd>Kobolds falam o Dracônico com uma voz esganiçada que lembra o latido de cães pequenos.</c>
 ]]
 },
 
-[race_liz_man	]={n="Lagarto"	},
-[race_gnoll		]={n="Gnoll"		},
+[race_liz_man	]={n="Povo-lagarto"			},
+[race_gnoll		]={n="Gnoll"				},
 
 [race_catfolk	]={n=s_catfolk	,d=s_catfolk_d
 ,d_fav_cls=[[
-Catfolk se destacam como patrulheiros ou ladinos.
+O povo-gato se destaca como patrulheiros ou ladinos.
 
-Catfolk tendem a saltar impulsivamente para o combate. Se a luta virar contra eles, não hesitam em fugir.
+Eles tendem a saltar impulsivamente no combate. Se a luta se tornar desfavorável, não hesitam em bater em retirada.
 ]]
 ,d_traits=[[
-<b c=tg>+4 Dex, +2 Cha: </b>Catfolk são graciosos e ágeis.
+<b c=tg>+4 Des, +2 Car: </b>O povo-gato é gracioso e ágil.
 
-<b>Armadura: </b>+1 de bônus de armadura natural.
+<b>Armadura natural: </b>+1 de bônus de armadura natural.
 
-<b>Hábil: </b>+2 de bônus racial em testes de Ouvir e Mover Silenciosamente.
+<b>Perito: </b>+2 de bônus racial em testes de Ouvir e Mover-se silenciosamente.
 ]]
 ,d_langs=[[
-<b>Línguas Automáticas: </b>Comum e Felina.
-<b>Línguas Bônus: </b>Dracônica, Gnoll, Halflinga e Silvestre.
+<b>Idiomas automáticos: </b>Comum e Felino.
+<b>Idiomas adicionais: </b>Dracônico, Gnoll, Halfling e Silvestre.
 
-<c=twd>Catfolk falam Comum e uma língua chamada Felina (cada tribo fala um dialeto).
+<c=twd>O povo-gato fala o idioma Comum e uma língua chamada Felino (com dialetos próprios em cada tribo).
 
-Catfolk mais iluminados frequentemente aprendem as línguas dos gnolls e halflings, que também vivem nas pradarias ensolaradas.</c>
+Aqueles mais inteligentes costumam aprender os idiomas de gnolls e halflings, que também habitam as savanas ensolaradas.</c>
 ]]
 },
 
-[race_ogre		]={n="Ogro"				},
-[race_troll		]={n="Troll"			},
+[race_ogre		]={n="Ogro"					},
+[race_troll		]={n="Troll"				},
 
 [race_minotaur	]={n="Minotauro"			},
-[race_medusa	]={n="Medusa"			},
+[race_medusa	]={n="Medusa"				},
 
 [race_ly_wolf	]={n="Lobisomem"			},
-[race_ly_rat	]={n="Rato-homem"			},
+[race_ly_rat	]={n="Homem-rato"			},
 
 [race_skeleton	]={n="Esqueleto"			},
-[race_zombie	]={n="Zumbi"			},
-[race_ghoul		]={n="Ghoul"			},
-[race_vampire	]={n="Vampiro"			},
-[race_lich		]={n="Lich"				},
+[race_zombie	]={n="Zumbi"				},
+[race_ghoul		]={n="Carniçal"				},
+[race_vampire	]={n="Vampiro"				},
+[race_lich		]={n="Lich"					},
 
-[race_golem		]={n="Golem"			},
-[race_clockwork	]={n="Autômato"		},
+[race_golem		]={n="Golem"				},
+[race_clockwork	]={n="Criatura mecânica"	},
 
-[race_elm_a		]={n="Elemental do Ar"	},
-[race_elm_f		]={n="Elemental do Fogo"	},
-[race_elm_w		]={n="Elemental da Água"	},
-[race_elm_e		]={n="Elemental da Terra"	},
+[race_elm_a		]={n="Elemental do ar"		},
+[race_elm_f		]={n="Elemental do fogo"	},
+[race_elm_w		]={n="Elemental da água"	},
+[race_elm_e		]={n="Elemental da terra"	},
 
-[race_ant		]={n="Formiga Gigante"		},
-[race_spider	]={n="Aranha Gigante"		},
+[race_ant		]={n="Formiga gigante"		},
+[race_spider	]={n="Aranha gigante"		},
 
-[race_rat		]={n="Rato Gigante"		},
-[race_wolf		]={n="Lobo"				},
+[race_rat		]={n="Rato gigante"			},
+[race_wolf		]={n="Lobo"					},
 [race_boar		]={n="Javali"				},
-[race_bear		]={n="Urso"				},
+[race_bear		]={n="Urso"					},
 
-[race_liz		]={n="Lagarto"			},
+[race_liz		]={n="Lagarto"				},
 [race_basilisk	]={n="Basilisco"			},
 }

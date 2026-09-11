@@ -30,61 +30,61 @@ u_names_f =
 
 -- Town name prefixes/suffixes, e.g. Aaron + bury -> Aaronbury.
 town_prefs="Aaron;Abbott;Abel;Abner;Adair;Ahern;Alan;Albert;Alger;Allen;Als;Alva;Alvin;Amos;Andre;Andrew;Andy;Angelo;Ansel;Antoine;Antony;Archer;Aries;Arlen;Armand;Arno;Arnold;Arthur;Arvin;Asa;Aubrey;Augus;Avery;Baird;Bal;Baldwin;Bard;Barlow;Barnett;Baron;Barret;Barry;Bart;Bartley;Basil;Beacher;Beck;Bene;Bennett;Benson;Berk;Bernard;Bernie;Bert;Berton;Bevis;Bill;Blair;Blake;Blithe;Booth;Boris;Bowen;Boyce;Boyd;Brady;Brandon;Brian;Brook;Bruce;Bruno;Buck;Burke;Burnell;Byron;Calvin;Cam;Carey;Carl;Carr;Carter;Cash;Cecil;Chad;Chapman;Charles;Chasel;Chester;Clare;Clark;Claude;Cliff;Clyde;Colbert;Colby;Colin;Conrad;Corey;Corn;Cornell;Cyril;Dana;Daniel;Darcy;Darnell;Darren;Dave;Dean;Del;Dempsey;Dennis;Derrick;Devin;Donahue;Donald;Dunn;Dwight;Dylan;Earl;Earl;Ed;Eden;Edgar;Edmund;Edwiin;El;Eli;Elijah;Ellis;Elmer;Elroy;Elvis;Enoch;Eric;Eugene;Evan;Everley;Fabian;Fitch;Fox;Fren;Gale;Gary;Gavin;Gel;Gene;Geoff;George;Gerald;Gilbert;Giles;Glenn;Goddard;Gordon;Greg;Griff;Grover;Hale;Hardy;Harlan;Harley;Harold;Harriet;Harry;Harvey;Hel;Herbert;Hex;Hilary;Hiram;Hobart;Hogan;Hol;Horace;Howar;Hox;Hubery;Hunter;Hyman;Ian;Il;Ingemar;Ira;Isaac;Isidore;Ivan;Ives;Jacob;Jared;Jason;Jeff;Jeffrey;Jeremy;Jerome;Jonas;Joshua;Joyce;Justin;Keith;Kelly;Ken;Kennedy;Kent;Kerr;Kerwin;Kevin;Kim;Kirk;Kyle;Lambert;Lance;Larry;Leif;Len;Lennon;Leonard;Les;Lester;Levi;Lewis;Lucien;Luther;Lyle;Lynn;Malcolm;Mandel;Marcus;Marlon;Marsh;Maurice;Merle;Merlin;Miles;Moore;Morgan;Murphy;Murray;Myron;Nam;Nat;Nathan;Neil;Nes;Nigel;Noah;Noel;Ogden;Ol;Old;Olf;Oliver;Omar;Osborn;Oscar;Osmond;Otis;Otto;Oul;Owen;Ox;Paddy;Parker;Payne;Perry;Phil;Ply;Porter;Primo;Quennel;Quentin;Quincy;Rachel;Ralap;Raymond;Reg;Regan;Reuben;Rex;Robin;Rock;Rod;Rodney;Ron;Rook;Rory;Roy;Rudolf;Rupert;Ryan;Sal;Sam;Sam;Samuel;Sandy;Scott;Sean;Sed;Sel;Sid;Sidney;Sil;Simon;Stan;Sunder;Tab;Tal;Taylor;Ted;Tiffany;Tim;Timothy;Tobias;Toby;Todd;Tony;Tracy;Tyler;Tyrone;Uriah;Vic;Virgil;Vito;Vivian;Wade;Walker;Walter;Wayne;Webb;Wendell;Werner;Wet;Wilbur;Will;Willie;Wright;Wythe;York;Yves;Zachary"
-town_suffs="burgh;bury;dale;ham;land;poli;polis;shire;ton;ville;wich;wick"
+town_suffs="burgo;vale;porto;monte;forte;vila;polis;landia;bairro;campo"
 
 -- Dungeon name adjectives/nouns, e.g. Forgotten %s + Ruins -> Forgotten Ruins.
 dgn_adjs=[[
-Caído %s;Esquecido %s;%s do Esquecido;Perdido %s;%s da Honra Perdida;Esquecimento %s;
-Adormecido %s;Sempreadormecido %s;Sem sono %s;Do dorminhoco %s;Dos dorminhocos %s;%s do Dorminhoco;%s dos Dorminhocos;Pesadelo %s;
-Eternidade %s;Eterno %s;Imortal %s;Da Morte %s;%s da Morte;%s dos Mortos;%s dos Homens Mortos;Osso %s;%s dos Ossos;Osso Quebrado %s;
-Silêncio %s;Serenidade %s;Eco %s;Sussurro %s;Do sussurro %s;%s dos Sussurros;Canção Eterna %s;
-Noite Eterna %s;Noite Nunca %s;Sem Lua %s;Crescente %s;Lua Cheia %s;Lua Prateada %s;Luases Gêmeas %s;Sem Estrelas %s;%s das Estrelas Caídas;%s da Estrela Caída;
-Sombrio %s;%s da Escuridão;Melancolia %s;Sombra %s;Penumbra %s;Sombra da Lua %s;Crepúsculo %s;Cintilação %s;Brilho %s;Brilhante %s;%s da Luz;
-Sem Fundo %s;Sem Fim %s;Sem Face %s;Sem Nome %s;Arcano %s;Oculto %s;Secreto %s;Proibido %s;Selado %s;%s do Selo;%s da Esperança;Destino %s;%s do Destino;Fortuna %s;Felicidade %s;Alegre %s;Solitário %s;Agonia %s;Praga %s;Grande %s;Tempo %s;%s do Tempo;Cinza %s;Cinza Negra %s;Pena Negra %s;
-Fogo de Prata %s;Asa de Prata %s;Areias Quentes %s;Areias Cantantes %s;%s das Tempestades;O Envolto %s;
-Esmeralda %s;Cristal %s;Fluorita %s;Rubi %s;Obsidiana %s;
-Madeira Morta %s;Carvalho Sábio %s;O Códex %s;Raiz de Sangue %s;Capa Cinza %s;
-Preto %s;Branco %s;Cinza %s;Vermelho %s;Verde %s;Azul %s;Dourado %s;Roxo %s;
-Urso Preto %s;Urso Branco %s;Urso Cinza %s;Raposa Preta %s;Raposa Branca %s;Raposa Cinza %s;Raposa Cinza %s;Raposa Prateada %s;Víbora %s;Serpente %s;Cobra %s;Corvos %s;Corvo Sepulcral %s;Falcão Noturno %s;Wyrms %s;dos Wyrms %s;Beemote %s;Hidra %s;
-Élfico %s;Altos Elfos %s;Elfos Cinzentos %s;Elfos Selvagens %s;Elfos da Floresta %s;Elfos Aquáticos %s;Elfos do Sol %s;Elfos da Lua %s;Drow %s;Elfos das Trevas %s;Meio-elfos %s;
-Anão %s;Anões das Colinas %s;Anões das Montanhas %s;Anões Profundos %s;Duergar %s;Anões Dourados %s;Anões do Escudo %s;
-Gnomos %s;Gnomos das Rochas %s;Gnomos da Floresta %s;Svirfneblin %s;
-Halflings %s;Halflings Pé-leve %s;Tallfellow %s;Halflings Profundos %s;Halflings de Mente Forte %s;Halflings Syl %s;
-Meio-orcs %s;Orcs %s;Orogs %s;
-Arqueiro Arcano %s;Trapaceiro Arcano %s;Arquimago %s;Assassino %s;Guardião Negro %s;Discípulo do Dragão %s;Duelista %s;Defensor Anão %s;Cavaleiro Eldritch %s;Hierofante %s;Caminhante do Horizonte %s;Mestre das Lendas %s;Místico Teurgo %s;Dançarino das Sombras %s;Taumaturgo %s;Mestre da Lâmina %s;Senhor Elemental %s;
-Mago Selvagem %s;Lançador de Runas %s;Ceifadores das Trevas %s;Paladino Caído %s;
-Heróis %s;%s do Herói;Oráculo %s;Oráculo %s;Sábio %s;%s dos Sábios;Vidente %s;%s do Vidente Distante;Profeta %s;Avô %s;Ancestrais %s;Anciões %s;Antigo %s;Gêmeo %s;Bobo %s;Ancião %s;Cinco Anciões %s;Sete Irmãs %s;Irmãos do Silêncio %s;
+%s dos Caídos;%s dos Esquecidos;%s do Esquecimento;%s dos Perdidos;%s da Honra Perdida;%s do Olvido;
+%s Adormecido;%s do Sono Eterno;%s Insones;%s do Dormente;%s dos Sonhadores;%s do Sono Profundo;%s do Pesadelo;
+%s da Eternidade;%s Eterno;%s Imortal;%s da Morte;%s dos Mortos;%s dos Falecidos;%s de Ossos;%s dos Ossos;%s dos Ossos Quebrados;
+%s do Silêncio;%s da Serenidade;%s dos Ecos;%s dos Sussurros;%s do Sussurro;%s da Canção Eterna;
+%s da Noite Eterna;%s do Sol Poente;%s sem Lua;%s da Lua Crescente;%s da Lua Cheia;%s de Luaprata;%s das Luas Gêmeas;%s sem Estrelas;%s das Estrelas Caídas;%s da Estrela Cadente;
+%s Sombrio;%s da Escuridão;%s da Penumbra;%s das Sombras;%s da Sombra Lunar;%s do Crepúsculo;%s Cintilante;%s Reluzente;%s Brilhante;%s da Luz;
+%s sem Fundo;%s Infinito;%s sem Rosto;%s sem Nome;%s Arcano;%s Oculto;%s Secreto;%s Proibido;%s Selado;%s do Selo;%s da Esperança;%s do Destino;%s da Fortuna;%s da Sorte;%s Solitário;%s da Agonia;%s da Praga;%s Grandioso;%s do Tempo;%s das Cinzas;%s da Cinza Negra;%s da Pena Negra;
+%s do Fogo Prateado;%s da Asa de Prata;%s das Areias Escaldantes;%s das Areias Cantantes;%s das Tempestades;%s Encoberto;
+%s de Esmeralda;%s de Cristal;%s de Fluorita;%s de Rubi;%s de Obsidiana;
+%s da Madeira Morta;%s do Carvalho Sábio;%s do Códice;%s da Raiz de Sangue;%s do Manto Cinzento;
+%s Negro;%s Branco;%s Cinzento;%s Vermelho;%s Verde;%s Azul;%s Dourado;%s Púrpura;
+%s do Urso Negro;%s do Urso Branco;%s do Urso Cinzento;%s da Raposa Negra;%s da Raposa Branca;%s da Raposa Cinzenta;%s da Raposa Prateada;%s da Víbora;%s da Serpente;%s dos Corvos;%s do Corvo da Tumba;%s do Falcão da Noite;%s do Verme;%s dos Vermes;%s do Beemote;%s da Hidra;
+%s Élfico;%s dos Altos-Elfos;%s dos Elfos Cinzentos;%s dos Elfos Selvagens;%s dos Elfos da Floresta;%s dos Elfos Aquáticos;%s dos Elfos do Sol;%s dos Elfos da Lua;%s dos Drows;%s dos Elfos Negros;%s dos Meio-Elfos;
+%s Anão;%s dos Anões da Colina;%s dos Anões da Montanha;%s dos Anões das Profundezas;%s dos Duergars;%s dos Anões Dourados;%s dos Anões do Escudo;
+%s dos Gnomos;%s dos Gnomos das Rochas;%s dos Gnomos da Floresta;%s dos Svirfneblins;
+%s dos Halflings;%s dos Halflings Pés-Leves;%s dos Halflings Altos;%s dos Halflings das Profundezas;%s dos Halflings Coração-Forte;%s dos Halflings Syl;
+%s dos Meio-Orcs;%s dos Orcs;%s dos Orogs;
+%s do Arqueiro Arcano;%s do Trapaceiro Arcano;%s do Arquimago;%s do Assassino;%s do Carrasco;%s do Discípulo do Dragão;%s do Duelista;%s do Defensor Anão;%s do Cavaleiro Arcano;%s do Hierofante;%s do Andarilho do Horizonte;%s do Loremestre;%s do Teurgista Místico;%s da Dançarina das Sombras;%s do Taumaturgo;%s do Mestre das Lâminas;%s do Senhor Elemental;
+%s do Mago Selvagem;%s do Conjurador de Runas;%s dos Saqueadores Sombrios;%s do Paladino Caído;
+%s dos Heróis;%s do Herói;%s do Oráculo;%s do Sábio;%s dos Sábios;%s do Vidente;%s do Profeta;%s do Patriarca;%s dos Ancestrais;%s dos Antigos;%s Ancestral;%s Gêmeo;%s do Tolo;%s do Ancião;%s dos Cinco Anciãos;%s das Sete Irmãs;%s dos Irmãos do Silêncio;
 ]]
-cave_nouns		="Caverna;Caverna;Gruta;Cavernas;Poço;Buraco;Mina;Minas"
-ruins_nouns		="Ruínas;Remanescentes;Queda;Escavação"
-temple_nouns	="Templo;Santuário;Refúgio;Abrigo;Santuário;Altar;Labirinto;Labirinto;Gaiola;Prisão"
-tomb_nouns		="Túmulo;Túmulos;Sepultura;Mausoléu;Cemitério;Cemitério;Cemitério de ossos;Cemitério;Cemitérios;Cripta"
-tower_nouns		="Torre;Farol;Pináculo"
+cave_nouns		="Caverna;Cavernas;Gruta;Garganta;Fosso;Cova;Mina;Minas"
+ruins_nouns		="Ruínas;Vestígios;Escombros;Escavação"
+temple_nouns	="Templo;Santuário;Refúgio;Capela;Altar;Labirinto;Jaula;Prisão"
+tomb_nouns		="Tumba;Tumbas;Sepulcro;Mausoléu;Cemitério;Necrópole;Ossuário;Jazigo;Cripta"
+tower_nouns		="Torre;Farol;Pináculo;Espira"
 
 
-s_lv_x_spls		="Magias Nível-X"
-local d_act_grp_spl_x	="O nível de uma magia é um número entre 1 e 9 que define o poder relativo da magia.\n\nUm conjurador deve possuir nível de classe de conjurador suficientemente alto e pontuação de habilidade de conjuração para lançar um determinado nível de magias."
+s_lv_x_spls		="Magias de nível X"
+local d_act_grp_spl_x	="O nível de uma magia é um número de 1 a 9 que mede o poder relativo do feitiço.\n\nO conjurador precisa ter nível de classe e atributo de magia altos o suficiente para conseguir lançar magias de determinado nível."
 
 act_grps_text={-- z_act_grp
-[act_grp_wpn	]={n="Ataques com Armas"			,d="Ações básicas de ataque com armas incluem Ataque Corpo a Corpo e Ataque à Distância.\n\nAlguns talentos permitem que você realize ataques mais poderosos com armas em combate."},
-[act_grp_cm		]={n="Manobras de Combate"			,d="Uma vez aprendidos os talentos de Manobras de Combate, você pode tentar executar várias manobras que podem atrapalhar ou até mesmo incapacitar seu inimigo, incluindo Derrubar, Agarrar, Investida, Arrastar e Avançar."},
-[act_grp_skl	]={n="Ações de Perícia"			,d="Perícias representam algumas das habilidades mais básicas e ao mesmo tempo mais fundamentais que um personagem possui.\n\nAlgumas perícias permitem que você execute ações especiais em combate."},
-[act_grp_misc	]={n="Ações Diversas"				,d="Várias ações auxiliares que você pode usar em combate, incluindo Trocar Arma, Usar Item e Defender, etc."},
-[act_grp_special]={n="Ações Especiais"			,d="Algumas classes concedem ao personagem ações especiais extras."},
-[act_grp_spl_1	]={n="Magias de Nível 1"			,d=d_act_grp_spl_x},
-[act_grp_spl_2	]={n="Magias de Nível 2"			,d=d_act_grp_spl_x},
-[act_grp_spl_3	]={n="Magias de Nível 3"			,d=d_act_grp_spl_x},
-[act_grp_spl_4	]={n="Magias de Nível 4"			,d=d_act_grp_spl_x},
-[act_grp_spl_5	]={n="Magias de Nível 5"			,d=d_act_grp_spl_x},
-[act_grp_spl_6	]={n="Magias de Nível 6"			,d=d_act_grp_spl_x},
-[act_grp_spl_7	]={n="Magias de Nível 7"			,d=d_act_grp_spl_x},
-[act_grp_spl_8	]={n="Magias de Nível 8"			,d=d_act_grp_spl_x},
-[act_grp_spl_9	]={n="Magias de Nível 9"			,d=d_act_grp_spl_x},
-[act_grp_spl_dmg]={n="Magias de Dano"			,d="Algumas magias causam dano diretamente ao alvo, como Míssil Mágico e Bola de Fogo."},
-[act_grp_spl_eff]={n="Magias de Efeito"			,d="Algumas magias provocam efeitos mágicos especiais, como Sono e Invocar Elemental."},
-[act_grp_spl_all]={n="Todas as Magias"				,d="Uma magia é um efeito mágico de uso único.\n\nMagias vêm em dois tipos: Arcana (lançada por magos) e Divina (lançada por clérigos)."},
-[act_grp_non_spl]={n="Todas as Ações Não-Magia"	,d="Todas as ações não-magia que você pode usar durante o combate."},
-[act_grp_all	]={n="Todas as Ações"				,d="Todas as ações que o personagem pode usar no nível atual."},
+[act_grp_wpn	]={n="Ataques com armas"			,d="Ações de ataque básicas com armas, como Ataque Corpo a Corpo e Ataque à Distância.\n\nCertos talentos liberam golpes ainda mais fortes com armas na luta."},
+[act_grp_cm		]={n="Manobras de combate"			,d="Após aprender talentos de manobra, você pode tentar derrubar, agarrar, empurrar, arrastar ou atropelar seus inimigos para controlar a luta."},
+[act_grp_skl	]={n="Ações de perícia"				,d="Perícias representam os talentos práticos e conhecimentos fundamentais do herói.\n\nAlgumas perícias liberam ações especiais durante o combate."},
+[act_grp_misc	]={n="Ações diversas"				,d="Ações de apoio muito úteis no combate, como Trocar de Arma, Usar Item e Defender."},
+[act_grp_special]={n="Ações especiais"				,d="Habilidades e manobras únicas concedidas por certas classes."},
+[act_grp_spl_1	]={n="Magias de nível 1"			,d=d_act_grp_spl_x},
+[act_grp_spl_2	]={n="Magias de nível 2"			,d=d_act_grp_spl_x},
+[act_grp_spl_3	]={n="Magias de nível 3"			,d=d_act_grp_spl_x},
+[act_grp_spl_4	]={n="Magias de nível 4"			,d=d_act_grp_spl_x},
+[act_grp_spl_5	]={n="Magias de nível 5"			,d=d_act_grp_spl_x},
+[act_grp_spl_6	]={n="Magias de nível 6"			,d=d_act_grp_spl_x},
+[act_grp_spl_7	]={n="Magias de nível 7"			,d=d_act_grp_spl_x},
+[act_grp_spl_8	]={n="Magias de nível 8"			,d=d_act_grp_spl_x},
+[act_grp_spl_9	]={n="Magias de nível 9"			,d=d_act_grp_spl_x},
+[act_grp_spl_dmg]={n="Magias de dano"				,d="Feitiços que causam dano direto aos alvos, como Mísseis Mágicos e Bola de Fogo."},
+[act_grp_spl_eff]={n="Magias de efeito"				,d="Feitiços que criam efeitos especiais, condições e invocações, como Sono e Invocar Elemental."},
+[act_grp_spl_all]={n="Todas as magias"				,d="Uma magia é um feitiço de efeito sobrenatural instantâneo ou contínuo.\n\nElas se dividem em arcanas (estudadas por magos) e divinas (canalizadas por clérigos)."},
+[act_grp_non_spl]={n="Ações não-mágicas"			,d="Todas as ações físicas, táticas e manobras de combate que não usam magia."},
+[act_grp_all	]={n="Todas as ações"				,d="Todas as ações e magias que o personagem pode usar no nível atual."},
 }
 
 -- common
@@ -98,420 +98,420 @@ err					="Erro"
 s_new_mk			="Novo"
 s_del				="Excluir"
 del					="Excluir"-- del
-pls_sel				="Por favor, selecione"
-sel_img_dlg_title	="Selecionar Imagem"
-def_input_dlg_title	="Inserir Novo Texto"
-sel_dir				="Selecionar Pasta"
+pls_sel				="Selecione uma opção"
+sel_img_dlg_title	="Selecionar imagem"
+def_input_dlg_title	="Digitar novo texto"
+sel_dir				="Selecionar pasta"
 dir_path_err		="Caminho da pasta inválido!"
 no_files_in_dir_err	="Nenhum arquivo válido encontrado na pasta!"
-chk_all				="Marcar Todos/Nenhum"
-info_disp			="Exibição de Informações"
+chk_all				="Marcar todos/nenhum"
+info_disp			="Exibição de informações"
 
---move_forward		="Move Forward"
---move_backward		="Move Backward"
---move_to_first		="Move to First"
---move_to_last		="Move to Last"
+--move_forward		="Mover para a frente"
+--move_backward		="Mover para trás"
+--move_to_first		="Mover para o início"
+--move_to_last		="Mover para o fim"
 
-s_dbg_cmds			="Comandos de Depuração"
-s_dbg_cmds_d		="Use várias funções de depuração ou trapaça."
-s_run_dbg_code		="Executar Códigos de Depuração"
-s_run_scripts		="Executar Scripts"
+s_dbg_cmds			="Comandos de depuração"
+s_dbg_cmds_d		="Acessa funções de teste e depuração do sistema."
+s_run_dbg_code		="Executar código de depuração"
+s_run_scripts		="Executar scripts"
 
 
 -- main menu
-btn_arena			={n="Arena"		,d="<h3 c=lbl>Modo Arena</h3>Usa personagens padrão ou personalizados para desafiar vários monstros!"}
-btn_adv				={n="Aventura"	,d="<h3 c=lbl>Modo Aventura</h3>Explora e vivencia o mundo de fantasia desconhecido!"}
-btn_ugc				={n="Oficina"	,d="<h3 c=lbl>Steam Workshop</h3>Envie conteúdo de jogo personalizado para o Steam Workshop."}
-btn_credits			={n="Créditos"	,d="<h3 c=lbl>Créditos</h3>Exibe a lista da equipe e agradecimentos especiais."}
-btn_exit			={n="Sair"		,d="<h3 c=lbl>Sair do Jogo</h3>Fecha o jogo."}
+btn_arena			={n="Arena"		,d="<h3 c=lbl>Modo Arena</h3>Enfrente baterias de desafios táticos e derrote hordas de monstros com heróis prontos ou personalizados!"}
+btn_adv				={n="Aventura"	,d="<h3 c=lbl>Modo Aventura</h3>Explore um mundo aberto de fantasia, viaje por vilarejos e explore masmorras perigosas!"}
+btn_ugc				={n="Oficina"	,d="<h3 c=lbl>Oficina Steam</h3>Envie e gerencie seus conteúdos personalizados e mods na Oficina Steam."}
+btn_credits			={n="Créditos"	,d="<h3 c=lbl>Créditos</h3>Veja a equipe de criação e agradecimentos especiais."}
+btn_exit			={n="Sair"		,d="<h3 c=lbl>Sair do jogo</h3>Fecha o jogo e volta para a área de trabalho."}
 
 
 -- arena
-s_enc_list			="CHALLENGES"
-enc_info			="Informação do Desafio"
-s_defeated			="DEFEATED"
-s_btl_win			="VICTORY"
-s_btl_lost			="DEFEATED"
-s_upd_arena			="Muito bem! Você venceu todos os desafios. É hora de enfrentar novos desafios.\n\nMas antes disso, você precisa vencer um desafio mais difícil primeiro para provar seu valor.\n\nVocê está pronto?"
+s_enc_list			="DESAFIOS"
+enc_info			="Informações do desafio"
+s_defeated			="DERROTADO"
+s_btl_win			="VITÓRIA"
+s_btl_lost			="DERROTA"
+s_upd_arena			="Muito bem! Você superou todos os desafios da rodada. Hora de avançar para novas batalhas!\n\nMas antes, você precisa vencer um chefe casca-grossa para provar seu valor.\n\nPreparado?"
 
 s_total_won_encs	="Desafios"
-cont_encs			="Desafios Contínuos"
+cont_encs			="Desafios contínuos"
 s_total_wins		="Vitórias"
 s_total_losts		="Derrotas"
-s_total_kills		="Abates"
+s_total_kills		="Inimigos derrotados"
 s_total_pc_deads	="Mortes"
 wave_fmt			="Onda <c=tw>%d</c>"
 
-msg_arena			={n="ARENA"					,d="Use o grupo padrão para lutar diretamente! Ou crie personagens personalizados e monte sua equipe dos sonhos."}
-s_fight				="Lutar"	s_fight_d	="Desafia o grupo de monstros selecionado."
-btn_shop			="<h3 c=lbl>Loja</h3>Compra, vende ou cria itens."
-btn_pty				="<h3 c=lbl>Criar Personagem e Grupo</h3>Personaliza vários personagens e cria um novo grupo, ou troca para outro grupo."
-btn_upd_encs		="<h3 c=lbl>Desafiar CHEFE!</h3>Lute contra um desafio de CHEFE depois que todos os desafios atuais forem derrotados."
-s_arn_rst			="Atualizar Desafios"	s_arn_rst_d	="Atualize um lote de desafios de dificuldade designada por uma taxa."
-s_clr_all_win		="Definir todos os desafios como não derrotados."
-s_set_all_win		="Definir todos os desafios como derrotados."
-s_set_most_win		="Definir todos os desafios como derrotados (exceto o último)."
+msg_arena			={n="ARENA"					,d="Lute direto com o grupo padrão ou monte heróis personalizados para criar o seu time dos sonhos!"}
+s_fight				="Lutar"	s_fight_d	="Enfrenta o bando de monstros selecionado."
+btn_shop			="<h3 c=lbl>Loja</h3>Compra, vende e forja equipamentos."
+btn_pty				="<h3 c=lbl>Criar personagens e grupo</h3>Cria novos heróis, monta grupos ou troca de equipe."
+btn_upd_encs		="<h3 c=lbl>Enfrentar CHEFE!</h3>Luta contra o desafio de chefe após derrotar todos os encontros da rodada."
+s_arn_rst			="Renovar desafios"	s_arn_rst_d	="Gera uma nova leva de desafios no nível de dificuldade escolhido por uma taxa em ouro."
+s_clr_all_win		="Marcar todos os desafios como não concluídos"
+s_set_all_win		="Marcar todos os desafios como concluídos"
+s_set_most_win		="Marcar todos como concluídos (exceto o último)"
 
 
-glory_pts			={n="Pontos de Glória"				,d="Obtidos ao vencer novos desafios, podem ser usados para obter várias vantagens na arena."}
-arn_upd				={n="Vantagens de Campeão"		,d="Gaste pontos de glória para obter vantagens na arena."}
-s_rst_arn_upds		="Redefinir Vantagens de Campeão"	s_rst_arn_upds_d	="Cancelar todas as vantagens de campeão selecionadas e reembolsar 80% of pontos de glória."
-s_req_arn_sub		="Requer a vantagem de campeão correspondente."
-s_arn_cfg			="Opções de Vantagens de Campeão"	s_arn_cfg_d	="Opções de vantagens exclusivas do campeonato dão a você mais controle sobre a batalha ao seu alcance!"
+glory_pts			={n="Pontos de glória"			,d="Ganhos ao vencer novos desafios, usados para desbloquear vantagens exclusivas na arena."}
+arn_upd				={n="Privilégios de campeão"		,d="Gaste pontos de glória para liberar vantagens permanentes na arena."}
+s_rst_arn_upds		="Redefinir privilégios de campeão"	s_rst_arn_upds_d	="Cancela todas as vantagens de campeão e devolve 80% dos pontos de glória gastos."
+s_req_arn_sub		="Exige o privilégio de campeão correspondente."
+s_arn_cfg			="Opções de campeão"			s_arn_cfg_d	="Opções exclusivas de campeão para você ter controle total do combate nas pontas dos dedos!"
 not_enough_glory	="Pontos de glória insuficientes"
 
-cfg_map				={n="Configurações do Mapa", d="Ajuste as configurações dos mapas de batalha."}
-min_sz				="Tamanho Mínimo"
-max_sz				="Tamanho Máximo"
+cfg_map				={n="Opções de mapa", d="Ajusta o tamanho e formato dos mapas de combate."}
+min_sz				="Tamanho mínimo"
+max_sz				="Tamanho máximo"
 sq_map				="Sempre mapas quadrados"
 
-cfg_minion			={n="Configurações de Servos", d="Ajuste a quantidade máxima de monstros servos dos desafios."}
-minion_max			="Quantidade máxima de monstros servos"
+cfg_minion			={n="Opções de lacaios", d="Define o limite de monstros menores que acompanham os desafios."}
+minion_max			="Quantidade máxima de lacaios"
 
-cfg_enc_lv			={n="Configurações de Nível de Desafio", d="Ajuste o intervalo aleatório de níveis de desafio."}
-lwr_lmt				="Limite inferior flutuante"
-upr_lmt				="Limite superior flutuante"
-apply_to_boss		="Aplicar também às batalhas de CHEFE"
+cfg_enc_lv			={n="Ajuste de nível dos desafios", d="Define a variação aleatória de nível dos combates."}
+lwr_lmt				="Variação mínima"
+upr_lmt				="Variação máxima"
+apply_to_boss		="Aplicar também em lutas de CHEFE"
 
-s_cfg_mob_pty_sz	="Tamanho do Grupo de Monstros"
-s_cfg_mob_pty_sz_d	="Por padrão, o número de monstros por encontro é configurado automaticamente com base no número de personagens jogadores para a melhor experiência de batalha.\n\nEsta opção pode configurar o número de monstros de acordo com o número especificado de personagens jogadores para uma experiência de batalha especial, como 1 vs. 10.\n\nNo entanto, isso pode tornar a batalha muito difícil ou muito fácil, portanto apenas para jogadores experientes."
-s_base_on_my_pty	="Baseado no grupo de jogadores"
+s_cfg_mob_pty_sz	="Tamanho do bando de monstros"
+s_cfg_mob_pty_sz_d	="Por padrão, o número de monstros é equilibrado automaticamente com base no tamanho do seu grupo para oferecer a melhor experiência tática.\n\nEsta opção permite fixar o tamanho do bando inimigo para desafios extremos (como 1 contra 10).\n\nCuidado: isso pode deixar a luta fácil demais ou brutalmente injusta, sendo recomendado apenas para veteranos."
+s_base_on_my_pty	="Baseado no grupo do jogador"
 
 -- z_arn_upd
-s_arn_upd_glory		="Combate de Performance"	s_arn_upd_glory_b	="+%d%% pontos de glória e recompensas em moedas de ouro de novos desafios"	s_arn_upd_glory_d	="Mais glórias e recompensas por grandes performances!"-- z_new2 b
-s_arn_upd_cft		="Artesanato"				s_arn_upd_cft_b		="Custo de artesanato %d%% menor"										s_arn_upd_cft_d		="Custo de artesanato menor e mais opções."
-s_arn_upd_buy		="Comprar Barato"				s_arn_upd_buy_b		="Preço da loja %d%% menor"										s_arn_upd_buy_d		="Comprar itens da loja a preços mais baixos e uma variedade maior de itens."
-s_arn_upd_sell		="Vender Alto"			s_arn_upd_sell_b	="Preço de venda %d%% maior"									s_arn_upd_sell_d	="Vender itens a preços mais altos, além de mais opções."-- z_new2 e
+s_arn_upd_glory		="Combate triunfal"		s_arn_upd_glory_b	="+%d%% de pontos de glória e ouro nas vitórias"	s_arn_upd_glory_d	="Mais ouro e glória por atuações de gala na arena!"-- z_new2 b
+s_arn_upd_cft		="Forja econômica"		s_arn_upd_cft_b		="Custo de forja %d%% mais barato"					s_arn_upd_cft_d		="Custo reduzido para forjar itens e mais opções na bigorna."
+s_arn_upd_buy		="Desconto na loja"		s_arn_upd_buy_b		="Preço da loja %d%% mais barato"					s_arn_upd_buy_d		="Compre itens por preços mais baixos e acesse uma variedade maior de mercadorias."
+s_arn_upd_sell		="Comércio valorizado"	s_arn_upd_sell_b	="Preço de venda %d%% mais alto"					s_arn_upd_sell_d	="Venda seus itens por valores melhores e acesse mais opções."-- z_new2 e
 -- z_arn_sub
 s_arn_sub_no_easy	="Proibir desafios fáceis"
-s_arn_sub_remons	="Desafios de renovação a metade do preço"
-s_arn_sub_lit_2_1	="+10% campos de batalha de iluminação sombria"
-s_arn_sub_lit_2_2	="+10% campos de batalha de iluminação sombria"
-s_arn_sub_lit_2_3	="+10% campos de batalha de iluminação sombria"
-s_arn_sub_lit_2_4	="+10% campos de batalha de iluminação sombria"
-s_arn_sub_lit_1_1	="+10% campos de batalha de iluminação brilhante"
-s_arn_sub_lit_1_2	="+10% campos de batalha de iluminação brilhante"
-s_arn_sub_lit_1_3	="+10% campos de batalha de iluminação brilhante"
-s_arn_sub_lit_1_4	="+10% campos de batalha de iluminação brilhante"
-s_arn_sub_lock1		="Ativar o recurso de Bloqueio de Item da loja"
-s_arn_sub_lock2		="+1 Bloqueio de Item"
-s_arn_sub_lock3		="+1 Bloqueio de Item"
-s_arn_sub_lock4		="+1 Bloqueio de Item"
-s_arn_sub_lock5		="+1 Bloqueio de Item"
-s_arn_sub_restock1	="A loja fornece 1 Suprimento Extra ao derrotar um desafio de CHEFE"
-s_arn_sub_restock2	="+1 Suprimento Extra"
-s_arn_sub_restock3	="+1 Suprimento Extra"
-s_arn_sub_restock4	="+1 Suprimento Extra"
-s_arn_sub_restock5	="+1 Suprimento Extra"
+s_arn_sub_remons	="Renovar desafios pela metade do preço"
+s_arn_sub_lit_2_1	="+10% de campos de batalha sob penumbra"
+s_arn_sub_lit_2_2	="+10% de campos de batalha sob penumbra"
+s_arn_sub_lit_2_3	="+10% de campos de batalha sob penumbra"
+s_arn_sub_lit_2_4	="+10% de campos de batalha sob penumbra"
+s_arn_sub_lit_1_1	="+10% de campos de batalha sob luz plena"
+s_arn_sub_lit_1_2	="+10% de campos de batalha sob luz plena"
+s_arn_sub_lit_1_3	="+10% de campos de batalha sob luz plena"
+s_arn_sub_lit_1_4	="+10% de campos de batalha sob luz plena"
+s_arn_sub_lock1		="Liberar função de travar itens na loja"
+s_arn_sub_lock2		="+1 trava de item"
+s_arn_sub_lock3		="+1 trava de item"
+s_arn_sub_lock4		="+1 trava de item"
+s_arn_sub_lock5		="+1 trava de item"
+s_arn_sub_restock1	="A loja oferece 1 estoque extra ao derrotar um CHEFE"
+s_arn_sub_restock2	="+1 estoque extra"
+s_arn_sub_restock3	="+1 estoque extra"
+s_arn_sub_restock4	="+1 estoque extra"
+s_arn_sub_restock5	="+1 estoque extra"
 
 -- cfg
 s_cfg				="Opções"
-s_cfg_d				="Altera gráficos, áudio, detalhes do campo de batalha e outras configurações."
+s_cfg_d				="Ajusta gráficos, áudio, visual do campo de batalha e outras preferências."
 
-cfg_gfx				="Gráficos"
+cfg_gfx				="Vídeo"
 cfg_sfx				="Áudio"
-cfg_btl				="Batalha"
+cfg_btl				="Combate"
 cfg_adv				="Aventura"
-cfg_misc			="Diversos"
+cfg_misc			="Geral"
 
 full_screen			="Tela cheia"
 wnd_wxh				="Resolução em modo janela"
 cust				="Personalizado..."
-cust_wxh			="Personalizar Resolução"
+cust_wxh			="Personalizar resolução"
 err_wxh				="Resolução inválida!"
-ui_scale			="Escala da UI"
+ui_scale			="Escala da interface"
 brightness			="Brilho"
 lang_s				="Idioma"
-restart_prompt		="* Reinicie o jogo para que as alterações de resolução ou idioma tenham efeito"
-fps_lmt				="Limitar FPS a 60<c=twa> (para taxas de atualização de desktop > 60)</c>"
+restart_prompt		="* Reinicie o jogo para aplicar mudanças de resolução ou idioma"
+fps_lmt				="Limitar a 60 FPS<c=twa> (para monitores com taxa acima de 60 Hz)</c>"
 show_fps			="Mostrar FPS"
 music				="Música"
-sound				="Som"
-music_in_bg			="Música em segundo plano"
-shuffle_music		="Reproduzir música em modo aleatório<c=twa> (na ordem das faixas por padrão)</c>"
-boss_music			="Música especial para batalhas de CHEFE"
-btl_music			="Música especial para batalhas normais"
-s_tip_rb			="Mostrar dicas no canto inferior direito da visualização"
-show_u_bf_ex		="Mostrar condições nas dicas"
-show_simple_act_tip	="Mostrar dicas das ações Mover e Defender"
-s_low_fps			="Habilitar este recurso pode reduzir significativamente o FPS nos turnos de personagens à distância."
-show_all_hits_in_rng="Mostrar todas as taxas de acerto no alcance de ataque<c=twa> (ou segure ALT/Botão do meio)</c> <ico=ico/_s_warn t=$s_low_fps>"
+sound				="Efeitos sonoros"
+music_in_bg			="Manter música em segundo plano"
+shuffle_music		="Tocar músicas em ordem aleatória<c=twa> (padrão: ordem das faixas)</c>"
+boss_music			="Música especial para chefes"
+btl_music			="Música especial para combates comuns"
+s_tip_rb			="Mostrar dicas no canto inferior direito"
+show_u_bf_ex		="Mostrar condições nas dicas de tela"
+show_simple_act_tip	="Mostrar dicas para ações de Mover e Defender"
+s_low_fps			="Ativar este recurso pode reduzir a taxa de quadros no turno de personagens à distância."
+show_all_hits_in_rng="Mostrar chances de acerto no alcance de ataque<c=twa> (ou segure ALT/botão do meio)</c> <ico=ico/_s_warn t=$s_low_fps>"
 bf_ani_text			="Mostrar texto flutuante"
-ani_u_idle			="Mostrar animações de inatividade"
-edge_vp_scroll		="Habilitar rolagem nas bordas do mapa"
-auto_vp				="A visualização segue o personagem atual"
-vp_out_only			="Somente quando o personagem estiver fora da visualização"
-ani_vp				="Mostrar animações da visualização"
-ani_cur_u_mark		="Mostrar animações de troca de personagem"
-hp_bar_ani			="Mostrar animações da barra de PV"
+ani_u_idle			="Mostrar animações de espera dos personagens"
+edge_vp_scroll		="Rolar câmera pelas bordas da tela"
+auto_vp				="Câmera segue o personagem ativo"
+vp_out_only			="Apenas quando o personagem sair da tela"
+ani_vp				="Mostrar animações de câmera"
+ani_cur_u_mark		="Mostrar animação de troca de personagem"
+hp_bar_ani			="Mostrar animações na barra de vida"
 act_ani				="Mostrar animações de ação"
-mov_ani				="Velocidade de animação de movimento e visualização"
-startup_arena		="Entrar na arena ao iniciar"
-startup_adv2		="Continuar a última aventura ao iniciar"
-startup_adventure	="Continuar a última aventura ao iniciar (versão legada)"
-act_desc_final_dmg	="Mostrar dano final na descrição da magia<c=twa> (desmarcado: mostrar dados de dano/nível do conjurador)</c>"
-disp_dice			="Mostrar dados de dano na descrição de arma/ação, ex. 2d6<c=twa> (desmarcado: intervalo de dano, 2-12)</c>"
-disp_sum_dice		="Mostrar dados de dano na dica de ataque/painel do personagem"
-show_dnd_ch			="Mostrar alcance de ameaça da arma, ex. 19-20/x2<c=twa> (10%/x2 por padrão)</c>"
-adv_auto_save		="Salvar Automaticamente"
+mov_ani				="Velocidade de animação de movimento e câmera"
+startup_arena		="Abrir direto na arena ao iniciar"
+startup_adv2		="Continuar última aventura ao iniciar"
+startup_adventure	="Continuar última aventura ao iniciar (versão clássica)"
+act_desc_final_dmg	="Mostrar dano final na descrição de magias<c=twa> (desmarcado: mostra dados de dano/nível de conjurador)</c>"
+disp_dice			="Mostrar dados de dano nas armas e ações, ex.: 2d6<c=twa> (desmarcado: faixa de dano, 2-12)</c>"
+disp_sum_dice		="Mostrar dados de dano nas dicas de ataque e ficha do herói"
+show_dnd_ch			="Mostrar margem de ameaça clássica de D&D, ex.: 19-20/x2<c=twa> (padrão: 10%/x2)</c>"
+adv_auto_save		="Salvamento automático"
 
 tuts_on				="Ativar tutoriais"
-tuts_rst			="Redefinir tutoriais"	tuts_rst_d	="Redefinir tutoriais para o estado inicial."
-tuts_no_show		="Não mostrar tutoriais novamente.\n<c=twa>(Pode ser ativado nas Opções)</c>"
+tuts_rst			="Redefinir tutoriais"	tuts_rst_d	="Restaura todos os tutoriais para o estado inicial."
+tuts_no_show		="Não mostrar tutoriais novamente.\n<c=twa>(Pode ser reativado nas Opções)</c>"
 
 -- shop
-s_shop				="SHOP"
-s_dbg_shop			="Loja Gratuita"
+s_shop				="LOJA"
+s_dbg_shop			="Loja gratuita"
 cbo_num				="Quantidade"
 cbo_num_all			="xTudo"
-sum_cost			="Quantidade Total"
-req_pty_lv			="Requer nível do grupo acima de %d"
-pre_buy				={n="Trancar/Destrancar"	,d="Trancar o item selecionado ao preço de 5% para compra futura.\n\n<c=fc_o>• Itens destrancados desaparecerão!\n• A taxa de trancamento não é reembolsável."}
-supply_free			={n="Suprimento Extra"	,d="Gaste 1 ponto de suprimento extra para fazer a Loja reabastecer itens mágicos."}
-supply_glory		={n="Suprimento Extra"	,d="Gaste 1 ponto de glória para fazer a Loja reabastecer itens mágicos."}
-supply_gold			={n="Suprimento Extra"	,d="Gaste algumas moedas de ouro para fazer a Loja reabastecer itens mágicos."}
+sum_cost			="Valor total"
+req_pty_lv			="Exige grupo com nível acima de %d"
+pre_buy				={n="Travar/Destravar"	,d="Trave o item escolhido pagando 5% do valor para garantir a compra depois.\n\n<c=fc_o>• Itens não travados somem do estoque!\n• A taxa de reserva não é reembolsável."}
+supply_free			={n="Estoque extra"	,d="Gasta 1 ponto de estoque extra para renovar os itens mágicos da loja."}
+supply_glory		={n="Estoque extra"	,d="Gasta 1 ponto de glória para renovar os itens mágicos da loja."}
+supply_gold			={n="Estoque extra"	,d="Gaste moedas de ouro para renovar os itens mágicos da loja."}
 
-pty_bag				="Mochila do Grupo"
-pty_box				="Armazenamento do Grupo"
-s_bag				="Status/Inventário do Personagem"
-s_bag_d				="Ver status dos membros do grupo, trocar equipamentos ou gerenciar a mochila do grupo, etc.."
+pty_bag				="Mochila do grupo"
+pty_box				="Baú do grupo"
+s_bag				="Ficha do herói/Inventário"
+s_bag_d				="Veja os atributos do grupo, troque armas e armaduras ou organize a mochila dos aventureiros."
 
-s_bank				={n="Banco", d="Bancos oferecem serviços de depósito e saque de ouro e caixa de armazenamento."}
-s_storage			={n="Caixa de Armazenamento", d="Mais espaço de armazenamento independente da mochila do grupo."}-- Safe Deposit Box
-s_buy_storage		="Comprar Caixa de Armazenamento"
-s_buy_storage_arn	="Comprar uma caixa de armazenamento?\n\n<c=ty>Custo: </c>%s  %s"
-s_buy_storage_adv	="Comprar uma caixa de armazenamento?\n\n<c=ty>Custo: </c>%s\n\n<c=ty>Reputação Mínima: </c>%s"-- Minimum reputation required
+s_bank				={n="Banco", d="O banco guarda suas moedas de ouro em segurança e oferece baús de depósito adicionais."}
+s_storage			={n="Baú de depósito", d="Espaço de armazenamento extra e independente da mochila do grupo."}-- Safe Deposit Box
+s_buy_storage		="Comprar baú de depósito"
+s_buy_storage_arn	="Comprar um baú de depósito?\n\n<c=ty>Custo: </c>%s  %s"
+s_buy_storage_adv	="Comprar um baú de depósito?\n\n<c=ty>Custo: </c>%s\n\n<c=ty>Reputação mínima: </c>%s"-- Minimum reputation required
 s_deposit			="Depositar"
 s_withdraw			="Sacar"
-deposit_gp			={n="Depositar", d="Depositar uma quantidade especificada de peças de ouro no banco."}
-withdraw_gp			={n="Sacar", d="Sacar uma quantidade especificada de peças de ouro do seu saldo bancário."}
-s_whole_row			="Linha Inteira"
-s_whole_bag			="Saco Inteiro"
+deposit_gp			={n="Depositar", d="Guarda uma quantia de moedas de ouro no banco."}
+withdraw_gp			={n="Sacar", d="Retira uma quantia de moedas de ouro do seu saldo bancário."}
+s_whole_row			="Linha inteira"
+s_whole_bag			="Mochila inteira"
 s_all				="Tudo"
-s_mov_no_ammo		="Ignorar Munição ao Depositar/Sacar Tudo"
-s_mov_to_post		="Mover para Slots Apenas Após a Página Atual"
-s_tp_op_page		="Depositar/Sacar por Tipo: Apenas Página Atual"
-s_auto_mat_to_bank	="Armazenar materiais automaticamente ao entrar na cidade"
-s_mat_to_bank_f		="%d material(s) armazenado(s) na Caixa de Armazenamento"
+s_mov_no_ammo		="Ignorar munição ao depositar/sacar tudo"
+s_mov_to_post		="Mover apenas para espaços após a página atual"
+s_tp_op_page		="Depositar/sacar por tipo: apenas na página atual"
+s_auto_mat_to_bank	="Guardar materiais no baú automaticamente ao entrar na cidade"
+s_mat_to_bank_f		="%d material(is) guardado(s) no baú de depósito"
 
-list_b				="Lista Grande"
-list_s				="Lista Pequena"
+list_b				="Lista grande"
+list_s				="Lista pequena"
 
 
 -- pty & pc
-mi_grp_pty_list		="PARTY LIST"
-mi_grp_pty_cmds		="PARTY COMMANDS"
-pty_ren				="Renomear Grupo"
-s_del_pty			="Excluir Este Grupo"
-s_del_pty_cfm		="Exclui o grupo selecionado: %s?"
+mi_grp_pty_list		="LISTA DE GRUPOS"
+mi_grp_pty_cmds		="COMANDOS DO GRUPO"
+pty_ren				="Renomear grupo"
+s_del_pty			="Excluir este grupo"
+s_del_pty_cfm		="Deseja excluir o grupo selecionado: %s?"
 
-mk_pty				={n="Criar Grupo" ,d="Escolha ou crie personagens e monte seu grupo."}
-s_add_pc_arn		="Adicionar Personagem"		s_add_pc_arn_d	="Escolha ou crie personagens e adicione ao seu grupo."
-s_add_pc_adv		="Recrutar Aventureiro"	s_add_pc_adv_d	="A guilda pode usar recursos para ajudá-lo a encontrar companheiros mais adequados, porém, o custo é alto."
+mk_pty				={n="Criar grupo" ,d="Escolha heróis prontos ou crie novos aventureiros para montar seu grupo."}
+s_add_pc_arn		="Adicionar herói"		s_add_pc_arn_d	="Escolha ou crie heróis para adicionar ao seu grupo."
+s_add_pc_adv		="Recrutar aventureiro"	s_add_pc_adv_d	="A guilda usa seus contatos para encontrar companheiros perfeitos para sua jornada (por um preço salgado, claro)."
 s_hire				="Contratar"
 dismiss				="Demitir"
-s_employ			="Empregar"
+s_employ			="Contratar"
 s_unemploy			="Dispensar"
-bury				="Enterrar"
-pc_list				="Lista de Personagens"
-new_pc				="Novo Personagem"
-mod_pc				="Modificar Personagem Selecionado"
-del_pc				="Excluir Personagem Marcado"
-cfm_del_sel_item	="Excluir todos os personagens marcados?"
-pty_name			="Nome do Grupo"
-s_rst_pre_pcs		="Redefinir personagens pré-criados"
-s_rst_pre_pcs_cfm	="Redefinir todos os personagens pré-criados. Tem certeza?\n<c=twa>(Nenhum efeito nos personagens personalizados do jogador)</c>"
+bury				="Sepultar"
+pc_list				="Lista de personagens"
+new_pc				="Novo personagem"
+mod_pc				="Editar personagem"
+del_pc				="Excluir personagem"
+cfm_del_sel_item	="Deseja excluir todos os personagens selecionados?"
+pty_name			="Nome do grupo"
+s_rst_pre_pcs		="Restaurar heróis pré-definidos"
+s_rst_pre_pcs_cfm	="Deseja restaurar todos os heróis pré-definidos para o estado original?\n<c=twa>(Não afeta seus personagens personalizados)</c>"
 
-chg_name_look		="Alterar Nome & Imagens"
-chg_portait			="Alterar Retrato"
-chg_avatar			="Alterar avatar e retrato associado"
-s_rd_sprt			="Avatar aleatório por raça e classe"
-s_sync_face			="Definir retrato associado ao avatar"
-chg_u_bld			="Alterar Construção"
+chg_name_look		="Mudar nome e visual"
+chg_portait			="Trocar retrato"
+chg_avatar			="Trocar miniatura e retrato associado"
+s_rd_sprt			="Sortear miniatura por raça e classe"
+s_sync_face			="Vincular retrato à miniatura"
+chg_u_bld			="Trocar modelo"
 
-mk_pty_from_cur		="Clonar Grupo Atual"
-mk_pty_from_tpl		="Modelos de Grupo"
-submit_arena_pty	="Enviar Grupo Atual"
+mk_pty_from_cur		="Duplicar grupo atual"
+mk_pty_from_tpl		="Modelos de grupo"
+submit_arena_pty	="Enviar grupo atual"
 
-cpy_pty_txt			="Copiar Detalhes do Grupo para a Área de Transferência (TXT)"
-cpy_pty_ubb			="Copiar Detalhes do Grupo para a Área de Transferência (UBB)"
-cpy_u_txt			="Copiar Detalhes do Personagem para a Área de Transferência (TXT)"
-cpy_u_ubb			="Copiar Detalhes do Personagem para a Área de Transferência (UBB)"
+cpy_pty_txt			="Copiar dados do grupo para a área de transferência (TXT)"
+cpy_pty_ubb			="Copiar dados do grupo para a área de transferência (UBB)"
+cpy_u_txt			="Copiar dados do personagem para a área de transferência (TXT)"
+cpy_u_ubb			="Copiar dados do personagem para a área de transferência (UBB)"
 
 
 -- new pc/lv up
-s_unnamed			="Sem Nome"
-pc_name				="Nome do Personagem"
-rd_name				="Nome Aleatório"
+s_unnamed			="Sem nome"
+pc_name				="Nome do personagem"
+rd_name				="Nome aleatório"
 portait				="Retrato"
-btl_ico				="Avatar"
---s_start_over		="Start Over"
-mk_pc				={n="Criar Personagem"	,d="Crie um personagem passo a passo ou selecione uma construção pré-definida diretamente."}
-s_relv_a			="Re-treinar"
-s_relv				="Re-treinar Personagem"
-s_relv_d			="Por uma taxa, restaure o nível de um personagem ao seu estado original e escolha uma classe, talentos, magias, etc. a partir do nível 1.\n\nOs pontos de experiência existentes e os pontos de proficiência em perícia do personagem serão mantidos.\n\nObservação: As barras de ação de combate do personagem serão redefinidas para o estado padrão."
-s_relv_cfm			="Re-treinar o(s) personagem(s)?\n\n<c=ty>Custo: </c>%s"
-s_lvup				="Subir de Nível"	s_lvup_d	="Subir de nível melhora seus personagens de várias maneiras: mais pontos de vida, bônus de ataque básico e testes de resistência mais altos, pontuações de habilidade extras, novos talentos e até novas magias, etc."
---finish			="Finish"
---next_step			="Next"
-creation_mode		="Modo de Criação"
+btl_ico				="Miniatura"
+--s_start_over		="Recomeçar"
+mk_pc				={n="Criar personagem"	,d="Crie seu herói passo a passo ou escolha um modelo pronto para começar direto."}
+s_relv_a			="Retreinar"
+s_relv				="Retreinar personagem"
+s_relv_d			="Por uma taxa em ouro, zera o nível do herói para você redistribuir classe, atributos, talentos e magias a partir do nível 1.\n\nTodo o XP e os pontos de perícia acumulados são preservados.\n\nNota: A barra de ações de combate voltará ao padrão."
+s_relv_cfm			="Deseja retreinar o(s) personagem(ns)?\n\n<c=ty>Custo: </c>%s"
+s_lvup				="Subir de nível"	s_lvup_d	="Subir de nível fortalece seu herói em tudo: mais vida, melhor ataque, salvaguardas mais firmes, novos atributos, talentos e magias poderosas."
+--finish			="Concluir"
+--next_step			="Avançar"
+creation_mode		="Modo de criação"
 sel_race			="Raça"
-sel_race_bns		="Pontuações de Habilidade Bônus"
+sel_race_bns		="Bônus de atributos"
 sel_cls				="Classe"
-sel_cls_wps			="Proficiências em Armas"
-decide_abi			="Pontuações de Habilidade"
-pts_left			="Pontos Restantes"
-li_spl_ring			={n="Anel %d Magias" ,d="Disponível para nível %d+ conjuradores."}
+sel_cls_wps			="Proficiências com armas"
+decide_abi			="Atributos"
+pts_left			="Pontos restantes"
+li_spl_ring			={n="Magias de círculo %d" ,d="Liberadas para conjuradores de nível %d ou superior."}
 sel_feat			="Talentos"
 sel_spl				="Magias"
-show_all_pwrs		="Mostrar Todos os Itens"
+show_all_pwrs		="Mostrar todos os itens"
 
 
 -- inv/bag
-pc_info				="Estatísticas do Personagem"
-wpn_set				="Conjunto de Armas"
-cur_next_xp			="XP (Atual / Próximo Nível)"
-cur_max_load		="Carga Atual / Carga Máxima Sem Penalidade"
-eqpt_stats			="Estatísticas dos Modificadores de Equipamento"
+pc_info				="Atributos do herói"
+wpn_set				="Conjunto de armas"
+cur_next_xp			="XP (Atual / Próximo nível)"
+cur_max_load		="Carga atual / Carga máxima sem penalidade"
+eqpt_stats			="Bônus dos equipamentos"
 
-merge_same_itms		="Mesclar Itens Iguais"
-auto_sort			="Ordenação Automática"
-auto_sort_cfg		="Opções de Ordenação Automática"
+merge_same_itms		="Juntar itens iguais"
+auto_sort			="Organizar tudo"
+auto_sort_cfg		="Opções de organização"
 sort_itms={-- z_sort_itm
-{n="Por Tipo"},
-{n="Por Bônus Mágico"},
-{n="Por Raridade"},
-{n="Por Preço"},
-{n="Por Peso"},
+{n="Por tipo"},
+{n="Por bônus mágico"},
+{n="Por raridade"},
+{n="Por preço"},
+{n="Por peso"},
 {n="-"},
-{n="Decrescente"},
-{n="No Fundo"},
-{n="Preço ou Peso Total"},
-{n="Ordenar Todas as Sacolas"},
+{n="Ordem decrescente"},
+{n="Mandar para o fim"},
+{n="Preço ou peso total"},
+{n="Organizar todas as mochilas"},
 {n="-"},
-{n="Mesclar Automaticamente ao Ordenar"},
-{n="Mesclar Automaticamente ao Obter"},
+{n="Juntar pilhas ao organizar"},
+{n="Juntar pilhas ao coletar"},
 }
 
-u_dlg_tip			={n="Dicas de Equipamento/Inventário" ,d=[[
-- Clique direito no item: equipar/desequipar rápido
-- Shift ou Ctrl + clique: dividir itens
-- Arma arremessada -> slot de munição
-- Munições diferentes nos slots de munição para recarga parcial automática]]}
+u_dlg_tip			={n="Dicas de inventário e equipamentos" ,d=[[
+- Clique com o botão direito no item: equipa/desequipa na hora
+- Shift ou Ctrl + clique: divide pilhas de itens
+- Armas de arremesso -> espaço de munição
+- Coloque munições diferentes nos espaços para recarga automática mista]]}
 
 
 -- sys
-s_mov_up			="Mover Para Cima"
-s_mov_down			="Mover Para Baixo"
-s_mov_top			="Mover para o Topo"
-s_mov_btm			="Mover para o Fundo"
-page_up				="Página Cima"
-page_down			="Página Baixo"
-scroll_top			="Rolar para o Topo"
-scroll_bottom		="Rolar para o Fundo"
-view_log			="Ver Registros"
-copy_log			="Copiar Registros para a Área de Transferência"
-show_log			="Mostrar/Ocultar Registros"
-clr_log				="Limpar Registros"
-s_sys_menu			="Menu do Sistema"
-s_sys_menu_d		="Use várias funções do sistema."
+s_mov_up			="Mover para cima"
+s_mov_down			="Mover para baixo"
+s_mov_top			="Mover para o topo"
+s_mov_btm			="Mover para o final"
+page_up				="Página acima"
+page_down			="Página abaixo"
+scroll_top			="Rolar para o topo"
+scroll_bottom		="Rolar para o fim"
+view_log			="Ver registros"
+copy_log			="Copiar registros para a área de transferência"
+show_log			="Mostrar/ocultar registros"
+clr_log				="Limpar registros"
+s_sys_menu			="Menu do sistema"
+s_sys_menu_d		="Acessa funções e configurações do sistema."
 s_hlp				="Ajuda"
-s_wiki				="Enciclopédia Low Magic Age"	s_wiki_a	="Enciclopédia"	s_wiki_d	="Navega e aprende todos os detalhes e mecanismos deste jogo."
-s_back_main			="Menu Principal"
-s_back_main_d		="Voltar ao Menu Principal."
+s_wiki				="Enciclopédia de Low Magic Age"	s_wiki_a	="Enciclopédia"	s_wiki_d	="Consulte e aprenda todos os detalhes e mecânicas do jogo."
+s_back_main			="Menu principal"
+s_back_main_d		="Voltar ao menu principal."
 s_save				="Salvar"
 s_load				="Carregar"
-quick_save			="Salvar Rápido"
-quick_load			="Carregar Rápido"
+quick_save			="Salvamento rápido"
+quick_load			="Carregamento rápido"
 quick_save_cfm		="Salvar o progresso atual do jogo?"
-quick_load_cfm		="Carregar o último progresso salvo?\n(O progresso atual do jogo será perdido)"
-save_quit			="Salvar e Sair"
+quick_load_cfm		="Carregar o último jogo salvo?\n(O progresso atual não salvo será perdido)"
+save_quit			="Salvar e sair"
 s_saving			="Salvando..."
-game_saved			="Jogo salvo."
-save_lost_cfm		="O progresso atual não salvo será perdido. Continuar?"
-save_quit_cfm		="Salvar o progresso atual do jogo e sair para a área de trabalho?"
-can_load_save		="Não foi possível carregar o salvamento!"
-can_load_arn_save	="Não foi possível carregar o salvamento! Criado e usando o grupo padrão."
+game_saved			="Jogo salvo com sucesso."
+save_lost_cfm		="O progresso atual não salvo será perdido. Deseja continuar?"
+save_quit_cfm		="Salvar o progresso atual e sair para a área de trabalho?"
+can_load_save		="Não foi possível carregar o jogo salvo!"
+can_load_arn_save	="Não foi possível carregar o jogo salvo! O grupo padrão foi criado para uso."
 
 
 -- workshop
-ugc_submit_pc				= {n="Enviar"	,d="<h3 c=lbl>Enviar Conteúdo do Steam Workshop</h3>Enviar personagens verificados para o Steam Workshop."}
+ugc_submit_pc				= {n="Enviar"	,d="<h3 c=lbl>Enviar para a Oficina Steam</h3>Publica os heróis selecionados na Oficina Steam."}
 
-smod_menu_pc				= "Enviar Personagens Iniciais Personalizados"
-smod_menu_gfx_pc_face		= "Enviar Retratos Personalizados de Personagens"
-smod_menu_gfx_pc_img		= "Enviar Avatares Personalizados de Personagens"
-smod_menu_gfx_mo_img		= "Enviar Avatares Personalizados de Monstros"
-smod_menu_gfx_all			= "Enviar MOD Gráfico Abrangente"
-smod_menu_arena_pty			= "Enviar Grupo da Arena"
-smod_menu_arena_enc			= "Enviar Desafios da Arena"
-smod_menu_arena_map			= "Enviar Mapas de Batalha da Arena"
-smod_menu_adv_pty			= "Enviar Grupo de Aventura"
-smod_menu_adv_module		= "Enviar Módulo de Aventura"
-smod_menu_gameplay			= "Enviar MOD de Jogabilidade"
-smod_menu_lang				= "Enviar MOD de Idioma"
-smod_menu_all				= "Enviar MOD Abrangente"
+smod_menu_pc				= "Enviar personagens iniciais personalizados"
+smod_menu_gfx_pc_face		= "Enviar retratos de personagens personalizados"
+smod_menu_gfx_pc_img		= "Enviar miniaturas de personagens personalizadas"
+smod_menu_gfx_mo_img		= "Enviar miniaturas de monstros personalizadas"
+smod_menu_gfx_all			= "Enviar pacote gráfico completo"
+smod_menu_arena_pty			= "Enviar grupo de arena"
+smod_menu_arena_enc			= "Enviar desafios de arena"
+smod_menu_arena_map			= "Enviar mapas de batalha de arena"
+smod_menu_adv_pty			= "Enviar grupo de aventura"
+smod_menu_adv_module		= "Enviar módulo de aventura"
+smod_menu_gameplay			= "Enviar mod de jogabilidade"
+smod_menu_lang				= "Enviar mod de idioma"
+smod_menu_all				= "Enviar mod completo"
 
-smod_def_title_pc			= "Meus Personagens Iniciais Personalizados"
-smod_def_title_gfx_pc_face	= "Meus Retratos de Personagem Personalizados"
-smod_def_title_gfx_pc_img	= "Meus Avatares de Personagem Personalizados"
-smod_def_title_gfx_mo_img	= "Meus Avatares de Monstro Personalizados"
-smod_def_title_gfx_all		= "Meu MOD de Gráficos Abrangente"
-smod_def_title_arena_pty	= "Meu Grupo da Arena"
-smod_def_title_arena_enc	= "Meus Desafios da Arena"
-smod_def_title_arena_map	= "Meus Mapas de Batalha da Arena"
-smod_def_title_adv_pty		= "Meu Grupo de Aventura"
-smod_def_title_adv_module	= "Meu Módulo de Aventura"
-smod_def_title_gameplay		= "Meu MOD de Jogabilidade"
-smod_def_title_lang			= "Meu MOD de Idioma"
-smod_def_title_all			= "Meu MOD Abrangente"
+smod_def_title_pc			= "Meus personagens iniciais personalizados"
+smod_def_title_gfx_pc_face	= "Meus retratos de personagens personalizados"
+smod_def_title_gfx_pc_img	= "Minhas miniaturas de personagens personalizadas"
+smod_def_title_gfx_mo_img	= "Minhas miniaturas de monstros personalizadas"
+smod_def_title_gfx_all		= "Meu pacote gráfico completo"
+smod_def_title_arena_pty	= "Meu grupo de arena"
+smod_def_title_arena_enc	= "Meus desafios de arena"
+smod_def_title_arena_map	= "Meus mapas de batalha de arena"
+smod_def_title_adv_pty		= "Meu grupo de aventura"
+smod_def_title_adv_module	= "Meu módulo de aventura"
+smod_def_title_gameplay		= "Meu mod de jogabilidade"
+smod_def_title_lang			= "Meu mod de idioma"
+smod_def_title_all			= "Meu mod completo"
 
-smod_dir_lbl_pc				= "Pasta de Conteúdo:"
-smod_dir_lbl_gfx_pc_face	= "Pasta de Imagens de Conteúdo (JPG ou PNG, tamanho ideal 72x72):"
-smod_dir_lbl_gfx_pc_img		= "Pasta de Imagens de Conteúdo (PNG, tamanho ideal 96x96):"
-smod_dir_lbl_gfx_mo_img		= "Pasta de Imagens de Conteúdo (PNG, tamanho ideal 96x96):"
-smod_dir_lbl_gfx_all		= "Pasta de Conteúdo (similar à pasta <url=./gfx>gfx</url> na pasta do jogo):"
-smod_dir_lbl_arena_pty		= "Pasta de Conteúdo:"
-smod_dir_lbl_arena_enc		= "Pasta de Conteúdo:"
-smod_dir_lbl_arena_map		= "Pasta de Conteúdo:"
-smod_dir_lbl_adv_pty		= "Pasta de Conteúdo:"
-smod_dir_lbl_adv_module		= "Pasta de Conteúdo:"
-smod_dir_lbl_gameplay		= "Pasta de Conteúdo:"
-smod_dir_lbl_lang			= "Pasta de Conteúdo:"
-smod_dir_lbl_all			= "Pasta de Conteúdo:"
+smod_dir_lbl_pc				= "Pasta de conteúdo:"
+smod_dir_lbl_gfx_pc_face	= "Pasta de imagens (JPG ou PNG, tamanho ideal: 72x72):"
+smod_dir_lbl_gfx_pc_img		= "Pasta de imagens (PNG, tamanho ideal: 96x96):"
+smod_dir_lbl_gfx_mo_img		= "Pasta de imagens (PNG, tamanho ideal: 96x96):"
+smod_dir_lbl_gfx_all		= "Pasta de conteúdo (similar à pasta <url=./gfx>gfx</url> do jogo):"
+smod_dir_lbl_arena_pty		= "Pasta de conteúdo:"
+smod_dir_lbl_arena_enc		= "Pasta de conteúdo:"
+smod_dir_lbl_arena_map		= "Pasta de conteúdo:"
+smod_dir_lbl_adv_pty		= "Pasta de conteúdo:"
+smod_dir_lbl_adv_module		= "Pasta de conteúdo:"
+smod_dir_lbl_gameplay		= "Pasta de conteúdo:"
+smod_dir_lbl_lang			= "Pasta de conteúdo:"
+smod_dir_lbl_all			= "Pasta de conteúdo:"
 
-smod_menu_lma_ugc			= "Navegar no Workshop Low Magic Age"
+smod_menu_lma_ugc			= "Navegar pela Oficina do Low Magic Age"
 
-smod_new					= "Novo Item do Workshop"
-smod_dlg_title				= "Enviar Conteúdo para o Steam Workshop"
-smod_new_or_upd_lbl			= "Criar Novo ou Atualizar Item do Workshop:"
-smod_title_lbl				= "Título (máx 128 caracteres):"
-smod_preview_lbl			= "Imagem de Pré-visualização (JPG ou PNG)\nDeve ser menor que 1MB\n\nAo Atualizar:\nDeixe em branco para permanecer inalterado"
-ugc_preview_sz_err			= "O tamanho do arquivo da imagem de pré-visualização deve ser menor que 1MB!"
-smod_tip					= "<c=lbl f=b5>Insira as informações e pressione OK, seu item de conteúdo será \nenviado ao Steam Workshop!</c>\n\n<c=twa>Depois disso, você pode editá-lo livremente, como adicionando descrição e imagens.</c>\n\n* Ao enviar este item, você concorda com os <url=__LMA_KEEP_5__>Termos de Serviço do Workshop</url>"
-smod_submit_busy			= "Enviando para o Steam Workshop..."
-smod_submit_ok				= "<c=lbl f=b5>Enviado com sucesso!</c>\n\\Clique no link abaixo para editar e melhorar seu item \nadicionalmente, como adicionando descrição e imagens.\n\n<url=__LMA_KEEP_5__>Adicionar descrição e imagens</url> (navegador padrão)\n<url=__LMA_KEEP_6__>Adicionar descrição e imagens</url> (cliente Steam)"
-smod_submit_err				= "<c=r f=b5>Falha na submissão! (código de erro: %d)</c>\n\nPor favor, tente novamente mais tarde."
+smod_new					= "Novo item da oficina"
+smod_dlg_title				= "Enviar conteúdo para a Oficina Steam"
+smod_new_or_upd_lbl			= "Criar novo item ou atualizar existente na oficina:"
+smod_title_lbl				= "Título (máximo de 128 caracteres):"
+smod_preview_lbl			= "Imagem de prévia (JPG ou PNG)\nDeve ter menos de 1 MB\n\nAo atualizar:\nDeixe em branco para manter a atual"
+ugc_preview_sz_err			= "O tamanho da imagem de prévia deve ser menor que 1 MB!"
+smod_tip					= "<c=lbl f=b5>Preencha as informações e clique em OK para enviar seu conteúdo para a Oficina Steam!</c>\n\n<c=twa>Depois disso, você poderá editar a página livremente, adicionando descrição e imagens.</c>\n\n* Ao enviar este item, você concorda com os <url=%s>Termos de Serviço da Oficina Steam</url>"
+smod_submit_busy			= "Enviando para a Oficina Steam..."
+smod_submit_ok				= "<c=lbl f=b5>Enviado com sucesso!</c>\n\nClique no link abaixo para editar e aprimorar a página do seu item com descrições e imagens.\n\n<url=%s>Adicionar descrição e imagens</url> (navegador padrão)\n<url=%s>Adicionar descrição e imagens</url> (cliente Steam)"
+smod_submit_err				= "<c=r f=b5>Falha no envio! (código de erro: %d)</c>\n\nPor favor, tente novamente mais tarde."
 
 obj_szs={-- z_obj_sz
-{n="Reserved1"	},
-{n="Reserved2"	},
-{n="Minúsculo"		},
-{n="Pequeno"		},
+{n="Reservado1"	},
+{n="Reservado2"	},
+{n="Miúdo"		},
+{n="Pequeno"	},
 {n="Médio"		},
 {n="Grande"		},
 {n="Enorme"		},
-{n="Gigantesco"	},
-{n="Reserved9"	},
+{n="Imenso"		},
+{n="Reservado9"	},
 }
 
 lmhs={-- z_lmh
 {n="Nenhum"	},
-{n="Mais Baixo"	},
+{n="Mínimo"	},
 {n="Baixo"	},
 {n="Médio"	},
 {n="Alto"	},
-{n="Mais Alto"},
-{n="Completo"	},
+{n="Máximo"	},
+{n="Total"	},
 }
 
 lmhas={
@@ -521,56 +521,56 @@ lmhas={
 }
 
 spds={-- z_spd
-{n="Mais Lento"	},
-{n="Mais Lento"		},
-{n="Lento"		},
-{n="Normal"		},
-{n="Rápido"		},
-{n="Mais Rápido"		},
-{n="Mais Rápido"	},
+{n="Muito lento"	},
+{n="Mais lento"		},
+{n="Lento"			},
+{n="Normal"			},
+{n="Rápido"			},
+{n="Mais rápido"	},
+{n="Muito rápido"	},
 }
 
 
 -- game terms
-gold_piece		= {n="Peças de Ouro"	,d="A moeda mais comum que os aventureiros usam é a peça de ouro."}
+gold_piece		= {n="Moedas de ouro"	,d="A moeda mais comum no bolso de qualquer aventureiro."}
 item			= {n="Item", p="Itens"}
-total_value		= "Valor Total"
+total_value		= "Valor total"
 s_equipped		= "Equipado"
 
 s_pty			= "Grupo"
-pty_lv			= "Nível do Grupo"
-pty_funds		= "Fundos do Grupo"
-pty_asset		= "Recurso de Grupo"
-pty_members		= "Membros do Grupo"
+pty_lv			= "Nível do grupo"
+pty_funds		= "Fundos do grupo"
+pty_asset		= "Patrimônio do grupo"
+pty_members		= "Membros do grupo"
 xx_joined_pty_	= "%s entrou no seu grupo."
-xx_left_pty_	= "%s foi separado do seu grupo."
+xx_left_pty_	= "%s deixou o seu grupo."
 
-s_u_based		= "Baseado em Personagem"
-s_u_free		= "Slot de Personagem Vazio"
-s_u_lock		= "Slot de Personagem Bloqueado"
-s_u_na			= "Slot de Personagem Indisponível"
-s_u_null		= "Slot de Personagem Inválido"
-s_sel_pcs		= "Selecionar Personagens"
-s_no_ok_pcs		= "Nenhum personagem elegível!"
-s_bk_pcs		= "Personagens Substitutos"	s_bk_pcs_d	="Membros do grupo que não são necessários temporariamente podem ser colocados aqui."
-s_bk_npcs		= "Empregados Substitutos"	s_bk_npcs_d	="Empregados que não são necessários temporariamente podem ser colocados aqui."
-s_bk_pcs_max	= "Número máximo de slots substitutos"
-s_bk_pcs_lmt	= "Os slots substitutos atingiram o limite!"
-s_bk_pcs_buy	= "Comprar Slot Substituto"
-s_bk_pcs_buy_s	= "Comprar um slot substituto?\n\n<c=ty>Custo: </c>%s"
+s_u_based		= "Baseado em herói"
+s_u_free		= "Espaço de herói vazio"
+s_u_lock		= "Espaço de herói bloqueado"
+s_u_na			= "Espaço de herói indisponível"
+s_u_null		= "Espaço de herói inválido"
+s_sel_pcs		= "Selecionar heróis"
+s_no_ok_pcs		= "Nenhum herói apto!"
+s_bk_pcs		= "Heróis na reserva"	s_bk_pcs_d	="Membros do grupo que não estão em uso no momento podem aguardar aqui."
+s_bk_npcs		= "Funcionários na reserva"	s_bk_npcs_d	="Funcionários e ajudantes que não estão em atividade podem aguardar aqui."
+s_bk_pcs_max	= "Limite de vagas na reserva"
+s_bk_pcs_lmt	= "As vagas na reserva atingiram o limite máximo!"
+s_bk_pcs_buy	= "Comprar vaga na reserva"
+s_bk_pcs_buy_s	= "Comprar uma nova vaga na reserva?\n\n<c=ty>Custo: </c>%s"
 
-s_bg_face_f		= "Retrato em Tamanho Real"
-s_bg_sprt_f		= "Avatar Grande"
-s_bg_face_b		= "Retrato Grande (Formato PNG)"
-s_bg_sprt		= "Avatar"
-s_bg_alpha		= "Definir Transparência de Fundo"
+s_bg_face_f		= "Retrato de corpo inteiro"
+s_bg_sprt_f		= "Miniatura grande"
+s_bg_face_b		= "Retrato grande (formato PNG)"
+s_bg_sprt		= "Miniatura"
+s_bg_alpha		= "Ajustar transparência de fundo"
 
 objective		= "Objetivo"
 deadline		= "Prazo"
 s_date_f		= "Dia %d"
 s_date2_f		= "<c=ta>Dia</c> %d"
-days_fmt		= "%d Dias"
-per_x_days_fmt	= "Por %d dias"
+days_fmt		= "%d dias"
+per_x_days_fmt	= "A cada %d dias"
 rewards			= "Recompensas"
 
 pre_req			= "Pré-requisitos"
@@ -578,77 +578,77 @@ reqs			= "Requisitos"
 cost			= "Custo"
 fee				= "Taxa"
 s_act_pwr		= "Uso ativo"
-s_swt_pwr		= "Tipo liga-desliga"
-auto_gained		= "Ganho Automaticamente"
+s_swt_pwr		= "Alternável (liga/desliga)"
+auto_gained		= "Adquirido automaticamente"
 
-s_provoke_ao	= "Provocar Ataques de Oportunidade"
-s_provoke_ao2	= "Provocar AO & Teste de Concentração"
-atk_pnl2		= "Penalidade de Ataque -2"
---atk_pnl4		= "Attack Penalty -4"
-has_full_bns	= "Bônus de Ataque Completo"
---not_spl		= "Non-spell"
---cd_turns		= "Turns CD" -- e.g. 3 Turns CD
-true_hit		= "Acerto Verdadeiro"
+s_provoke_ao	= "Provoca ataque de oportunidade"
+s_provoke_ao2	= "Provoca ataque de oportunidade e teste de Concentração"
+atk_pnl2		= "Penalidade de ataque -2"
+--atk_pnl4		= "Penalidade de ataque -4"
+has_full_bns	= "Bônus de ataque total"
+--not_spl		= "Não-mágico"
+--cd_turns		= "Turnos de recarga" -- ex: 3 turnos de recarga
+true_hit		= "Acerto certeiro"
 s_tgt			= "Alvo"
 rng				= "Alcance"
 aoe				= "Área"
 s_dur			= "Duração"
 
-basic			= "Básico"	-- level up result group name
-roll			= "rolar"	-- attack roll: ...
-resist			= "Resistir"	-- floating text on target, e.g. Resist Sleep
-s_dc_a			= "DC"
+basic			= "Básico"	-- nome do grupo de resultados de evolução
+roll			= "rolagem"	-- jogada de ataque: ...
+resist			= "Resistiu"	-- texto flutuante no alvo, ex.: Resistiu ao Sono
+s_dc_a			= "CD"
 s_dc			= "Classe de Dificuldade"
 dmg				= "Dano"
-base_dmg		= "Dano Base"
-wpn_dmg			= "Dano de Arma"
-s_miss_dmg_eff	= "Dano/Efeitos de Falha"
-instant_death	= "Morte Instantânea"
-s_heal_25_mhp	= "Cura 1/4 do HP Máximo"
-s_self_sel		= "Seleção Própria"
-avg				= "Média"
-avg_atk			= "Ataque Conservador"
+base_dmg		= "Dano base"
+wpn_dmg			= "Dano da arma"
+s_miss_dmg_eff	= "Dano/efeitos em caso de erro"
+instant_death	= "Morte instantânea"
+s_heal_25_mhp	= "Cura 1/4 da vida máxima"
+s_self_sel		= "Seleção própria"
+avg				= "Médio"
+avg_atk			= "Ataque conservador"
 
 s_atks_num		= "Ataques"
-s_crit			= "Acerto Crítico"
-s_crit_cfm		= "Confirmação de Crítico"
-s_undr			= "Superar Redução de Dano"
+s_crit			= "Acerto crítico"
+s_crit_cfm		= "Confirmar crítico"
+s_undr			= "Superar redução de dano"
 rate			= "Taxa"
 s_bns			= "Bônus"
 s_pnt			= "Penalidade"
-mod				= {n="Modificador", a="Mod"}
-amr_chk_pnl		= {n="Penalidade de Verificação de Armadura"}
-spl_fail_rate	= {n="Chance de Falha de Magia Arcana", a="Falha de Magia Arcana"}
+mod				= {n="Modificador", a="Mod."}
+amr_chk_pnl		= {n="Penalidade de armadura"}
+spl_fail_rate	= {n="Chance de falha de magia arcana", a="Falha de magia arcana"}
 infinity_c		= "∞"
 used_by			= "Usado por"
 
-spd_pnl			= "Penalidade de Velocidade"
+spd_pnl			= "Penalidade no deslocamento"
 no_move			= "Imóvel"
-max_dex_bns		= {n="Bônus Máximo de Destreza", a="Bônus Máx. de Destreza"}
-lb				= "lb."
+max_dex_bns		= {n="Bônus máximo de Destreza", a="Destreza máxima"}
+lb				= "lb"
 
 square			= "Quadrado"
-mov_spd			= "Velocidade de movimento"
+mov_spd			= "Deslocamento"
 wpn_rng			= "Alcance da arma"
-s_self			= "Si mesmo"
+s_self			= "Pessoal"
 touch			= "Toque"
-close_rng		= "Próximo"
+close_rng		= "Curto"
 medium_rng		= "Médio"
 long_rng		= "Longo"
 single_tgt		= "Alvo único"
 burst			= "Explosão"
-spray			= "Explosão em cone"-- Spray	Blast
+spray			= "Cone"
 line			= "Linha"
 s_whole_bf		= "Campo de batalha inteiro"
 tgts2			= "2 alvos adjacentes"
 tgts3			= "3 alvos adjacentes"
-s_link_cl_3		= "Si mesmo + 1 aliado tocado/3 níveis"
+s_link_cl_3		= "O próprio herói + 1 aliado tocado a cada 3 níveis"
 
 s_rounds		= "rodada(s)"
 turn			= "Turno"
 s_set_rounds_	= "Definir duração (rodadas): "
 
-s_dur_btl		= "Batalha inteira"-- z_dur
+s_dur_btl		= "Combate inteiro"-- z_dur
 s_dur_m			= "1 min."
 s_dur_ma		= "10 min."
 s_dur_h			= "1 hora"
@@ -656,177 +656,177 @@ s_dur_2h		= "2 horas"
 s_dur_d			= "1 dia"
 s_dur_perm		= "Permanente"
 s_dur_cl		= "1 rodada/nível"
-s_dur_cl_m		= "10 rodadas/nível"-- 1 min./level
+s_dur_cl_m		= "10 rodadas/nível"
 s_dur_cl_ma		= "10 min./nível"
 s_dur_cl_h		= "1 hora/nível"
 s_dur_cl_2h		= "2 horas/nível"
 s_dur_cl_d		= "1 dia/nível"
 s_dur_co_cl		= "Concentração (até 1 rodada/nível)"
 s_dur_co_10		= "Concentração (máximo de 10 rodadas)"
-s_dur_rage		= "3 + modificador de Con (recém aprimorado)"
-s_dur_area		= "Na área"
+s_dur_rage		= "3 + mod. de Constituição (com bônus de fúria)"
+s_dur_area		= "Enquanto estiver na área"
 
-dmg_spls		= "Magias de Dano"
-eff_spls		= "Magias de Efeito"
-s_skl_acts		= "Ações de Perícia"
-s_misc_acts		= "Ações Diversas"
+dmg_spls		= "Magias de dano"
+eff_spls		= "Magias de efeito"
+s_skl_acts		= "Ações de perícia"
+s_misc_acts		= "Ações diversas"
 
 unknown			= "Desconhecido"
---misc			= "Misc"
---done			= "Finish"
+--misc			= "Diversos"
+--done			= "Concluir"
 
-hp				= {n="Pontos de Vida", a="HP", d="Seus pontos de vida medem o quão difícil é matá-lo. Quando seus pontos de vida chegam a 0, você está morto."}
-tmp_hp			= "Pontos de Vida Temporários"
-cur_hp			= "Pontos de Vida Atuais"
-max_hp			= "Pontos de Vida Máximos"
-s_tgt_chp		= "Pontos de Vida Atuais do Alvo"
-s_tgt_mhp		= "Pontos de Vida Máximos do Alvo"
-s_heal_hp		= "Cura de Pontos de Vida"
+hp				= {n="Pontos de vida", a="HP", d="Seus pontos de vida medem a sua vitalidade em combate. Ao chegar a 0, você cai derrotado."}
+tmp_hp			= "HP temporário"
+cur_hp			= "HP atual"
+max_hp			= "HP máximo"
+s_tgt_chp		= "HP atual do alvo"
+s_tgt_mhp		= "HP máximo do alvo"
+s_heal_hp		= "Curar HP"
 s_heal_pts_left	= "Pontos de cura restantes"
 
-spd				= {n="Velocidade", a="SPD", d="Sua velocidade indica o quão longe você pode se mover em uma rodada. Ela depende principalmente da sua raça e da armadura que você está usando."}
-init			= {n="Iniciativa", a="INIT", d="No início de uma batalha, cada combatente faz um teste de iniciativa: iniciativa base + d20. Iniciativa base = modificador de Destreza + outros modificadores.\n\nApós os testes de iniciativa, os personagens agem em ordem, contando de cima para baixo do resultado mais alto ao mais baixo. Em cada rodada subsequente, os personagens agem na mesma ordem (a menos que um personagem tome uma ação que faça sua iniciativa mudar)."}
+spd				= {n="Deslocamento", a="DESL", d="O deslocamento indica quantos quadrados você pode percorrer por rodada, dependendo da raça e da armadura que está vestindo."}
+init			= {n="Iniciativa", a="INIC", d="No início da luta, todos rolam iniciativa: iniciativa base + 1d20. A iniciativa base = modificador de Destreza + outros modificadores.\n\nOs personagens agem em ordem decrescente, do maior valor para o menor, mantendo essa mesma ordem em todas as rodadas seguintes (salvo ações que alterem a iniciativa)."}
 can_ao			= "Pode fazer ataques de oportunidade"
 
 
 -- btl
-set_tile_sz		="Definir Tamanho do Tile"
-show_grid		="Grade"
-show_bf_pnl_r	="Painel de Informações"
-show_bf_us_bar	="Barra de Iniciativa"
+set_tile_sz		="Ajustar tamanho do grid"
+show_grid		="Grid"
+show_bf_pnl_r	="Painel de informações"
+show_bf_us_bar	="Barra de iniciativa"
 
 s_flee			="Fugir"
-s_flee_d		="Todo o grupo escapa da batalha."
-flee_cfm		="Seu grupo está prestes a escapar da batalha.\nTem certeza?"
-flee_cfm_lose	="O resultado da batalha é derrotado."
---flee_cfm_rep	="Your reputation will be affected."
-flee_cfm_safe	="Agora todos os personagens podem escapar com segurança."
-flee_cfm_chase	="Dentro do Alcance de Perseguição"
-flee_msg_ok		="Seu grupo escapou da batalha."
-flee_msg_lose	="Seu grupo foi eliminado\ndurante a fuga."
---flee_msg_rep	="Reputation -1."
-flee_msg_chase	="Acompanhando Estatísticas de Casualidades"
-s_casualty_rate	="Taxa de Casualidade"
+s_flee_d		="Todo o grupo bate em retirada da batalha."
+flee_cfm		="Seu grupo está prestes a fugir da batalha.\nTem certeza?"
+flee_cfm_lose	="O resultado da fuga contará como derrota."
+--flee_cfm_rep	="Sua reputação será afetada."
+flee_cfm_safe	="Agora todos os heróis conseguem escapar em segurança."
+flee_cfm_chase	="Ao alcance de perseguição"
+flee_msg_ok		="Seu grupo conseguiu fugir da batalha."
+flee_msg_lose	="Seu grupo foi aniquilado\ndurante a fuga."
+--flee_msg_rep	="Reputação -1."
+flee_msg_chase	="Relatório de baixas na perseguição"
+s_casualty_rate	="Taxa de baixas"
 
-btl_beg_log			= "---- Batalha Iniciada ----"
+btl_beg_log			= "---- Batalha iniciada ----"
 round_log			= "---- Turno %s ----"
-s_turn_beg			= "Turno Iniciado"
-unseen_act_log		= "%s está realizando ação fora de vista..."
-into_fov_log		= "%s apareceu"
+s_turn_beg			= "Turno iniciado"
+unseen_act_log		= "%s está agindo fora da sua visão..."
+into_fov_log		= "%s entrou no seu campo de visão"
 area				= "Área"
-area_gone_log		= "%s área desapareceu."
-s_detect_area		= "Detectar a área"
+area_gone_log		= "A área de %s se dissipou."
+s_detect_area		= "Investigar a área"
 s_no_anomaly		= "Nenhuma anomalia encontrada"
 chk					= "Teste"
-hit					= "Acerto"
-miss				= "Falha"
-s_miss_chance		= "Chance de falha"	s_miss_chance_d	="Luz, terreno ou certos efeitos de magia podem conceder a você uma chance de falha adicional. Quando um atacante lhe acerta, você faz um teste de chance de falha em percentil para evitar ser atingido.\n\nNota: Chances de falha de múltiplas fontes não se acumulam. Atacantes com talentos como Disparo Preciso Aprimorado podem ignorar sua chance de falha."
-succeeded			= "Bem-sucedido"
+hit					= "Acertou"
+miss				= "Errou"
+s_miss_chance		= "Chance de erro"	s_miss_chance_d	="Iluminação, terreno ou efeitos mágicos podem conceder chance de erro contra ataques direcionados a você. Quando o atacante acerta a jogada, rola-se a porcentagem da chance de erro para evitar o golpe.\n\nNota: Chances de erro de fontes diferentes não se acumulam. Talentos como Tiro Preciso Aprimorado ignoram a chance de erro."
+succeeded			= "Sucesso"
 failed				= "Falhou"
-s_chk_f				= "%s Teste: %s %s."
-s_u_chk_f			= "%s faz um <c=ty>%s</c> Teste: %s %s."
-s_u_aid_chk_f		= "%s faz um <c=ty>Ajuda</c> Teste: %s %s."
+s_chk_f				= "Teste de %s: %s %s."
+s_u_chk_f			= "%s faz um teste de <c=ty>%s</c>: %s %s."
+s_u_aid_chk_f		= "%s faz um teste de <c=ty>Ajuda</c>: %s %s."
 heal_log			= "Recupera <c=r>%d</c> pontos de vida."
 dmg_log				= "Causa <c=r>%d</c>%s pontos de dano."
-dmg_log2			= "Recebeu <c=r>%d</c> pontos de dano."
-s_dead_				= "Morto!"
-unhr_log			= "Regeneração é suprimida por 1 turno."
+dmg_log2			= "Sofreu <c=r>%d</c> pontos de dano."
+s_dead_				= "Morreu!"
+unhr_log			= "Regeneração anulada por 1 rodada."
 done_log			= "Com sucesso."
 continued_log		= "Continua"
-take_effect			= "entra em vigor"
-transed_to			= "é transformado em"
-blocked				= "é bloqueado"
+take_effect			= "faz efeito"
+transed_to			= "transformou-se em"
+blocked				= "foi bloqueado"
 s_performs			= "executa"
 cast				= "conjura"
 use					= "usa"
 use_lbl				= "Usar"
-tgr_ko				= "Acionar teste de Knockdown"
-no_tgr_ko			= "Nenhum teste de Knockdown acionado"
+tgr_ko				= "Engatilhou teste de derrubada"
+no_tgr_ko			= "Nenhum teste de derrubada engatilhado"
 break_grap			= "Escapar do agarrão"
 unknown_res			= "Resultado desconhecido"
 invalid_tgt			= "Alvo inválido"
 unknown_creature	= "Criatura desconhecida"
 s_inv_unk_tgt		= "Alvo inválido/desconhecido"
 
-reflect_dmg		= "Dano de ricochete"
+reflect_dmg		= "Devolver dano"
 ca				= "Contra-ataque"
-tgr_ca			= "Acionar contra-ataque"
-no_tgr_ca		= "Nenhum contra-ataque acionado"
---rend			= "Rend"
+tgr_ca			= "Engatilhou contra-ataque"
+no_tgr_ca		= "Nenhum contra-ataque engatilhado"
+--rend			= "Rasgar"
 
 summon			= "Invocar"
-tip_to_ud		= "Transformar em Morto-vivo"
+tip_to_ud		= "Transformar em morto-vivo"
 banished		= "banido"
 ignite			= "Incendiar"
-ignited			= "incendiado"
-clear			= "Limpar"
-cleared			= "limpo"
-clear_web		= "Limpar Teia"
+ignited			= "em chamas"
+clear			= "Remover"
+cleared			= "removido"
+clear_web		= "Limpar teias"
 s_heal			= "Curar"
-s_cure			= "Cura"
+s_cure			= "Remover condição"
 resurrect		= "Ressuscitar"
 resurrected		= "ressuscitado"
-teleport		= "Teletransportar"
+teleport		= "Teleporte"
 removed			= "removido"
 s_ent_eth_plane	= "Entrou no Plano Etéreo."
 s_ret_mat_plane	= "Retornou ao Plano Material."
-s_squeezed		= "Espremer!"
-s_squeezed_dead	= "Nenhum lugar disponível. Espremido até a morte!"
+s_squeezed		= "Comprimido!"
+s_squeezed_dead	= "Sem espaço disponível. Esmagado até a morte!"
 s_detected_aura	= "Aura de %s detectada!"
 
 cur_wpn			= "Arma atual"
 do_wait			= "espera"
-do_def_0		= "fim do turno"
+do_def_0		= "encerra o turno"
 do_def			= "defende"
-do_def_full		= "defende com força total"
-swp_wpn			= "troca de armas"
-s_end			= "Fim"
-s_ends			= "termina"
+do_def_full		= "adota defesa total"
+swp_wpn			= "troca de arma"
+s_end			= "Encerrar"
+s_ends			= "encerra"
 s_dismiss		= "Dispensar"
 s_dismisses		= "dispensa"
 
-u_sz			= "Tamanho"
+u_sz			= "Porte"
 pnl_v			= "Penalidade"
---prof			= "Proficiency"
-not_prof		= {n="Não proficiente",d="-4 penalidade nas rolagens de ataque ao usar armas não proficientes. Usar armaduras ou escudos não proficientes impõe penalidade nas rolagens de ataque e Reflexo."}
-magic_bns		= "Bônus Mágico"
+--prof			= "Proficiência"
+not_prof		= {n="Sem proficiência",d="-4 de penalidade nas jogadas de ataque ao usar armas sem proficiência. Vestir armaduras ou escudos sem proficiência impõe penalidade no ataque e em Reflexos."}
+magic_bns		= "Bônus mágico"
 masterwork		= "Obra-prima"
 s_mw			= "Obra-prima"
-base_v			= "Valor Básico"
-th				= "Ambas as mãos"
-tw				= "Empunhadura dupla"
-off_light		= "Leve na mão secundária"
+base_v			= "Valor base"
+th				= "Duas mãos"
+tw				= "Duas armas"
+off_light		= "Leve na mão inábil"
 
-hfl_luck		= "Sorte dos Halflings"
-not_prof_amr_pnl= "Penalidade de Armadura/Carga Não Proficiente"
-nac				= "Armadura Natural"
-burden			= "Carga"
-racial_trait	= "Traço Racial"
-slow_n_steady	= "Lento e Constante"
-half_spd		= "Meia Velocidade"
+hfl_luck		= "Sorte dos halflings"
+not_prof_amr_pnl= "Penalidade por armadura/carga sem proficiência"
+nac				= "Armadura natural"
+burden			= "Sobrecarga"
+racial_trait	= "Traço racial"
+slow_n_steady	= "Lento e constante"
+half_spd		= "Metade do deslocamento"
 slow			= "Lento"
 
 immed			= "Imune"
-sel_wpn_grp		= "Armas e Munição"
-sel_rng_wpn		= "Armas à Distância"
+sel_wpn_grp		= "Armas e munições"
+sel_rng_wpn		= "Armas de ataque à distância"
 sel_amm			= "Munição"
 
-s_set_act_tip		= "<ico=kb/m_l>Clique esquerdo para arrastar e soltar ações existentes\n<ico=kb/m_r>Clique direito para definir novas ações"
-s_act_bar_pg_tip	= "<h3 c=lbl>Página Atual da Barra de Ações</h3>Navegue entre páginas pelos botões laterais ou teclas de atalho.\n\nBarra de Ações:\n"..s_set_act_tip
-set_act				= "Definir Ação"
-s_del_act			= "Excluir Ação Selecionada"
-s_del_act_r			= "Excluir Ações Selecionadas e à Direita"
-s_del_act_all		= "Excluir Todas as Ações"
-s_del_act_r_cfm		= "Excluir a ação selecionada e as ações à direita?\n(Não afetará ações de outras páginas)"
-s_del_act_all_cfm	= "Excluir todas as ações de todas as páginas?"
-s_add_act_grps		= "Adicionar Grupos de Ações"
-s_add_all_act_grps	= "Adicionar Todos os Grupos de Ação"
-s_unpack_act_grp	= "Descompactar Grupo de Ação Selecionado"
+s_set_act_tip		= "<ico=kb/m_l>Clique com o botão esquerdo para arrastar e soltar ações\n<ico=kb/m_r>Clique com o botão direito para definir novas ações"
+s_act_bar_pg_tip	= "<h3 c=lbl>Página atual da barra de ação</h3>Alterne entre as páginas pelos botões laterais ou teclas de atalho.\n\nBarra de ação:\n"..s_set_act_tip
+set_act				= "Definir ação"
+s_del_act			= "Excluir ação selecionada"
+s_del_act_r			= "Excluir ação selecionada e as da direita"
+s_del_act_all		= "Excluir todas as ações"
+s_del_act_r_cfm		= "Deseja excluir a ação selecionada e todas as que estão à direita dela?\n(Não afeta as ações de outras páginas)"
+s_del_act_all_cfm	= "Deseja excluir todas as ações de todas as páginas?"
+s_add_act_grps		= "Adicionar grupos de ações"
+s_add_all_act_grps	= "Adicionar todos os grupos de ações"
+s_unpack_act_grp	= "Desagrupar grupo de ações selecionado"
 
-loot_s			= "LOOT"
-per_u			= "por PC"
-defeated_foes	= "DEFEATED ENEMIES"
-no_dead_bns		= "Bônus de Queda Zero"
+loot_s			= "SAQUE"
+per_u			= "por herói"
+defeated_foes	= "INIMIGOS DERROTADOS"
+no_dead_bns		= "Bônus por zero baixas"
 
 -- z_pre_pc z_cls
 pc_name_01		= "Holg"
@@ -853,57 +853,57 @@ pc_name_21		= "Trig"
 
 def_pty_name	= "Forasteiros"
 
-enter_lmap_lv	= "Entrou no andar %s %d."-- todo Entered %1$s floor %2$d.
+enter_lmap_lv	= "Entrou em %s andar %d."-- todo Entered %1$s floor %2$d.
 s_lyr_d			= "Andar %d"
 
-rd20			= {n="Algoritmo de simulação de rolagem de dados D20"	,d=
-[[D20 (dado de vinte faces) é amplamente usado na maioria dos testes que envolvem taxas de acerto ou sucesso, como ataques ou desarmar armadilhas.
+rd20			= {n="Algoritmo de simulação de rolagens do d20"	,d=
+[[A rolagem do dado de vinte faces (d20) é a base de quase todas as disputas do jogo, decidindo acertos de ataque, salvaguardas e testes de perícia como desarmar armadilhas.
 
 
-Existem 4 implementações alternativas de rolagem de D20:
+Existem 4 formas de calcular a rolagem do d20 no motor do jogo:
 
-<c=ty b>1. Lista Embaralhada:</c>
-- Gere uma lista de números 1~20.
-- Embaralhe a lista.
-- Escolha o primeiro número da lista como resultado.
+<c=ty b>1. Embaralhar lista:</c>
+- Gera uma lista com os números de 1 a 20.
+- Embaralha a lista.
+- Pega o primeiro número da lista como resultado.
 
-<c=ty b>2. Embaralhamento Aleatório:</c>
-- Gere uma lista de números 1~20.
-- Embaralhe a lista.
-- Escolha um número aleatoriamente da lista como resultado.
+<c=ty b>2. Embaralhar e sortear:</c>
+- Gera uma lista com os números de 1 a 20.
+- Embaralha a lista.
+- Sorteia um número qualquer dentro da lista embaralhada.
 
-<c=ty b>3. Lista Aleatória:</c>
-- Gere uma lista de números 1~20.
-- Escolha um número aleatoriamente da lista como resultado.
+<c=ty b>3. Sortear da lista:</c>
+- Gera uma lista com os números de 1 a 20.
+- Sorteia um número qualquer da lista como resultado.
 
-<c=ty b>4. RNG Padrão (Geração de Números Aleatórios):</c>
-- Gere um número aleatório padrão (0~32767).
-- Aplique módulo ao número: number % 20 + 1 = 1~20
-- O número final é o resultado.
+<c=ty b>4. Gerador aleatório padrão (RNG):</c>
+- Gera um número aleatório padrão do sistema (0 a 32767).
+- Aplica o cálculo de módulo: número % 20 + 1 = 1 a 20.
+- O resultado final é o valor do dado.
 
 
-Todos os algoritmos acima podem fazer o trabalho bem. Contudo, para um espaço de amostra pequeno, os algoritmos 1 e 2 são mais uniformemente distribuídos na maioria dos sistemas computacionais.]]}
+Todos os métodos funcionam muito bem. Porém, para sequências curtas de rolagens, os métodos 1 e 2 garantem uma distribuição mais uniforme e justa na maioria dos computadores.]]}
 
 rd20s={-- z_rd20
-{n="Lista Embaralhada"	},
-{n="Embaralhamento Aleatório"	},
-{n="Lista Aleatória"	},
-{n="RNG Padrão"	},
+{n="Embaralhar lista"		},
+{n="Embaralhar e sortear"	},
+{n="Sortear da lista"		},
+{n="Gerador aleatório padrão"},
 }
 
 passs={-- z_pass_tp
 {n="Estrada"},
-{n="Planície"},
+{n="Terreno limpo"},
 {n="Difícil"},
-{n="Muito Difícil"},
-{n="Extremamente Difícil"},
+{n="Muito difícil"},
+{n="Extremamente difícil"},
 {n="Obstáculo"},
 }
 
 -- z_tile
 tiles={
-{n="Planície"},
-{n="Muro"},
+{n="Terreno limpo"},
+{n="Parede"},
 {n="Difícil"},
 {n="Obstáculo"},
 {n="Árvore"},
@@ -912,98 +912,98 @@ tiles={
 -- z_map_env
 map_envs={
 {n="Planície"},
-{n="Campo"},
+{n="Pradaria"},
 {n="Floresta"},
 {n="Caverna"},
-{n="Ruína"},
+{n="Ruínas"},
 {n="Caverna"},
-{n="Ruína"},
+{n="Ruínas"},
 }
 
 -- z_imxs
 imxs={
-{n="Magia"					,d="Imune a todas as magias"},
-{n="Afetando a Mente"			,d="Imune a efeitos que afetam a mente (sono, medo, encanto, etc.)"},
-{n="Ilusão"				,d="Imune a ilusões ou efeitos semelhantes"},
-{n="Morte Instantânea"			,d="Imune a mortes instantâneas"},
-{n="Crítico"				,d="Imune a acertos críticos ou ataques furtivos"},
-{n="Flanqueamento"				,d="Imune a flanqueamento"},
-{n="Drenagem de Sangue"			,d="Imune a drenagem de sangue"},
-{n="Dano de Habilidade"			,d="Imune a dano de habilidade"},
-{n="Dano de Habilidade Física",d="Imune a dano de habilidade física (For, Des, Con)"},
-{n="Doença"				,d="Imune a todas as doenças, exceto doenças sobrenaturais e mágicas."},
-{n="Teia"					,d="Imune a teias de aranha"},
-{n="Terreno Difícil"		,d="Ignorar terreno difícil"},
+{n="Magia"					,d="Imunidade a todas as magias"},
+{n="Efeitos mentais"		,d="Imunidade a efeitos mentais (sono, medo, encantamentos, etc.)"},
+{n="Ilusões"				,d="Imunidade a ilusões fantasmagóricas e efeitos similares"},
+{n="Morte instantânea"		,d="Imunidade a morte instantânea"},
+{n="Acertos críticos"		,d="Imunidade a acertos críticos e ataques furtivos"},
+{n="Flanqueamento"			,d="Imunidade a flanqueamento"},
+{n="Dreno de sangue"		,d="Imunidade a dreno de sangue"},
+{n="Dano de atributo"		,d="Imunidade a dano de atributos"},
+{n="Dano em atributos físicos",d="Imunidade a dano em atributos físicos (Força, Destreza, Constituição)"},
+{n="Doença"					,d="Imunidade a todas as doenças comuns, exceto enfermidades mágicas e sobrenaturais."},
+{n="Teia"					,d="Imunidade a teias de aranha"},
+{n="Terreno difícil"		,d="Ignora terreno difícil"},
 }
 
 -- z_pwr_cat
 pwr_cats={
-{n="Talentos Gerais"				},
-{n="Talentos de Classe"				},
-{n="Talentos de Magia"				},
-{n="Treinamento de Armas"			},
-{n="Treinamento de Escudo e Armadura"	},
-{n="Treinamento de Combate Corpo a Corpo"		},
-{n="Luta com Duas Armas"		},
-{n="Luta com Duas Mãos"		},
-{n="Treinamento de Combate à Distância"		},
-{n="Treinamento de Manobras de Combate"	},
-{n="Especialização em Perícia"		},
+{n="Talentos gerais"					},
+{n="Talentos de classe"					},
+{n="Talentos de magia"					},
+{n="Treinamento com armas"				},
+{n="Treinamento com armaduras e escudos"},
+{n="Treinamento em combate corpo a corpo"},
+{n="Combate com duas armas"				},
+{n="Combate com armas de duas mãos"		},
+{n="Treinamento em combate à distância"	},
+{n="Treinamento em manobras de combate"	},
+{n="Especialização em perícias"			},
 }
 
 --[[ z_defs
 defs={
-{n="Armor Class"				,a="AC"		},
-{n="Fortitude"					,a="Fort"	,d="Fortitude measures your ability to stand up to physical punishment or effects against your vitality and health, such as poison, disease, and petrification.\n\nIt's related to your Constitution ability."},
-{n="Reflex"						,a="Ref"	,d="Reflex tests your ability to dodge area attacks or effects, such as fireball, web, and breath attacks.\n\nIt's related to your Dexterity ability."},
-{n="Will"						,a="Will"	,d="Will reflects your resistance to mental influence as well as many magical effects, such as Sleep and Charm.\n\nIt's related to your Wisdom ability."},
-{n="Combat Maneuver Defense"	,a="CMD"	},
-{n="Level Check"				},
-{n="Sense Motive Check"			},
-{n="Armor Class (Touch)"		,a="TAC"	},
-{n="Armor Class (Flat-Footed)"	,a="FAC"	},
+{n="Classe de armadura"				,a="AC"		},
+{n="Fortitude"						,a="Fort"	,d="A Fortitude mede sua capacidade de resistir a castigos físicos e ameaças à sua saúde, como venenos, doenças e petrificação.\n\nEstá associada ao seu atributo Constituição."},
+{n="Reflexos"						,a="Ref"	,d="Os Reflexos medem sua agilidade para desviar de ataques em área e explosões, como bolas de fogo, teias e sopros de dragão.\n\nEstá associado ao seu atributo Destreza."},
+{n="Vontade"						,a="Will"	,d="A Vontade reflete sua força mental e determinação contra magias e efeitos de controle, como sono e encantamentos.\n\nEstá associada ao seu atributo Sabedoria."},
+{n="Defesa contra manobras de combate",a="CMD"	},
+{n="Teste de nível"					},
+{n="Teste de Sentir Motivação"		},
+{n="Classe de armadura (toque)"		,a="TAC"	},
+{n="Classe de armadura (desprevenido)",a="FAC"	},
 }]]
 
 -- z_atks
 atks={
-{n="Ataque Corpo a Corpo"			},
-{n="Ataque à Distância"			},
-{n="Ataque de Toque Corpo a Corpo"		},
-{n="Ataque de Toque à Distância"	},
-{n="Magia"					},
-{n="Ataque de Manobra de Combate"	,a="CMA"},
-{n="Teste de Turno"				},
-{n="Teste de Intimidação"		},
-{n="Teste de Enganação"			},
-{n="Teste de Cura"				},
-{n="Ataque Especial"			},
+{n="Ataque corpo a corpo"			},
+{n="Ataque à distância"				},
+{n="Ataque de toque corpo a corpo"	},
+{n="Ataque de toque à distância"	},
+{n="Magia"							},
+{n="Ataque de manobra de combate"	,a="CMA"},
+{n="Teste de expulsão"				},
+{n="Teste de Intimidação"			},
+{n="Teste de Blefar"				},
+{n="Teste de Cura"					},
+{n="Ataque especial"				},
 }
 
 -- z_urk
 uranks={
 
-{n="Padrão"	,d=[[Monstros padrão têm força padrão.]]},
+{n="Padrão"	,d=[[Monstros comuns com atributos e força equilibrados.]]},
 
 
-{n="Elite"		,d=[[Monstros elite são mais resistentes que monstros padrão do mesmo papel e nível.
+{n="Elite"	,d=[[Monstros de elite são muito mais durões e perigosos que monstros comuns do mesmo nível.
 
-Um monstro elite conta como dois monstros padrão do seu nível, valendo o dobro de XP e sendo duas vezes mais perigoso.
+Um monstro de elite conta como dois monstros comuns do mesmo nível, valendo o dobro de XP e oferecendo o dobro de perigo.
 
-Monstros elite são ótimos "mini-chefes", por exemplo, um grupo de ogros liderado por um ogro elite, ou dois caçadores gnoll elite lideram uma matilha de gnolls.]]},
-
- 
-{n="Solo"		,d=[[Monstros solo são oponentes únicos contra um grupo de PCs do mesmo nível.
-
-Eles funcionam, na prática, como um grupo de monstros. Eles têm mais pontos de vida e causam mais dano.
-
-Um monstro solo vale a mesma quantidade de XP que cinco monstros do seu nível. Ele oferece o mesmo nível de desafio que cinco monstros, mas tem a capacidade de ficar de pé e lutar por conta própria.]]},
+Eles funcionam muito bem como "sub-chefes" em encontros épicos, como um bando de ogros liderado por um ogro de elite, ou dois mestres caçadores gnolls liderando uma alcateia de gnolls.]]},
 
 
-{n="Lacaios"		,d=[[Lacaios servem como tropas de choque e carne de canhão para outros monstros (padrão, elite ou solo).
+{n="Chefe"	,d=[[Monstros de chefia lutam sozinhos contra um grupo inteiro de heróis do mesmo nível.
 
-Uma luta contra trinta lacaios é uma grande batalha cinematográfica. Os jogadores podem desfrutar de cortar a multidão como uma faca na manteiga, sentindo-se confiantes e poderosos.
+Eles agem, na prática, como se fossem um bando inteiro em um único corpo: possuem muito mais pontos de vida e causam muito mais estrago.
 
-Quatro lacaios são considerados aproximadamente equivalentes a um monstro padrão do nível deles, mas um lacaios é destruído ao receber qualquer quantidade de dano.]]},
+Um chefe vale a mesma quantidade de XP que cinco monstros comuns do seu nível, oferecendo o mesmo grau de desafio que um grupo inteiro, mas lutando por conta própria.]]},
+
+
+{n="Lacaio"	,d=[[Lacaios servem como bucha de canhão e tropas de choque para apoiar monstros mais fortes (padrão, elite ou chefes).
+
+Lutar contra trinta lacaios ao mesmo tempo cria batalhas cinematográficas incríveis, onde os heróis passam o rodo na horda como faca quente na manteiga, sentindo o verdadeiro poder de personagens lendários.
+
+Quatro lacaios equivalem a um monstro comum do mesmo nível, mas qualquer lacaio cai derrotado com um único golpe, não importa a quantidade de dano sofrida.]]},
 
 }
 
@@ -1037,7 +1037,7 @@ act_costs={
 dmg_types={
 {n="Cortante"		,d="Cortante"		},
 {n="Perfurante"		,d="Perfurante"		},
-{n="Contundente"	,d="Contundente"	},
+{n="Impacto	"	,d="Impacto"	},
 
 {n="Fogo"			,d="Fogo"			},-- z_energy_type
 {n="Frio"			,d="Frio"			},
@@ -1047,10 +1047,10 @@ dmg_types={
 
 {n="Força"			,d="Força"			},
 {n="Veneno"			,d="Veneno"			},
-{n="Reparar"			,d="Reparar"			},
-{n="Energia Positiva",d="Energia Positiva"},
-{n="Energia Negativa",d="Energia Negativa"},
-{n="Sem Tipo"		,d="Sem Tipo"		},
+{n="Reparo"			,d="Reparo"			},
+{n="Energia positiva",d="Energia positiva"},
+{n="Energia negativa",d="Energia negativa"},
+{n="Sem tipo"		,d="Sem tipo"		},
 
 {n="dt_15"	},
 {n="dt_16"	},
@@ -1061,20 +1061,20 @@ dmg_types={
 
 {n="Arma"	},
 
-{n="Prata Alquímica"	},
-{n="Ferro Frio"	},
+{n="Prata alquímica"	},
+{n="Ferro frio"	},
 {n="Adamantino"	},
 {n="Mágico"	},
 {n="Épico"	},
 {n="Leal"	},
 {n="Caos"	},
-{n="Bom"	},
+{n="Bem"	},
 {n="Mal"	},
 }
 
---s_diff	= "Difficulty"
---threat	= "Threat"
---s_type	= "Type"
+--s_diff	= "Dificuldade"
+--threat	= "Ameaça"
+--s_type	= "Tipo"
 frc_comp	= "Composição"
 
 enc_diffs={
@@ -1085,20 +1085,20 @@ enc_diffs={
 
 --[[ z_thrt
 thrts={
-{n="Low"},
-{n="Moderate"},
-{n="High"},
+{n="Baixa"},
+{n="Moderada"},
+{n="Alta"},
 }]]
 
 enc_tpls={-- z_enc_tpl
-{n="Controle de Campo de Batalha"	},
-{n="Comandante e Tropas"	},
-{n="Covil do Dragão"			},
-{n="Linhas Duplas"			},
-{n="Alcatéia de Lobos"				},
-{n="Alcatéia de Lobos"				},
-{n="Esquadrão de Elite"			},
-{n="Esquadrão de Elite"			},
+{n="Controle de campo de batalha"	},
+{n="Comandante e tropas"	},
+{n="Covil do dragão"			},
+{n="Linhas duplas"			},
+{n="Alcatéia de lobos"				},
+{n="Alcatéia de lobos"				},
+{n="Esquadrão de elite"			},
+{n="Esquadrão de elite"			},
 }
 
 ai_types={-- z_ai_type
@@ -1178,7 +1178,7 @@ Um familiar serve como companheiro e servo. Diferentes familiares concedem habil
 - Morcego: O mestre ganha um bônus de +3 em testes de Ouvir
 - Coruja: O mestre ganha um bônus de +3 em testes de Busca
 - Pica-pau: O mestre ganha um bônus de +3 em testes de Lenhador
-- Tatu: O mestre ganha um bônus de +3 em testes de Mineiro
+- Tatu: O mestre ganha um bônus de +3 em testes de Minerador
 
 Um personagem com mais de uma classe que concede um familiar pode ter apenas um familiar.]]
 
@@ -1190,7 +1190,7 @@ famis={-- z_familiar
 {n="Morcego"		,d="Mestre recebe um bônus de +3 em testes de Ouvir"},
 {n="Coruja"		,d="Mestre recebe um bônus de +3 em testes de Busca"},
 {n="Pica-pau"	,d="Mestre recebe um bônus de +3 em testes de Lenhador"},
-{n="Armadillo"	,d="Mestre recebe um bônus de +3 em testes de Mineiro"},
+{n="Tatu"	,d="Mestre recebe um bônus de +3 em testes de Minerador"},
 }
 
 
@@ -1198,148 +1198,148 @@ s_specific_to		="Específico para"
 
 s_uf_live			="Criaturas vivas"-- z_u_flags
 s_uf_ud				="Criaturas mortas-vivas"
-s_uf_cons			="Criaturas construto"
+s_uf_cons			="Criaturas do tipo construto"
 s_uf_elm			="Criaturas elementais"
 s_uf_int			="Criaturas inteligentes"
-s_uf_non_int		="Criaturas não inteligentes"
-s_uf_dry_harm		="Criaturas avessas à desidratação"-- Water loss
-s_uf_sun_harm		="Criaturas avessas à luz do sol"
-s_uf_sun_kill		="Especificamente criaturas mortas-vivas avessas à luz do sol"
-s_uf_bns_feat		="Um talento extra no 1º nível"
+s_uf_non_int		="Criaturas sem inteligência"
+s_uf_dry_harm		="Criaturas sensíveis a desidratação"-- Perda de água
+s_uf_sun_harm		="Criaturas sensíveis à luz solar"
+s_uf_sun_kill		="Mortos-vivos vulneráveis à luz solar"
+s_uf_bns_feat		="Criaturas com talento extra no nível 1"
 s_uf_ally			="Aliados"
 s_uf_foe			="Inimigos"
-s_uf_non_live		="Criaturas não vivas"
-s_uf_non_ud			="Criaturas não mortas-vivas"
-s_uf_non_cons		="Criaturas não construto"
-s_uf_non_elm		="Criaturas não elementais"
+s_uf_non_live		="Criaturas não-vivas"
+s_uf_non_ud			="Criaturas não-mortas-vivas"
+s_uf_non_cons		="Criaturas que não sejam construtos"
+s_uf_non_elm		="Criaturas não-elementais"
 
 s_rmv				="Remover"
 s_lost_spl_f		="Magias perdidas: %s."
-s_per_cl			="/CL"
-s_per_cl_f			="/%d CL"
+s_per_cl			="/nível de conjurador"
+s_per_cl_f			="/%d níveis de conjurador"
 s_epic_dmg_bns		="Bônus de dano épico"
-s_too_high_lv		="Nível muito alto"
-s_wpn_dropped		="Armas descartadas!"
+s_too_high_lv		="Nível alto demais"
+s_wpn_dropped		="Armas caídas no chão!"
 s_wpn_picked		="Armas recolhidas."
 s_destroyed			="Destruído"
-s_banished_h		="Banido (plano natal)"
+s_banished_h		="Banido (plano de origem)"
 s_banished_o		="Banido (outro plano)"
 s_conductive		="Material condutor"
 
-s_spl_kw_mind		="Afetando a mente"
+s_spl_kw_mind		="Efeito mental"
 s_spl_kw_fear		="Medo"
 
-s_spe_abi			="Habilidade Especial"
-s_spe_abi_d			="Uma habilidade especial é extraordinária, semelhante a magia ou sobrenatural por natureza.\n\nUsar uma habilidade especial geralmente é uma ação padrão, mas se é uma ação padrão, uma ação de rodada completa ou nem uma ação é definido pela habilidade."
-s_pt2_sp			="Habilidade Semelhante a Magia"
-s_pt2_sp_d			="Habilidades semelhantes a magia, como o nome indica, são magias e habilidades mágicas muito parecidas com magias. Habilidades semelhantes a magia estão sujeitas à resistência a magias e a dissipar magia. Elas não funcionam em áreas onde a magia é suprimida ou anulada.\n\nUsar uma habilidade semelhante a magia funciona como lançar uma magia, pois requer concentração e provoca ataques de oportunidade. Habilidades semelhantes a magia podem ser interrompidas. Se sua concentração for quebrada, a tentativa de usar a habilidade falha, mas a tentativa conta como se você tivesse usado a habilidade. O tempo de conjuração de uma habilidade semelhante a magia é 1 ação padrão, a menos que a descrição da habilidade indique o contrário."-- ...negated (such as an antimagic field)	Using a Spell-Like Ability on the Defensive: You may attempt to use a spell-like ability on the defensive, just as with casting a spell. If the Concentration check (DC 15 + spell level) fails, you can’t use the ability, but the attempt counts as if you had used the ability.
-s_pt2_su			="Habilidade Sobrenatural"
-s_pt2_su_d			="Habilidades sobrenaturais são mágicas, mas não semelhantes a magia. Habilidades sobrenaturais não estão sujeitas à resistência a magias e não funcionam em áreas onde a magia é suprimida ou anulada. O efeito de uma habilidade sobrenatural não pode ser dissipado e não está sujeito a contra-magias.\n\nUsar uma habilidade sobrenatural geralmente é uma ação padrão (a menos que a descrição da habilidade indique o contrário). Seu uso não pode ser interrompido, não requer concentração e não provoca ataques de oportunidade."
-s_pt2_ex			="Habilidade Extraordinária"
-s_pt2_ex_d			="Habilidades extraordinárias são não-mágicas. Contudo, não são algo que qualquer pessoa possa fazer ou até aprender a fazer sem treinamento extensivo. Efeitos ou áreas que anulam ou interrompem magia não afetam habilidades extraordinárias.\n\nUsar uma habilidade extraordinária geralmente não é uma ação porque a maioria das habilidades extraordinárias ocorre automaticamente de forma reativa. As habilidades extraordinárias que são ações geralmente são ações padrão que não podem ser interrompidas, não requerem concentração e não provocam ataques de oportunidade."
+s_spe_abi			="Habilidade especial"
+s_spe_abi_d			="Habilidades especiais dividem-se em extraordinárias, similares a magia ou sobrenaturais.\n\nUsar uma habilidade especial costuma consumir uma ação padrão, mas o tipo exato de ação exigido vem detalhado na descrição de cada poder."
+s_pt2_sp			="Habilidade similar a magia"
+s_pt2_sp_d			="Habilidades similares a magia funcionam de forma praticamente idêntica a feitiços convencionais. Elas são afetadas por resistência a magia e podem ser anuladas por dissipar magia, não funcionando dentro de campos antimagia.\n\nAtivar uma habilidade similar a magia exige concentração e provoca ataques de oportunidade de inimigos adjacentes. Se sua concentração for quebrada, a tentativa falha e o uso é consumido. O tempo de ativação padrão é de 1 ação padrão."
+s_pt2_su			="Habilidade sobrenatural"
+s_pt2_su_d			="Habilidades sobrenaturais são poderes mágicos inatos que não funcionam como feitiços comuns. Elas ignoram a resistência a magia dos inimigos, não podem ser dissipadas nem contramágicas, mas deixam de funcionar em áreas de antimagia.\n\nUsar uma habilidade sobrenatural costuma ser uma ação padrão, mas não exige concentração, não pode ser interrompida e nunca provoca ataques de oportunidade."
+s_pt2_ex			="Habilidade extraordinária"
+s_pt2_ex_d			="Habilidades extraordinárias são talentos e capacidades físicas não-mágicas fora do comum, fruto de treino árduo ou anatomia biológica única. Áreas antimagia e efeitos que quebram feitiços não afetam habilidades extraordinárias.\n\nQuase sempre são passivas ou reativas e não gastam ação. Quando exigem ativação, costumam ser ações padrão que não exigem concentração e não provocam ataques de oportunidade."
 
 
 --require "u_alns_h"
 
-s_u_aln		= "Alinhamento"
-s_u_aln_b	= [[As atitudes morais e pessoais gerais de uma criatura são representadas por seu alinhamento: legal bom, neutro bom, caótico bom, legal neutro, neutro, caótico neutro, legal mau, neutro mau ou caótico mau.
+s_u_aln		= "Tendência"
+s_u_aln_b	= [[A postura moral e a filosofia de vida de uma criatura são representadas por sua tendência: ordeiro e bom, neutro e bom, caótico e bom, ordeiro e neutro, neutro, caótico e neutro, ordeiro e mau, neutro e mau, ou caótico e mau.
 
-Cada alinhamento representa uma ampla gama de tipos de personalidade ou filosofias pessoais, então dois personagens do mesmo alinhamento ainda podem ser bastante diferentes entre si. Além disso, poucas pessoas são completamente consistentes.]]
+Cada tendência abrange uma ampla variedade de personalidades e princípios. Dois heróis com a mesma tendência ainda podem ser muito diferentes entre si na prática.]]
 s_u_aln_d	= s_u_aln_b.."\n\n\n"..[[
-<h2 c=ty>Bem vs. Mal</h2>
-Personagens e criaturas boas protegem vidas inocentes.
+<h2 c=ty>O bem contra o mal</h2>
+Criaturas bondosas valorizam e protegem a vida inocente.
 
-Personagens e criaturas más degradam ou destroem vidas inocentes, seja por diversão ou lucro.
+Criaturas malignas destroem e oprimem inocentes por prazer, lucro ou puro capricho.
 
-Pessoas que são neutras em relação a bem e mal têm escrúpulos contra matar inocentes, mas carecem do compromisso de fazer sacrifícios para proteger ou ajudar outros. Pessoas neutras são comprometidas com os outros por meio de relacionamentos pessoais.
-
-
-<h2 c=ty>Legal vs. Caos</h2>
-Personagens legais dizem a verdade, mantêm sua palavra, respeitam a autoridade, honram a tradição e julgam aqueles que falham em seus deveres.
-
-Personagens caóticos seguem sua consciência, resentem ser mandados, favorecem novas ideias sobre a tradição e fazem o que prometem se lhes apetecer.
-
-Alguém que é neutro em relação à lei e ao caos tem um respeito normal pela autoridade e não sente nem compulsão de obedecer nem de rebelar. Ela é honesta, mas pode ser tentada a mentir ou enganar outros.
+Personagens neutros em relação ao bem e ao mal evitam ferir inocentes, mas não têm vocação para se sacrificar pelos outros, focando em seus próprios laços pessoais e objetivos imediatos.
 
 
-<h2 c=ty>Animais vs. Moral</h2>
-Animais e outras criaturas incapazes de ação moral são neutras porque lhes falta a capacidade moral de serem verdadeiramente boas ou más, legais ou caóticas.
+<h2 c=ty>A ordem contra o caos</h2>
+Criaturas ordeiras dizem a verdade, cumprem promessas, respeitam leis e tradições e valorizam a hierarquia.
+
+Criaturas caóticas seguem a própria consciência, detestam imposições, abraçam ideias novas e só cumprem ordens se estiverem a fim.
+
+Personagens neutros em relação à ordem e ao caos respeitam autoridades legítimas, mas não sentem necessidade cega de obedecer nem impulso rebelde de desafiar o sistema.
 
 
-<h2 c=ty>Os Nove Alinhamentos</h2>
-Nove alinhamentos distintos definem todas as combinações possíveis do eixo legal-caótico com o eixo bem-mal. Mas lembre-se de que os indivíduos variam desse padrão, e que um determinado personagem pode agir mais ou menos de acordo com seu alinhamento de dia para dia.
+<h2 c=ty>Criaturas irracionais e a moral</h2>
+Animais e criaturas irracionais são neutros porque não possuem discernimento moral para escolher conscientemente entre o bem e o mal, ou entre a ordem e o caos.
 
-Os primeiros seis alinhamentos, de legal bom a caótico neutro, são os alinhamentos padrão para aventureiros. Os três alinhamentos maus são para monstros e vilões.]]
-s_x_ua		="%s Alinhamento"
+
+<h2 c=ty>As nove tendências</h2>
+Nove tendências definem todas as combinações possíveis entre os eixos de ordem–caos e bem–mal. Mas lembre-se: cada herói tem nuances próprias no dia a dia.
+
+As seis primeiras (de ordeiro e bom até caótico e neutro) são as tendências ideais para aventureiros. As três tendências malignas são reservadas a monstros e vilões.]]
+s_x_ua		="Tendência %s"
 
 u_alns_text={-- z_ua
-[ua_lg]={n="Legal Bom"		,d="Legal Bom, \"Cruzado\": \n\nUm personagem legal bom age como se espera ou se requer de uma pessoa boa. Ela combina um compromisso de combater o mal com a disciplina de lutar incansavelmente. Ela diz a verdade, mantém sua palavra, ajuda os necessitados e se pronuncia contra a injustiça. Um personagem legal bom odeia ver os culpados impunes.\n\nLegal bom é o melhor alinhamento que você pode ter porque combina honra e compaixão."},
-[ua_ng]={n="Neutro Bom"		,d="Neutro Bom, \"Benfeitor\": \n\nUm personagem neutro bom faz o melhor que uma pessoa boa pode fazer. Ele é devotado a ajudar os outros. Ele trabalha com reis e magistrados, mas não se sente em dívida com eles..\n\nNeutro bom é o melhor alinhamento que você pode ter porque significa fazer o que é bom sem viés a favor ou contra a ordem."},
-[ua_cg]={n="Caótico Bom"		,d="Caótico Bom, \"Rebelde\": \n\nUm personagem caótico bom age conforme sua consciência o direciona, com pouca consideração ao que os outros esperam dele. Ele segue seu próprio caminho, mas é gentil e benevolente. Ele acredita na bondade e na justiça, mas tem pouco uso para leis e regulamentos. Ele odeia quando as pessoas tentam intimidar outros e dizer o que fazer. Ele segue sua própria bússola moral, que, embora boa, pode não concordar com a da sociedade.\n\nCaótico bom é o melhor alinhamento que você pode ter porque combina um coração bom com um espírito livre."},
-[ua_ln]={n="Legal Neutro"		,d="Legal Neutro, \"Juiz\": \n\nUm personagem legal neutro age conforme a lei, tradição ou um código pessoal a direciona. Ordem e organização são primordiais para ela. Ela pode acreditar na ordem pessoal e viver por um código ou padrão, ou pode acreditar na ordem para todos e favorecer um governo forte e organizado.\n\nLegal neutro é o melhor alinhamento que você pode ter porque significa que você é confiável e honrado sem ser um fanático."},
-[ua_nn]={n="Neutro"			,d="Neutro, \"Indeciso\": \n\nUm personagem neutro faz o que parece ser uma boa ideia. Ela não sente fortemente de um lado ou de outro quando se trata de bem vs. mal ou lei vs. caos. A maioria dos personagens neutros demonstra falta de convicção ou viés ao invés de compromisso com a neutralidade. Tal personagem considera o bem melhor que o mal - afinal, ela preferiria ter vizinhos e governantes bons do que maus. Ainda assim, ela não está pessoalmente comprometida a defender o bem de forma abstrata ou universal.\n\nAlguns personagens neutros, por outro lado, comprometem-se filosoficamente com a neutralidade. Eles veem bem, mal, lei e caos como preconceitos e extremos perigosos. Eles defendem o caminho do meio da neutralidade como o melhor, mais equilibrado, a longo prazo.\n\nNeutro é o melhor alinhamento que você pode ter porque significa que você age naturalmente, sem preconceito ou compulsão."},
-[ua_cn]={n="Caótico Neutro"	,d="Caótico Neutro, \"Espírito Livre\": \n\nUm personagem caótico neutro segue seus caprichos. Ele é um individualista antes de tudo. Ele valoriza sua própria liberdade, mas não busca proteger a liberdade dos outros. Ele evita autoridade, resente restrições e desafia tradições. Um personagem caótico neutro não interrompe intencionalmente organizações como parte de uma campanha de anarquia. Para fazê-lo, ele teria que ser motivado por bem (e o desejo de libertar outros) ou por mal (e o desejo de fazer sofrer aqueles diferentes dele). Um personagem caótico neutro pode ser imprevisível, mas seu comportamento não é totalmente aleatório. Ele não tem tanta probabilidade de pular de uma ponte quanto de atravessá-la.\n\nCaótico neutro é o melhor alinhamento que você pode ter porque representa a verdadeira liberdade tanto das restrições da sociedade quanto do zelo de um fazedor de bem."},
-[ua_le]={n="Legal Mau"		,d="Leal Maligno, \"Dominador\": \n\nUm vilão leal maligno toma metodicamente o que deseja dentro dos limites de seu código de conduta, sem se importar com quem isso machuca. Ele se importa com tradição, lealdade e ordem, mas não com liberdade, dignidade ou vida. Ele segue as regras, mas sem misericórdia ou compaixão. Ele se sente confortável em uma hierarquia e gostaria de governar, mas está disposto a servir. Ele condena os outros não de acordo com suas ações, mas de acordo com raça, religião, terra natal ou posição social. Ele reluta em quebrar leis ou promessas. \n\nEssa relutância vem em parte de sua natureza e em parte porque ele depende da ordem para se proteger daqueles que o opõem por razões morais. Alguns vilões leais malignos têm tabus particulares, como não matar a sangue frio (mas fazer seus subordinados fazerem) ou não deixar crianças serem feridas (se puder ser evitado). Eles imaginam que essas restrições os colocam acima de vilões sem princípios. \n\nAlgumas pessoas e criaturas leais malignas se comprometem com o mal com um zelo semelhante ao de um cruzado comprometido com o bem. Além de estarem dispostas a ferir outros para seus próprios fins, eles sentem prazer em espalhar o mal como um fim em si mesmo. Eles também podem ver fazer o mal como parte de um dever a uma divindade ou mestre maligno. \n\nO alinhamento leal maligno às vezes é chamado de \"diabólico\", porque demônios são a personificação do leal maligno. \n\nO leal maligno é o alinhamento mais perigoso porque representa o mal metodológico, intencional e frequentemente bem-sucedido."},
-[ua_ne]={n="Neutro Maligno"		,d="Neutro Maligno, \"Malfeitor\": \n\nUma vilã neutra maligna faz tudo o que pode escapar impune. Ela age por si mesma, puro e simples. Não derrama lágrimas por aqueles que mata, seja por lucro, esporte ou conveniência. Ela não ama a ordem e não tem a ilusão de que seguir leis, tradições ou códigos a tornaria melhor ou mais nobre. Por outro lado, ela não possui a natureza inquieta ou o amor ao conflito que um vilão caótico maligno tem. \n\nAlgumas vilãs neutras malignas elevam o mal como um ideal, cometendo o mal por si só. Na maioria das vezes, tais vilãs são devotas de divindades malignas ou sociedades secretas. \n\nO neutro maligno é o alinhamento mais perigoso porque representa o puro mal sem honra e sem variação."},
-[ua_ce]={n="Caótico Maligno"		,d="Caótico Maligno, \"Destruidor\": \n\nUm personagem caótico maligno faz tudo o que sua ganância, ódio e sede de destruição o impulsionam a fazer. Ele é temperamental, violento, arbitrariamente brutal e imprevisível. Se ele simplesmente busca o que pode obter, é impiedoso e brutal. Se está comprometido com a propagação do mal e do caos, é ainda pior. Felizmente, seus planos são desordenados, e quaisquer grupos que ele ingressa ou forma são mal organizados. Normalmente, pessoas caóticas malignas só podem ser feitas a trabalhar juntas por força, e seu líder dura apenas enquanto consegue impedir tentativas de derrubá-lo ou assassiná-lo. \n\nO caos maligno às vezes é chamado de \"demoníaco\" porque demônios são a personificação do caótico maligno. \n\nO caótico maligno é o alinhamento mais perigoso porque representa a destruição não apenas da beleza e da vida, mas também da ordem da qual a beleza e a vida dependem."},
-[ua_ag]={n="Bom"				,d="Qualquer alinhamento bom."},
-[ua_ae]={n="Maligno"				,d="Qualquer alinhamento maligno."},
-[ua_al]={n="Leal"				,d="Qualquer alinhamento leal."},
-[ua_ac]={n="Caótico"			,d="Qualquer alinhamento caótico."},
-[ua_an]={n="Qualquer Neutro"		,d="Qualquer alinhamento neutro."},
-[ua_og]={n="Não-bom"			,d="Qualquer alinhamento não-bom."},
-[ua_oe]={n="Não-maligno"			,d="Qualquer alinhamento não-maligno."},
-[ua_ol]={n="Não-leal"			,d="Qualquer alinhamento não-leal."},
-[ua_oc]={n="Não-caótico"			,d="Qualquer alinhamento não-caótico."},
-[ua_on]={n="Não-neutro"			,d="Qualquer alinhamento não-neutro."},
-[ua_aa]={n="Qualquer"				,d="Qualquer alinhamento."},
+[ua_lg]={n="Ordeiro e bom"		,d="Ordeiro e bom, “O cruzado”:\n\nAge como se espera de um verdadeiro herói da justiça. Combina a determinação de enfrentar a tirania e o mal com a disciplina férrea para lutar sem trégua. Fala a verdade, cumpre a palavra empenhada, socorre os necessitados e combate as injustiças.\n\nÉ a tendência ideal para quem busca honra impecável e compaixão no coração."},
+[ua_ng]={n="Neutro e bom"		,d="Neutro e bom, “O benfeitor”:\n\nFaz o bem simplesmente porque é o certo a ser feito, dedicando-se a ajudar os outros sem se prender cegamente a leis de governantes nem a impulsos rebeldes.\n\nÉ a tendência ideal para quem quer fazer o bem com total liberdade e sem preconceitos."},
+[ua_cg]={n="Caótico e bom"		,d="Caótico e bom, “O rebelde”:\n\nOuve apenas a própria consciência e pouco se importa com o que a sociedade espera dele. Tem bom coração e é generoso, mas não suporta autoritarismos, regras burocráticas ou quem tenta mandar na vida dos outros.\n\nÉ a tendência perfeita para quem tem alma livre e coração nobre."},
+[ua_ln]={n="Ordeiro e neutro"	,d="Ordeiro e neutro, “O juiz”:\n\nAge guiado por leis estritas, tradições ou um código de honra pessoal inegociável. Para ele, a ordem, a organização e o cumprimento do dever estão acima de tudo.\n\nÉ a tendência de quem é extremamente honrado, metódico e confiável, sem cair em fanatismos."},
+[ua_nn]={n="Neutro"				,d="Neutro, “O equilibrado”:\n\nFaz o que parecer mais sensato em cada situação, sem inclinações extremas entre o bem e o mal ou entre a ordem e o caos. Prefere vizinhos e reis justos a tiranos cruéis, mas não tem vocação para ser um mártir universal.\n\nÉ a tendência de quem prefere o equilíbrio, a moderação e o caminho do meio."},
+[ua_cn]={n="Caótico e neutro"	,d="Caótico e neutro, “O espírito livre”:\n\nSegue seus próprios caprichos e vontades do momento. É o individualista por excelência: preza acima de tudo pela própria liberdade, evita autoridades e desafia tradições, sem no entanto agir como um lunático desprovido de juízo.\n\nÉ a tendência da liberdade autêntica, livre das amarras sociais."},
+[ua_le]={n="Ordeiro e mau"		,d="Ordeiro e mau, “O tirano”:\n\nToma friamente o que deseja dentro dos limites do seu código ou da lei, pouco se importando com quem é esmagado pelo caminho. Valoriza hierarquia, lealdade e ordem, jogando pelas regras mas sem nenhuma piedade ou compaixão.\n\nÉ a tendência mais perigosa porque representa o mal metódico, organizado e eficiente."},
+[ua_ne]={n="Neutro e mau"		,d="Neutro e mau, “O facínora”:\n\nFaz absolutamente tudo o que puder para benefício próprio, puro e simples. Não derrama lágrimas por ninguém que precise eliminar por lucro, esporte ou conveniência, sem lealdade a leis nem apreço pelo caos desmedido.\n\nRepresenta o egoísmo absoluto e a maldade sem filtros."},
+[ua_ce]={n="Caótico e mau"		,d="Caótico e mau, “O destruidor”:\n\nDeixa-se levar por ganância, ódio e sede descontrolada de destruição. É pavio curto, violento e traiçoeiro. Seus planos costumam ser desorganizados e a única linguagem que compreende é a força bruta.\n\nRepresenta a destruição cega da vida, da harmonia e da beleza."},
+[ua_ag]={n="Bondosa"			,d="Qualquer tendência bondosa."},
+[ua_ae]={n="Maligna"			,d="Qualquer tendência maligna."},
+[ua_al]={n="Ordeira"			,d="Qualquer tendência ordeira."},
+[ua_ac]={n="Caótica"			,d="Qualquer tendência caótica."},
+[ua_an]={n="Qualquer neutra"	,d="Qualquer tendência neutra."},
+[ua_og]={n="Não-bondosa"		,d="Qualquer tendência não-bondosa."},
+[ua_oe]={n="Não-maligna"		,d="Qualquer tendência não-maligna."},
+[ua_ol]={n="Não-ordeira"		,d="Qualquer tendência não-ordeira."},
+[ua_oc]={n="Não-caótica"		,d="Qualquer tendência não-caótica."},
+[ua_on]={n="Não-neutra"			,d="Qualquer tendência não-neutra."},
+[ua_aa]={n="Qualquer"			,d="Qualquer tendência."},
 }
 
 
 -- z_tut
 s_tuts		="Tutoriais"
-tut_arena	= "Bem-vindo à Arena"
-tut_arena_d	= [[Como recém-chegado, a maneira mais rápida de começar é usar o grupo padrão para lutar diretamente!
+tut_arena	= "Boas-vindas à Arena"
+tut_arena_d	= [[Se estiver chegando agora, a forma mais rápida de entrar na briga é escolher o grupo padrão e partir direto para o combate!
 
-Claro, você pode levar o tempo que quiser para escolher ou criar alguns personagens e montar seu próprio grupo dos sonhos primeiro.]]
+Claro que você também pode levar o tempo que quiser para criar heróis do seu jeito e montar o time dos seus sonhos.]]
 
-tut_glory	= "Privilégios de Campeão"
-tut_glory_d	= [[Quando você ganhar pontos de Glória suficientes na arena através de batalhas difíceis, pode gastar esses pontos para obter vários Privilégios de Campeão.]]
-
-
-wld_mov		= "Viagem Mundial e Passagem de Tempo"
-wld_mov_d	= [[Por padrão, o mundo está pausado. Tudo, incluindo seu grupo, está em repouso.
-
-Quando você clica em qualquer local alcançável no mapa, o tempo começa a passar, o mundo gira, e seu grupo se move automaticamente para o local alvo.
-
-Até o fim do movimento, o mundo volta a ficar imóvel.]]
+tut_glory	= "Privilégios de campeão"
+tut_glory_d	= [[Ao acumular pontos de glória suficientes nas vitórias na arena, você pode gastar esses pontos para desbloquear privilégios permanentes de campeão.]]
 
 
-combat_hlp		= "Como o Combate Funciona"
-combat_hlp_d	= [[O combate é por turnos; todos agem em ordem em um ciclo regular de rodadas.
+wld_mov		= "Viagens pelo mundo e passagem do tempo"
+wld_mov_d	= [[Por padrão, o tempo fica pausado enquanto você estuda o mapa.
 
-A atividade de cada rodada começa com o personagem com o maior resultado de iniciativa e então prossegue, em ordem, a partir daí. 
+Ao clicar em um destino alcançável, o relógio começa a andar, o mundo ganha vida e seu grupo viaja automaticamente até o local desejado.
 
-Cada personagem pode realizar duas ações por turno: mover e atacar. A tática mais comum é mover-se até um inimigo e atacar!
+Ao chegar ao destino, o tempo pausa novamente para você decidir seus próximos passos.]]
 
-Se o inimigo já está dentro do seu alcance de ataque, você pode atacá-lo diretamente, e o ataque será mais poderoso!]]
 
-cast_spl	= "Lançar uma Magia"
-cast_spl_d	= [[Além de ataques com armas, clérigos e magos podem lançar magias.
+combat_hlp		= "Como funciona o combate"
+combat_hlp_d	= [[O combate acontece por turnos, onde todos agem em rodadas ordenadas pela iniciativa.
 
-Quando o turno do conjurador começa, você pode escolher uma magia na barra de ação na parte inferior da tela para lançar.
+Cada rodada começa pelo herói ou monstro mais rápido da fila.
 
-Observação: Algumas magias poderosas, como Sono, só podem ser lançadas sem se mover.]]
+Em seu turno, você pode andar e atacar. A tática mais comum é avançar até o inimigo e desferir o golpe!
 
-tut_hard_terr	= "Terreno Difícil"
-tut_hard_terr_d	= [[Terreno com pequenos obstáculos ou alguns efeitos de magia (Teia, Graxa, etc.), e quadrados ocupados pelos seus aliados ou inimigos restritos são todos considerados como terreno difícil.
+Se o oponente já estiver no seu alcance de combate, você pode bater direto sem se mover para desferir um ataque total muito mais forte!]]
 
-Esses terrenos exigem o dobro de esforço para atravessar, e <c=g>Deslocar</c> não é permitido neles.]]
+cast_spl	= "Lançando magias"
+cast_spl_d	= [[Além de atacar com armas, clérigos e magos podem conjurar feitiços poderosos.
+
+No turno do conjurador, escolha a magia desejada na barra de ações na parte inferior da tela para lançá-la.
+
+Nota: Magias poderosas como Sono só podem ser conjuradas se você não tiver se movimentado no turno.]]
+
+tut_hard_terr	= "Terreno difícil"
+tut_hard_terr_d	= [[Áreas com entulho, espinhos, teias de aranha, poças de graxa ou quadrados ocupados por aliados e inimigos contam como terreno difícil.
+
+Esses terrenos custam o dobro de movimento para atravessar e impedem o uso do passo de ajuste.]]
 
 
 -- z_effs
 effs={
-{n="Recuo"			,d="Empurre o alvo 1 quadrado para trás."},
-{n="Golpe Abaixo"		,d="Empurre o alvo 1 quadrado para trás e caia."},
-{n="Golpe Poderoso Abaixo"	,d="Empurre o alvo 2 quadrados para trás e caia."},
+{n="Empurrão"			,d="Empurra o alvo 1 quadrado para trás."},
+{n="Derrubada"			,d="Empurra o alvo 1 quadrado para trás e o joga no chão."},
+{n="Derrubada pesada"	,d="Empurra o alvo 2 quadrados para trás e o joga no chão."},
 }

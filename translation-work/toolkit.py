@@ -13,7 +13,7 @@ import sys
 import tempfile
 import zipfile
 
-from lma_lua import quote, read
+from lma_lua import marked_literals, quote, read
 
 ROOT = Path(__file__).resolve().parent.parent
 WORK = Path('translation-work')
@@ -22,6 +22,9 @@ TOOLS = ('toolkit.py', 'lma_lua.py', 'release.py')
 BATCHES = WORK / 'translations'
 MANIFEST = BATCHES / 'manifest.json'
 PACKAGE_RECEIPT = WORK / 'developer-package.json'
+DEVELOPER_QUEUE = WORK / 'developer-queue.jsonl'
+DEVELOPER_BUILD = WORK / 'developer-build.json'
+DEVELOPER_OUTPUT = WORK / 'developer-output'
 JOURNAL = WORK / '.transaction'
 NAMES = tuple(f'{name}_text.lua' for name in
               'advt clss cmn hlp itms misc mons pwrs races skls story'.split())
@@ -219,10 +222,12 @@ def atomically(path, data):
 
 
 def managed(path):
-    return (path in {MANIFEST, PACKAGE_RECEIPT} or
+    return (path in {MANIFEST, PACKAGE_RECEIPT, DEVELOPER_QUEUE, DEVELOPER_BUILD} or
             path.parent == BATCHES and re.fullmatch(r'batch-\d{4}\.jsonl', path.name) or
             path.name in NAMES and path.parent in
-            {Path('en'), WORK / 'baseline', Path('PTBR/text/ptbr'), Path('text/ptbr')} or
+            {Path('en'), WORK / 'baseline', Path('PTBR/text/ptbr'), Path('text/ptbr'),
+             DEVELOPER_OUTPUT / 'text/ptbr'} or
+            path == DEVELOPER_OUTPUT / 'text/langs.txt' or
             path in {Path('PTBR/text/langs.txt'), Path('PTBR/build.json')})
 
 
@@ -478,7 +483,7 @@ def developer_files(overlay=None):
     return files
 
 
-def developer_package():
+def developer_source():
     receipt = json.loads(load(PACKAGE_RECEIPT))
     if developer_version(receipt['archive']) != receipt['version']:
         raise ValueError('versão do recibo divergente do nome do pacote')
@@ -496,12 +501,13 @@ def import_developer(path, dry_run):
     source_digest = digest(path.read_bytes())
     prior = json.loads(load(PACKAGE_RECEIPT)) if relative(PACKAGE_RECEIPT).exists() else None
     if prior:
+        developer_source()
         order = tuple(int(part) for part in version.split('.'))
         prior_order = tuple(int(part) for part in prior['version'].split('.'))
         if order == prior_order:
             if version != prior['version'] or source_digest != prior['sha256']:
                 raise ValueError('já existe um pacote diferente com essa versão')
-            developer_package()
+            developer_source()
             print(f'Pacote {version} já importado.')
             return
         if order < prior_order:
@@ -519,21 +525,166 @@ def import_developer(path, dry_run):
         else:
             rows[key].update(incoming_ptbr=entry['ptbr'], status='review')
     installable = developer_files(files)
-    for name in NAMES:
-        if not lua(installable[f'text/ptbr/{name}'], name)[1]:
-            raise ValueError(f'{name}: arquivo sem literais de localização')
+    previous_queue = read_developer_queue() if relative(DEVELOPER_QUEUE).exists() else {}
+    queue = developer_queue(installable, previous_queue)
     receipt = {'version': version, 'archive': path.name, 'sha256': source_digest,
                'files': {name: digest(canonical(data)) for name, data in files.items()},
                'installable': {name: digest(data) for name, data in installable.items()},
                'without_source': sorted(missing)}
     if not dry_run:
+        backup = {f'text/ptbr/{name}': load(Path('text/ptbr') / name) for name in NAMES}
+        for path in (PACKAGE_RECEIPT, DEVELOPER_QUEUE):
+            if relative(path).exists():
+                backup[path.as_posix()] = load(path)
+        atomically(JOURNAL / 'developer-backup.zip', zip_bytes(backup))
         changes = batch_changes(batches)
         changes.update({Path('text/ptbr') / name: data for name, data in files.items()
                         if canonical(load(Path('text/ptbr') / name)) != canonical(data)})
         changes[PACKAGE_RECEIPT] = json_bytes(receipt)
+        changes[DEVELOPER_QUEUE] = developer_queue_bytes(queue)
         transaction(changes)
     print(json.dumps({'version': version, 'tag': f'v{version}', 'dry_run': dry_run,
-                      'files': sorted(files), 'without_source': len(missing)}, ensure_ascii=True))
+                      'files': sorted(files), 'without_source': len(missing),
+                      'pending_markers': sum(row['status'] == 'pending' for row in queue.values())},
+                     ensure_ascii=True))
+
+
+def developer_queue(files, prior):
+    rows = {}
+    for name in NAMES:
+        text, literals = lua(files[f'text/ptbr/{name}'], name)
+        if not literals:
+            raise ValueError(f'{name}: arquivo sem literais de localização')
+        try:
+            marked = marked_literals(text, literals)
+        except ValueError as exc:
+            raise ValueError(f'{name}: {exc}') from exc
+        for key, reasons in marked.items():
+            identity = f'{name}:{key}'
+            literal = literals[key]
+            row = {'id': identity, 'source': literal.value, 'line': literal.line,
+                   'markers': reasons, 'context': context(text, literal), 'status': 'pending'}
+            previous = prior.get(identity)
+            if (previous and previous['source'] == literal.value
+                    and previous['context'] == row['context']
+                    and previous['status'] == 'approved'):
+                row.update(status='approved', ptbr=previous['ptbr'])
+                if previous.get('keep'):
+                    row['keep'] = True
+            rows[identity] = row
+    return rows
+
+
+def developer_queue_bytes(rows):
+    return b''.join(json_bytes(row) for row in rows.values())
+
+
+def valid_developer_translation(source, value):
+    named_slots = re.compile(r'\{[a-zA-Z_][a-zA-Z_0-9]*\}')
+    return (valid_translation({'en': source}, value)
+            and Counter(named_slots.findall(source)) == Counter(named_slots.findall(value)))
+
+
+def read_developer_queue():
+    rows = {}
+    for line in load(DEVELOPER_QUEUE).splitlines():
+        row = json.loads(line)
+        identity = row['id']
+        if identity in rows or row['status'] not in {'pending', 'approved'}:
+            raise ValueError(f'fila z_new inválida: {identity}')
+        if row['status'] == 'approved' and (
+            not valid_developer_translation(row['source'], row.get('ptbr'))
+            or (row['ptbr'] == row['source'] and row.get('keep') is not True)
+        ):
+            raise ValueError(f'PT-BR inválido para {identity}')
+        rows[identity] = row
+    return rows
+
+
+def developer_state():
+    receipt, files = developer_source()
+    queue = read_developer_queue()
+    if developer_queue(files, queue) != queue:
+        raise ValueError('fila z_new divergente do pacote original')
+    return receipt, files, queue
+
+
+def apply_developer(path):
+    receipt, _, queue = developer_state()
+    seen = set()
+    for line in path.read_bytes().splitlines():
+        edit = json.loads(line)
+        key = edit['id']
+        row = queue.get(key)
+        if (key in seen or not row or edit.get('version') != receipt['version']
+                or edit.get('source') != row['source'] or edit.get('previous_ptbr') != row.get('ptbr')
+                or not valid_developer_translation(row['source'], edit.get('ptbr'))):
+            raise ValueError(f'alteração z_new inválida ou desatualizada: {key}')
+        if edit['ptbr'] == row['source'] and edit.get('keep') is not True:
+            raise ValueError(f'confirme keep=true para manter o texto existente: {key}')
+        row.update(status='approved', ptbr=edit['ptbr'])
+        if edit['ptbr'] == row['source']:
+            row['keep'] = True
+        else:
+            row.pop('keep', None)
+        seen.add(key)
+    data = developer_queue_bytes(queue)
+    if canonical(load(DEVELOPER_QUEUE)) != data:
+        transaction({DEVELOPER_QUEUE: data})
+
+
+def render_developer(files, queue):
+    pending = sum(row['status'] != 'approved' for row in queue.values())
+    if pending:
+        raise ValueError(f'build bloqueado: {pending} entradas z_new pendentes')
+    output = dict(files)
+    for name in NAMES:
+        path = f'text/ptbr/{name}'
+        raw = files[path]
+        text, literals = lua(raw, name)
+        expected = {}
+        for key, literal in reversed(literals.items()):
+            row = queue.get(f'{name}:{key}')
+            if row and row['ptbr'] != literal.value:
+                expected[key] = row['ptbr']
+                text = text[:literal.start] + quote(row['ptbr']) + text[literal.end:]
+        if not expected:
+            continue
+        output[path] = (b'\\xef\\xbb\\xbf' if raw.startswith(b'\\xef\\xbb\\xbf') else b'') + text.encode()
+        _, parsed = lua(output[path], name)
+        if parsed.keys() != literals.keys() or any(
+            parsed[key].value != expected.get(key, literal.value)
+            for key, literal in literals.items()
+        ):
+            raise ValueError(f'reconstrução z_new divergente: {name}')
+    return output
+
+
+def developer_build_receipt(receipt, queue, output):
+    return {'version': receipt['version'], 'archive_sha256': receipt['sha256'],
+            'queue_sha256': digest(developer_queue_bytes(queue)),
+            'files': {name: digest(data) for name, data in output.items()}}
+
+
+def build_developer():
+    receipt, files, queue = developer_state()
+    output = render_developer(files, queue)
+    changes = {DEVELOPER_OUTPUT / name: data for name, data in output.items()}
+    changes[DEVELOPER_BUILD] = json_bytes(developer_build_receipt(receipt, queue, output))
+    transaction({path: data for path, data in changes.items()
+                 if not relative(path).exists() or load(path) != data})
+    print(f"Build PT-BR {receipt['version']} pronto para publicar.")
+
+
+def developer_package():
+    receipt, files, queue = developer_state()
+    output = render_developer(files, queue)
+    built = json.loads(load(DEVELOPER_BUILD))
+    if built != developer_build_receipt(receipt, queue, output):
+        raise ValueError('build z_new desatualizado; execute build-developer')
+    if any(load(DEVELOPER_OUTPUT / name) != data for name, data in output.items()):
+        raise ValueError('arquivos do build z_new divergentes')
+    return receipt, output
 
 
 def initialize(version):
@@ -688,7 +839,7 @@ def package(path):
     write_zip(path, verify_output())
 
 
-def write_zip(path, files):
+def zip_bytes(files):
     buffer = io.BytesIO()
     with zipfile.ZipFile(buffer, 'w') as bundle:
         for name, data in sorted(files.items()):
@@ -696,8 +847,13 @@ def write_zip(path, files):
     with zipfile.ZipFile(buffer) as bundle:
         if set(bundle.namelist()) != files.keys() or bundle.testzip() is not None:
             raise ValueError('ZIP gerado inválido')
+    return buffer.getvalue()
+
+
+def write_zip(path, files):
+    data = zip_bytes(files)
     with path.open('xb') as file:
-        file.write(buffer.getvalue())
+        file.write(data)
 
 
 def verify_toolchain():
@@ -747,12 +903,15 @@ def main():
     import_parser = commands.add_parser('import-developer')
     import_parser.add_argument('archive', type=Path)
     import_parser.add_argument('--dry-run', action='store_true')
+    commands.add_parser('developer-apply').add_argument('payload', type=Path)
+    commands.add_parser('developer-status')
+    commands.add_parser('build-developer')
     commands.add_parser('apply').add_argument('payload', type=Path)
     commands.add_parser('package').add_argument('output', type=Path)
     for name in ('check', 'status', 'resume', 'build', 'verify-output', 'doctor', 'recover'):
         commands.add_parser(name)
     args = parser.parse_args()
-    writers = {'init', 'update-sources', 'sync', 'apply', 'build', 'recover', 'gc', 'import-developer'}
+    writers = {'init', 'update-sources', 'sync', 'apply', 'build', 'recover', 'gc', 'import-developer', 'developer-apply', 'build-developer'}
     lock = exclusive() if args.command in writers and not getattr(args, 'dry_run', False) else None
     try:
         if lock and args.command != 'gc':
@@ -769,6 +928,15 @@ def main():
             review_ptbr(args.archive)
         elif args.command == 'import-developer':
             import_developer(args.archive, args.dry_run)
+        elif args.command == 'developer-apply':
+            apply_developer(args.payload)
+        elif args.command == 'build-developer':
+            build_developer()
+        elif args.command == 'developer-status':
+            receipt, _, queue = developer_state()
+            counts = Counter(row['status'] for row in queue.values())
+            print(json.dumps({'version': receipt['version'], 'queue': DEVELOPER_QUEUE.as_posix(),
+                              'counts': dict(counts)}, ensure_ascii=True))
         elif args.command == 'apply':
             apply(args.payload)
         elif args.command == 'build':

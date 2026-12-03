@@ -3,7 +3,7 @@ name: Publicar pacote PT-BR do desenvolvedor
 on:
   push:
     branches: [main]
-    paths: ['translation-work/developer-package.json']
+    paths: ['translation-work/developer-build.json']
 
 permissions:
   contents: read

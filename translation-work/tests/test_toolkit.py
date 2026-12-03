@@ -74,7 +74,7 @@ class ToolkitTests(unittest.TestCase):
             toolkit.archive(self.bundle('../advt_text.lua', b'bad'))
         output = io.StringIO()
         with contextlib.redirect_stdout(output):
-            toolkit.review_ptbr(self.bundle(toolkit.NAMES[0], b'name = "Oi %d"\nnew = "Nova"\n'))
+            toolkit.review_ptbr(self.bundle(toolkit.NAMES[0], b'name = "Oi %d"\nnew = "Nova" -- z_new\n'))
         self.assertEqual(json.loads(output.getvalue())['counts'],
                          {'candidate': 1, 'without-source': 1})
         toolkit.checked()
@@ -111,7 +111,7 @@ class ToolkitTests(unittest.TestCase):
         from types import SimpleNamespace
 
         member = toolkit.NAMES[0]
-        archive = self.bundle(member, b'name = "Oi %d"\nnew = "Nova"\n')
+        archive = self.bundle(member, b'name = "Oi %d"\nnew = "New" -- z_new\n')
         target = archive.with_name('bp_0.93.02.zip')
         archive.rename(target)
         with contextlib.redirect_stdout(io.StringIO()):
@@ -119,11 +119,23 @@ class ToolkitTests(unittest.TestCase):
             self.assertFalse((self.root / toolkit.PACKAGE_RECEIPT).exists())
             toolkit.import_developer(target, False)
             toolkit.import_developer(target, False)
+        receipt, raw, queue = toolkit.developer_state()
+        key = f'{member}:new/#0'
+        self.assertEqual(list(queue), [key])
+        self.assertEqual(queue[key]['source'], 'New')
+        with self.assertRaisesRegex(ValueError, '1 entradas z_new pendentes'):
+            toolkit.build_developer()
+        self.assertFalse((self.root / toolkit.DEVELOPER_BUILD).exists())
+        payload = self.root / 'developer.jsonl'
+        payload.write_bytes(toolkit.json_bytes({'id': key, 'version': '0.93.02',
+                                                'source': 'New', 'ptbr': 'Nova'}))
+        toolkit.apply_developer(payload)
+        toolkit.build_developer()
         receipt, files = toolkit.developer_package()
         self.assertEqual(receipt['version'], '0.93.02')
         self.assertEqual(len(files), 12)
         self.assertEqual(receipt['without_source'], [f'{member}:new/#0'])
-        self.assertEqual(files[f'text/ptbr/{member}'], b'name = "Oi %d"\nnew = "Nova"\n')
+        self.assertEqual(files[f'text/ptbr/{member}'], b'name = "Oi %d"\nnew = "Nova" -- z_new\n')
         previous = dict(files)
         previous[f'text/ptbr/{member}'] = b'name = "Ola %d"\nremoved = "Antigo"\n'
         commit = 'a' * 40
@@ -136,7 +148,8 @@ class ToolkitTests(unittest.TestCase):
             if command[:2] == ('git', 'rev-parse'):
                 data = commit.encode()
             elif command[:2] == ('git', 'show'):
-                data = toolkit.load(toolkit.PACKAGE_RECEIPT)
+                path = command[-1].split(':', 1)[1]
+                data = toolkit.load(Path(path))
             elif command[:3] == ('gh', 'release', 'create'):
                 self.assertEqual(command[3], 'v0.93.02')
                 self.assertEqual(Path(command[4]).name, 'PTBR.zip')
@@ -168,6 +181,31 @@ class ToolkitTests(unittest.TestCase):
                 release.publish()
         self.assertEqual(releases, ['v0.93.02'])
         self.assertIn('version=0.93.02', output.read_text())
+
+    def test_marker_scope_count_multiline_and_literal(self):
+        from lma_lua import marked_literals, read
+
+        source = (
+            b'unmarked = "literal z_new"\n'
+            b'-- z_new 2\n'
+            b'one = [[first\nsecond]]\n'
+            b'two = "second entry"\n'
+            b'outside = "outside"\n'
+            b'start = "start" -- z_new2 b\n'
+            b'inside = "inside"\n'
+            b'finish = "finish" -- z_new2 e\n'
+            b'final = [[multi\nline]] -- z_new verb\n'
+        )
+        text, literals = read(source)
+        marks = marked_literals(text, literals)
+        self.assertEqual(set(marks), {f'{name}/#0' for name in
+                         ('one', 'two', 'start', 'inside', 'finish', 'final')})
+        self.assertEqual(marks['final/#0'][0]['hint'], 'verb')
+        self.assertFalse(toolkit.valid_developer_translation('Kill monsters in {dst}', 'Elimine os monstros'))
+        self.assertTrue(toolkit.valid_developer_translation('Kill monsters in {dst}', 'Elimine os monstros em {dst}'))
+        text, literals = read(source + b'-- z_new b\n')
+        with self.assertRaisesRegex(ValueError, 'sem fechamento'):
+            marked_literals(text, literals)
 
     def test_gc_preview_preserves_active_journal(self):
         leftover = toolkit.JOURNAL / '0'

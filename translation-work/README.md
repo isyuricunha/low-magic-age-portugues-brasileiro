@@ -21,13 +21,18 @@ Pacotes podem conter apenas alguns arquivos e podem vir em idiomas diferentes. C
 
 A migração associa o PT-BR legado às chaves do inglês disponível. `legacy` indica reaproveitamento com verificações estruturais, `review` exige avaliação humana e `pending` indica entrada sem versão PT-BR aceita. Alterações no original mantêm até cinco revisões por entrada, além do histórico Git. Uma chave só presente no pacote PT-BR precisa da fonte inglesa correspondente antes de integrar os lotes.
 
-### Publicar um pacote do desenvolvedor
+### Traduzir uma atualização do desenvolvedor
 
-1. Rode `python3 -B translation-work/toolkit.py import-developer CAMINHO/bp_X.Y.Z.7z --dry-run` para conferir os arquivos, a versão detectada e a tag.
-2. Repita sem `--dry-run` para sobrepor os arquivos recebidos em `text/ptbr/` e registrar as diferenças para revisão nos lotes.
-3. Faça commit dos arquivos atualizados e do [recibo](developer-package.json), depois envie para `main`. O GitHub Actions cria uma release normal marcada como **Latest**, na tag extraída do nome. Por exemplo, `bp_0.93.02.7z` gera `v0.93.02` com um único `PTBR.zip`. O changelog compara o ZIP novo com o último publicado e lista, por área, os textos adicionados, alterados e removidos. A integração existente envia o ZIP ao Nexus Mods.
+1. Antes de importar, salve no Git o estado atual da tradução e das revisões. Guarde o pacote recebido como referência.
+2. Rode `python3 -B translation-work/toolkit.py import-developer "CAMINHO/bp_X.Y.Z.7z" --dry-run` para conferir a versão, os arquivos presentes e a quantidade de entradas marcadas. Repita sem `--dry-run` para aceitar a sobreposição. A importação guarda uma cópia local da fonte e da fila anteriores em `.transaction/developer-backup.zip`.
+3. Rode `python3 -B translation-work/toolkit.py developer-status`. A [fila de tradução](developer-queue.jsonl) mostra o texto recebido, a chave nativa, as linhas, as marcações e o contexto. Ela inclui `z_new`, `z_new N`, os intervalos `z_new b` a `z_new e` e os intervalos numerados observados no pacote. Uma linha marcada pode conter mais de um texto.
+4. Traduza os itens pendentes em um JSONL UTF-8. Para cada decisão, inclua `id`, `version`, `source`, `previous_ptbr` (ou `null`) e `ptbr`. Se o texto recebido já estiver correto em português ou for um nome que deve ser mantido, copie o valor original e confirme com `keep: true`. Rode `python3 -B translation-work/toolkit.py developer-apply CAMINHO.jsonl` para validar e registrar as decisões.
+5. Com a fila concluída, rode `python3 -B translation-work/toolkit.py build-developer`. O comando recompõe os Lua a partir do pacote recebido, preserva os identificadores e gera os 12 arquivos instaláveis em `developer-output/text/`, com um recibo de build. O build falha se alguma entrada marcada estiver pendente.
+6. Faça commit das alterações e envie para `main`. O workflow é acionado pelo recibo do **build concluído**, valida a fila e os hashes, gera `PTBR.zip` e publica uma release normal marcada como **Latest**. A versão vem do pacote e o changelog compara os arquivos instaláveis com o ZIP anterior. A integração existente envia o ZIP ao Nexus Mods.
 
-A versão mantém os zeros do nome recebido. Reimportar o mesmo pacote é uma operação sem alterações. Um conteúdo diferente com a mesma versão é rejeitado para preservar a tag e o ZIP publicados. Os pacotes do desenvolvedor podem conter trechos em inglês. As chaves sem original inglês ficam no recibo e bloqueiam o build completo dos lotes até que a fonte correspondente seja integrada.
+A toolkit rejeita um pacote diferente com a mesma versão e reaproveita uma aprovação somente quando o texto e o contexto coincidem. As marcações ficam preservadas como comentários no Lua. Os arquivos recebidos em `text/ptbr/` servem de fonte para a tradução e a saída revisada fica em outro diretório. As entradas novas em inglês podem existir apenas no pacote recebido e entram na fila mesmo sem correspondência em `en/`.
+
+A versão `0.93.01` já tinha sido publicada antes da descoberta das marcações. O build revisado, quando concluído, será publicado em `v0.93.01-r1`. Os próximos pacotes seguem a tag do nome recebido, como `v0.93.02`.
 
 ## Revisão e build
 
@@ -38,7 +43,7 @@ Cada linha JSONL tem `id`, `en`, `line`, `context` e `status`, com `ptbr` quando
 - `verify-output` checa os hashes e a origem do build. `package PTBR.zip` inclui somente a árvore `text/` validada.
 - Depois de uma interrupção, execute `recover` para concluir a transação gravada. Há um diário local para a operação em andamento. A toolkit escreve apenas os lotes alterados, apaga a carga do diário após concluir e usa Git para recuperar estados concluídos. Use `gc --dry-run` para medir arquivos de preparação órfãos e `gc` para removê-los. A limpeza é bloqueada com um diário ativo.
 
-O comando `package` empacota localmente o build completo dos lotes. A publicação automática acompanha o recibo do pacote recebido. Se o GitHub publicar e o Nexus falhar, reexecute somente o job Nexus que falhou e confira a versão na página do mod.
+O comando `package` empacota localmente o build completo dos lotes. A publicação automática acompanha o recibo do build revisado do pacote do desenvolvedor. Se o GitHub publicar e o Nexus falhar, reexecute somente o job Nexus que falhou e confira a versão na página do mod.
 
 ## Formato nativo
 

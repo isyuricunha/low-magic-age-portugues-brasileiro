@@ -8,7 +8,8 @@ import tempfile
 import zipfile
 
 from toolkit import (
-    MAX_FILE, NAMES, PACKAGE_RECEIPT, ROOT, canonical, developer_package, lua, write_zip,
+    DEVELOPER_BUILD, MAX_FILE, NAMES, PACKAGE_RECEIPT, ROOT, canonical, developer_package,
+    load, lua, write_zip,
 )
 
 CATEGORIES = dict(zip(NAMES, (
@@ -73,6 +74,11 @@ def changelog(files, previous):
     return changes
 
 
+def release_tag(receipt):
+    base = f"v{receipt['version']}"
+    return f'{base}-r1' if receipt.get('previously_published_unreviewed') else base
+
+
 def notes(repository, receipt, files, previous_tag, previous):
     if previous is None:
         entries = [f'- **{CATEGORIES[name]}** — arquivo recebido do desenvolvedor.'
@@ -81,12 +87,12 @@ def notes(repository, receipt, files, previous_tag, previous):
     else:
         entries = changelog(files, previous)
         comparison = (f"\n[Comparar com {previous_tag}]({repository}/compare/"
-                      f"{previous_tag}...v{receipt['version']})\n")
+                      f"{previous_tag}...{release_tag(receipt)})\n")
     updates = '\n'.join(entries) or 'O conteúdo instalável é igual ao da versão anterior.'
     return (
         f"## Low Magic Age {receipt['version']} em português brasileiro\n\n"
         f"### O que mudou\n\n{updates}\n{comparison}\n"
-        f"Alguns trechos podem estar em inglês.\n\n"
+        f"Os trechos marcados pelo desenvolvedor passaram pela revisão de tradução.\n\n"
         f"### Instalação\n\nBaixe **PTBR.zip** e siga o "
         f"[guia de instalação]({repository}#instalação).\n\n"
         f"[Comunidade Vai Brasil no Discord](https://discord.gg/uFEwSMwUYb)\n"
@@ -106,11 +112,12 @@ def publish():
     receipt, files = developer_package()
     run('git', 'fetch', 'origin', 'refs/heads/main')
     remote = run('git', 'show', f'FETCH_HEAD:{PACKAGE_RECEIPT.as_posix()}').stdout
-    if json.loads(remote) != receipt:
+    remote_build = run('git', 'show', f'FETCH_HEAD:{DEVELOPER_BUILD.as_posix()}').stdout
+    if json.loads(remote) != receipt or json.loads(remote_build) != json.loads(load(DEVELOPER_BUILD)):
         print('Publicação ignorada: main já tem outro pacote.')
         return
     version = receipt['version']
-    tag = f'v{version}'
+    tag = release_tag(receipt)
     commit = run('git', 'rev-parse', 'HEAD').stdout.decode().strip()
     repository = f"{os.environ['GITHUB_SERVER_URL']}/{os.environ['GITHUB_REPOSITORY']}"
     view = ('gh', 'release', 'view', tag, '--json', 'assets,isDraft,isPrerelease')
@@ -132,10 +139,10 @@ def publish():
         archive = temp / 'PTBR.zip'
         write_zip(archive, files)
         run('gh', 'release', 'create', tag, str(archive), '--target', commit,
-            '--title', f'PT-BR {version}', '--notes-file', str(body), '--latest')
+            '--title', f'PT-BR {tag[1:]}', '--notes-file', str(body), '--latest')
         verify_release(tag, json.loads(run(*view).stdout), files, temp / 'verification')
     with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
-        out.write(f'published=true\nversion={version}\n')
+        out.write(f'published=true\nversion={tag[1:]}\n')
         out.write(f'nexus_description=Atualizacao PT-BR para Low Magic Age {version}.\n')
 
 

@@ -156,3 +156,66 @@ def read(data):
         line = original.count('\n', 0, offset) + 1
         raise ValueError(f'linha {line}: {exc}') from exc
     return original, entries
+
+NEW_MARKER = re.compile(r'\bz_new(?:(?P<variant>\d+))?\b(?:[ \t]+(?P<argument>[be]|\d+)\b)?')
+
+
+def marked_literals(text, literals):
+    """Resolve developer comments against parsed Lua literals, never string contents."""
+    blocks = {}
+    end_lines = {}
+    for key, literal in literals.items():
+        if literal.value.strip():
+            blocks.setdefault(literal.line, []).append(key)
+            end_lines[key] = text.count('\n', 0, literal.end) + 1
+    lines = sorted(blocks)
+    selected = {}
+    opened = {}
+
+    def select(start, end, reason):
+        hits = [key for line in lines if line <= end for key in blocks[line]
+                if end_lines[key] >= start]
+        if not hits:
+            raise ValueError(f'linha {reason["line"]}: z_new sem texto associado')
+        for key in hits:
+            selected.setdefault(key, []).append(reason)
+
+    for token in TOKEN.finditer(text):
+        if token.lastgroup not in {'comment', 'block'}:
+            continue
+        for marker in NEW_MARKER.finditer(token[0]):
+            line = text.count('\n', 0, token.start() + marker.start()) + 1
+            tag = 'z_new' + (marker['variant'] or '')
+            argument = marker['argument']
+            reason = {'line': line, 'tag': tag + (f' {argument}' if argument else '')}
+            hint = token[0][marker.end():].strip()
+            if hint:
+                reason['hint'] = hint
+            line_start = text.rfind('\n', 0, token.start()) + 1
+            inline = bool(text[line_start:token.start()].strip())
+            if argument == 'b':
+                if tag in opened:
+                    raise ValueError(f'linha {line}: {tag} b repetido')
+                opened[tag] = (line if inline else line + 1, reason)
+            elif argument == 'e':
+                if tag not in opened:
+                    raise ValueError(f'linha {line}: {tag} e sem abertura')
+                start, opening = opened.pop(tag)
+                select(start, line if inline else line - 1, opening)
+            elif argument:
+                count = int(argument)
+                following = [block for block in lines if block > line][:count]
+                if not count or len(following) != count:
+                    raise ValueError(f'linha {line}: contagem z_new fora do arquivo')
+                select(following[0], following[-1], reason)
+            elif inline:
+                select(line, line, reason)
+            else:
+                following = next((block for block in lines if block > line), None)
+                if following is None:
+                    raise ValueError(f'linha {line}: z_new sem próximo texto')
+                select(following, following, reason)
+    if opened:
+        opening = next(iter(opened.values()))[1]
+        raise ValueError(f'linha {opening["line"]}: {opening["tag"]} sem fechamento')
+    return selected

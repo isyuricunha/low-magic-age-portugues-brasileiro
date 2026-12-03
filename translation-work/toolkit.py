@@ -21,7 +21,7 @@ TOOLCHAIN = WORK / 'toolchain.json'
 TOOLS = ('toolkit.py', 'lma_lua.py', 'release.py')
 BATCHES = WORK / 'translations'
 MANIFEST = BATCHES / 'manifest.json'
-PACKAGE_RECEIPT = WORK / 'package-0.93.01.json'
+PACKAGE_RECEIPT = WORK / 'developer-package.json'
 JOURNAL = WORK / '.transaction'
 NAMES = tuple(f'{name}_text.lua' for name in
               'advt clss cmn hlp itms misc mons pwrs races skls story'.split())
@@ -426,10 +426,8 @@ def update(args):
     print(json.dumps(report, ensure_ascii=True, indent=2))
 
 
-def review_ptbr(path):
-    manifest, _, _, accepted = checked()
+def compare_ptbr(files, accepted, version, include_source_matches=False):
     changes = []
-    files = archive(path)
     for name, data in files.items():
         text, literals = lua(data, name)
         for key, literal in literals.items():
@@ -437,7 +435,9 @@ def review_ptbr(path):
                 continue
             identity = f'{name}:{key}'
             row = accepted.get(identity)
-            if row and literal.value in {row.get('ptbr'), row['en']}:
+            if row and (literal.value == row.get('ptbr') or
+                        (literal.value == row['en'] and
+                         (not include_source_matches or not row.get('ptbr')))):
                 continue
             if not row:
                 kind = 'without-source'
@@ -447,12 +447,93 @@ def review_ptbr(path):
                 kind = 'markers-review'
             else:
                 kind = 'candidate'
-            changes.append({'kind': kind, 'id': identity, 'version': manifest['version'],
+            changes.append({'kind': kind, 'id': identity, 'version': version,
                             'line': literal.line, 'en': row['en'] if row else None,
                             'previous_ptbr': row.get('ptbr') if row else None,
                             'ptbr': literal.value, 'context': context(text, literal)})
+    return changes
+
+
+def review_ptbr(path):
+    manifest, _, _, rows = checked()
+    files = archive(path)
+    changes = compare_ptbr(files, rows, manifest['version'])
     print(json.dumps({'files': sorted(files), 'counts': dict(Counter(
         row['kind'] for row in changes)), 'entries': changes}, ensure_ascii=True, indent=2))
+
+
+def developer_version(name):
+    match = re.fullmatch(r'bp_([0-9]+\.[0-9]+\.[0-9]+)\.(?:7z|zip)', name, re.IGNORECASE)
+    if not match:
+        raise ValueError('nome esperado: bp_X.Y.Z.7z ou bp_X.Y.Z.zip')
+    return match[1]
+
+
+def developer_files(overlay=None):
+    overlay = overlay or {}
+    files = {'text/langs.txt': canonical(load(Path('text/langs.txt')))}
+    for name in NAMES:
+        path = f'text/ptbr/{name}'
+        files[path] = canonical(overlay[name] if name in overlay else load(Path(path)))
+    return files
+
+
+def developer_package():
+    receipt = json.loads(load(PACKAGE_RECEIPT))
+    if developer_version(receipt['archive']) != receipt['version']:
+        raise ValueError('versão do recibo divergente do nome do pacote')
+    files = developer_files()
+    if receipt['installable'] != {name: digest(data) for name, data in files.items()}:
+        raise ValueError('arquivos instaláveis divergentes do recibo')
+    for name in NAMES:
+        if not lua(files[f'text/ptbr/{name}'], name)[1]:
+            raise ValueError(f'{name}: arquivo sem literais de localização')
+    return receipt, files
+
+
+def import_developer(path, dry_run):
+    version = developer_version(path.name)
+    source_digest = digest(path.read_bytes())
+    prior = json.loads(load(PACKAGE_RECEIPT)) if relative(PACKAGE_RECEIPT).exists() else None
+    if prior:
+        order = tuple(int(part) for part in version.split('.'))
+        prior_order = tuple(int(part) for part in prior['version'].split('.'))
+        if order == prior_order:
+            if version != prior['version'] or source_digest != prior['sha256']:
+                raise ValueError('já existe um pacote diferente com essa versão')
+            developer_package()
+            print(f'Pacote {version} já importado.')
+            return
+        if order < prior_order:
+            raise ValueError(f"pacote anterior à versão importada {prior['version']}")
+    files = archive(path)
+    manifest, batches, _, rows = checked()
+    entries = compare_ptbr(files, rows, manifest['version'], include_source_matches=True)
+    incoming_keys = files.keys()
+    missing = {key for key in (prior or {}).get('without_source', [])
+               if key.split(':', 1)[0] not in incoming_keys and key not in rows}
+    for entry in entries:
+        key = entry['id']
+        if entry['kind'] == 'without-source':
+            missing.add(key)
+        else:
+            rows[key].update(incoming_ptbr=entry['ptbr'], status='review')
+    installable = developer_files(files)
+    for name in NAMES:
+        if not lua(installable[f'text/ptbr/{name}'], name)[1]:
+            raise ValueError(f'{name}: arquivo sem literais de localização')
+    receipt = {'version': version, 'archive': path.name, 'sha256': source_digest,
+               'files': {name: digest(canonical(data)) for name, data in files.items()},
+               'installable': {name: digest(data) for name, data in installable.items()},
+               'without_source': sorted(missing)}
+    if not dry_run:
+        changes = batch_changes(batches)
+        changes.update({Path('text/ptbr') / name: data for name, data in files.items()
+                        if canonical(load(Path('text/ptbr') / name)) != canonical(data)})
+        changes[PACKAGE_RECEIPT] = json_bytes(receipt)
+        transaction(changes)
+    print(json.dumps({'version': version, 'tag': f'v{version}', 'dry_run': dry_run,
+                      'files': sorted(files), 'without_source': len(missing)}, ensure_ascii=True))
 
 
 def initialize(version):
@@ -604,7 +685,10 @@ def verify_output():
 
 
 def package(path):
-    files = verify_output()
+    write_zip(path, verify_output())
+
+
+def write_zip(path, files):
     buffer = io.BytesIO()
     with zipfile.ZipFile(buffer, 'w') as bundle:
         for name, data in sorted(files.items()):
@@ -660,12 +744,15 @@ def main():
             update_parser.set_defaults(archive=None, game_root=None)
     commands.add_parser('gc').add_argument('--dry-run', action='store_true')
     commands.add_parser('review-ptbr').add_argument('archive', type=Path)
+    import_parser = commands.add_parser('import-developer')
+    import_parser.add_argument('archive', type=Path)
+    import_parser.add_argument('--dry-run', action='store_true')
     commands.add_parser('apply').add_argument('payload', type=Path)
     commands.add_parser('package').add_argument('output', type=Path)
     for name in ('check', 'status', 'resume', 'build', 'verify-output', 'doctor', 'recover'):
         commands.add_parser(name)
     args = parser.parse_args()
-    writers = {'init', 'update-sources', 'sync', 'apply', 'build', 'recover', 'gc'}
+    writers = {'init', 'update-sources', 'sync', 'apply', 'build', 'recover', 'gc', 'import-developer'}
     lock = exclusive() if args.command in writers and not getattr(args, 'dry_run', False) else None
     try:
         if lock and args.command != 'gc':
@@ -680,6 +767,8 @@ def main():
             update(args)
         elif args.command == 'review-ptbr':
             review_ptbr(args.archive)
+        elif args.command == 'import-developer':
+            import_developer(args.archive, args.dry_run)
         elif args.command == 'apply':
             apply(args.payload)
         elif args.command == 'build':

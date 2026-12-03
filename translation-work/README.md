@@ -21,9 +21,13 @@ Pacotes podem conter apenas alguns arquivos e podem vir em idiomas diferentes. C
 
 A migração associa o PT-BR legado às chaves do inglês disponível. `legacy` indica reaproveitamento com verificações estruturais, `review` exige avaliação humana e `pending` indica entrada sem versão PT-BR aceita. Alterações no original mantêm até cinco revisões por entrada, além do histórico Git. Uma chave só presente no pacote PT-BR precisa da fonte inglesa correspondente antes de integrar os lotes.
 
-### Pacote 0.93.01
+### Publicar um pacote do desenvolvedor
 
-Os cinco Lua recebidos foram aplicados em `text/ptbr/`. O [recibo](package-0.93.01.json) registra a origem e as 130 chaves ainda sem correspondência em `en/`. O build completo exige essas chaves na fonte inglesa. Três entradas com trechos em inglês ficaram em revisão nos lotes, com o conteúdo do pacote guardado em `incoming_ptbr`.
+1. Rode `python3 -B translation-work/toolkit.py import-developer CAMINHO/bp_X.Y.Z.7z --dry-run` para conferir os arquivos, a versão detectada e a tag.
+2. Repita sem `--dry-run` para sobrepor os arquivos recebidos em `text/ptbr/` e registrar as diferenças para revisão nos lotes.
+3. Faça commit dos arquivos atualizados e do [recibo](developer-package.json), depois envie para `main`. O GitHub Actions cria uma release normal marcada como **Latest**, na tag extraída do nome. Por exemplo, `bp_0.93.02.7z` gera `v0.93.02` com um único `PTBR.zip`. A integração existente envia o ZIP ao Nexus Mods.
+
+A versão mantém os zeros do nome recebido. Reimportar o mesmo pacote é uma operação sem alterações. Um conteúdo diferente com a mesma versão é rejeitado para preservar a tag e o ZIP publicados. Os pacotes do desenvolvedor podem conter trechos em inglês. As chaves sem original inglês ficam no recibo e bloqueiam o build completo dos lotes até que a fonte correspondente seja integrada.
 
 ## Revisão e build
 
@@ -34,7 +38,7 @@ Cada linha JSONL tem `id`, `en`, `line`, `context` e `status`, com `ptbr` quando
 - `verify-output` checa os hashes e a origem do build. `package PTBR.zip` inclui somente a árvore `text/` validada.
 - Depois de uma interrupção, execute `recover` para concluir a transação gravada. Há um diário local para a operação em andamento. A toolkit escreve apenas os lotes alterados, apaga a carga do diário após concluir e usa Git para recuperar estados concluídos. Use `gc --dry-run` para medir arquivos de preparação órfãos e `gc` para removê-los. A limpeza é bloqueada com um diário ativo.
 
-Commits que alteram `PTBR/` em `main` acionam o workflow. Ele valida, publica um único `PTBR.zip` no GitHub e encaminha o ZIP ao Nexus Mods com o segredo e a variável existentes. A série do build validado começa em `v1.0.0`. As notas agrupam os arquivos efetivamente alterados. O GitHub e o Nexus Mods ainda precisam ser confirmados na primeira execução real. Se o GitHub publicar e o Nexus falhar, no GitHub Actions, reexecute somente o job Nexus que falhou e confira a versão na página do mod.
+O comando `package` empacota localmente o build completo dos lotes. A publicação automática acompanha o recibo do pacote recebido. Se o GitHub publicar e o Nexus falhar, reexecute somente o job Nexus que falhou e confira a versão na página do mod.
 
 ## Formato nativo
 

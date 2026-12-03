@@ -1,9 +1,9 @@
-name: Publicar tradu??o validada
+name: Publicar pacote PT-BR do desenvolvedor
 
 on:
   push:
     branches: [main]
-    paths: ['PTBR/**']
+    paths: ['translation-work/developer-package.json']
 
 permissions:
   contents: read
@@ -25,8 +25,6 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Validar e empacotar
-        run: python3 -B translation-work/toolkit.py package PTBR.zip
       - name: Publicar no GitHub
         id: publish
         env:
@@ -40,7 +38,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validar e empacotar
-        run: python3 -B translation-work/toolkit.py package PTBR.zip
+        run: python3 -B translation-work/release.py package PTBR.zip
       - name: Publicar no Nexus Mods
         uses: Nexus-Mods/upload-action@v1.0.0-beta.4
         with:

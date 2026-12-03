@@ -97,7 +97,7 @@ class ToolkitTests(unittest.TestCase):
         self.assertEqual(toolkit.load(second), data)
         self.assertFalse((self.root / toolkit.JOURNAL / 'pending.json').exists())
 
-    def test_fingerprints_and_release_version(self):
+    def test_fingerprints(self):
         manifest, batches = toolkit.state()
         first = toolkit.fingerprint(manifest, batches)
         path = self.root / toolkit.WORK / 'toolkit.py'
@@ -106,41 +106,47 @@ class ToolkitTests(unittest.TestCase):
         self.assertEqual(toolkit.fingerprint(manifest, batches), first)
         path.write_bytes(normalized + b'\n# altered\n')
         self.assertNotEqual(toolkit.fingerprint(manifest, batches), first)
-        self.assertEqual(release.candidate(['v0.0.10']), (None, 'v1.0.0'))
-        self.assertEqual(release.candidate(['v1.0.0']), ('v1.0.0', 'v1.0.1'))
-
-
-    def test_release_creates_one_asset_and_skips_retry(self):
+    def test_developer_import_version_and_latest_release(self):
         from types import SimpleNamespace
-        toolkit.build()
-        toolkit.package(self.root / 'PTBR.zip')
+
+        member = toolkit.NAMES[0]
+        archive = self.bundle(member, b'name = "Oi %d"\nnew = "Nova"\n')
+        target = archive.with_name('bp_0.93.02.zip')
+        archive.rename(target)
+        with contextlib.redirect_stdout(io.StringIO()):
+            toolkit.import_developer(target, True)
+            self.assertFalse((self.root / toolkit.PACKAGE_RECEIPT).exists())
+            toolkit.import_developer(target, False)
+            toolkit.import_developer(target, False)
+        receipt, files = toolkit.developer_package()
+        self.assertEqual(receipt['version'], '0.93.02')
+        self.assertEqual(len(files), 12)
+        self.assertEqual(receipt['without_source'], [f'{member}:new/#0'])
+        self.assertEqual(files[f'text/ptbr/{member}'], b'name = "Oi %d"\nnew = "Nova"\n')
         commit = 'a' * 40
         output = self.root / 'github-output'
-        calls = []
         releases = []
-        assets = b'{"isDraft":false,"assets":[{"name":"PTBR.zip"}]}'
+        assets = b'{"isDraft":false,"isPrerelease":false,"assets":[{"name":"PTBR.zip"}]}'
 
         def run(*command, check=True):
-            calls.append(command)
+            data = b''
             if command[:2] == ('git', 'rev-parse'):
                 data = commit.encode()
-            elif command[:2] == ('git', 'ls-remote'):
-                data = f'{commit}\trefs/heads/main'.encode()
-            elif command[:2] == ('git', 'tag'):
-                data = '\n'.join(releases).encode()
             elif command[:2] == ('git', 'show'):
-                data = toolkit.load(Path('PTBR/build.json'))
+                data = toolkit.load(toolkit.PACKAGE_RECEIPT)
             elif command[:3] == ('gh', 'release', 'create'):
+                self.assertEqual(command[3], 'v0.93.02')
+                self.assertEqual(Path(command[4]).name, 'PTBR.zip')
+                self.assertIn('--latest', command)
+                self.assertNotIn('--prerelease', command)
                 releases.append(command[3])
-                self.assertEqual(command[4], 'PTBR.zip')
-                notes = Path(command[-1]).read_text(encoding='utf-8')
-                self.assertIn('https://discord.gg/uFEwSMwUYb', notes)
-                data = b''
             elif command[:3] == ('gh', 'release', 'view'):
+                if not releases:
+                    return SimpleNamespace(stdout=b'', stderr=b'release not found', returncode=1)
                 data = assets
-            else:
-                data = b''
-            return SimpleNamespace(stdout=data, returncode=0)
+            elif command[:3] == ('gh', 'release', 'download'):
+                toolkit.write_zip(Path(command[-1]) / 'PTBR.zip', files)
+            return SimpleNamespace(stdout=data, stderr=b'', returncode=0)
 
         env = {'GITHUB_SERVER_URL': 'https://github.com',
                'GITHUB_REPOSITORY': 'owner/project', 'GITHUB_OUTPUT': str(output)}
@@ -148,9 +154,8 @@ class ToolkitTests(unittest.TestCase):
             with patch.dict('os.environ', env), contextlib.redirect_stdout(io.StringIO()):
                 release.publish()
                 release.publish()
-        self.assertEqual(releases, ['v1.0.0'])
-        self.assertIn('published=true', output.read_text())
-        self.assertEqual(sum(call[:3] == ('gh', 'release', 'create') for call in calls), 1)
+        self.assertEqual(releases, ['v0.93.02'])
+        self.assertIn('version=0.93.02', output.read_text())
 
     def test_gc_preview_preserves_active_journal(self):
         leftover = toolkit.JOURNAL / '0'

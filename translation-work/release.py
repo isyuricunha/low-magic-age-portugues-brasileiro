@@ -1,89 +1,95 @@
-"""Publica somente o ZIP validado, com versão e notas da diferença nativa."""
+"""Publica o pacote do desenvolvedor com a versão registrada na importação."""
 import json
 import os
 from pathlib import Path
-import re
 import subprocess
+import sys
 import tempfile
+import zipfile
 
-from toolkit import NAMES, ROOT, digest, verify_output
+from toolkit import (
+    NAMES, PACKAGE_RECEIPT, ROOT, canonical, developer_package, write_zip,
+)
 
 CATEGORIES = dict(zip(NAMES, (
     'Aventura', 'Classes', 'Interface e regras', 'Ajuda', 'Itens', 'Menus e opções',
     'Monstros', 'Poderes', 'Raças', 'Perícias', 'História e diálogos',
 )))
-TAG = re.compile(r'v(\d+)\.(\d+)\.(\d+)')
 
 
 def run(*command, check=True):
     return subprocess.run(command, check=check, cwd=ROOT, capture_output=True)
 
 
-def candidate(tags):
-    versions = sorted((tuple(map(int, TAG.fullmatch(tag).groups())), tag)
-                      for tag in tags if TAG.fullmatch(tag) and not tag.startswith('v0.'))
-    if not versions:
-        return None, 'v1.0.0'
-    (major, minor, patch), previous = versions[-1]
-    return previous, f'v{major}.{minor}.{patch + 1}'
-
-
-def notes(repository, version, changes, previous, tag):
-    bullet_list = '\n'.join(f'- {item}' for item in changes)
-    comparison = f'\n[Comparar {previous} e {tag}]({repository}/compare/{previous}...{tag})\n' if previous else ''
+def notes(repository, receipt):
+    updates = '\n'.join(f'- {CATEGORIES[name]}' for name in NAMES if name in receipt['files'])
     return (
-        f'## Low Magic Age em português brasileiro\n\n'
-        f'Base de localização: {version}.\n\n'
-        f'### Conteúdo atualizado\n\n{bullet_list}\n{comparison}\n'
-        f'### Instalação\n\nBaixe **PTBR.zip** nos arquivos desta release e siga o '
-        f'[guia de instalação]({repository}#instalação).\n\n'
-        f'[Comunidade Vai Brasil no Discord](https://discord.gg/uFEwSMwUYb)\n'
+        f"## Low Magic Age {receipt['version']} em português brasileiro\n\n"
+        f"Atualização recebida do desenvolvedor. O pacote inclui os arquivos atualizados "
+        f"e os arquivos complementares da tradução.\n\n"
+        f"### Arquivos atualizados\n\n{updates}\n\n"
+        f"Alguns trechos podem estar em inglês.\n\n"
+        f"### Instalação\n\nBaixe **PTBR.zip** e siga o "
+        f"[guia de instalação]({repository}#instalação).\n\n"
+        f"[Comunidade Vai Brasil no Discord](https://discord.gg/uFEwSMwUYb)\n"
     )
 
 
+def verify_release(tag, release, files, destination):
+    if release['isDraft'] or release['isPrerelease'] or [
+        asset['name'] for asset in release['assets']
+    ] != ['PTBR.zip']:
+        raise ValueError(f'release existente divergente: {tag}')
+    destination.mkdir(parents=True, exist_ok=True)
+    run('gh', 'release', 'download', tag, '--pattern', 'PTBR.zip', '--dir', str(destination))
+    with zipfile.ZipFile(destination / 'PTBR.zip') as bundle:
+        if sorted(bundle.namelist()) != sorted(files) or any(
+            canonical(bundle.read(name)) != data for name, data in files.items()
+        ):
+            raise ValueError(f'ZIP publicado diverge do recibo: {tag}')
+
+
 def publish():
-    files = verify_output()
+    receipt, files = developer_package()
+    run('git', 'fetch', 'origin', 'refs/heads/main')
+    remote = run('git', 'show', f'FETCH_HEAD:{PACKAGE_RECEIPT.as_posix()}').stdout
+    if json.loads(remote) != receipt:
+        print('Publicação ignorada: main já tem outro pacote.')
+        return
+    version = receipt['version']
+    tag = f'v{version}'
     commit = run('git', 'rev-parse', 'HEAD').stdout.decode().strip()
-    branch = run('git', 'ls-remote', 'origin', 'refs/heads/main').stdout.split()
-    if not branch or branch[0].decode() != commit:
-        print('Publicação ignorada: existe um estado mais recente de main.')
-        return
-    run('git', 'fetch', '--tags', 'origin')
-    previous, tag = candidate(run('git', 'tag', '--list', 'v*').stdout.decode().splitlines())
-    previous_files = {}
     repository = f"{os.environ['GITHUB_SERVER_URL']}/{os.environ['GITHUB_REPOSITORY']}"
-    if previous:
-        if run('git', 'merge-base', '--is-ancestor', previous, commit, check=False).returncode:
-            raise ValueError(f'tag fora do histórico de main: {previous}')
-        raw = run('git', 'show', f'{previous}:PTBR/build.json').stdout
-        previous_files = json.loads(raw)['files']
-        release = json.loads(run('gh', 'release', 'view', previous, '--json', 'assets,isDraft').stdout)
-        if release['isDraft'] or [asset['name'] for asset in release['assets']] != ['PTBR.zip']:
-            raise ValueError(f'release existente inválida: {previous}')
-    changed = [name for name, data in files.items() if previous_files.get(name) != digest(data)]
-    if not changed:
-        print('Conteúdo instalável idêntico ao da última release.')
-        return
-    categories = [CATEGORIES[name] for name in NAMES if f'text/ptbr/{name}' in changed]
-    if 'text/langs.txt' in changed:
-        categories.append('Registro de idiomas')
-    version = json.loads((ROOT / 'PTBR/build.json').read_bytes())['version']
-    body = notes(repository, version, categories, previous, tag)
-    with tempfile.TemporaryDirectory() as temp:
-        body_file = Path(temp) / 'notes.md'
-        body_file.write_text(body, encoding='utf-8')
-        run('gh', 'release', 'create', tag, 'PTBR.zip', '--target', commit,
-            '--title', f'PT-BR {tag}', '--notes-file', str(body_file))
-    result = json.loads(run('gh', 'release', 'view', tag, '--json', 'assets,isDraft').stdout)
-    if result['isDraft'] or [asset['name'] for asset in result['assets']] != ['PTBR.zip']:
-        raise ValueError(f'asset publicado divergente: {tag}')
+    view = ('gh', 'release', 'view', tag, '--json', 'assets,isDraft,isPrerelease')
+    with tempfile.TemporaryDirectory() as directory:
+        temp = Path(directory)
+        existing = run(*view, check=False)
+        if existing.returncode == 0:
+            verify_release(tag, json.loads(existing.stdout), files, temp)
+            print(f'Release {tag} já publicada e validada.')
+            return
+        if b'release not found' not in existing.stderr.lower():
+            raise RuntimeError(existing.stderr.decode(errors='replace').strip())
+        tag_ref = run('git', 'ls-remote', '--tags', 'origin', f'refs/tags/{tag}').stdout
+        if tag_ref and tag_ref.split()[0].decode() != commit:
+            raise ValueError(f'tag {tag} já aponta para outro commit')
+        body = temp / 'notes.md'
+        body.write_text(notes(repository, receipt), encoding='utf-8')
+        archive = temp / 'PTBR.zip'
+        write_zip(archive, files)
+        run('gh', 'release', 'create', tag, str(archive), '--target', commit,
+            '--title', f'PT-BR {version}', '--notes-file', str(body), '--latest')
+        verify_release(tag, json.loads(run(*view).stdout), files, temp / 'verification')
     with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
-        out.write(f'published=true\nversion={tag[1:]}\n')
-        out.write(f'nexus_description=Arquivos atualizados: {", ".join(categories)}.\n')
+        out.write(f'published=true\nversion={version}\n')
+        out.write(f'nexus_description=Atualizacao PT-BR para Low Magic Age {version}.\n')
 
 
 if __name__ == '__main__':
     try:
-        publish()
+        if len(sys.argv) == 3 and sys.argv[1] == 'package':
+            write_zip(Path(sys.argv[2]), developer_package()[1])
+        else:
+            publish()
     except subprocess.CalledProcessError as exc:
         raise SystemExit(exc.stderr.decode(errors='replace').strip() or str(exc)) from exc

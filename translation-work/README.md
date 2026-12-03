@@ -25,7 +25,7 @@ A migração associa o PT-BR legado às chaves do inglês disponível. `legacy` 
 
 1. Rode `python3 -B translation-work/toolkit.py import-developer CAMINHO/bp_X.Y.Z.7z --dry-run` para conferir os arquivos, a versão detectada e a tag.
 2. Repita sem `--dry-run` para sobrepor os arquivos recebidos em `text/ptbr/` e registrar as diferenças para revisão nos lotes.
-3. Faça commit dos arquivos atualizados e do [recibo](developer-package.json), depois envie para `main`. O GitHub Actions cria uma release normal marcada como **Latest**, na tag extraída do nome. Por exemplo, `bp_0.93.02.7z` gera `v0.93.02` com um único `PTBR.zip`. A integração existente envia o ZIP ao Nexus Mods.
+3. Faça commit dos arquivos atualizados e do [recibo](developer-package.json), depois envie para `main`. O GitHub Actions cria uma release normal marcada como **Latest**, na tag extraída do nome. Por exemplo, `bp_0.93.02.7z` gera `v0.93.02` com um único `PTBR.zip`. O changelog compara o ZIP novo com o último publicado e lista, por área, os textos adicionados, alterados e removidos. A integração existente envia o ZIP ao Nexus Mods.
 
 A versão mantém os zeros do nome recebido. Reimportar o mesmo pacote é uma operação sem alterações. Um conteúdo diferente com a mesma versão é rejeitado para preservar a tag e o ZIP publicados. Os pacotes do desenvolvedor podem conter trechos em inglês. As chaves sem original inglês ficam no recibo e bloqueiam o build completo dos lotes até que a fonte correspondente seja integrada.
 

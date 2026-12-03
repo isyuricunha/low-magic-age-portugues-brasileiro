@@ -106,6 +106,7 @@ class ToolkitTests(unittest.TestCase):
         self.assertEqual(toolkit.fingerprint(manifest, batches), first)
         path.write_bytes(normalized + b'\n# altered\n')
         self.assertNotEqual(toolkit.fingerprint(manifest, batches), first)
+
     def test_developer_import_version_and_latest_release(self):
         from types import SimpleNamespace
 
@@ -123,6 +124,8 @@ class ToolkitTests(unittest.TestCase):
         self.assertEqual(len(files), 12)
         self.assertEqual(receipt['without_source'], [f'{member}:new/#0'])
         self.assertEqual(files[f'text/ptbr/{member}'], b'name = "Oi %d"\nnew = "Nova"\n')
+        previous = dict(files)
+        previous[f'text/ptbr/{member}'] = b'name = "Ola %d"\nremoved = "Antigo"\n'
         commit = 'a' * 40
         output = self.root / 'github-output'
         releases = []
@@ -139,13 +142,22 @@ class ToolkitTests(unittest.TestCase):
                 self.assertEqual(Path(command[4]).name, 'PTBR.zip')
                 self.assertIn('--latest', command)
                 self.assertNotIn('--prerelease', command)
+                notes = Path(command[command.index('--notes-file') + 1]).read_text(encoding='utf-8')
+                self.assertIn('1 entrada nova, 1 texto alterado, 1 entrada removida', notes)
+                self.assertIn('/compare/v0.93.01...v0.93.02', notes)
+                self.assertNotIn('**Classes**', notes)
                 releases.append(command[3])
             elif command[:3] == ('gh', 'release', 'view'):
+                if command[3] == '--json':
+                    result = json.loads(assets)
+                    result['tagName'] = 'v0.93.01'
+                    return SimpleNamespace(stdout=json.dumps(result).encode(), stderr=b'', returncode=0)
                 if not releases:
                     return SimpleNamespace(stdout=b'', stderr=b'release not found', returncode=1)
                 data = assets
             elif command[:3] == ('gh', 'release', 'download'):
-                toolkit.write_zip(Path(command[-1]) / 'PTBR.zip', files)
+                toolkit.write_zip(Path(command[-1]) / 'PTBR.zip',
+                                  previous if command[3] == 'v0.93.01' else files)
             return SimpleNamespace(stdout=data, stderr=b'', returncode=0)
 
         env = {'GITHUB_SERVER_URL': 'https://github.com',

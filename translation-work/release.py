@@ -108,6 +108,12 @@ def verify_release(tag, release, files, destination):
         raise ValueError(f'ZIP publicado diverge do recibo: {tag}')
 
 
+def nexus_output(tag, version):
+    with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
+        out.write(f'upload_to_nexus=true\nversion={tag[1:]}\n')
+        out.write(f'nexus_description=Atualizacao PT-BR para Low Magic Age {version}.\n')
+
+
 def publish():
     receipt, files = developer_package()
     run('git', 'fetch', 'origin', 'refs/heads/main')
@@ -118,6 +124,9 @@ def publish():
         return
     version = receipt['version']
     tag = release_tag(receipt)
+    retry_tag = os.environ.get('NEXUS_RETRY_TAG')
+    if retry_tag and retry_tag != tag:
+        raise ValueError(f'o reenvio ao Nexus deve usar a tag do build validado: {tag}')
     commit = run('git', 'rev-parse', 'HEAD').stdout.decode().strip()
     repository = f"{os.environ['GITHUB_SERVER_URL']}/{os.environ['GITHUB_REPOSITORY']}"
     view = ('gh', 'release', 'view', tag, '--json', 'assets,isDraft,isPrerelease')
@@ -127,7 +136,11 @@ def publish():
         if existing.returncode == 0:
             verify_release(tag, json.loads(existing.stdout), files, temp)
             print(f'Release {tag} já publicada e validada.')
+            if retry_tag:
+                nexus_output(tag, version)
             return
+        if retry_tag:
+            raise ValueError(f'release {tag} precisa existir no GitHub antes do reenvio')
         if b'release not found' not in existing.stderr.lower():
             raise RuntimeError(existing.stderr.decode(errors='replace').strip())
         tag_ref = run('git', 'ls-remote', '--tags', 'origin', f'refs/tags/{tag}').stdout
@@ -141,9 +154,7 @@ def publish():
         run('gh', 'release', 'create', tag, str(archive), '--target', commit,
             '--title', f'PT-BR {tag[1:]}', '--notes-file', str(body), '--latest')
         verify_release(tag, json.loads(run(*view).stdout), files, temp / 'verification')
-    with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
-        out.write(f'published=true\nversion={tag[1:]}\n')
-        out.write(f'nexus_description=Atualizacao PT-BR para Low Magic Age {version}.\n')
+    nexus_output(tag, version)
 
 
 if __name__ == '__main__':

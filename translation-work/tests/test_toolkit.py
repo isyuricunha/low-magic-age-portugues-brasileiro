@@ -178,8 +178,16 @@ class ToolkitTests(unittest.TestCase):
         with patch.object(release, 'ROOT', self.root), patch.object(release, 'run', run):
             with patch.dict('os.environ', env), contextlib.redirect_stdout(io.StringIO()):
                 release.publish()
+                output.unlink()
                 release.publish()
+                self.assertFalse(output.exists())
+                with patch.dict('os.environ', {'NEXUS_RETRY_TAG': 'v0.93.02'}):
+                    release.publish()
+                with patch.dict('os.environ', {'NEXUS_RETRY_TAG': 'v0.93.01'}):
+                    with self.assertRaisesRegex(ValueError, 'tag do build validado'):
+                        release.publish()
         self.assertEqual(releases, ['v0.93.02'])
+        self.assertIn('upload_to_nexus=true', output.read_text())
         self.assertIn('version=0.93.02', output.read_text())
 
     def test_marker_scope_count_multiline_and_literal(self):

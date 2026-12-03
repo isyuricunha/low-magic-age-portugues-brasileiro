@@ -4,6 +4,12 @@ on:
   push:
     branches: [main]
     paths: ['translation-work/developer-build.json']
+  workflow_dispatch:
+    inputs:
+      nexus_retry_tag:
+        description: Tag da release já publicada que deve ser reenviada ao Nexus Mods
+        required: true
+        type: string
 
 permissions:
   contents: read
@@ -18,7 +24,7 @@ jobs:
     permissions:
       contents: write
     outputs:
-      published: ${{ steps.publish.outputs.published }}
+      upload_to_nexus: ${{ steps.publish.outputs.upload_to_nexus }}
       version: ${{ steps.publish.outputs.version }}
       nexus_description: ${{ steps.publish.outputs.nexus_description }}
     steps:
@@ -29,23 +35,24 @@ jobs:
         id: publish
         env:
           GH_TOKEN: ${{ github.token }}
+          NEXUS_RETRY_TAG: ${{ inputs.nexus_retry_tag }}
         run: python3 -B translation-work/release.py
 
   nexus:
     needs: release
-    if: needs.release.outputs.published == 'true'
+    if: needs.release.outputs.upload_to_nexus == 'true'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - name: Validar e empacotar
         run: python3 -B translation-work/release.py package PTBR.zip
       - name: Publicar no Nexus Mods
-        uses: Nexus-Mods/upload-action@v1.0.0-beta.4
+        uses: Nexus-Mods/upload-action@v1.0.0-beta.11
         with:
           api_key: ${{ secrets.NEXUSMODS_API_KEY }}
-          file_group_id: ${{ vars.NEXUSMODS_FILE_GROUP_ID }}
+          file_id: ${{ vars.NEXUSMODS_FILE_ID || vars.NEXUSMODS_FILE_GROUP_ID }}
           filename: PTBR.zip
           version: ${{ needs.release.outputs.version }}
-          file_category: main
+          category: main
           display_name: PTBR
           description: ${{ needs.release.outputs.nexus_description }}

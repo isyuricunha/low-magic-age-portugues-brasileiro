@@ -21,6 +21,7 @@ TOOLCHAIN = WORK / 'toolchain.json'
 TOOLS = ('toolkit.py', 'lma_lua.py', 'release.py')
 BATCHES = WORK / 'translations'
 MANIFEST = BATCHES / 'manifest.json'
+PACKAGE_RECEIPT = WORK / 'package-0.93.01.json'
 JOURNAL = WORK / '.transaction'
 NAMES = tuple(f'{name}_text.lua' for name in
               'advt clss cmn hlp itms misc mons pwrs races skls story'.split())
@@ -218,10 +219,10 @@ def atomically(path, data):
 
 
 def managed(path):
-    return (path == MANIFEST or
+    return (path in {MANIFEST, PACKAGE_RECEIPT} or
             path.parent == BATCHES and re.fullmatch(r'batch-\d{4}\.jsonl', path.name) or
             path.name in NAMES and path.parent in
-            {Path('en'), WORK / 'baseline', Path('PTBR/text/ptbr')} or
+            {Path('en'), WORK / 'baseline', Path('PTBR/text/ptbr'), Path('text/ptbr')} or
             path in {Path('PTBR/text/langs.txt'), Path('PTBR/build.json')})
 
 
@@ -546,18 +547,29 @@ def render(data, name, rows):
 def fingerprint(manifest, batches):
     items = [WORK / 'lma_lua.py', WORK / 'toolkit.py', Path('text/langs.txt'),
              Path('text/ptbr/pwrs_text.lua')]
+    if relative(PACKAGE_RECEIPT).exists():
+        items.append(PACKAGE_RECEIPT)
     return digest(json_bytes({'manifest': manifest, 'batches': batches,
                               'dependencies': {
                                   p.as_posix(): digest(canonical(load(p))) for p in items
                               }}))
 
 
+def require_package_coverage(rows):
+    if relative(PACKAGE_RECEIPT).exists():
+        receipt = json.loads(load(PACKAGE_RECEIPT))
+        missing = set(receipt['without_source']) - rows.keys()
+        if missing:
+            raise ValueError(f"build bloqueado: {len(missing)} chaves do pacote {receipt['version']} sem fonte EN")
+
+
 def build():
     manifest, batches, sources, rows = checked()
+    require_package_coverage(rows)
     pending = sum(row['status'] not in {'legacy', 'approved'} for row in rows.values())
     if pending:
         raise ValueError(f'build bloqueado: {pending} entradas exigem revisão ou tradução')
-    files = {'text/langs.txt': load(Path('text/langs.txt'))}
+    files = {'text/langs.txt': canonical(load(Path('text/langs.txt')))}
     for name, data in sources.items():
         files[f'text/ptbr/{name}'] = render(data, name, rows)
     changes = {Path('PTBR') / name: data for name, data in files.items()}
@@ -571,6 +583,8 @@ def build():
 def verify_output():
     manifest, batches = state()
     verify_sources(manifest, inputs())
+    require_package_coverage({row['id']: row for batch in batches for row in batch
+                              if row['status'] != 'removed'})
     if any(row['status'] not in {'legacy', 'approved', 'removed'} for batch in batches for row in batch):
         raise ValueError('tradução incompleta')
     receipt = json.loads(load(Path('PTBR/build.json')))

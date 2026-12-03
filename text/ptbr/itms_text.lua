@@ -969,14 +969,14 @@ items={
 -- Misc
 {n="Poção"										,d="Um líquido mágico engarrafado que produz seu efeito assim que é bebido."},-- Heal's Kit
 {n="Pergaminho"									,d="Um feitiço guardado em forma escrita.\n\nUsar um pergaminho funciona como lançar a própria magia, e o papel vira cinzas assim que o feitiço é ativado."},
-{n="Banho de prata alquímica"					,d=""},
-{n="Banho de ouro puro"							,d=""},
-{n="Fogo alquímico"								,d=""},
-{n="Gelo líquido"								,d=""},
-{n="Ácido"										,d=""},
-{n="Água benta"									,d=""},
-{n="Bolsa de cola"								,d=""},
-{n="Bastão de fumaça"							,d=""},
+{n="",d=""},
+{n="",d=""},
+{n="",d=""},
+{n="",d=""},
+{n="",d=""},
+{n="",d=""},
+{n="",d=""},
+{n="",d=""},
 
 -- Trade Goods
 {n="Trigo"		,d=tgood_d},
@@ -1225,6 +1225,9 @@ itms_text={
 [itm_thieves_tools		]={n="Ferramentas de ladrão			",d=d_thieves_tools	},
 [itm_simple_tools		]={n="Ferramentas simples			",d=d_simple_tools	},
 [itm_lockpick			]={n="Gazua							",d=d_lockpick		},
+[itm_key_1				]={n="Chave de Cobre				",d="A universal key that can open simple locks."},-- z_new b
+[itm_key_2				]={n="Chave de Ferro				",d="A universal key that can open regular locks."},
+[itm_key_3				]={n="Chave de Ouro					",d="A universal key that can open complex locks."},-- z_new e
 [itm_tre_map			]={n="Mapa do tesouro				"},
 [itm_tre_map_fra		]={n="Pedaço de mapa do tesouro		"},
 
@@ -1326,6 +1329,15 @@ itms_text={
 [itm_eyes_sickened		]={n="Olhos de náusea				",d="Ao olhar para inimigos por perto, os alvos sentem uma pontada súbita de dor e enjoo na hora."},
 [itm_eyes_fatigued		]={n="Olhos de fadiga				",d="Ao olhar para inimigos por perto, os alvos são tomados por um cansaço repentino na hora."},
 [itm_eyes_exhausted		]={n="Olhos de exaustão				",d="Ao olhar para inimigos por perto, os alvos ficam completamente exaustos e sem forças na hora."},
+
+[itm_coat_s				]={n="Banho de prata alquímica"		,d=""},
+[itm_coat_a				]={n="Banho de ouro puro"			,d=""},
+[itm_throw_f			]={n="Fogo alquímico"				,d=""},
+[itm_throw_c			]={n="Gelo líquido"					,d=""},
+[itm_throw_a			]={n="Ácido"						,d="Strong acid can easily corrode and destroy metals and other materials, and can be used to disarm traps and other devices."},-- z_new
+[itm_throw_holy			]={n="Água benta"					,d=""},
+[itm_throw_stop			]={n="Bolsa de cola"				,d=""},
+[itm_throw_smoke		]={n="Bastão de fumaça"				,d=""},
 -- z_add_itm
 
 [itm_blood_vine			]={n="Videira-de-sangue				"},

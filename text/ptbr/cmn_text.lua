@@ -66,7 +66,7 @@ s_per_week			="/semana"
 s_x_per_day			="%d/dia"
 s_x_per_week		="%d/semana"
 s_mon_x				="Mês %d"
-s_no_do_now			="Não é possível fazer isso agora."
+s_cant_do			="Can’t do that!"-- z_new
 s_succ_rate			="Taxa de sucesso"
 s_cur				="Atual"
 s_ft_a				="pés."
@@ -134,7 +134,8 @@ s_logs				="Registros"
 s_mrk				="Marcar"
 s_mrkd				="Marcado"
 s_clr_mrks			="Limpar marcações"
-s_used_x			="usou %s"
+s_used_x			="Usado %s"
+s_used_x_2			="usado %s"
 s_used_f			="%s usou %s."
 s_ivt				="Inverter"
 s_price				="Preço"
@@ -143,11 +144,14 @@ s_in_prg			="Em andamento"
 s_soft_mov			="Movimento suave"
 s_soft_fov			="Campo de visão suave"
 s_itm_rare_bg		="Fundo de raridade do item"
+s_sel_loot			="Manual Loot"-- z_new b
+s_heal_spls			="Healing Spells"
+s_heal2_spls		="More Healing/Resurrection Spells"-- z_new e
 
 s_lack_gp_			="Moedas de ouro insuficientes!"
 s_got_itms_c		="Itens obtidos"
 s_got_itm_f_		="Obteve %s"
-s_gained_f			="Ganhou %s"-- z_new
+s_gained_f			="Ganhou %s"
 
 s_act_bar_compact	="Preencher espaços vazios"
 s_act_bar_compact_d	="Move as ações para os primeiros espaços vazios da barra (se houver)."
@@ -1001,6 +1005,8 @@ s_hr_wx2_no_ch		="sem acertos críticos"
 s_hr_dwpn			="conta como duas armas leves ao combater com duas armas"
 s_hr_nwpn_adv		="dados de dano de armas naturais evoluem com o nível <c=twa>(similar ao ataque desarmado do monge)</c>"
 s_hr_mon_rd_feats	="Monstros ganham talentos aleatórios <c=twa>(desmarcado: seleção otimizada de talentos)</c>"
+s_hr_no_btl_footed	="Disable: flat-footed at combat start"-- z_new
+s_hr_no_surprise	="Disable: surprise round"-- z_new
 
 s_hr_dc				="A CD aumenta com o nível de personagem (CD real = CD base + nível de personagem / 2 + mod. de Sab)."
 s_hr_mod_			="Em comparação com as regras originais, esta entrada foi modificada. O texto original é o seguinte:\n\n"
@@ -1491,7 +1497,7 @@ s_base_stats		="Estatísticas base"
 s_anm_cmp_adjs		="Evolução do companheiro animal"
 s_hr_fav_enm		="+1 de bônus de dano extra a cada 5 níveis"
 s_hr_anm_cmp_lv		="nível = níveis do mestre em classes ligadas à habilidade, sem ajuste de armadura natural <c=twa>(desmarcado: baseado no nível efetivo de druida)</c>"
-s_hr_sum_nat_lv		="o nível do aliado invocado é baseado nos níveis de classe do conjurador <c=twa>(desmarcado: nível fixo)</c>"
+s_hr_sum_nat_lv		="o nível do aliado invocado é baseado nos nível de conjurador <c=twa>(desmarcado: nível fixo)</c>"
 s_hr_share_spls		="não precisa estar colado ao mestre"
 -- z_drd
 s_nature_sense		="Senso da natureza"			s_nature_sense_d	="+2 de bônus nos testes de Conhecimento (natureza) e Sobrevivência."
@@ -2029,7 +2035,7 @@ s_lit_unkn				= "Iluminação desconhecida"
 s_spl_k					= "Escuridão mágica"
 
 s_bf_lit				= "Iluminação ambiente"
-s_show_precise_lit		= "Área de iluminação precisa"
+s_precise_lit		= "Área de iluminação precisa"
 
 s_hr_team_lit_t			= "Quando esta regra da casa está ativa, considera-se que todas as criaturas carregam uma fonte de luz consigo, inclusive animais que normalmente não usariam tochas ou lanternas."
 s_hr_team_lit			= "A fonte de luz portada por uma criatura ilumina apenas para a sua própria equipe"
@@ -2108,3 +2114,15 @@ A intensidade da luz dita o que você consegue ver:
 <b c=ty>Visão na penumbra: </b>Elfos, gnomos e meio-elfos enxergam o dobro da distância normal sob a mesma fonte de luz.
 
 <b c=ty>Visão no escuro: </b>Anões e meio-orcs enxergam perfeitamente na escuridão total a até 18 metros.]]
+-- z_new b
+s_roll_init		="Roll initiative"
+s_surprise_end	="Surprise round ends"
+s_surprised		="Surprised"
+s_surprise		="Surprise"	s_surprise_d	=[[When a combat starts, if some of combatants are unaware of their opponents (for example, they are asleep or have poor visibility), a surprise round happens before regular rounds begin.
+
+Aware Combatants: Roll initiative and act in order. On their turn, they may take take a standard action or a move action, and may also take free actions.
+
+Unaware Combatants: Cannot act, and are flat-footed.
+
+After the surprise round, unaware combatants roll initiative, and then regular rounds begin.]]
+-- z_new e

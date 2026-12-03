@@ -21,6 +21,10 @@ Pacotes podem conter apenas alguns arquivos e podem vir em idiomas diferentes. C
 
 A migração associa o PT-BR legado às chaves do inglês disponível. `legacy` indica reaproveitamento com verificações estruturais, `review` exige avaliação humana e `pending` indica entrada sem versão PT-BR aceita. Alterações no original mantêm até cinco revisões por entrada, além do histórico Git. Uma chave só presente no pacote PT-BR precisa da fonte inglesa correspondente antes de integrar os lotes.
 
+### Pacote 0.93.01
+
+Os cinco Lua recebidos foram aplicados em `text/ptbr/`. O [recibo](package-0.93.01.json) registra a origem e as 130 chaves ainda sem correspondência em `en/`. O build completo exige essas chaves na fonte inglesa. Três entradas com trechos em inglês ficaram em revisão nos lotes, com o conteúdo do pacote guardado em `incoming_ptbr`.
+
 ## Revisão e build
 
 Cada linha JSONL tem `id`, `en`, `line`, `context` e `status`, com `ptbr` quando disponível. Para registrar uma decisão, prepare um arquivo JSONL com `id`, `version`, `en`, `previous_ptbr` (ou `null`) e o novo `ptbr`. Execute `python3 -B translation-work/toolkit.py apply CAMINHO.jsonl`. A aplicação rejeita payload fora da versão, alteração concorrente do PT-BR e diferenças nos marcadores verificados.

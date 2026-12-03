@@ -665,6 +665,7 @@ s_dur_co_cl		= "Concentração (até 1 rodada/nível)"
 s_dur_co_10		= "Concentração (máximo de 10 rodadas)"
 s_dur_rage		= "3 + mod. de Constituição (com bônus de fúria)"
 s_dur_area		= "Enquanto estiver na área"
+s_dur_act		= "Until start of action"-- z_new
 
 dmg_spls		= "Magias de dano"
 eff_spls		= "Magias de efeito"
@@ -991,7 +992,7 @@ Um monstro de elite conta como dois monstros comuns do mesmo nível, valendo o d
 
 Eles funcionam muito bem como "sub-chefes" em encontros épicos, como um bando de ogros liderado por um ogro de elite, ou dois mestres caçadores gnolls liderando uma alcateia de gnolls.]]},
 
-
+ 
 {n="Chefe"	,d=[[Monstros de chefia lutam sozinhos contra um grupo inteiro de heróis do mesmo nível.
 
 Eles agem, na prática, como se fossem um bando inteiro em um único corpo: possuem muito mais pontos de vida e causam muito mais estrago.

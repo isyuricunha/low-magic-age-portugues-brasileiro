@@ -114,7 +114,7 @@
 {"context": "s_mrk\t\t\t\t=\"Mark\"", "en": "Mark", "id": "cmn_text.lua:s_mrk/#0", "line": 134, "ptbr": "Marcar", "status": "legacy"}
 {"context": "s_mrkd\t\t\t\t=\"Marked\"", "en": "Marked", "id": "cmn_text.lua:s_mrkd/#0", "line": 135, "ptbr": "Marcado", "status": "legacy"}
 {"context": "s_clr_mrks\t\t\t=\"Clear Marks\"", "en": "Clear Marks", "id": "cmn_text.lua:s_clr_mrks/#0", "line": 136, "ptbr": "Limpar marcações", "status": "legacy"}
-{"context": "s_used_x\t\t\t=\"used %s\"", "en": "used %s", "id": "cmn_text.lua:s_used_x/#0", "line": 137, "ptbr": "usou %s", "status": "legacy"}
+{"context": "s_used_x\t\t\t=\"used %s\"", "en": "used %s", "history": [{"en": "used %s", "ptbr": "usou %s", "version": "legado"}], "id": "cmn_text.lua:s_used_x/#0", "line": 137, "ptbr": "Usado %s", "status": "legacy"}
 {"context": "s_used_f\t\t\t=\"%s used %s.\"", "en": "%s used %s.", "id": "cmn_text.lua:s_used_f/#0", "line": 138, "ptbr": "%s usou %s.", "status": "legacy"}
 {"context": "s_ivt\t\t\t\t=\"Invert\"", "en": "Invert", "id": "cmn_text.lua:s_ivt/#0", "line": 139, "ptbr": "Inverter", "status": "legacy"}
 {"context": "s_price\t\t\t\t=\"Price\"", "en": "Price", "id": "cmn_text.lua:s_price/#0", "line": 140, "ptbr": "Preço", "status": "legacy"}

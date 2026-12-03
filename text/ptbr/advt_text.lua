@@ -24,7 +24,7 @@ s_mod_desc				="Alterar descrição"
 s_field					="Campo"
 dead_pcs				="CAÍRAM EM BATALHA"
 game_over				="Fim de jogo"
-game_over_msg			="Todos os personagens estão mortos!\nSua aventura terminou.\n\nFeche e retorne ao menu principal."
+game_over_msg			="Todos os personagens estão mortos!\nSua aventura terminou."
 adventure_days			="Dias de aventura"
 time_elapse_speed		="Velocidade da passagem do tempo"
 s_run_wld				="Executar o mundo"
@@ -521,7 +521,7 @@ jobs={
 {n="Sob Cerco"			,b="Derrote monstros em {dst}"					,d="É terrível!\n\nDizem que {dst} foi totalmente cercada por monstros! Um mensageiro conseguiu escapar para pedir socorro.\n\nPor favor, tentem salvar a cidade!"},-- Defeat monsters sieging {dst}
 {n="Limpa de monstros"			,b="Elimine {num} grupos de monstros indicados"	,d="Fico pensando no que as patrulhas passam o dia fazendo! Os monstros estão se multiplicando como ratos de esgoto!\n\nNão dá mais para esperar. Quem puder lutar, pegue em armas!"},
 {n="Procurado"					,b="Derrote {mon}"									,d="O rastro de destruição do maldito {mon} só piora. As autoridades locais colocaram a cabeça dele a prêmio para acabar com o perigo.\n\nO alvo deve estar pela área marcada no mapa. O confronto vai ser bruto, então prepare-se bem antes de partir."},
-{n="Extermínio"			,b="Elimine todos os monstros em {dst}"					,d="Eliminar todos os monstros em {dst}", d="Ninguém mais tem coragem de cruzar as estradas perto de {dst} por conta dos perigos constantes.\n\nComerciantes e nobres locais juntaram fundos para contratar veteranos capazes de ajudar e eliminar as criaturas da região!"},
+{n="Extermínio"			,b="Kill monsters on {dst} lowest floor"					,d="Eliminar todos os monstros em {dst}", d="Ninguém mais tem coragem de cruzar as estradas perto de {dst} por conta dos perigos constantes.\n\nComerciantes e nobres locais juntaram fundos para contratar veteranos capazes de ajudar e eliminar as criaturas da região!"},-- z_new
 }
 
 
@@ -1009,9 +1009,9 @@ _bus_evts_text={-- z_bus_evt
 [be_sabotage			]={n="Sabotagem				",d="Alguém tentou sabotar as instalações para arruinar o seu negócio!"},
 [be_unexpected_taxes	]={n="Impostos abusivos		",d="A nobreza local aumentou os tributos cobrados do seu estabelecimento sem aviso prévio!"},
 [be_protection_racket	]={n="Cobrança de proteção		",d="Um grupo intimidador de capangas exige o pagamento de uma 'taxa de proteção' mensal para evitar que 'acidentes aconteçam'.",d0="Os capangas foram embora furiosos, jurando que você vai pagar essa afronta com sangue!",d1="Você deu uma lição nos capangas e eles fugiram, e não devem pisar aqui tão cedo.",d2="Os capangas saíram rindo com o dinheiro no bolso, prometendo 'visitas frequentes' ao seu negócio."},
-[be_mistaken_identity	]={n="Confusão de identidade		",d="{O proprietário|Um funcionário} foi confundido com {uma celebridade famosa|um parente distante|um rival jurado|um antigo grande amor}, quase criando um escândalo no local.""},
+[be_mistaken_identity	]={n="Confusão de identidade		",d="{O proprietário|Um funcionário} foi confundido com {uma celebridade famosa|um parente distante|um rival jurado|um antigo grande amor}, quase criando um escândalo no local."},
 [be_important_customer	]={n="Cliente ilustre	",d="Um(a) {mestre de guilda|líder da cidade|bardo famoso|herói de renome|nobre de alto escalão|figura da alta sociedade} visitou o local! A notícia correu rápido e o estabelecimento atraiu um público recorde."},
-[be_spectacle			]={n="Espetáculo				",d="Um(a) {concerto de um bardo talentoso|circo de rua famoso|apresentação mágica impressionante|desfile festivo colorido|grande feira do templo} está acontecendo ao lado do seu negócio, atraindo multidões por dias!""},
+[be_spectacle			]={n="Espetáculo				",d="Um(a) {concerto de um bardo talentoso|circo de rua famoso|apresentação mágica impressionante|desfile festivo colorido|grande feira do templo} está acontecendo ao lado do seu negócio, atraindo multidões por dias!"},
 [be_good_competition	]={n="Concorrência saudável		",d="Um comércio parecido abriu as portas na mesma rua. Felizmente, eles admiram o seu trabalho e atraíram ainda mais movimento para a região."},
 [be_booming_business	]={n="Negócios em alta		",d="Por algum motivo, o movimento disparou e as vendas têm sido um sucesso absoluto ultimamente!"},
 [be_unusual_patron		]={n="Cliente exótico		",d="{Um dragão disfarçado|Uma criatura de outro plano|Um viajante planar} virou cliente frequente, atraindo a curiosidade de todos para o seu negócio."},
@@ -1050,7 +1050,6 @@ s_lan_cs	="Noções de idiomas"
 s_rac_cs	="Instinto racial"
 s_cls_cs	="Instinto de classe"
 
--- z_new b
 _buffs_text={-- z_buff
 [buff_echo		]={n="Eco de Feitiço		",d="Os membros do grupo conjuram feitiços sem consumir espaços de feitiço."},
 [buff_init		]={n="Olho do Oráculo		",d="Os membros do grupo ganham +{v} de iniciativa."},
@@ -1074,12 +1073,47 @@ s_fm_cb			="Importar da Área de Transferência"
 s_ow_f			="‘%s’ já existe. Substituir?"
 s_mov_here		="Mover para Cá"
 s_frc_open		="Forçar Abertura"
+s_frc_dsty		="Force Destroy"-- z_new b
+s_dstyed		="Destruído"
 s_some_dmg		="Alguns itens foram danificados"
-s_key_1			="Usar Chave de Cobre"
-s_key_2			="Usar Chave de Ferro"
-s_key_3			="Usar Chave de Ouro"
-
+s_being_watched	="Being watched"
+s_spotted		="Spotted"
+s_exposed		="Exposed"
+-- z_loc_tile.add
+s_bed			="Bed"
+s_bed_f			="Floor Bedding"
+s_tbl			="Table"
+s_chair			="Chair"
+s_stool			="Stool"
+s_bonfire		="Bonfire"
+s_fire			="Fire"
+s_ashes			="Ashes"
+s_burn			="Burn"
+s_burned		="Burned"
+s_abatis		="Abatis"
+s_dmy			="Training Dummy"
+s_rack			="Equipment Rack"
+s_junk			="Sundries"
+s_sack			="Sack"
+s_brl			="Wooden Barrel"
+s_box			="Wooden Box"
+s_chest_w		="Wooden Chest"
+s_chest_i		="Iron Chest"
+s_chest_g		="Luxury Chest"
+s_adv_rmn		="Adventurer Remains"
+s_war_bow		="Ballista"
+s_war_twr		="Siege Tower"
+s_war_ram		="Battering Ram"
+s_war_slg		="Catapult"
+s_war_car		="War Wagon"
+s_war_sup		="Military Supplies"
+s_cfn			="Coffin"
+s_cage_w		="Wooden Cage"
+s_cage_i		="Iron Cage"
+s_cage_a		="Adamantine Cage"
+-- z_new e
 s_shrine		="Santuário"	s_shrine_d	="Ali se ergue um santuário sem nome, emanando um leve poder divino. Use suas perícias e conhecimentos para discernir o ritual de adoração adequado."
+s_worship		="Worship"-- z_new verb
 s_worship_succ	="Sua prece foi atendida!"
 s_worship_fail	="Sua prece não é respondida, e o poder divino do santuário se esvai."
 
@@ -1178,7 +1212,7 @@ n="{Investigação secreta|Crise de confiança|Lealdade e traição}"
 ,d="{A esposa de um joalheiro desconfia que o marido escondeu uma fortuna em segredo|A mulher de um magistrado suspeita que o marido tem um caso com a assistente|O marido de uma pintora desconfia da relação íntima demais entre a esposa e o mecenas|Um mestre de obras suspeita que o sócio anda desviando o dinheiro da oficina|Um lorde local desconfia de uma conspiração entre seus próprios subordinados}, e contratou seu grupo para conseguir provas."
 ,d1="Você obteve provas irrefutáveis e o contratante pagou uma generosa recompensa!"
 ,d0="A investigação não deu em nada, deixando a contratante frustrada e de mãos vazias."
-,[skl_hand]="""Pegue emprestado" "alguns pertences do alvo sem ele ver"
+,[skl_hand]="‘Pegue emprestado’ alguns pertences do alvo sem ele ver"
 ,[skl_hide]="Vigie a casa do alvo escondido nas sombras em busca de pistas"
 ,[skl_mov]="Siga o alvo pelas ruas discretamente"
 ,[skl_lock]="Abra o cofre na carruagem do alvo"
@@ -1198,7 +1232,7 @@ n="{Investigação secreta|Crise de confiança|Lealdade e traição}"
 n="{Mercadorias misteriosas|Negócio no mercado negro|Comércio clandestino|Mercador suspeito|Carga roubada?}"
 ,d="Num beco escuro, {um mendigo esfarrapado|uma figura misteriosa de manto negro|um sujeito com cara de ladrão de túmulos|um aventureiro exausto de uma masmorra} acena discretamente para você, olha para os lados com desconfiança e sussurra: 'Ei... amigo, tenho umas peças raras aqui... quer dar uma olhada? Faço no precinho.'"
 ,d1="Olho clínico para tesouros! Sua perícia em avaliação garantiu um belo lote de itens valiosos."
-,d0="Avaliação furada! ""Comprou uma pilha de lixo!|Essas""relíquias""não servem nem para lenha de fogueira!}"
+,d0="Avaliação furada! {Comprou uma pilha de lixo!|Essas ‘relíquias’ não servem nem para lenha de fogueira!}"
 ,[skl_lock]="Abrir a {fechadura|tranca de segredo|tranca com enigma} do velho baú de {ferro|bronze|madeira-negra}"
 ,[skl_disdev]="Desarmar a [rd_chest_trap] naquele baú de {mitril|adamantina|ferro frio}"
 ,[skl_appraise]="Examine as peças e avaliar o valor real de cada uma"
@@ -1309,6 +1343,7 @@ s_dd_wqts		="Concluir %d/%d missões mundiais"
 s_warehouse		="Armazém"	s_warehouse_d	="Um lugar seguro para estocar mercadorias e itens de comércio."
 s_adv_kit		="Kit do aventureiro"	s_adv_kit_d	="Consulte seu renome na guilda ou use suas habilidades de exploração."
 s_fea_eqp		="Equipamento de membro"	s_fea_eqp_d	="Todo mês, você pode comprar uma cota de equipamentos pela metade do preço no arsenal público da guilda."
+s_fea_eqp2		="High-tier Member Equipment"	s_fea_eqp2_d	="Purchase higher-quality equipment items at half price from the guild's public armory, subject to strict quantity limits."-- z_new
 
 s_old_ver		="Versão clássica"	s_old_ver_d	="O modo de aventura legado não está mais em desenvolvimento. Não recomendado."
 s_adv_log		="Diário de aventuras"	s_adv_log_d	="Veja o registro da sua aventura."
@@ -1389,6 +1424,11 @@ s_trt		="Tratar"
 s_go_site	="Viajar até %s"
 s_go_pt		="Ir até o destino"
 s_own		="Em posse"
+s_do_war_macs	="Destroy War Machines"-- z_new b
+s_do_war_plans	="Obtain Battle Plans"
+s_do_save_anms	="Rescue Captured Animals"
+s_do_burn_sups	="Burn Supplies"
+s_rescue_ok		="Rescue Successful"-- z_new e
 
 s_ret_wld_cfm	="Voltar para o mapa-múndi?"
 s_ret_wld_qst	="Voltar para o mapa-múndi?\n<c=r>(O progresso da missão mundial atual será perdido)</c>"
@@ -1406,4 +1446,6 @@ _qsts_text={
 [1000]={n="Recompensa de caça",d="Um bando de monstros infames anda aterrorizando a região, virando uma ameaça real para os moradores e as caravanas de comércio.\n\nO nobre local e a guilda dos mercadores juntaram uma gorda recompensa pela cabeça do líder dessas feras.",do_kill_ns="Caolho|Pescoço-Pálido|Mandíbula-de-Ferro|Garra-Imunda|Cicatriz|O Açougueiro|Cão Raivoso|O Estripador",do_kill_open="Aventureiros tolos!|Mais um bando de aventureiros desgraçados!|Ora, ora... carne fresca!|Vou afiar meus dentes nos seus ossos!"},
 [1100]={n="Eruditos e serpentes",d="O Olho da Natureza, um grupo de estudiosos dedicado a manter o equilíbrio natural, se meteu numa baita enrascada ao investigar uma infestação bizarra de víboras. Mal preparados, quase todo mundo acabou picado e envenenado.\n\nSem saída, o coordenador da expedição apelou para a guilda de aventureiros pedindo socorro imediato. Curandeiros e poções de cura são a salvação da lavoura agora.",do_grps_gn="Víboras",do_grps_open="~~Sssss~|~Ssss ssss~~|~~Ssss ssss~ssss~",do_trts_gn="Membros do Olho da Natureza",do_trts_ns="Pesquisador do Olho da Natureza|Investigador do Olho da Natureza|Guardião do Olho da Natureza|Aprendiz do Olho da Natureza|Mentor do Olho da Natureza",do_trts_open="Socorro!|Por favor, alguém me ajude!|Eu... estou aqui!|Argh...",do_trts_exit="Graças aos céus! Achei que ia bater as botas.|Pelos deuses... obrigado! Pensei que era meu fim.|Eu... *cof cof*... ainda tô vivo? Muito obrigado!|Monstros malditos! Ainda bem que vocês chegaram a tempo."},
 [1200]={n="A Ameaça dos Kobolds",d="Ultimamente, os kobolds, que costumam ser criaturas covardes e discretas, resolveram criar asas. Vários bandos estão aprontando por aí, espalhando uma quantidade absurda de armadilhas sem ninguém entender o motivo.\n\nAinda não teve nenhum estrago grave, mas é melhor cortar o mal pela raiz antes que piore. Precisamos dar uma lição nessas pestinhas e desarmar essas arapucas todas.",do_grps_gn="Kobolds",do_grps_open="Tira a mão das minhas armadilhas!|Fica longe!|O que você tá fazendo?!|Não pode mexer nisso!|Não!|Para!"},
+[1300]={n="All’s Fair in War",d="The lord's army has become locked in a war of attrition with the invading hobgoblin forces, and the enemy's numerous war machines have put them under mounting pressure.\n\nThe lord has appealed to the Adventurers Guild, urging them to send an elite squad to infiltrate the enemy camp. By any means necessary, they must destroy those war machines. If they can then seize the hobgoblins' next battle plans, the tide of the war may finally turn."},-- z_new
+[1400]={n="Ashes and Beasts",d="Recently, the Guild received a joint letter from the druidic order known as the Evergreen Council.\n\nTo replenish the mounts lost from their cavalry, the invading hobgoblin army has been indiscriminately capturing animals in the surrounding lands and attempting to forcibly tame them through cruel means. To the Evergreen Council, such acts are utterly intolerable.\n\nIf any adventurer can safely rescue these tormented creatures, the Council will offer a generous reward. Keep in mind—the animals have become aggressive and unpredictable due to prolonged abuse, and will require careful handling.\n\nThe Council has one additional condition: burn the hobgoblins' supplies, as a sign of protest and punishment."},-- z_new
 }

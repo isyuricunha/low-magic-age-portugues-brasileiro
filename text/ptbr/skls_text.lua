@@ -1263,7 +1263,16 @@ Um patrulheiro de nível 13 pode tentar um teste de Esconder-se em qualquer tipo
 
 
 
-[skl_mov	]={n="Mover-se silenciosamente"	,b="Você pode usar esta perícia para se aproximar de fininho por trás de um inimigo ou para escapar sem chamar atenção."
+[skl_mov	]={n="Mover-se silenciosamente"
+,b=[[Você pode usar esta perícia para se aproximar de fininho por trás de um inimigo ou para escapar sem chamar atenção.
+
+Your Move Silently check is opposed by the Listen check of anyone who might hear you.
+
+Common modifiers:
+Light Undergrowth, Rubble Ground, Water: –2 penalty on Move Silently checks.
+Heavy Undergrowth, Snow Ground: –5 penalty on Move Silently checks.
+Per 10 feet: –1 penalty on Listen checks.
+Distracted: –5 penalty on Listen checks.]]-- z_new
 ,d=[[
 <b>Teste: </b>Seu teste de Mover-se silenciosamente é resistido pelo teste de Ouvir de qualquer um que possa escutar você.
 
@@ -2385,7 +2394,15 @@ Se você tiver o talento Persuasivo, recebe um bônus de +2 em testes de Blefar.
 
 
 
-[skl_disguise	]={n="Disfarce"	,b="Use esta perícia para alterar a sua própria aparência ou a de outra pessoa."
+[skl_disguise	]={n="Disfarce"
+,b=[[Use this skill to change someone’s appearance to evade others’ notice.
+
+Your Disguise check result determines how good the disguise is, and it is opposed by others’ Spot check results (usually take 10).
+
+Common modifiers:
+Disguised as different race: –2 penalty on Disguise checks.
+Per 10 feet: –1 penalty on Spot checks.
+Distracted: –5 penalty on Spot checks.]]-- z_new
 ,d=[[
 A tentativa exige pelo menos alguns adereços, maquiagem e um pouco de tempo.
 

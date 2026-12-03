@@ -1,2 +1,12 @@
-# Auto detect text files and perform LF normalization
 * text=auto
+/.gitattributes text eol=lf
+/.github/workflows/*.yml text eol=lf
+/translation-work/** text eol=lf
+/en/*.lua -text
+/translation-work/baseline/*.lua -text
+/text/ptbr/*.lua text eol=lf
+/text/langs.txt text eol=lf
+/PTBR/text/** -text
+/PTBR/build.json text eol=lf
+*.zip binary
+*.7z binary

@@ -1,0 +1,158 @@
+
+"""Lossless, non-executing reader for Low Magic Age localization Lua."""
+import re
+from collections import Counter
+from dataclasses import dataclass
+
+TOKEN = re.compile(
+    r'(?P<space>\s+)|(?P<block>--\[(?P<be>=*)\[.*?\](?P=be)\])|'
+    r'(?P<comment>--[^\n]*)|(?P<long>\[(?P<le>=*)\[.*?\](?P=le)\])|'
+    r'''(?P<quoted>"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')|'''
+    r'(?P<word>[a-zA-Z_]\w*)|(?P<number>\d+)|(?P<symbol>\.\.|.)', re.S
+)
+LONG = re.compile(r'\[(=*)\[')
+ESCAPES = dict(zip('abfnrtv\\\"\'', '\a\b\f\n\r\t\v\\\"\''))
+ESCAPE = re.compile(r'\\(z\s*|x[0-9a-fA-F]{2}|\d{1,3}|\r?\n|.)', re.S)
+
+
+@dataclass(frozen=True)
+class Literal:
+    value: str
+    start: int
+    end: int
+    line: int
+
+
+def decode(raw):
+    opening = LONG.match(raw)
+    if opening:
+        return raw[opening.end():-opening.end()].removeprefix('\n')
+
+    def replace(match):
+        code = match[1]
+        if code[0] == 'z':
+            return ''
+        if code[0] == 'x':
+            return chr(int(code[1:], 16))
+        if code.isdecimal():
+            return chr(int(code))
+        if code.endswith('\n'):
+            return '\n'
+        if code not in ESCAPES:
+            return match[0]
+        return ESCAPES[code]
+
+    return ESCAPE.sub(replace, raw[1:-1])
+
+
+def quote(value):
+    escaped = {char: '\\' + key for key, char in ESCAPES.items() if key != "'"}
+    return '"' + ''.join(escaped.get(c, f'\\{ord(c):03d}' if ord(c) < 32 else c)
+                         for c in value) + '"'
+
+
+def read(data):
+    original = data.decode('utf-8-sig')
+    # Keep source indices in the original string, including CRLF.
+    body = re.split(r'(?m)^function\s+abbr_pwrs\b', original, maxsplit=1)[0]
+    tokens = [m for m in TOKEN.finditer(body) if m.lastgroup not in
+              {'space', 'block', 'comment'}]
+    entries = {}
+    duplicates = Counter()
+    cursor = 0
+
+    def peek(offset=0):
+        index = cursor + offset
+        return tokens[index][0] if index < len(tokens) else None
+
+    def take():
+        nonlocal cursor
+        if cursor >= len(tokens):
+            raise ValueError('fim inesperado do Lua')
+        token = tokens[cursor]
+        cursor += 1
+        return token
+
+    def expect(value):
+        if peek() != value:
+            raise ValueError(f'esperado {value!r}, encontrado {peek()!r}')
+        take()
+
+    def key():
+        if peek() == '[':
+            take()
+            parts = []
+            while peek() != ']':
+                parts.append(take()[0])
+            expect(']')
+            result = '[' + ''.join(parts) + ']'
+        elif peek(1) == '=':
+            result = take()[0]
+        else:
+            return None
+        expect('=')
+        return result
+
+    def expression(path):
+        part = 0
+        while True:
+            token = take()
+            if token[0] == '{':
+                table(path, '}')
+                expect('}')
+            elif token.lastgroup in {'quoted', 'long'}:
+                value = decode(token[0].replace('\r\n', '\n').replace('\r', '\n'))
+                identifier = '/'.join((*path, f'#{part}'))
+                entries[identifier] = Literal(value, token.start(), token.end(),
+                                              original.count('\n', 0, token.start()) + 1)
+            elif token.lastgroup in {'word', 'number'} or token[0] == '-':
+                if token[0] == '-':
+                    take()
+                while peek() in {'.', '('} or (peek() == '[' and
+                        tokens[cursor - 1].end() == tokens[cursor].start()):
+                    operator = take()[0]
+                    if operator in {'[', '('}:
+                        closing = ']' if operator == '[' else ')'
+                        while peek() != closing:
+                            take()
+                        expect(closing)
+                    else:
+                        take()
+            else:
+                raise ValueError(f'expressão Lua não reconhecida: {token[0]!r}')
+            part += 1
+            if peek() != '..':
+                return
+            take()
+
+    def table(path, end):
+        position = 0
+        while peek() != end:
+            if peek() in {',', ';'}:
+                take()
+                continue
+            if not path and peek() == 'local' and peek(1) != '=':
+                take()
+            if not path and peek(1) == '(':
+                expression(('@call',))
+                continue
+            name = key()
+            if name is None:
+                if not path:
+                    raise ValueError(f'atribuição Lua esperada: {peek()!r}')
+                position += 1
+                name = f'@{position}'
+            base = (*path, name)
+            duplicates[base] += 1
+            segment = name.replace('%', '%25').replace('/', '%2F').replace('~', '%7E')
+            if duplicates[base] > 1:
+                segment += f'~{duplicates[base]}'
+            expression((*path, segment))
+
+    try:
+        table((), None)
+    except ValueError as exc:
+        offset = tokens[min(cursor, len(tokens) - 1)].start()
+        line = original.count('\n', 0, offset) + 1
+        raise ValueError(f'linha {line}: {exc}') from exc
+    return original, entries

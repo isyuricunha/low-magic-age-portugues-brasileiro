@@ -10,3 +10,5 @@ __pycache__/translate_lua.cpython-314.pyc
 .venv/
 __pycache__/
 scripts/
+/translation-work/.transaction/
+/PTBR.zip
